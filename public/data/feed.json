@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-11-29",
-  "collectedAt": "2026-11-29T09:47:23.617415+00:00",
+  "collectedAt": "2026-11-29T09:48:58.117568+00:00",
   "windowEnd": "2026-11-29T18:47:23.532124+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -3880,6 +3880,59 @@
       "firstPublishedAt": "2026-11-28T13:00:57.632663+00:00"
     },
     {
+      "id": "aagag-1673380-0",
+      "url": "https://aagag.com/issue/?idx=1673380",
+      "source": "애객",
+      "title": "카메라 렌즈에 싸인 받기",
+      "publishedAt": "2026-11-29T18:38:39+09:00",
+      "content": [
+        {
+          "type": "video",
+          "src": "https://i.aagag.com/L7lyM.mp4",
+          "poster": ""
+        }
+      ],
+      "images": [],
+      "videos": [
+        {
+          "src": "https://i.aagag.com/L7lyM.mp4",
+          "poster": "",
+          "type": "video/mp4"
+        }
+      ],
+      "excerpt": "",
+      "reportedCommentCount": 2,
+      "commentsPartial": false,
+      "kCount": 0,
+      "commentCount": 2,
+      "laughingComments": 0,
+      "score": 0,
+      "kPerComment": 0.0,
+      "portalLinks": [],
+      "comments": [
+        {
+          "id": "9043081",
+          "text": "필터겠지만... 개성있는 구도네"
+        },
+        {
+          "id": "9043083",
+          "text": "싸인받아도 영향을 안받네?"
+        }
+      ],
+      "commentsFetchedAt": "2026-11-29T18:48:51.862401+09:00",
+      "sourceTitles": [
+        "ㅇㅎ?) 카메라 렌즈에 싸인 받기",
+        "카메라 렌즈에 싸인 받기",
+        "ㅇㅎ?) 렌즈에 싸인 받기.mp4",
+        "ㅇㅎ?) 렌즈에 싸인 받기.mp4"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 4,
+      "sourceTitlesFetchedAt": "2026-11-29T09:48:58.047380+00:00",
+      "collectedAt": "2026-11-29T18:48:58.047397+09:00",
+      "firstPublishedAt": "2026-11-29T09:48:58.151206+00:00"
+    },
+    {
       "id": "aagag-1673264-0",
       "url": "https://aagag.com/issue/?idx=1673264",
       "source": "애객",
@@ -4395,7 +4448,7 @@
     }
   ],
   "partialCommentPosts": 2,
-  "candidateCount": 0,
+  "candidateCount": 22,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
