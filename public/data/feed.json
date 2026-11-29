@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-11-30",
-  "collectedAt": "2026-11-29T20:56:18.700212+00:00",
+  "collectedAt": "2026-11-29T20:57:11.514068+00:00",
   "windowEnd": "2026-11-30T05:56:18.399726+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -5841,6 +5841,59 @@
       "firstPublishedAt": "2026-11-29T04:01:35.491225+00:00"
     },
     {
+      "id": "aagag-1673483-0",
+      "url": "https://aagag.com/issue/?idx=1673483",
+      "source": "애객",
+      "title": "ㅇㅎ) 2일차 산타카리나",
+      "publishedAt": "2026-11-30T05:46:30+09:00",
+      "content": [
+        {
+          "type": "video",
+          "src": "https://i.aagag.com/L8Ht6.mp4",
+          "poster": ""
+        }
+      ],
+      "images": [],
+      "videos": [
+        {
+          "src": "https://i.aagag.com/L8Ht6.mp4",
+          "poster": "",
+          "type": "video/mp4"
+        }
+      ],
+      "excerpt": "",
+      "reportedCommentCount": 2,
+      "commentsPartial": false,
+      "kCount": 0,
+      "commentCount": 2,
+      "laughingComments": 0,
+      "score": 0,
+      "kPerComment": 0.0,
+      "portalLinks": [],
+      "comments": [
+        {
+          "id": "9044412",
+          "text": "...?"
+        },
+        {
+          "id": "9044413",
+          "text": "방어력이 약해지니 표정이 슬퍼졌어"
+        }
+      ],
+      "commentsFetchedAt": "2026-11-30T05:57:05.030373+09:00",
+      "sourceTitles": [
+        "2일차 산타 카리나.gif",
+        "ㅇㅎ) 2일차 산타카리나",
+        "카리나 산타 스킨 패치됨",
+        "카리나 산타걸 2일차"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 4,
+      "sourceTitlesFetchedAt": "2026-11-29T20:57:11.425949+00:00",
+      "collectedAt": "2026-11-30T05:57:11.425968+09:00",
+      "firstPublishedAt": "2026-11-29T20:57:11.563361+00:00"
+    },
+    {
       "id": "aagag-1673446-0",
       "url": "https://aagag.com/issue/?idx=1673446",
       "source": "애객",
@@ -6449,7 +6502,7 @@
     }
   ],
   "partialCommentPosts": 3,
-  "candidateCount": 0,
+  "candidateCount": 22,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
