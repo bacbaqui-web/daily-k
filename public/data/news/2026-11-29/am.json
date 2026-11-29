@@ -16,7 +16,8 @@
   "overview": [
     "대만 지방선거에서 국민당이 민진당에 한 곳 차이로 앞섰습니다.",
     "국회 예산안 처리 시한이 사흘 앞으로 다가왔고, 포스코 노사는 임단협을 타결했습니다.",
-    "제주공항은 강풍특보 해제 뒤 운항을 정상화했습니다. 전국 법관대표회의 조기 소집과 스페인 총선 일정도 확인됐습니다."
+    "제주공항은 강풍특보 해제 뒤 운항을 정상화했습니다. 전국 법관대표회의 조기 소집과 스페인 총선 일정도 확인됐습니다.",
+    "미국은 한국 핵추진잠수함 검증 협의를 둘러싼 중국의 주장을 반박했습니다. 우크라이나군은 러시아군의 11월 인명손실 추산을 공개했습니다."
   ],
   "recordId": "2026-11-29-am",
   "scheduledFor": "2026-11-29T09:00:00+09:00",
@@ -428,8 +429,141 @@
       },
       "score": 89.5,
       "factsHash": "e4205d85cffddc4e8021205dc7ce8643c418295a1d25a7bec01e41fe66aafc9b"
+    },
+    {
+      "id": "us-iaea-korean-submarine-response-20261128",
+      "topicKey": "us-iaea-korean-submarine-response-20261128",
+      "title": "미국, 한국 핵추진잠수함 검증에 중국 주장 반박",
+      "summary": [
+        "미국 정부는 한국의 핵추진잠수함 도입과 관련한 안전조치 협의가 국제원자력기구의 권한이라고 밝혔습니다.",
+        "전체 회원국의 사전 합의가 필요하다는 중국 주장에 대한 반박입니다."
+      ],
+      "emphasis": [
+        "국제원자력기구의 권한"
+      ],
+      "category": "외교·안보",
+      "status": "보도",
+      "eventAt": null,
+      "eventTimeNote": "원문에서 확인한 보도입니다.",
+      "publishedAt": "2026-11-28T18:58:00+09:00",
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261128048100504",
+      "sources": [
+        {
+          "name": "연합뉴스",
+          "title": "미국, 한국 핵추진잠수함 검증에 중국 주장 반박",
+          "url": "https://www.yna.co.kr/view/AKR20261128048100504",
+          "language": "ko",
+          "kind": "news",
+          "publishedAt": "2026-11-28T18:58:00+09:00",
+          "verifiedAt": "2026-11-29T11:16:21.871555+09:00"
+        }
+      ],
+      "relatedArticles": [
+        {
+          "name": "연합뉴스",
+          "title": "미국, 한국 핵추진잠수함 검증에 중국 주장 반박",
+          "url": "https://www.yna.co.kr/view/AKR20261128048100504",
+          "language": "ko",
+          "kind": "news",
+          "publishedAt": "2026-11-28T18:58:00+09:00",
+          "verifiedAt": "2026-11-29T11:16:21.871555+09:00"
+        }
+      ],
+      "keyFacts": {
+        "result": "미국 정부는 한국의 핵추진잠수함 도입과 관련한 안전조치 협의가 국제원자력기구의 권한이라고 밝혔습니다.",
+        "detail": "전체 회원국의 사전 합의가 필요하다는 중국 주장에 대한 반박입니다."
+      },
+      "whatChanged": "미국 정부는 한국의 핵추진잠수함 도입과 관련한 안전조치 협의가 국제원자력기구의 권한이라고 밝혔습니다.",
+      "whyItMatters": "전체 회원국의 사전 합의가 필요하다는 중국 주장에 대한 반박입니다.",
+      "uncertainty": "당사자의 입장과 발표를 인용한 내용입니다.",
+      "scoreReason": "전체 회원국의 사전 합의가 필요하다는 중국 주장에 대한 반박입니다.",
+      "scoreComponents": {
+        "importance": 92,
+        "domesticImpact": 80,
+        "reliability": 95,
+        "interest": 85,
+        "recency": 82
+      },
+      "timeline": {
+        "issueId": "us-iaea-korean-submarine-response-20261128",
+        "issueTitle": "미국, 한국 핵추진잠수함 검증에 중국 주장 반박",
+        "stage": "보도",
+        "change": "미국 정부는 한국의 핵추진잠수함 도입과 관련한 안전조치 협의가 국제원자력기구의 권한이라고 밝혔습니다.",
+        "eventDate": "2026-11-28",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul"
+      },
+      "fallbackNote": "전날 저녁판에서 다루지 않은 미국 정부 입장입니다.",
+      "score": 86.6,
+      "factsHash": "8b02756ab4dcbaf10d4a79af257e4c4c22d30fc545e3a8bd838ea1d03ccaf9e1"
+    },
+    {
+      "id": "ukraine-russian-losses-november-20261129",
+      "topicKey": "ukraine-russian-losses-november-20261129",
+      "title": "우크라이나군 “러시아군 11월 인명손실 6만 명 넘어”",
+      "summary": [
+        "우크라이나군은 11월 1~27일 러시아군 인명손실을 6만 716명으로 추산했습니다.",
+        "우크라이나군 집계로는 전면 침공 이후 월간 최대입니다. 독립적으로 확인된 수치는 아닙니다."
+      ],
+      "emphasis": [
+        "6만 716명"
+      ],
+      "category": "국제",
+      "status": "보도",
+      "eventAt": null,
+      "eventTimeNote": "원문에서 확인한 보도입니다.",
+      "publishedAt": "2026-11-29T04:00:00+09:00",
+      "representativeUrl": "https://nwww.newsis.com/view/NISX20261129_0003887319",
+      "sources": [
+        {
+          "name": "뉴시스",
+          "title": "우크라이나군 “러시아군 11월 인명손실 6만 명 넘어”",
+          "url": "https://nwww.newsis.com/view/NISX20261129_0003887319",
+          "language": "ko",
+          "kind": "news",
+          "publishedAt": "2026-11-29T04:00:00+09:00",
+          "verifiedAt": "2026-11-29T11:16:21.871555+09:00"
+        }
+      ],
+      "relatedArticles": [
+        {
+          "name": "뉴시스",
+          "title": "우크라이나군 “러시아군 11월 인명손실 6만 명 넘어”",
+          "url": "https://nwww.newsis.com/view/NISX20261129_0003887319",
+          "language": "ko",
+          "kind": "news",
+          "publishedAt": "2026-11-29T04:00:00+09:00",
+          "verifiedAt": "2026-11-29T11:16:21.871555+09:00"
+        }
+      ],
+      "keyFacts": {
+        "result": "우크라이나군은 11월 1~27일 러시아군 인명손실을 6만 716명으로 추산했습니다.",
+        "detail": "우크라이나군 집계로는 전면 침공 이후 월간 최대입니다. 독립적으로 확인된 수치는 아닙니다."
+      },
+      "whatChanged": "우크라이나군은 11월 1~27일 러시아군 인명손실을 6만 716명으로 추산했습니다.",
+      "whyItMatters": "우크라이나군 집계로는 전면 침공 이후 월간 최대입니다. 독립적으로 확인된 수치는 아닙니다.",
+      "uncertainty": "당사자의 입장과 발표를 인용한 내용입니다.",
+      "scoreReason": "우크라이나군 집계로는 전면 침공 이후 월간 최대입니다. 독립적으로 확인된 수치는 아닙니다.",
+      "scoreComponents": {
+        "importance": 89,
+        "domesticImpact": 80,
+        "reliability": 95,
+        "interest": 85,
+        "recency": 100
+      },
+      "timeline": {
+        "issueId": "ukraine-russian-losses-november-20261129",
+        "issueTitle": "우크라이나군 “러시아군 11월 인명손실 6만 명 넘어”",
+        "stage": "보도",
+        "change": "우크라이나군은 11월 1~27일 러시아군 인명손실을 6만 716명으로 추산했습니다.",
+        "eventDate": "2026-11-28",
+        "eventEndDate": null,
+        "eventTimezone": "Europe/Kyiv"
+      },
+      "score": 89.15,
+      "factsHash": "ab7fd92391e0db52eb210600315c5718bc51c5df3421f93b619982c6b4a66f05"
     }
   ],
   "timezone": "Asia/Seoul",
-  "updatedAt": "2026-11-29T11:12:19.366013+09:00"
+  "updatedAt": "2026-11-29T11:16:21.871555+09:00"
 }
