@@ -1,112 +1,215 @@
 {
-  "editionCount": 147,
+  "editionCount": 148,
   "issues": [
     {
-      "id": "us-iaea-korean-submarine-response-20261128",
-      "title": "미국, 한국 핵추진잠수함 검증에 중국 주장 반박",
+      "categories": [
+        "정치·노동"
+      ],
+      "eventCount": 2,
+      "firstCoveredAt": "2026-11-27T21:00:04.999681+09:00",
+      "firstCoveredDate": "2026-11-27",
+      "id": "retirement-age-talks-20261127",
+      "lastCoveredAt": "2026-11-29T21:06:49.971024+09:00",
+      "lastCoveredDate": "2026-11-29",
+      "latest": {
+        "archive": false,
+        "change": "민주당 특위는 노사 합의가 불발되더라도 특위안을 바탕으로 정년 연장 법안을 발의할 방침입니다.",
+        "editionId": "2026-11-29-pm",
+        "stage": "후속",
+        "storyId": "retirement-age-bill-plan-20261129",
+        "title": "여당, 2037년까지 정년 65세로 높이는 법안 추진"
+      },
+      "path": "retirement-age-talks-20261127.json",
+      "title": "65세 정년 연장 논의, 10개월 만에 재개됐지만 합의 불발"
+    },
+    {
+      "categories": [
+        "산업"
+      ],
+      "eventCount": 1,
+      "firstCoveredAt": "2026-11-29T21:06:49.971024+09:00",
+      "firstCoveredDate": "2026-11-29",
+      "id": "president-ev-tax-credit-review-20261129",
+      "lastCoveredAt": "2026-11-29T21:06:49.971024+09:00",
+      "lastCoveredDate": "2026-11-29",
+      "latest": {
+        "archive": false,
+        "change": "이재명 대통령은 국내에서 생산한 전기차에 세액공제를 적용할지 관계 부처 검토를 거쳐 판단하겠다고 밝혔습니다.",
+        "editionId": "2026-11-29-pm",
+        "stage": "보도",
+        "storyId": "president-ev-tax-credit-review-20261129",
+        "title": "이 대통령, 전기차 생산 세액공제 부처 검토 뒤 판단"
+      },
+      "path": "president-ev-tax-credit-review-20261129.json",
+      "title": "이 대통령, 전기차 생산 세액공제 부처 검토 뒤 판단"
+    },
+    {
+      "categories": [
+        "경제"
+      ],
+      "eventCount": 1,
+      "firstCoveredAt": "2026-11-29T21:06:49.971024+09:00",
+      "firstCoveredDate": "2026-11-29",
+      "id": "kb-top50-apartment-index-20261129",
+      "lastCoveredAt": "2026-11-29T21:06:49.971024+09:00",
+      "lastCoveredDate": "2026-11-29",
+      "latest": {
+        "archive": false,
+        "change": "KB부동산이 집계한 11월 시가총액 상위 50개 아파트 단지 지수가 전월보다 1.06% 하락했습니다.",
+        "editionId": "2026-11-29-pm",
+        "stage": "보도",
+        "storyId": "kb-top50-apartment-index-20261129",
+        "title": "시총 상위 아파트 50개 단지 지수 1.06% 하락"
+      },
+      "path": "kb-top50-apartment-index-20261129.json",
+      "title": "시총 상위 아파트 50개 단지 지수 1.06% 하락"
+    },
+    {
+      "categories": [
+        "국제"
+      ],
+      "eventCount": 1,
+      "firstCoveredAt": "2026-11-29T21:06:49.971024+09:00",
+      "firstCoveredDate": "2026-11-29",
+      "id": "israel-unity-negotiation-20261129",
+      "lastCoveredAt": "2026-11-29T21:06:49.971024+09:00",
+      "lastCoveredDate": "2026-11-29",
+      "latest": {
+        "archive": false,
+        "change": "네타냐후 총리와 차기 정부 구성권을 가진 아이젠코트 대표가 거국연정 협상에 들어갔습니다.",
+        "editionId": "2026-11-29-pm",
+        "stage": "보도",
+        "storyId": "israel-unity-negotiation-20261129",
+        "title": "네타냐후·아이젠코트, 총리 순번제 놓고 연정 협상"
+      },
+      "path": "israel-unity-negotiation-20261129.json",
+      "title": "네타냐후·아이젠코트, 총리 순번제 놓고 연정 협상"
+    },
+    {
+      "categories": [
+        "국제·경제"
+      ],
+      "eventCount": 1,
+      "firstCoveredAt": "2026-11-29T21:06:49.971024+09:00",
+      "firstCoveredDate": "2026-11-29",
+      "id": "iran-rial-record-low-20261129",
+      "lastCoveredAt": "2026-11-29T21:06:49.971024+09:00",
+      "lastCoveredDate": "2026-11-29",
+      "latest": {
+        "archive": false,
+        "change": "이란 리알화 가치가 28일 현지시간으로 사상 최저 수준으로 떨어졌습니다.",
+        "editionId": "2026-11-29-pm",
+        "stage": "보도",
+        "storyId": "iran-rial-record-low-20261129",
+        "title": "이란 리알화 가치 사상 최저…달러당 300만 리알 육박"
+      },
+      "path": "iran-rial-record-low-20261129.json",
+      "title": "이란 리알화 가치 사상 최저…달러당 300만 리알 육박"
+    },
+    {
+      "categories": [
+        "사회·기술"
+      ],
+      "eventCount": 1,
+      "firstCoveredAt": "2026-11-29T21:06:49.971024+09:00",
+      "firstCoveredDate": "2026-11-29",
+      "id": "internet-post-office-leak-20261129",
+      "lastCoveredAt": "2026-11-29T21:06:49.971024+09:00",
+      "lastCoveredDate": "2026-11-29",
+      "latest": {
+        "archive": false,
+        "change": "인터넷우체국에서 등기우편 수취인의 이름, 주소, 전화번호가 유출됐습니다.",
+        "editionId": "2026-11-29-pm",
+        "stage": "보도",
+        "storyId": "internet-post-office-leak-20261129",
+        "title": "인터넷우체국 개인정보 유출…하루치 확인만 11만 명 넘어"
+      },
+      "path": "internet-post-office-leak-20261129.json",
+      "title": "인터넷우체국 개인정보 유출…하루치 확인만 11만 명 넘어"
+    },
+    {
+      "categories": [
+        "사회·미디어"
+      ],
+      "eventCount": 1,
+      "firstCoveredAt": "2026-11-29T21:06:49.971024+09:00",
+      "firstCoveredDate": "2026-11-29",
+      "id": "ebs-president-final-interviews-20261129",
+      "lastCoveredAt": "2026-11-29T21:06:49.971024+09:00",
+      "lastCoveredDate": "2026-11-29",
+      "latest": {
+        "archive": false,
+        "change": "EBS가 사장 후보 세 명을 대상으로 29일 이사회 최종 면접 심사를 진행한다고 밝혔습니다.",
+        "editionId": "2026-11-29-pm",
+        "stage": "예정",
+        "storyId": "ebs-president-final-interviews-20261129",
+        "title": "EBS 차기 사장 후보 3명, 이사회 최종 면접"
+      },
+      "path": "ebs-president-final-interviews-20261129.json",
+      "title": "EBS 차기 사장 후보 3명, 이사회 최종 면접"
+    },
+    {
+      "categories": [
+        "스포츠"
+      ],
+      "eventCount": 1,
+      "firstCoveredAt": "2026-11-29T21:06:49.971024+09:00",
+      "firstCoveredDate": "2026-11-29",
+      "id": "choi-short-track-500m-bronze-20261129",
+      "lastCoveredAt": "2026-11-29T21:06:49.971024+09:00",
+      "lastCoveredDate": "2026-11-29",
+      "latest": {
+        "archive": false,
+        "change": "최민정이 상하이 쇼트트랙 월드투어 4차 대회 여자 500ｍ 결승에서 42초584로 3위에 올랐습니다.",
+        "editionId": "2026-11-29-pm",
+        "stage": "보도",
+        "storyId": "choi-short-track-500m-bronze-20261129",
+        "title": "최민정, 쇼트트랙 월드투어 여자 500ｍ 동메달"
+      },
+      "path": "choi-short-track-500m-bronze-20261129.json",
+      "title": "최민정, 쇼트트랙 월드투어 여자 500ｍ 동메달"
+    },
+    {
       "categories": [
         "외교·안보"
       ],
-      "firstCoveredAt": "2026-11-29T09:00:17.070254+09:00",
-      "lastCoveredAt": "2026-11-29T09:00:17.070254+09:00",
       "eventCount": 1,
+      "firstCoveredAt": "2026-11-29T09:00:17.070254+09:00",
       "firstCoveredDate": "2026-11-29",
+      "id": "us-iaea-korean-submarine-response-20261128",
+      "lastCoveredAt": "2026-11-29T09:00:17.070254+09:00",
       "lastCoveredDate": "2026-11-29",
       "latest": {
-        "editionId": "2026-11-29-am",
-        "storyId": "us-iaea-korean-submarine-response-20261128",
-        "title": "미국, 한국 핵추진잠수함 검증에 중국 주장 반박",
-        "stage": "보도",
+        "archive": false,
         "change": "미국 정부는 한국의 핵추진잠수함 도입과 관련한 안전조치 협의가 국제원자력기구의 권한이라고 밝혔습니다.",
-        "archive": false
-      },
-      "path": "us-iaea-korean-submarine-response-20261128.json"
-    },
-    {
-      "id": "ukraine-russian-losses-november-20261129",
-      "title": "우크라이나군 “러시아군 11월 인명손실 6만 명 넘어”",
-      "categories": [
-        "국제"
-      ],
-      "firstCoveredAt": "2026-11-29T09:00:17.070254+09:00",
-      "lastCoveredAt": "2026-11-29T09:00:17.070254+09:00",
-      "eventCount": 1,
-      "firstCoveredDate": "2026-11-29",
-      "lastCoveredDate": "2026-11-29",
-      "latest": {
         "editionId": "2026-11-29-am",
-        "storyId": "ukraine-russian-losses-november-20261129",
-        "title": "우크라이나군 “러시아군 11월 인명손실 6만 명 넘어”",
         "stage": "보도",
-        "change": "우크라이나군은 11월 1~27일 러시아군 인명손실을 6만 716명으로 추산했습니다.",
-        "archive": false
+        "storyId": "us-iaea-korean-submarine-response-20261128",
+        "title": "미국, 한국 핵추진잠수함 검증에 중국 주장 반박"
       },
-      "path": "ukraine-russian-losses-november-20261129.json"
+      "path": "us-iaea-korean-submarine-response-20261128.json",
+      "title": "미국, 한국 핵추진잠수함 검증에 중국 주장 반박"
     },
     {
-      "id": "spain-election-preview-20261129",
-      "title": "스페인 총선 29일 실시…차기 정부 구도 주목",
       "categories": [
         "국제"
       ],
-      "firstCoveredAt": "2026-11-29T09:00:17.070254+09:00",
-      "lastCoveredAt": "2026-11-29T09:00:17.070254+09:00",
       "eventCount": 1,
+      "firstCoveredAt": "2026-11-29T09:00:17.070254+09:00",
       "firstCoveredDate": "2026-11-29",
-      "lastCoveredDate": "2026-11-29",
-      "latest": {
-        "editionId": "2026-11-29-am",
-        "storyId": "spain-election-preview-20261129",
-        "title": "스페인 총선 29일 실시…차기 정부 구도 주목",
-        "stage": "예정",
-        "change": "스페인이 29일 현지시간으로 차기 정부 구도를 가를 총선을 치를 예정입니다.",
-        "archive": false
-      },
-      "path": "spain-election-preview-20261129.json"
-    },
-    {
-      "id": "jeju-wind-flight-disruptions-20261128",
-      "title": "제주 강풍에 항공편 52편 결항·80편 지연",
-      "categories": [
-        "사회",
-        "사회·교통"
-      ],
-      "firstCoveredAt": "2026-11-28T21:02:08.312163+09:00",
+      "id": "ukraine-russian-losses-november-20261129",
       "lastCoveredAt": "2026-11-29T09:00:17.070254+09:00",
-      "eventCount": 2,
-      "firstCoveredDate": "2026-11-28",
       "lastCoveredDate": "2026-11-29",
       "latest": {
+        "archive": false,
+        "change": "우크라이나군은 11월 1~27일 러시아군 인명손실을 6만 716명으로 추산했습니다.",
         "editionId": "2026-11-29-am",
-        "storyId": "jeju-flights-normalized-20261129",
-        "title": "제주공항 운항 정상화…전날 83편 결항",
-        "stage": "후속",
-        "change": "29일 오전 7시 제주공항 강풍특보가 해제되면서 항공편 운항이 정상화됐습니다.",
-        "archive": false
+        "stage": "보도",
+        "storyId": "ukraine-russian-losses-november-20261129",
+        "title": "우크라이나군 “러시아군 11월 인명손실 6만 명 넘어”"
       },
-      "path": "jeju-wind-flight-disruptions-20261128.json"
-    },
-    {
-      "id": "cho-hee-dae-impeachment-2026",
-      "title": "조희대 대법원장 탄핵 추진",
-      "categories": [
-        "정치",
-        "정치·사법"
-      ],
-      "firstCoveredAt": "2026-11-20T09:16:07.810668+09:00",
-      "lastCoveredAt": "2026-11-29T09:00:17.070254+09:00",
-      "eventCount": 6,
-      "firstCoveredDate": "2026-11-20",
-      "lastCoveredDate": "2026-11-29",
-      "latest": {
-        "editionId": "2026-11-29-am",
-        "storyId": "judges-council-early-meeting-20261129",
-        "title": "전국 법관대표 30일 조기 회의…탄핵 추진 대응 논의",
-        "stage": "후속",
-        "change": "전국법관대표회의가 정기회의를 일주일 앞당겨 30일 열고 조희대 대법원장 탄핵 추진에 대한 공동 입장을 낼지 논의합니다.",
-        "archive": false
-      },
-      "path": "cho-hee-dae-impeachment-2026.json"
+      "path": "ukraine-russian-losses-november-20261129.json",
+      "title": "우크라이나군 “러시아군 11월 인명손실 6만 명 넘어”"
     },
     {
       "categories": [
@@ -131,6 +234,27 @@
     },
     {
       "categories": [
+        "국제"
+      ],
+      "eventCount": 1,
+      "firstCoveredAt": "2026-11-29T09:00:17.070254+09:00",
+      "firstCoveredDate": "2026-11-29",
+      "id": "spain-election-preview-20261129",
+      "lastCoveredAt": "2026-11-29T09:00:17.070254+09:00",
+      "lastCoveredDate": "2026-11-29",
+      "latest": {
+        "archive": false,
+        "change": "스페인이 29일 현지시간으로 차기 정부 구도를 가를 총선을 치를 예정입니다.",
+        "editionId": "2026-11-29-am",
+        "stage": "예정",
+        "storyId": "spain-election-preview-20261129",
+        "title": "스페인 총선 29일 실시…차기 정부 구도 주목"
+      },
+      "path": "spain-election-preview-20261129.json",
+      "title": "스페인 총선 29일 실시…차기 정부 구도 주목"
+    },
+    {
+      "categories": [
         "산업·노동"
       ],
       "eventCount": 1,
@@ -149,6 +273,50 @@
       },
       "path": "posco-wage-agreement-20261128.json",
       "title": "포스코 임단협 최종 타결…찬성 65.01%"
+    },
+    {
+      "categories": [
+        "사회",
+        "사회·교통"
+      ],
+      "eventCount": 2,
+      "firstCoveredAt": "2026-11-28T21:02:08.312163+09:00",
+      "firstCoveredDate": "2026-11-28",
+      "id": "jeju-wind-flight-disruptions-20261128",
+      "lastCoveredAt": "2026-11-29T09:00:17.070254+09:00",
+      "lastCoveredDate": "2026-11-29",
+      "latest": {
+        "archive": false,
+        "change": "29일 오전 7시 제주공항 강풍특보가 해제되면서 항공편 운항이 정상화됐습니다.",
+        "editionId": "2026-11-29-am",
+        "stage": "후속",
+        "storyId": "jeju-flights-normalized-20261129",
+        "title": "제주공항 운항 정상화…전날 83편 결항"
+      },
+      "path": "jeju-wind-flight-disruptions-20261128.json",
+      "title": "제주 강풍에 항공편 52편 결항·80편 지연"
+    },
+    {
+      "categories": [
+        "정치",
+        "정치·사법"
+      ],
+      "eventCount": 6,
+      "firstCoveredAt": "2026-11-20T09:16:07.810668+09:00",
+      "firstCoveredDate": "2026-11-20",
+      "id": "cho-hee-dae-impeachment-2026",
+      "lastCoveredAt": "2026-11-29T09:00:17.070254+09:00",
+      "lastCoveredDate": "2026-11-29",
+      "latest": {
+        "archive": false,
+        "change": "전국법관대표회의가 정기회의를 일주일 앞당겨 30일 열고 조희대 대법원장 탄핵 추진에 대한 공동 입장을 낼지 논의합니다.",
+        "editionId": "2026-11-29-am",
+        "stage": "후속",
+        "storyId": "judges-council-early-meeting-20261129",
+        "title": "전국 법관대표 30일 조기 회의…탄핵 추진 대응 논의"
+      },
+      "path": "cho-hee-dae-impeachment-2026.json",
+      "title": "조희대 대법원장 탄핵 추진"
     },
     {
       "categories": [
@@ -296,27 +464,6 @@
       },
       "path": "school-staff-strike-20261127.json",
       "title": "학교 비정규직 총파업…급식·돌봄 비상"
-    },
-    {
-      "categories": [
-        "정치·노동"
-      ],
-      "eventCount": 1,
-      "firstCoveredAt": "2026-11-27T21:00:04.999681+09:00",
-      "firstCoveredDate": "2026-11-27",
-      "id": "retirement-age-talks-20261127",
-      "lastCoveredAt": "2026-11-27T21:00:04.999681+09:00",
-      "lastCoveredDate": "2026-11-27",
-      "latest": {
-        "archive": false,
-        "change": "민주당 정년연장특위가 약 10개월 만에 노동계와 경영계 협의를 재개했지만 합의에 이르지 못했습니다.",
-        "editionId": "2026-11-27-pm",
-        "stage": "결과",
-        "storyId": "retirement-age-talks-20261127",
-        "title": "65세 정년 연장 논의, 10개월 만에 재개됐지만 합의 불발"
-      },
-      "path": "retirement-age-talks-20261127.json",
-      "title": "65세 정년 연장 논의, 10개월 만에 재개됐지만 합의 불발"
     },
     {
       "categories": [
@@ -13806,7 +13953,7 @@
     }
   ],
   "schemaVersion": 1,
-  "storyCount": 1079,
+  "storyCount": 1087,
   "unlinkedStoryCount": 0,
-  "updatedAt": "2026-11-29T11:16:21.871555+09:00"
+  "updatedAt": "2026-11-29T21:06:49.971024+09:00"
 }

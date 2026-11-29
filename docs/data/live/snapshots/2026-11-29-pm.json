@@ -1,0 +1,577 @@
+{
+  "activatedAt": "2026-10-09T12:20:40.979182+09:00",
+  "channel": "news",
+  "checks": [],
+  "empty": false,
+  "finalizedAt": "2026-11-29T21:07:02.478437+09:00",
+  "id": "2026-11-29-pm",
+  "items": [],
+  "news": {
+    "brief": {
+      "cutoffAt": "2026-11-29T21:00:00+09:00",
+      "date": "2026-11-29",
+      "edition": "pm",
+      "events": [],
+      "generatedAt": "2026-11-29T21:06:49.971024+09:00",
+      "generationMode": "codex-cli",
+      "id": "2026-11-29-pm",
+      "intro": "11월 29일 저녁 주요 뉴스입니다.",
+      "keywords": [
+        "인터넷우체국",
+        "정년 연장",
+        "이스라엘"
+      ],
+      "overview": [
+        "인터넷우체국 개인정보 유출 규모가 확인됐고 여당은 정년 연장 입법을 추진합니다.",
+        "이스라엘 거국연정 협상이 시작됐고, 시총 상위 아파트 단지 지수는 하락했습니다.",
+        "전기차 세액공제 검토, 이란 환율, EBS 후보 심사와 쇼트트랙 소식도 담았습니다."
+      ],
+      "schemaVersion": 1,
+      "stories": [
+        {
+          "category": "사회·기술",
+          "emphasis": [
+            "11만 3,855명"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "기사에서 확인한 내용입니다.",
+          "factsHash": "66aa464b94bd206dd4fce3632f691d65c1987b563ae1b05bdf6a98b67a4a2e8a",
+          "id": "internet-post-office-leak-20261129",
+          "keyFacts": {
+            "detail": "확인한 하루치 기록에서만 11만 3,855명의 정보가 나왔으며 전체 규모는 조사 중입니다.",
+            "result": "인터넷우체국에서 등기우편 수취인의 이름, 주소, 전화번호가 유출됐습니다."
+          },
+          "publishedAt": "2026-11-29T12:00:00+09:00",
+          "relatedArticles": [
+            {
+              "kind": "news",
+              "language": "ko",
+              "name": "뉴스1",
+              "publishedAt": "2026-11-29T12:00:00+09:00",
+              "title": "인터넷우체국 개인정보 유출…하루치 확인만 11만 명 넘어",
+              "url": "https://www.news1.kr/it-science/internet-platform/6369438",
+              "verifiedAt": "2026-11-29T21:06:49.971024+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.news1.kr/it-science/internet-platform/6369438",
+          "score": 95.15,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 99,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "확인한 하루치 기록에서만 11만 3,855명의 정보가 나왔으며 전체 규모는 조사 중입니다.",
+          "sources": [
+            {
+              "kind": "news",
+              "language": "ko",
+              "name": "뉴스1",
+              "publishedAt": "2026-11-29T12:00:00+09:00",
+              "title": "인터넷우체국 개인정보 유출…하루치 확인만 11만 명 넘어",
+              "url": "https://www.news1.kr/it-science/internet-platform/6369438",
+              "verifiedAt": "2026-11-29T21:06:49.971024+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "인터넷우체국에서 등기우편 수취인의 이름, 주소, 전화번호가 유출됐습니다.",
+            "확인한 하루치 기록에서만 11만 3,855명의 정보가 나왔으며 전체 규모는 조사 중입니다."
+          ],
+          "timeline": {
+            "change": "인터넷우체국에서 등기우편 수취인의 이름, 주소, 전화번호가 유출됐습니다.",
+            "eventDate": "2026-11-29",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "internet-post-office-leak-20261129",
+            "issueTitle": "인터넷우체국 개인정보 유출…하루치 확인만 11만 명 넘어",
+            "stage": "보도"
+          },
+          "title": "인터넷우체국 개인정보 유출…하루치 확인만 11만 명 넘어",
+          "topicKey": "internet-post-office-leak-20261129",
+          "uncertainty": "후속 상황은 추가 확인이 필요합니다.",
+          "whatChanged": "인터넷우체국에서 등기우편 수취인의 이름, 주소, 전화번호가 유출됐습니다.",
+          "whyItMatters": "확인한 하루치 기록에서만 11만 3,855명의 정보가 나왔으며 전체 규모는 조사 중입니다."
+        },
+        {
+          "category": "정치·노동",
+          "emphasis": [
+            "2037년 65세"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "기사에서 확인한 내용입니다.",
+          "factsHash": "dd678b49414064aa36a901743c6373faf34ef0ecf8f34dd8d792c1d5c290fc96",
+          "followUp": {
+            "delta": "노사 합의 불발 이후 특위안을 토대로 연내 법안을 발의할 방침이 보도됐습니다.",
+            "editionId": "2026-11-27-pm",
+            "storyId": "retirement-age-talks-20261127"
+          },
+          "id": "retirement-age-bill-plan-20261129",
+          "keyFacts": {
+            "detail": "특위안은 2029년 61세부터 2년마다 한 살씩 높여 2037년 65세에 도달하는 방식입니다.",
+            "result": "민주당 특위는 노사 합의가 불발되더라도 특위안을 바탕으로 정년 연장 법안을 발의할 방침입니다."
+          },
+          "publishedAt": "2026-11-29T17:43:14+09:00",
+          "relatedArticles": [
+            {
+              "kind": "news",
+              "language": "ko",
+              "name": "KBC",
+              "publishedAt": "2026-11-29T17:43:14+09:00",
+              "title": "여당, 2037년까지 정년 65세로 높이는 법안 추진",
+              "url": "https://ksc.ikbc.co.kr/article/view/kbc202611290030",
+              "verifiedAt": "2026-11-29T21:06:49.971024+09:00"
+            }
+          ],
+          "representativeUrl": "https://ksc.ikbc.co.kr/article/view/kbc202611290030",
+          "score": 94.8,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 98,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "특위안은 2029년 61세부터 2년마다 한 살씩 높여 2037년 65세에 도달하는 방식입니다.",
+          "sources": [
+            {
+              "kind": "news",
+              "language": "ko",
+              "name": "KBC",
+              "publishedAt": "2026-11-29T17:43:14+09:00",
+              "title": "여당, 2037년까지 정년 65세로 높이는 법안 추진",
+              "url": "https://ksc.ikbc.co.kr/article/view/kbc202611290030",
+              "verifiedAt": "2026-11-29T21:06:49.971024+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "민주당 특위는 노사 합의가 불발되더라도 특위안을 바탕으로 정년 연장 법안을 발의할 방침입니다.",
+            "특위안은 2029년 61세부터 2년마다 한 살씩 높여 2037년 65세에 도달하는 방식입니다."
+          ],
+          "timeline": {
+            "change": "민주당 특위는 노사 합의가 불발되더라도 특위안을 바탕으로 정년 연장 법안을 발의할 방침입니다.",
+            "eventDate": "2026-11-29",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "retirement-age-talks-20261127",
+            "issueTitle": "65세 정년 연장 논의, 10개월 만에 재개됐지만 합의 불발",
+            "stage": "후속"
+          },
+          "title": "여당, 2037년까지 정년 65세로 높이는 법안 추진",
+          "topicKey": "retirement-age-talks-20261127",
+          "uncertainty": "후속 상황은 추가 확인이 필요합니다.",
+          "whatChanged": "민주당 특위는 노사 합의가 불발되더라도 특위안을 바탕으로 정년 연장 법안을 발의할 방침입니다.",
+          "whyItMatters": "특위안은 2029년 61세부터 2년마다 한 살씩 높여 2037년 65세에 도달하는 방식입니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "거국연정 협상"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "기사에서 확인한 내용입니다.",
+          "factsHash": "87842a32a1ab6a7a2f72493a9685157d05780c65d2a9fe22a8bda62acc480ecf",
+          "id": "israel-unity-negotiation-20261129",
+          "keyFacts": {
+            "detail": "쟁점은 두 사람이 총리직을 번갈아 맡는 방식입니다. 연정 합의는 아직 확인되지 않았습니다.",
+            "result": "네타냐후 총리와 차기 정부 구성권을 가진 아이젠코트 대표가 거국연정 협상에 들어갔습니다."
+          },
+          "publishedAt": "2026-11-29T18:14:00+09:00",
+          "relatedArticles": [
+            {
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-11-29T18:14:00+09:00",
+              "title": "네타냐후·아이젠코트, 총리 순번제 놓고 연정 협상",
+              "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=AKR20261129048600079",
+              "verifiedAt": "2026-11-29T21:06:49.971024+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=AKR20261129048600079",
+          "score": 94.1,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 96,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "쟁점은 두 사람이 총리직을 번갈아 맡는 방식입니다. 연정 합의는 아직 확인되지 않았습니다.",
+          "sources": [
+            {
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-11-29T18:14:00+09:00",
+              "title": "네타냐후·아이젠코트, 총리 순번제 놓고 연정 협상",
+              "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=AKR20261129048600079",
+              "verifiedAt": "2026-11-29T21:06:49.971024+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "네타냐후 총리와 차기 정부 구성권을 가진 아이젠코트 대표가 거국연정 협상에 들어갔습니다.",
+            "쟁점은 두 사람이 총리직을 번갈아 맡는 방식입니다. 연정 합의는 아직 확인되지 않았습니다."
+          ],
+          "timeline": {
+            "change": "네타냐후 총리와 차기 정부 구성권을 가진 아이젠코트 대표가 거국연정 협상에 들어갔습니다.",
+            "eventDate": "2026-11-29",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Jerusalem",
+            "issueId": "israel-unity-negotiation-20261129",
+            "issueTitle": "네타냐후·아이젠코트, 총리 순번제 놓고 연정 협상",
+            "stage": "보도"
+          },
+          "title": "네타냐후·아이젠코트, 총리 순번제 놓고 연정 협상",
+          "topicKey": "israel-unity-negotiation-20261129",
+          "uncertainty": "후속 상황은 추가 확인이 필요합니다.",
+          "whatChanged": "네타냐후 총리와 차기 정부 구성권을 가진 아이젠코트 대표가 거국연정 협상에 들어갔습니다.",
+          "whyItMatters": "쟁점은 두 사람이 총리직을 번갈아 맡는 방식입니다. 연정 합의는 아직 확인되지 않았습니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "1.06% 하락"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "기사에서 확인한 내용입니다.",
+          "factsHash": "a67564aa7cb4b1e4bde4cbd9e26e22dc54dea5d9592b7fe9a10a10b47a152f4c",
+          "id": "kb-top50-apartment-index-20261129",
+          "keyFacts": {
+            "detail": "이 지수의 월간 하락 폭은 3년 10개월 만에 가장 컸습니다.",
+            "result": "KB부동산이 집계한 11월 시가총액 상위 50개 아파트 단지 지수가 전월보다 1.06% 하락했습니다."
+          },
+          "publishedAt": "2026-11-29T13:22:00+09:00",
+          "relatedArticles": [
+            {
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-11-29T13:22:00+09:00",
+              "title": "시총 상위 아파트 50개 단지 지수 1.06% 하락",
+              "url": "https://www.yna.co.kr/view/AKR20261129029700003",
+              "verifiedAt": "2026-11-29T21:06:49.971024+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261129029700003",
+          "score": 93.4,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 94,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "이 지수의 월간 하락 폭은 3년 10개월 만에 가장 컸습니다.",
+          "sources": [
+            {
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-11-29T13:22:00+09:00",
+              "title": "시총 상위 아파트 50개 단지 지수 1.06% 하락",
+              "url": "https://www.yna.co.kr/view/AKR20261129029700003",
+              "verifiedAt": "2026-11-29T21:06:49.971024+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "KB부동산이 집계한 11월 시가총액 상위 50개 아파트 단지 지수가 전월보다 1.06% 하락했습니다.",
+            "이 지수의 월간 하락 폭은 3년 10개월 만에 가장 컸습니다."
+          ],
+          "timeline": {
+            "change": "KB부동산이 집계한 11월 시가총액 상위 50개 아파트 단지 지수가 전월보다 1.06% 하락했습니다.",
+            "eventDate": "2026-11-29",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "kb-top50-apartment-index-20261129",
+            "issueTitle": "시총 상위 아파트 50개 단지 지수 1.06% 하락",
+            "stage": "보도"
+          },
+          "title": "시총 상위 아파트 50개 단지 지수 1.06% 하락",
+          "topicKey": "kb-top50-apartment-index-20261129",
+          "uncertainty": "후속 상황은 추가 확인이 필요합니다.",
+          "whatChanged": "KB부동산이 집계한 11월 시가총액 상위 50개 아파트 단지 지수가 전월보다 1.06% 하락했습니다.",
+          "whyItMatters": "이 지수의 월간 하락 폭은 3년 10개월 만에 가장 컸습니다."
+        },
+        {
+          "category": "산업",
+          "emphasis": [
+            "관계 부처 검토"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "기사에서 확인한 내용입니다.",
+          "factsHash": "29f66e301b9960f86ae37ee4d0cf8c35236ad8eb1885126c38b6d86ceda384f0",
+          "id": "president-ev-tax-credit-review-20261129",
+          "keyFacts": {
+            "detail": "산업 지원이 필요하다는 주장과 기존 지원에 더하면 이중 혜택이라는 의견이 맞서고 있습니다.",
+            "result": "이재명 대통령은 국내에서 생산한 전기차에 세액공제를 적용할지 관계 부처 검토를 거쳐 판단하겠다고 밝혔습니다."
+          },
+          "publishedAt": "2026-11-29T17:39:00+09:00",
+          "relatedArticles": [
+            {
+              "kind": "news",
+              "language": "ko",
+              "name": "파이낸셜뉴스",
+              "publishedAt": "2026-11-29T17:39:00+09:00",
+              "title": "이 대통령, 전기차 생산 세액공제 부처 검토 뒤 판단",
+              "url": "https://www.fnnews.com/news/202611291733301912",
+              "verifiedAt": "2026-11-29T21:06:49.971024+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.fnnews.com/news/202611291733301912",
+          "score": 92.7,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 92,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "산업 지원이 필요하다는 주장과 기존 지원에 더하면 이중 혜택이라는 의견이 맞서고 있습니다.",
+          "sources": [
+            {
+              "kind": "news",
+              "language": "ko",
+              "name": "파이낸셜뉴스",
+              "publishedAt": "2026-11-29T17:39:00+09:00",
+              "title": "이 대통령, 전기차 생산 세액공제 부처 검토 뒤 판단",
+              "url": "https://www.fnnews.com/news/202611291733301912",
+              "verifiedAt": "2026-11-29T21:06:49.971024+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "이재명 대통령은 국내에서 생산한 전기차에 세액공제를 적용할지 관계 부처 검토를 거쳐 판단하겠다고 밝혔습니다.",
+            "산업 지원이 필요하다는 주장과 기존 지원에 더하면 이중 혜택이라는 의견이 맞서고 있습니다."
+          ],
+          "timeline": {
+            "change": "이재명 대통령은 국내에서 생산한 전기차에 세액공제를 적용할지 관계 부처 검토를 거쳐 판단하겠다고 밝혔습니다.",
+            "eventDate": "2026-11-29",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "president-ev-tax-credit-review-20261129",
+            "issueTitle": "이 대통령, 전기차 생산 세액공제 부처 검토 뒤 판단",
+            "stage": "보도"
+          },
+          "title": "이 대통령, 전기차 생산 세액공제 부처 검토 뒤 판단",
+          "topicKey": "president-ev-tax-credit-review-20261129",
+          "uncertainty": "후속 상황은 추가 확인이 필요합니다.",
+          "whatChanged": "이재명 대통령은 국내에서 생산한 전기차에 세액공제를 적용할지 관계 부처 검토를 거쳐 판단하겠다고 밝혔습니다.",
+          "whyItMatters": "산업 지원이 필요하다는 주장과 기존 지원에 더하면 이중 혜택이라는 의견이 맞서고 있습니다."
+        },
+        {
+          "category": "국제·경제",
+          "emphasis": [
+            "300만 리알"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "기사에서 확인한 내용입니다.",
+          "factsHash": "a4c39b324f76a78c9cfe20ddac08a29831848895b951b86a410fabb0fb2aecb8",
+          "id": "iran-rial-record-low-20261129",
+          "keyFacts": {
+            "detail": "로이터는 달러당 환율이 300만 리알에 육박했다고 전했습니다.",
+            "result": "이란 리알화 가치가 28일 현지시간으로 사상 최저 수준으로 떨어졌습니다."
+          },
+          "publishedAt": "2026-11-29T13:32:00+09:00",
+          "relatedArticles": [
+            {
+              "kind": "news",
+              "language": "ko",
+              "name": "경향신문",
+              "publishedAt": "2026-11-29T13:32:00+09:00",
+              "title": "이란 리알화 가치 사상 최저…달러당 300만 리알 육박",
+              "url": "https://www.khan.co.kr/article/202611291332001/",
+              "verifiedAt": "2026-11-29T21:06:49.971024+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.khan.co.kr/article/202611291332001/",
+          "score": 92.35,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 91,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "로이터는 달러당 환율이 300만 리알에 육박했다고 전했습니다.",
+          "sources": [
+            {
+              "kind": "news",
+              "language": "ko",
+              "name": "경향신문",
+              "publishedAt": "2026-11-29T13:32:00+09:00",
+              "title": "이란 리알화 가치 사상 최저…달러당 300만 리알 육박",
+              "url": "https://www.khan.co.kr/article/202611291332001/",
+              "verifiedAt": "2026-11-29T21:06:49.971024+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "이란 리알화 가치가 28일 현지시간으로 사상 최저 수준으로 떨어졌습니다.",
+            "로이터는 달러당 환율이 300만 리알에 육박했다고 전했습니다."
+          ],
+          "timeline": {
+            "change": "이란 리알화 가치가 28일 현지시간으로 사상 최저 수준으로 떨어졌습니다.",
+            "eventDate": "2026-11-28",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Tehran",
+            "issueId": "iran-rial-record-low-20261129",
+            "issueTitle": "이란 리알화 가치 사상 최저…달러당 300만 리알 육박",
+            "stage": "보도"
+          },
+          "title": "이란 리알화 가치 사상 최저…달러당 300만 리알 육박",
+          "topicKey": "iran-rial-record-low-20261129",
+          "uncertainty": "후속 상황은 추가 확인이 필요합니다.",
+          "whatChanged": "이란 리알화 가치가 28일 현지시간으로 사상 최저 수준으로 떨어졌습니다.",
+          "whyItMatters": "로이터는 달러당 환율이 300만 리알에 육박했다고 전했습니다."
+        },
+        {
+          "category": "사회·미디어",
+          "emphasis": [
+            "이사회 최종 면접"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "기사에서 확인한 내용입니다.",
+          "factsHash": "acb8511766978d5f1a02d854893f88b754f2859b67c14f26c80ddf8050483d6e",
+          "id": "ebs-president-final-interviews-20261129",
+          "keyFacts": {
+            "detail": "이사회가 최종 후보 한 명을 선정하면 방송미디어통신위원회에 임명을 제청하는 절차로 이어집니다.",
+            "result": "EBS가 사장 후보 세 명을 대상으로 29일 이사회 최종 면접 심사를 진행한다고 밝혔습니다."
+          },
+          "publishedAt": "2026-11-29T11:17:01+09:00",
+          "relatedArticles": [
+            {
+              "kind": "news",
+              "language": "ko",
+              "name": "뉴시스",
+              "publishedAt": "2026-11-29T11:17:01+09:00",
+              "title": "EBS 차기 사장 후보 3명, 이사회 최종 면접",
+              "url": "https://nwww.newsis.com/view/NISX20261129_0003887524",
+              "verifiedAt": "2026-11-29T21:06:49.971024+09:00"
+            }
+          ],
+          "representativeUrl": "https://nwww.newsis.com/view/NISX20261129_0003887524",
+          "score": 88.3,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 88,
+            "interest": 85,
+            "recency": 85,
+            "reliability": 95
+          },
+          "scoreReason": "이사회가 최종 후보 한 명을 선정하면 방송미디어통신위원회에 임명을 제청하는 절차로 이어집니다.",
+          "sources": [
+            {
+              "kind": "news",
+              "language": "ko",
+              "name": "뉴시스",
+              "publishedAt": "2026-11-29T11:17:01+09:00",
+              "title": "EBS 차기 사장 후보 3명, 이사회 최종 면접",
+              "url": "https://nwww.newsis.com/view/NISX20261129_0003887524",
+              "verifiedAt": "2026-11-29T21:06:49.971024+09:00"
+            }
+          ],
+          "status": "예정",
+          "summary": [
+            "EBS가 사장 후보 세 명을 대상으로 29일 이사회 최종 면접 심사를 진행한다고 밝혔습니다.",
+            "이사회가 최종 후보 한 명을 선정하면 방송미디어통신위원회에 임명을 제청하는 절차로 이어집니다."
+          ],
+          "timeline": {
+            "change": "EBS가 사장 후보 세 명을 대상으로 29일 이사회 최종 면접 심사를 진행한다고 밝혔습니다.",
+            "eventDate": "2026-11-29",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "ebs-president-final-interviews-20261129",
+            "issueTitle": "EBS 차기 사장 후보 3명, 이사회 최종 면접",
+            "stage": "예정"
+          },
+          "title": "EBS 차기 사장 후보 3명, 이사회 최종 면접",
+          "topicKey": "ebs-president-final-interviews-20261129",
+          "uncertainty": "후속 상황은 추가 확인이 필요합니다.",
+          "whatChanged": "EBS가 사장 후보 세 명을 대상으로 29일 이사회 최종 면접 심사를 진행한다고 밝혔습니다.",
+          "whyItMatters": "이사회가 최종 후보 한 명을 선정하면 방송미디어통신위원회에 임명을 제청하는 절차로 이어집니다."
+        },
+        {
+          "category": "스포츠",
+          "emphasis": [
+            "42초584"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "기사에서 확인한 내용입니다.",
+          "factsHash": "029edc6a5afe9c2d4b7a1bfca6c5bdf93214017bc97251d5d906d278388362dd",
+          "id": "choi-short-track-500m-bronze-20261129",
+          "keyFacts": {
+            "detail": "한국 대표팀이 이번 시즌 월드투어 500ｍ에서 얻은 첫 메달입니다.",
+            "result": "최민정이 상하이 쇼트트랙 월드투어 4차 대회 여자 500ｍ 결승에서 42초584로 3위에 올랐습니다."
+          },
+          "publishedAt": "2026-11-29T17:58:00+09:00",
+          "relatedArticles": [
+            {
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-11-29T17:58:00+09:00",
+              "title": "최민정, 쇼트트랙 월드투어 여자 500ｍ 동메달",
+              "url": "https://www.yna.co.kr/view/AKR20261129047600007",
+              "verifiedAt": "2026-11-29T21:06:49.971024+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261129047600007",
+          "score": 90.6,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 86,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "한국 대표팀이 이번 시즌 월드투어 500ｍ에서 얻은 첫 메달입니다.",
+          "sources": [
+            {
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-11-29T17:58:00+09:00",
+              "title": "최민정, 쇼트트랙 월드투어 여자 500ｍ 동메달",
+              "url": "https://www.yna.co.kr/view/AKR20261129047600007",
+              "verifiedAt": "2026-11-29T21:06:49.971024+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "최민정이 상하이 쇼트트랙 월드투어 4차 대회 여자 500ｍ 결승에서 42초584로 3위에 올랐습니다.",
+            "한국 대표팀이 이번 시즌 월드투어 500ｍ에서 얻은 첫 메달입니다."
+          ],
+          "timeline": {
+            "change": "최민정이 상하이 쇼트트랙 월드투어 4차 대회 여자 500ｍ 결승에서 42초584로 3위에 올랐습니다.",
+            "eventDate": "2026-11-29",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Shanghai",
+            "issueId": "choi-short-track-500m-bronze-20261129",
+            "issueTitle": "최민정, 쇼트트랙 월드투어 여자 500ｍ 동메달",
+            "stage": "보도"
+          },
+          "title": "최민정, 쇼트트랙 월드투어 여자 500ｍ 동메달",
+          "topicKey": "choi-short-track-500m-bronze-20261129",
+          "uncertainty": "후속 상황은 추가 확인이 필요합니다.",
+          "whatChanged": "최민정이 상하이 쇼트트랙 월드투어 4차 대회 여자 500ｍ 결승에서 42초584로 3위에 올랐습니다.",
+          "whyItMatters": "한국 대표팀이 이번 시즌 월드투어 500ｍ에서 얻은 첫 메달입니다."
+        }
+      ],
+      "timezone": "Asia/Seoul"
+    },
+    "recordedAt": "2026-11-29T21:07:02.478437+09:00",
+    "revision": 1
+  },
+  "newsInputSha256": "bd02a079a0402f9bd7b3cbc26a6e254ada66b1760aa43cc423385fe0a39810b3",
+  "opensAt": "2026-11-29T09:00:00+09:00",
+  "publicationMode": "single-run",
+  "scheduledFor": "2026-11-29T21:00:00+09:00",
+  "schemaVersion": 1,
+  "status": "finalized",
+  "timezone": "Asia/Seoul"
+}
