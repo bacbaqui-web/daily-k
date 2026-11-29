@@ -2,6 +2,71 @@
   "editionCount": 147,
   "issues": [
     {
+      "id": "spain-election-preview-20261129",
+      "title": "스페인 총선 29일 실시…차기 정부 구도 주목",
+      "categories": [
+        "국제"
+      ],
+      "firstCoveredAt": "2026-11-29T09:00:17.070254+09:00",
+      "lastCoveredAt": "2026-11-29T09:00:17.070254+09:00",
+      "eventCount": 1,
+      "firstCoveredDate": "2026-11-29",
+      "lastCoveredDate": "2026-11-29",
+      "latest": {
+        "editionId": "2026-11-29-am",
+        "storyId": "spain-election-preview-20261129",
+        "title": "스페인 총선 29일 실시…차기 정부 구도 주목",
+        "stage": "예정",
+        "change": "스페인이 29일 현지시간으로 차기 정부 구도를 가를 총선을 치를 예정입니다.",
+        "archive": false
+      },
+      "path": "spain-election-preview-20261129.json"
+    },
+    {
+      "id": "jeju-wind-flight-disruptions-20261128",
+      "title": "제주 강풍에 항공편 52편 결항·80편 지연",
+      "categories": [
+        "사회",
+        "사회·교통"
+      ],
+      "firstCoveredAt": "2026-11-28T21:02:08.312163+09:00",
+      "lastCoveredAt": "2026-11-29T09:00:17.070254+09:00",
+      "eventCount": 2,
+      "firstCoveredDate": "2026-11-28",
+      "lastCoveredDate": "2026-11-29",
+      "latest": {
+        "editionId": "2026-11-29-am",
+        "storyId": "jeju-flights-normalized-20261129",
+        "title": "제주공항 운항 정상화…전날 83편 결항",
+        "stage": "후속",
+        "change": "29일 오전 7시 제주공항 강풍특보가 해제되면서 항공편 운항이 정상화됐습니다.",
+        "archive": false
+      },
+      "path": "jeju-wind-flight-disruptions-20261128.json"
+    },
+    {
+      "id": "cho-hee-dae-impeachment-2026",
+      "title": "조희대 대법원장 탄핵 추진",
+      "categories": [
+        "정치",
+        "정치·사법"
+      ],
+      "firstCoveredAt": "2026-11-20T09:16:07.810668+09:00",
+      "lastCoveredAt": "2026-11-29T09:00:17.070254+09:00",
+      "eventCount": 6,
+      "firstCoveredDate": "2026-11-20",
+      "lastCoveredDate": "2026-11-29",
+      "latest": {
+        "editionId": "2026-11-29-am",
+        "storyId": "judges-council-early-meeting-20261129",
+        "title": "전국 법관대표 30일 조기 회의…탄핵 추진 대응 논의",
+        "stage": "후속",
+        "change": "전국법관대표회의가 정기회의를 일주일 앞당겨 30일 열고 조희대 대법원장 탄핵 추진에 대한 공동 입장을 낼지 논의합니다.",
+        "archive": false
+      },
+      "path": "cho-hee-dae-impeachment-2026.json"
+    },
+    {
       "categories": [
         "국제"
       ],
@@ -63,27 +128,6 @@
       },
       "path": "budget-deadline-three-days-20261129.json",
       "title": "예산안 처리 시한 사흘 앞…미래대응기금 이견 여전"
-    },
-    {
-      "categories": [
-        "사회"
-      ],
-      "eventCount": 1,
-      "firstCoveredAt": "2026-11-28T21:02:08.312163+09:00",
-      "firstCoveredDate": "2026-11-28",
-      "id": "jeju-wind-flight-disruptions-20261128",
-      "lastCoveredAt": "2026-11-28T21:02:08.312163+09:00",
-      "lastCoveredDate": "2026-11-28",
-      "latest": {
-        "archive": false,
-        "change": "한국공항공사 제주공항에 따르면 오후 6시 기준 항공편 52편이 결항하고 80편이 지연됐습니다.",
-        "editionId": "2026-11-28-pm",
-        "stage": "보도",
-        "storyId": "jeju-wind-flight-disruptions-20261128",
-        "title": "제주 강풍에 항공편 52편 결항·80편 지연"
-      },
-      "path": "jeju-wind-flight-disruptions-20261128.json",
-      "title": "제주 강풍에 항공편 52편 결항·80편 지연"
     },
     {
       "categories": [
@@ -363,28 +407,6 @@
       },
       "path": "us-section-301-excess-production-tariffs-2026.json",
       "title": "미국 무역법 301조 과잉생산 관세 조사"
-    },
-    {
-      "categories": [
-        "정치",
-        "정치·사법"
-      ],
-      "eventCount": 5,
-      "firstCoveredAt": "2026-11-20T09:16:07.810668+09:00",
-      "firstCoveredDate": "2026-11-20",
-      "id": "cho-hee-dae-impeachment-2026",
-      "lastCoveredAt": "2026-11-26T09:49:20.067626+09:00",
-      "lastCoveredDate": "2026-11-26",
-      "latest": {
-        "archive": false,
-        "change": "조국혁신당은 환영했지만, 발의와 처리 일정을 논의하는 방식에는 의견 차이가 있습니다.",
-        "editionId": "2026-11-26-am",
-        "stage": "후속",
-        "storyId": "20261126-am-impeachment-coalition",
-        "title": "민주당, 조희대 대법원장 탄핵에 5당 공조 제안"
-      },
-      "path": "cho-hee-dae-impeachment-2026.json",
-      "title": "조희대 대법원장 탄핵 추진"
     },
     {
       "categories": [
@@ -13742,7 +13764,7 @@
     }
   ],
   "schemaVersion": 1,
-  "storyCount": 1074,
+  "storyCount": 1077,
   "unlinkedStoryCount": 0,
-  "updatedAt": "2026-11-29T09:00:17.070254+09:00"
+  "updatedAt": "2026-11-29T11:12:19.366013+09:00"
 }

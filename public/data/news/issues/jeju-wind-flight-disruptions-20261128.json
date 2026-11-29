@@ -1,28 +1,36 @@
 {
+  "schemaVersion": 1,
+  "id": "jeju-wind-flight-disruptions-20261128",
+  "title": "제주 강풍에 항공편 52편 결항·80편 지연",
   "entries": [
     {
-      "briefingPath": "2026-11-28/pm.json",
-      "category": "사회",
-      "change": "한국공항공사 제주공항에 따르면 오후 6시 기준 항공편 52편이 결항하고 80편이 지연됐습니다.",
-      "correctionOf": null,
+      "id": "2026-11-28-pm/jeju-wind-flight-disruptions-20261128",
+      "editionId": "2026-11-28-pm",
+      "storyId": "jeju-wind-flight-disruptions-20261128",
+      "editionDate": "2026-11-28",
+      "edition": "pm",
       "coveredAt": "2026-11-28T21:02:08.312163+09:00",
       "coveredOn": "2026-11-28",
-      "edition": "pm",
-      "editionDate": "2026-11-28",
-      "editionId": "2026-11-28-pm",
+      "publishedAt": "2026-11-28T18:37:15+09:00",
       "eventAt": null,
       "eventDate": "2026-11-28",
       "eventEndDate": null,
-      "eventTimeNote": "11월 28일에 확인된 소식입니다.",
       "eventTimezone": "Asia/Seoul",
-      "followUp": null,
-      "id": "2026-11-28-pm/jeju-wind-flight-disruptions-20261128",
+      "eventTimeNote": "11월 28일에 확인된 소식입니다.",
+      "stage": "보도",
+      "change": "한국공항공사 제주공항에 따르면 오후 6시 기준 항공편 52편이 결항하고 80편이 지연됐습니다.",
+      "title": "제주 강풍에 항공편 52편 결항·80편 지연",
+      "category": "사회",
+      "status": "보도",
+      "summary": [
+        "한국공항공사 제주공항에 따르면 오후 6시 기준 항공편 52편이 결항하고 80편이 지연됐습니다.",
+        "제주 전역에 강풍이 불면서 시설물 피해 신고도 잇따랐습니다."
+      ],
       "keyFacts": {
         "detail": "제주 전역에 강풍이 불면서 시설물 피해 신고도 잇따랐습니다.",
         "result": "한국공항공사 제주공항에 따르면 오후 6시 기준 항공편 52편이 결항하고 80편이 지연됐습니다."
       },
-      "previous": null,
-      "publishedAt": "2026-11-28T18:37:15+09:00",
+      "uncertainty": "후속 상황은 추가 확인이 필요합니다.",
       "sources": [
         {
           "kind": "news",
@@ -34,20 +42,64 @@
           "verifiedAt": "2026-11-28T21:02:08.312163+09:00"
         }
       ],
-      "stage": "보도",
+      "briefingPath": "2026-11-28/pm.json",
+      "previous": null,
+      "followUp": null,
+      "correctionOf": null,
+      "supersededBy": []
+    },
+    {
+      "id": "2026-11-29-am/jeju-flights-normalized-20261129",
+      "editionId": "2026-11-29-am",
+      "storyId": "jeju-flights-normalized-20261129",
+      "editionDate": "2026-11-29",
+      "edition": "am",
+      "coveredAt": "2026-11-29T09:00:17.070254+09:00",
+      "coveredOn": "2026-11-29",
+      "publishedAt": "2026-11-29T08:19:57+09:00",
+      "eventAt": null,
+      "eventDate": "2026-11-29",
+      "eventEndDate": null,
+      "eventTimezone": "Asia/Seoul",
+      "eventTimeNote": "오전 9시 이전 보도로 확인했습니다.",
+      "stage": "후속",
+      "change": "29일 오전 7시 제주공항 강풍특보가 해제되면서 항공편 운항이 정상화됐습니다.",
+      "title": "제주공항 운항 정상화…전날 83편 결항",
+      "category": "사회·교통",
       "status": "보도",
-      "storyId": "jeju-wind-flight-disruptions-20261128",
       "summary": [
-        "한국공항공사 제주공항에 따르면 오후 6시 기준 항공편 52편이 결항하고 80편이 지연됐습니다.",
-        "제주 전역에 강풍이 불면서 시설물 피해 신고도 잇따랐습니다."
+        "29일 오전 7시 제주공항 강풍특보가 해제되면서 항공편 운항이 정상화됐습니다.",
+        "전날 하루 동안 83편이 결항하고 155편이 지연됐으며, 3편은 회항했습니다."
       ],
-      "supersededBy": [],
-      "title": "제주 강풍에 항공편 52편 결항·80편 지연",
-      "uncertainty": "후속 상황은 추가 확인이 필요합니다."
+      "keyFacts": {
+        "result": "29일 오전 7시 제주공항 강풍특보가 해제되면서 항공편 운항이 정상화됐습니다.",
+        "detail": "전날 하루 동안 83편이 결항하고 155편이 지연됐으며, 3편은 회항했습니다."
+      },
+      "uncertainty": "후속 상황은 추가 확인이 필요합니다.",
+      "sources": [
+        {
+          "name": "YTN",
+          "title": "제주공항 운항 정상화…전날 83편 결항",
+          "url": "https://www.ytn.co.kr/_ln/0115_202611290819576111",
+          "language": "ko",
+          "kind": "news",
+          "publishedAt": "2026-11-29T08:19:57+09:00",
+          "verifiedAt": "2026-11-29T11:12:19.366013+09:00"
+        }
+      ],
+      "briefingPath": "2026-11-29/am.json",
+      "previous": {
+        "editionId": "2026-11-28-pm",
+        "storyId": "jeju-wind-flight-disruptions-20261128"
+      },
+      "followUp": {
+        "editionId": "2026-11-28-pm",
+        "storyId": "jeju-wind-flight-disruptions-20261128",
+        "delta": "29일 오전 7시 제주공항 강풍특보가 해제되면서 항공편 운항이 정상화됐습니다."
+      },
+      "correctionOf": null,
+      "supersededBy": []
     }
   ],
-  "id": "jeju-wind-flight-disruptions-20261128",
-  "schemaVersion": 1,
-  "title": "제주 강풍에 항공편 52편 결항·80편 지연",
-  "updatedAt": "2026-11-29T09:00:17.070254+09:00"
+  "updatedAt": "2026-11-29T11:12:19.366013+09:00"
 }
