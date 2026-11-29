@@ -1,4 +1,4 @@
-"""Validate a reviewed ChatGPT analysis and publish an immutable daily edition.
+"""Validate a reviewed analysis and publish an immutable daily edition.
 
 --check never changes publication state. Git commit/push remains explicit.
 """
@@ -37,12 +37,18 @@ def validate(state):
     require(analysis['date'] == date and review['date'] == date, 'Edition dates differ')
     require(snapshot['rankingUrl'] == 'https://github.com/trending?since=daily' and snapshot['period'] == 'daily' and snapshot['language'] == 'all', 'Invalid ranking scope')
     require(datetime.fromisoformat(snapshot['capturedAt']).astimezone(ZoneInfo('Asia/Seoul')).date().isoformat() == date, 'Capture date mismatch')
-    require(review.get('approved') is True and review.get('responseComplete') is True, 'Completed ChatGPT response and approval required')
-    require(nonempty(review.get('conversationUrl')) and review['conversationUrl'].startswith('https://chatgpt.com/'), 'Missing ChatGPT provenance')
+    require(review.get('approved') is True and review.get('responseComplete') is True, 'Completed analysis and approval required')
+    provider = review.get('analysisProvider', 'chatgpt')
+    require(provider in {'chatgpt', 'codex'}, 'Unsupported analysis provider')
+    if provider == 'chatgpt':
+        require(nonempty(review.get('conversationUrl')) and review['conversationUrl'].startswith('https://chatgpt.com/'), 'Missing ChatGPT provenance')
+        require(review.get('responseSha256') == digest(state / 'chatgpt-response.txt'), 'Response changed after review')
+    else:
+        research = state / 'codex-research.md'
+        require(research.is_file() and review.get('researchSha256') == digest(research), 'Codex research changed after review')
     require('[DailyK-GitHub:' + date + ']' in (state / 'request.txt').read_text(), 'Request edition marker missing')
     for name in ['snapshot', 'analysis', 'images']:
         require(review.get(name + 'Sha256') == digest(state / (name + '.json')), name + ' changed after review')
-    require(review.get('responseSha256') == digest(state / 'chatgpt-response.txt'), 'Response changed after review')
     require(nonempty(analysis.get('intro')), 'Missing intro')
     count = snapshot.get('itemCount', 10)
     require(type(count) is int and count > 0, 'Invalid snapshot count')

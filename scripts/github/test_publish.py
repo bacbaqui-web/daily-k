@@ -19,6 +19,20 @@ def test(state):
         before = {str(p.relative_to(root)): p.read_bytes() for p in root.rglob('*') if p.is_file()}
         publish(copy, root)
         assert before == {str(p.relative_to(root)): p.read_bytes() for p in root.rglob('*') if p.is_file()}, 'Retry must preserve original publication'
+        codex_copy = Path(temp) / 'codex-state'
+        shutil.copytree(state, codex_copy)
+        research = codex_copy / 'codex-research.md'
+        research.write_text('Official repository and README review notes')
+        codex_review_path = codex_copy / 'review.json'
+        codex_review = json.loads(codex_review_path.read_text())
+        codex_review['analysisProvider'] = 'codex'
+        codex_review['researchSha256'] = digest(research)
+        codex_review.pop('conversationUrl', None)
+        codex_review.pop('responseSha256', None)
+        codex_review_path.write_text(json.dumps(codex_review))
+        codex_root = Path(temp) / 'codex-site'
+        codex_root.mkdir()
+        assert publish(codex_copy, codex_root, check=True)['checked'], 'A reviewed Codex edition must be publishable without ChatGPT provenance'
         if 'itemCount' in json.loads((copy / 'snapshot.json').read_text()):
             snapshot = copy / 'snapshot.json'
             original = snapshot.read_bytes()
