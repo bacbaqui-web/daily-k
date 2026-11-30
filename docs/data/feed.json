@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-11-30",
-  "collectedAt": "2026-11-30T22:47:38.367225+09:00",
-  "windowEnd": "2026-11-30T22:42:41.636350+09:00",
+  "collectedAt": "2026-11-30T13:58:04.484058+00:00",
+  "windowEnd": "2026-11-30T22:58:04.134022+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -2676,92 +2676,6 @@
       "sourceTitlesFetchedAt": "2026-11-30T07:44:40.311686+00:00",
       "collectedAt": "2026-11-30T16:44:40.311710+09:00",
       "firstPublishedAt": "2026-11-30T07:44:40.443480+00:00"
-    },
-    {
-      "id": "aagag-1673433-0",
-      "url": "https://aagag.com/issue/?idx=1673433",
-      "source": "애객",
-      "title": "오늘자 강남 대로변 머스탱",
-      "publishedAt": "2026-11-29T22:36:15+09:00",
-      "content": [
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/L8G10.mp4",
-          "poster": ""
-        },
-        {
-          "type": "text",
-          "text": "텨텨텨"
-        }
-      ],
-      "images": [],
-      "videos": [
-        {
-          "src": "https://i.aagag.com/L8G10.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        }
-      ],
-      "excerpt": "텨텨텨",
-      "reportedCommentCount": 9,
-      "commentsPartial": false,
-      "kCount": 23,
-      "commentCount": 9,
-      "laughingComments": 3,
-      "score": 23,
-      "kPerComment": 2.5555555555555554,
-      "portalLinks": [],
-      "comments": [
-        {
-          "id": "9043855",
-          "text": "약했나?"
-        },
-        {
-          "id": "9043856",
-          "text": "후륜차 후까시잡다가 어휴 ㅡㅡ"
-        },
-        {
-          "id": "9043859",
-          "text": "저렇게 배기튜닝해놓고 민폐끼치는것들 싸그리 어디 처박고 조용히 뒈졌음 좋겠다는 작은 소망.. (오토바이 포함)"
-        },
-        {
-          "id": "9043861",
-          "text": "뀨뀨... 도산대로 슈퍼카들 구경, 촬영 덕질하는 애들 앞에서 후까시잡는다고 운전도 제대로 못하면서 뀨뀨하다가 사고낸듯"
-        },
-        {
-          "id": "9043866",
-          "text": "술마셨나?"
-        },
-        {
-          "id": "9043870",
-          "text": "ㅋㅋㅋㅋㅋㅋㅋ 뀨뀨 얼마나 쪽팔릴까 근데 저거 중앙분리대 배상해야하는거아님? 저거 다 세금인데"
-        },
-        {
-          "id": "9043874",
-          "text": "운전 뀨뀨 못하네 ㅋㅋㅋㅋ"
-        },
-        {
-          "id": "9043887",
-          "text": "운전도 뀨뀨 못하는 뀨뀨가 컨트롤도 못하는 차는 사서 민폐나 끼치고 사냐.."
-        },
-        {
-          "id": "9043892",
-          "text": "ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ"
-        }
-      ],
-      "commentsFetchedAt": "2026-11-29T22:50:09.333386+09:00",
-      "sourceTitles": [
-        "오늘자 강남 대로변 머스탱",
-        "오늘자 강남 대로변 머스탱",
-        "강남 도산대로 머스탱.mp4",
-        "도로에서 중심을 잃은 머스탱",
-        "중앙분리대 박고 걍 가네"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 5,
-      "sourceTitlesFetchedAt": "2026-11-29T13:50:19.901468+00:00",
-      "collectedAt": "2026-11-29T22:50:19.901488+09:00",
-      "firstPublishedAt": "2026-11-29T13:50:20.046563+00:00"
     },
     {
       "id": "aagag-1571956-0",
@@ -9288,9 +9202,9 @@
     }
   ],
   "partialCommentPosts": 4,
-  "candidateCount": 352,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
