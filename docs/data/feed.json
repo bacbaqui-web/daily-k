@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-11-30",
-  "collectedAt": "2026-11-30T12:55:37.856774+09:00",
-  "windowEnd": "2026-11-30T12:47:35.350741+09:00",
+  "collectedAt": "2026-11-30T04:06:04.616070+00:00",
+  "windowEnd": "2026-11-30T13:06:04.208058+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -7277,64 +7277,6 @@
       "firstPublishedAt": "2026-11-29T06:50:46.141840+00:00"
     },
     {
-      "id": "aagag-1673314-0",
-      "url": "https://aagag.com/issue/?idx=1673314",
-      "source": "애객",
-      "title": "산타 카리나.mp4",
-      "publishedAt": "2026-11-29T12:44:56+09:00",
-      "content": [
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/L83kM.mp4",
-          "poster": ""
-        }
-      ],
-      "images": [],
-      "videos": [
-        {
-          "src": "https://i.aagag.com/L83kM.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        }
-      ],
-      "excerpt": "",
-      "reportedCommentCount": 3,
-      "commentsPartial": false,
-      "kCount": 0,
-      "commentCount": 3,
-      "laughingComments": 0,
-      "score": 0,
-      "kPerComment": 0.0,
-      "portalLinks": [],
-      "comments": [
-        {
-          "id": "9042159",
-          "text": "기존) 장카설유 변경) 카카카카"
-        },
-        {
-          "id": "9042162",
-          "text": "카리나 너무 좋아!!!"
-        },
-        {
-          "id": "9042167",
-          "text": "산타카리나 계시물 오늘만 진짜 몇번째 보는지 아어 보고보고 또 봐도 너무 좋아"
-        }
-      ],
-      "commentsFetchedAt": "2026-11-29T13:01:22.819121+09:00",
-      "sourceTitles": [
-        "??? : 이거 본 남자들 눈알 다 뽑고싶다",
-        "보면 지능 낮아지는 짤 모음",
-        "산타 카리나.mp4",
-        "와 산타복 카리나 미쳤네.mp4",
-        "ㅇㅎ)  산타카리나 ㅁㅊ...... mp4"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 5,
-      "sourceTitlesFetchedAt": "2026-11-29T04:01:35.347193+00:00",
-      "collectedAt": "2026-11-29T13:01:35.347210+09:00",
-      "firstPublishedAt": "2026-11-29T04:01:35.491225+00:00"
-    },
-    {
       "id": "aagag-1673483-0",
       "url": "https://aagag.com/issue/?idx=1673483",
       "source": "애객",
@@ -7802,9 +7744,9 @@
     }
   ],
   "partialCommentPosts": 3,
-  "candidateCount": 329,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
