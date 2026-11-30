@@ -1,0 +1,579 @@
+{
+  "activatedAt": "2026-10-09T12:20:40.979182+09:00",
+  "channel": "news",
+  "checks": [],
+  "empty": false,
+  "finalizedAt": "2026-11-30T09:04:40.604756+09:00",
+  "id": "2026-11-30-am",
+  "items": [],
+  "news": {
+    "brief": {
+      "cutoffAt": "2026-11-30T09:00:00+09:00",
+      "date": "2026-11-30",
+      "edition": "am",
+      "events": [],
+      "generatedAt": "2026-11-30T09:04:28.509444+09:00",
+      "generationMode": "codex-cli",
+      "id": "2026-11-30-am",
+      "intro": "11월 30일 아침 주요 뉴스입니다.",
+      "keywords": [
+        "스페인 총선",
+        "산업활동",
+        "증안펀드"
+      ],
+      "overview": [
+        "스페인 총선 잠정 개표에서 보수·극우 정당이 과반을 확보했습니다. 국내에서는 10월 생산·소비·투자가 모두 감소했습니다.",
+        "금융위는 증시 안정 방안을 논의하고, 법원은 헌법재판관 미임명 사건의 1심을 선고할 예정입니다.",
+        "영유아 검진과 야간노동, 마약범죄 대응, 가자지구 관련 소식도 전합니다."
+      ],
+      "schemaVersion": 1,
+      "stories": [
+        {
+          "category": "국제",
+          "emphasis": [
+            "하원 과반 의석"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도에서 확인했습니다.",
+          "factsHash": "aca68ec21bd954d044b71e55bfeae265550970b9ea2bab7f3bf1b30087fd1ab0",
+          "followUp": {
+            "delta": "총선 일정 보도 이후 잠정 개표로 국민당과 복스의 과반 확보가 확인됐습니다.",
+            "editionId": "2026-11-29-am",
+            "storyId": "spain-election-preview-20261129"
+          },
+          "id": "spain-election-results-20261130",
+          "keyFacts": {
+            "detail": "두 당이 연정에 합의하면 사회노동당 집권 8년 만에 정권이 바뀝니다.",
+            "result": "스페인 총선 잠정 개표에서 국민당과 복스가 합쳐 하원 과반 의석을 확보했습니다."
+          },
+          "publishedAt": "2026-11-30T07:21:00+09:00",
+          "relatedArticles": [
+            {
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-11-30T07:21:00+09:00",
+              "title": "스페인 총선 잠정 개표…보수 국민당·극우 복스 과반",
+              "url": "https://www.yna.co.kr/view/AKR20261130008600085",
+              "verifiedAt": "2026-11-30T09:04:28.509444+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261130008600085",
+          "score": 95.5,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 100,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "두 당이 연정에 합의하면 사회노동당 집권 8년 만에 정권이 바뀝니다.",
+          "sources": [
+            {
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-11-30T07:21:00+09:00",
+              "title": "스페인 총선 잠정 개표…보수 국민당·극우 복스 과반",
+              "url": "https://www.yna.co.kr/view/AKR20261130008600085",
+              "verifiedAt": "2026-11-30T09:04:28.509444+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "스페인 총선 잠정 개표에서 국민당과 복스가 합쳐 하원 과반 의석을 확보했습니다.",
+            "두 당이 연정에 합의하면 사회노동당 집권 8년 만에 정권이 바뀝니다."
+          ],
+          "timeline": {
+            "change": "스페인 총선 잠정 개표에서 국민당과 복스가 합쳐 하원 과반 의석을 확보했습니다.",
+            "eventDate": "2026-11-29",
+            "eventEndDate": null,
+            "eventTimezone": "Europe/Madrid",
+            "issueId": "spain-election-preview-20261129",
+            "issueTitle": "스페인 총선 29일 실시…차기 정부 구도 주목",
+            "stage": "결과"
+          },
+          "title": "스페인 총선 잠정 개표…보수 국민당·극우 복스 과반",
+          "topicKey": "spain-election-preview-20261129",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "스페인 총선 잠정 개표에서 국민당과 복스가 합쳐 하원 과반 의석을 확보했습니다.",
+          "whyItMatters": "두 당이 연정에 합의하면 사회노동당 집권 8년 만에 정권이 바뀝니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "2.1% 줄었습니다"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도에서 확인했습니다.",
+          "factsHash": "596e05016d821d8d514265fa1d1f7f1c34b7dacd759fca83c470713ad11ce9f7",
+          "id": "korea-october-industrial-activity-20261130",
+          "keyFacts": {
+            "detail": "소비를 보여주는 소매판매는 4.2%, 설비투자는 0.9% 감소했습니다.",
+            "result": "국가데이터처가 발표한 10월 산업생산은 전월보다 2.1% 줄었습니다."
+          },
+          "publishedAt": "2026-11-30T08:00:00+09:00",
+          "relatedArticles": [
+            {
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-11-30T08:00:00+09:00",
+              "title": "10월 생산 2.1% 감소…소비·투자도 줄어",
+              "url": "https://www.yna.co.kr/view/AKR20261129058851002",
+              "verifiedAt": "2026-11-30T09:04:28.509444+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261129058851002",
+          "score": 95.15,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 99,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "소비를 보여주는 소매판매는 4.2%, 설비투자는 0.9% 감소했습니다.",
+          "sources": [
+            {
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-11-30T08:00:00+09:00",
+              "title": "10월 생산 2.1% 감소…소비·투자도 줄어",
+              "url": "https://www.yna.co.kr/view/AKR20261129058851002",
+              "verifiedAt": "2026-11-30T09:04:28.509444+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "국가데이터처가 발표한 10월 산업생산은 전월보다 2.1% 줄었습니다.",
+            "소비를 보여주는 소매판매는 4.2%, 설비투자는 0.9% 감소했습니다."
+          ],
+          "timeline": {
+            "change": "국가데이터처가 발표한 10월 산업생산은 전월보다 2.1% 줄었습니다.",
+            "eventDate": "2026-11-30",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "korea-october-industrial-activity-20261130",
+            "issueTitle": "10월 생산 2.1% 감소…소비·투자도 줄어",
+            "stage": "보도"
+          },
+          "title": "10월 생산 2.1% 감소…소비·투자도 줄어",
+          "topicKey": "korea-october-industrial-activity-20261130",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "국가데이터처가 발표한 10월 산업생산은 전월보다 2.1% 줄었습니다.",
+          "whyItMatters": "소비를 보여주는 소매판매는 4.2%, 설비투자는 0.9% 감소했습니다."
+        },
+        {
+          "category": "금융",
+          "emphasis": [
+            "10조 원대 증안펀드"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도에서 확인했습니다.",
+          "factsHash": "1942940dfae7a0b2439348216ae67344f446e666a36806bd8947a62282447c67",
+          "id": "fsc-market-stability-meeting-20261130",
+          "keyFacts": {
+            "detail": "금융권은 기존 10조 원대 증안펀드 출자금 납입에 뜻을 모았고, 실제 가동 시점은 아직 확정되지 않았습니다.",
+            "result": "금융위원회가 30일 주요 금융지주 회장 등을 소집해 증시 안정 방안을 논의합니다."
+          },
+          "publishedAt": "2026-11-30T07:51:00+09:00",
+          "relatedArticles": [
+            {
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-11-30T07:51:00+09:00",
+              "title": "금융위, 증시 안정 긴급회의…10조원대 펀드 가동 논의",
+              "url": "https://www.yna.co.kr/amp/view/AKR20261130013800002",
+              "verifiedAt": "2026-11-30T09:04:28.509444+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/amp/view/AKR20261130013800002",
+          "score": 94.45,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 97,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "금융권은 기존 10조 원대 증안펀드 출자금 납입에 뜻을 모았고, 실제 가동 시점은 아직 확정되지 않았습니다.",
+          "sources": [
+            {
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-11-30T07:51:00+09:00",
+              "title": "금융위, 증시 안정 긴급회의…10조원대 펀드 가동 논의",
+              "url": "https://www.yna.co.kr/amp/view/AKR20261130013800002",
+              "verifiedAt": "2026-11-30T09:04:28.509444+09:00"
+            }
+          ],
+          "status": "예정",
+          "summary": [
+            "금융위원회가 30일 주요 금융지주 회장 등을 소집해 증시 안정 방안을 논의합니다.",
+            "금융권은 기존 10조 원대 증안펀드 출자금 납입에 뜻을 모았고, 실제 가동 시점은 아직 확정되지 않았습니다."
+          ],
+          "timeline": {
+            "change": "금융위원회가 30일 주요 금융지주 회장 등을 소집해 증시 안정 방안을 논의합니다.",
+            "eventDate": "2026-11-30",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "fsc-market-stability-meeting-20261130",
+            "issueTitle": "금융위, 증시 안정 긴급회의…10조원대 펀드 가동 논의",
+            "stage": "예정"
+          },
+          "title": "금융위, 증시 안정 긴급회의…10조원대 펀드 가동 논의",
+          "topicKey": "fsc-market-stability-meeting-20261130",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "금융위원회가 30일 주요 금융지주 회장 등을 소집해 증시 안정 방안을 논의합니다.",
+          "whyItMatters": "금융권은 기존 10조 원대 증안펀드 출자금 납입에 뜻을 모았고, 실제 가동 시점은 아직 확정되지 않았습니다."
+        },
+        {
+          "category": "사법",
+          "emphasis": [
+            "징역 5년을 구형"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도에서 확인했습니다.",
+          "factsHash": "26f9ced45e3443dd966fc52e7aebaa9f3d5e806921d895c52c593c0ee0cd0c1b",
+          "id": "han-justice-appointments-verdict-scheduled-20261130",
+          "keyFacts": {
+            "detail": "특검은 결심공판에서 한 전 총리에게 징역 5년을 구형했습니다.",
+            "result": "헌법재판관을 임명하지 않은 혐의로 기소된 한덕수 전 국무총리의 1심 선고가 30일 예정돼 있습니다."
+          },
+          "publishedAt": "2026-11-30T06:00:00+09:00",
+          "relatedArticles": [
+            {
+              "kind": "news",
+              "language": "ko",
+              "name": "뉴스1",
+              "publishedAt": "2026-11-30T06:00:00+09:00",
+              "title": "한덕수 헌법재판관 미임명 사건 오늘 1심 선고",
+              "url": "https://www.news1.kr/society/court-prosecution/6369667",
+              "verifiedAt": "2026-11-30T09:04:28.509444+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.news1.kr/society/court-prosecution/6369667",
+          "score": 93.75,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 95,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "특검은 결심공판에서 한 전 총리에게 징역 5년을 구형했습니다.",
+          "sources": [
+            {
+              "kind": "news",
+              "language": "ko",
+              "name": "뉴스1",
+              "publishedAt": "2026-11-30T06:00:00+09:00",
+              "title": "한덕수 헌법재판관 미임명 사건 오늘 1심 선고",
+              "url": "https://www.news1.kr/society/court-prosecution/6369667",
+              "verifiedAt": "2026-11-30T09:04:28.509444+09:00"
+            }
+          ],
+          "status": "예정",
+          "summary": [
+            "헌법재판관을 임명하지 않은 혐의로 기소된 한덕수 전 국무총리의 1심 선고가 30일 예정돼 있습니다.",
+            "특검은 결심공판에서 한 전 총리에게 징역 5년을 구형했습니다."
+          ],
+          "timeline": {
+            "change": "헌법재판관을 임명하지 않은 혐의로 기소된 한덕수 전 국무총리의 1심 선고가 30일 예정돼 있습니다.",
+            "eventDate": "2026-11-30",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "han-justice-appointments-verdict-scheduled-20261130",
+            "issueTitle": "한덕수 헌법재판관 미임명 사건 오늘 1심 선고",
+            "stage": "예정"
+          },
+          "title": "한덕수 헌법재판관 미임명 사건 오늘 1심 선고",
+          "topicKey": "han-justice-appointments-verdict-scheduled-20261130",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "헌법재판관을 임명하지 않은 혐의로 기소된 한덕수 전 국무총리의 1심 선고가 30일 예정돼 있습니다.",
+          "whyItMatters": "특검은 결심공판에서 한 전 총리에게 징역 5년을 구형했습니다."
+        },
+        {
+          "category": "노동",
+          "emphasis": [
+            "추가 휴식"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도에서 확인했습니다.",
+          "factsHash": "0af62d34dcb219b0efee6dafb23a76048622446077bee484704e34351f9b9de8",
+          "fallbackNote": "전날 저녁판에서 다루지 않은 주요 발표입니다.",
+          "id": "night-workers-rest-guideline-20261129",
+          "keyFacts": {
+            "detail": "연속 야간근무 일수를 적정하게 관리하고 근무 뒤 충분한 휴식 시간을 보장하는 내용도 담겼습니다.",
+            "result": "고용노동부는 자정부터 오전 4시까지 반복해 일하는 근로자에게 추가 휴식을 주도록 권고했습니다."
+          },
+          "publishedAt": "2026-11-29T20:18:00+09:00",
+          "relatedArticles": [
+            {
+              "kind": "news",
+              "language": "ko",
+              "name": "MBC",
+              "publishedAt": "2026-11-29T20:18:00+09:00",
+              "title": "노동부, 자정~새벽 4시 근무에 추가 휴식 권고",
+              "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6869496_37004.html",
+              "verifiedAt": "2026-11-30T09:04:28.509444+09:00"
+            }
+          ],
+          "representativeUrl": "https://imnews.imbc.com/replay/2026/nwdesk/article/6869496_37004.html",
+          "score": 89.8,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 94,
+            "interest": 85,
+            "recency": 82,
+            "reliability": 95
+          },
+          "scoreReason": "연속 야간근무 일수를 적정하게 관리하고 근무 뒤 충분한 휴식 시간을 보장하는 내용도 담겼습니다.",
+          "sources": [
+            {
+              "kind": "news",
+              "language": "ko",
+              "name": "MBC",
+              "publishedAt": "2026-11-29T20:18:00+09:00",
+              "title": "노동부, 자정~새벽 4시 근무에 추가 휴식 권고",
+              "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6869496_37004.html",
+              "verifiedAt": "2026-11-30T09:04:28.509444+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "고용노동부는 자정부터 오전 4시까지 반복해 일하는 근로자에게 추가 휴식을 주도록 권고했습니다.",
+            "연속 야간근무 일수를 적정하게 관리하고 근무 뒤 충분한 휴식 시간을 보장하는 내용도 담겼습니다."
+          ],
+          "timeline": {
+            "change": "고용노동부는 자정부터 오전 4시까지 반복해 일하는 근로자에게 추가 휴식을 주도록 권고했습니다.",
+            "eventDate": "2026-11-29",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "night-workers-rest-guideline-20261129",
+            "issueTitle": "노동부, 자정~새벽 4시 근무에 추가 휴식 권고",
+            "stage": "보도"
+          },
+          "title": "노동부, 자정~새벽 4시 근무에 추가 휴식 권고",
+          "topicKey": "night-workers-rest-guideline-20261129",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "고용노동부는 자정부터 오전 4시까지 반복해 일하는 근로자에게 추가 휴식을 주도록 권고했습니다.",
+          "whyItMatters": "연속 야간근무 일수를 적정하게 관리하고 근무 뒤 충분한 휴식 시간을 보장하는 내용도 담겼습니다."
+        },
+        {
+          "category": "보건",
+          "emphasis": [
+            "1.7~26.5%"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도에서 확인했습니다.",
+          "factsHash": "c98ae9335ac7bac31f232ca85142c7addae17160f7717f7e484e1f155a56604a",
+          "id": "child-health-screening-follow-up-20261130",
+          "keyFacts": {
+            "detail": "고관절 이상은 1.7%, 시각 이상은 26.5%가 실제 진료로 이어졌습니다.",
+            "result": "건강보험연구원 연구에서 영유아 검진 이상 소견 뒤 진료 연결률이 항목별로 1.7~26.5%였습니다."
+          },
+          "publishedAt": "2026-11-30T06:02:00+09:00",
+          "relatedArticles": [
+            {
+              "kind": "news",
+              "language": "ko",
+              "name": "뉴시스",
+              "publishedAt": "2026-11-30T06:02:00+09:00",
+              "title": "영유아 검진 이상 소견 뒤 진료 연결률, 항목별 1.7~26.5%",
+              "url": "https://www.newsis.com/view/NISX20261125_0003883482",
+              "verifiedAt": "2026-11-30T09:04:28.509444+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.newsis.com/view/NISX20261125_0003883482",
+          "score": 92.7,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 92,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "고관절 이상은 1.7%, 시각 이상은 26.5%가 실제 진료로 이어졌습니다.",
+          "sources": [
+            {
+              "kind": "news",
+              "language": "ko",
+              "name": "뉴시스",
+              "publishedAt": "2026-11-30T06:02:00+09:00",
+              "title": "영유아 검진 이상 소견 뒤 진료 연결률, 항목별 1.7~26.5%",
+              "url": "https://www.newsis.com/view/NISX20261125_0003883482",
+              "verifiedAt": "2026-11-30T09:04:28.509444+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "건강보험연구원 연구에서 영유아 검진 이상 소견 뒤 진료 연결률이 항목별로 1.7~26.5%였습니다.",
+            "고관절 이상은 1.7%, 시각 이상은 26.5%가 실제 진료로 이어졌습니다."
+          ],
+          "timeline": {
+            "change": "건강보험연구원 연구에서 영유아 검진 이상 소견 뒤 진료 연결률이 항목별로 1.7~26.5%였습니다.",
+            "eventDate": "2026-11-30",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "child-health-screening-follow-up-20261130",
+            "issueTitle": "영유아 검진 이상 소견 뒤 진료 연결률, 항목별 1.7~26.5%",
+            "stage": "보도"
+          },
+          "title": "영유아 검진 이상 소견 뒤 진료 연결률, 항목별 1.7~26.5%",
+          "topicKey": "child-health-screening-follow-up-20261130",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "건강보험연구원 연구에서 영유아 검진 이상 소견 뒤 진료 연결률이 항목별로 1.7~26.5%였습니다.",
+          "whyItMatters": "고관절 이상은 1.7%, 시각 이상은 26.5%가 실제 진료로 이어졌습니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "초기 진입 승인"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도에서 확인했습니다.",
+          "factsHash": "ffb648b6972a7b69baa06f4d0a649bbf34a943e9fc8506c907871639818926ef",
+          "id": "gaza-stabilization-initial-approval-20261130",
+          "keyFacts": {
+            "detail": "초기 진입 승인 단계이며 실제 배치가 완료됐는지는 확인되지 않았습니다.",
+            "result": "이스라엘 내각이 29일 국제안정화군 초기 병력의 가자지구 진입을 승인했다고 보도됐습니다."
+          },
+          "publishedAt": "2026-11-30T07:44:19+09:00",
+          "relatedArticles": [
+            {
+              "kind": "news",
+              "language": "ko",
+              "name": "홍콩한타임스",
+              "publishedAt": "2026-11-30T07:44:19+09:00",
+              "title": "이스라엘 내각, 가자 국제안정화군 초기 진입 승인 보도",
+              "url": "https://hkhantimes.com/news/34125",
+              "verifiedAt": "2026-11-30T09:04:28.509444+09:00"
+            }
+          ],
+          "representativeUrl": "https://hkhantimes.com/news/34125",
+          "score": 92.0,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 90,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "초기 진입 승인 단계이며 실제 배치가 완료됐는지는 확인되지 않았습니다.",
+          "sources": [
+            {
+              "kind": "news",
+              "language": "ko",
+              "name": "홍콩한타임스",
+              "publishedAt": "2026-11-30T07:44:19+09:00",
+              "title": "이스라엘 내각, 가자 국제안정화군 초기 진입 승인 보도",
+              "url": "https://hkhantimes.com/news/34125",
+              "verifiedAt": "2026-11-30T09:04:28.509444+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "이스라엘 내각이 29일 국제안정화군 초기 병력의 가자지구 진입을 승인했다고 보도됐습니다.",
+            "초기 진입 승인 단계이며 실제 배치가 완료됐는지는 확인되지 않았습니다."
+          ],
+          "timeline": {
+            "change": "이스라엘 내각이 29일 국제안정화군 초기 병력의 가자지구 진입을 승인했다고 보도됐습니다.",
+            "eventDate": "2026-11-29",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Jerusalem",
+            "issueId": "gaza-stabilization-initial-approval-20261130",
+            "issueTitle": "이스라엘 내각, 가자 국제안정화군 초기 진입 승인 보도",
+            "stage": "보도"
+          },
+          "title": "이스라엘 내각, 가자 국제안정화군 초기 진입 승인 보도",
+          "topicKey": "gaza-stabilization-initial-approval-20261130",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "이스라엘 내각이 29일 국제안정화군 초기 병력의 가자지구 진입을 승인했다고 보도됐습니다.",
+          "whyItMatters": "초기 진입 승인 단계이며 실제 배치가 완료됐는지는 확인되지 않았습니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "범정부 전략회의"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도에서 확인했습니다.",
+          "factsHash": "792c1245b2c6c9eb07825035df91a3f12c2da7ac8ed9bd64888eb1917e6ac1e8",
+          "fallbackNote": "전날 저녁판에서 다루지 않은 주요 발표입니다.",
+          "id": "government-drug-policy-meeting-20261130",
+          "keyFacts": {
+            "detail": "국제화하는 마약범죄와 청년층 사용 확산에 대응할 부처별 대책을 점검합니다.",
+            "result": "이재명 대통령이 30일 오후 2시 마약범죄 대응을 위한 범정부 전략회의를 주재합니다."
+          },
+          "publishedAt": "2026-11-29T09:33:06+09:00",
+          "relatedArticles": [
+            {
+              "kind": "news",
+              "language": "ko",
+              "name": "뉴시스",
+              "publishedAt": "2026-11-29T09:33:06+09:00",
+              "title": "청와대, 오늘 범정부 마약범죄 대응 회의",
+              "url": "https://www.newsis.com/view/NISX20261129_0003887440",
+              "verifiedAt": "2026-11-30T09:04:28.509444+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.newsis.com/view/NISX20261129_0003887440",
+          "score": 81.65,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 89,
+            "interest": 85,
+            "recency": 50,
+            "reliability": 95
+          },
+          "scoreReason": "국제화하는 마약범죄와 청년층 사용 확산에 대응할 부처별 대책을 점검합니다.",
+          "sources": [
+            {
+              "kind": "news",
+              "language": "ko",
+              "name": "뉴시스",
+              "publishedAt": "2026-11-29T09:33:06+09:00",
+              "title": "청와대, 오늘 범정부 마약범죄 대응 회의",
+              "url": "https://www.newsis.com/view/NISX20261129_0003887440",
+              "verifiedAt": "2026-11-30T09:04:28.509444+09:00"
+            }
+          ],
+          "status": "예정",
+          "summary": [
+            "이재명 대통령이 30일 오후 2시 마약범죄 대응을 위한 범정부 전략회의를 주재합니다.",
+            "국제화하는 마약범죄와 청년층 사용 확산에 대응할 부처별 대책을 점검합니다."
+          ],
+          "timeline": {
+            "change": "이재명 대통령이 30일 오후 2시 마약범죄 대응을 위한 범정부 전략회의를 주재합니다.",
+            "eventDate": "2026-11-30",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "government-drug-policy-meeting-20261130",
+            "issueTitle": "청와대, 오늘 범정부 마약범죄 대응 회의",
+            "stage": "예정"
+          },
+          "title": "청와대, 오늘 범정부 마약범죄 대응 회의",
+          "topicKey": "government-drug-policy-meeting-20261130",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "이재명 대통령이 30일 오후 2시 마약범죄 대응을 위한 범정부 전략회의를 주재합니다.",
+          "whyItMatters": "국제화하는 마약범죄와 청년층 사용 확산에 대응할 부처별 대책을 점검합니다."
+        }
+      ],
+      "timezone": "Asia/Seoul"
+    },
+    "recordedAt": "2026-11-30T09:04:40.604756+09:00",
+    "revision": 1
+  },
+  "newsInputSha256": "c61d225a9346643a4bf60e13f689e7cf78ff7a0bf9c1916dc2c5fb5e228ceedd",
+  "opensAt": "2026-11-29T21:00:00+09:00",
+  "publicationMode": "single-run",
+  "scheduledFor": "2026-11-30T09:00:00+09:00",
+  "schemaVersion": 1,
+  "status": "finalized",
+  "timezone": "Asia/Seoul"
+}
