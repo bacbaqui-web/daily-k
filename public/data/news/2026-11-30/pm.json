@@ -1,0 +1,585 @@
+{
+  "cutoffAt": "2026-11-30T21:00:00+09:00",
+  "date": "2026-11-30",
+  "edition": "pm",
+  "events": [],
+  "finalizedAt": "2026-11-30T21:00:38.701736+09:00",
+  "generatedAt": "2026-11-30T21:00:05.972884+09:00",
+  "generationMode": "codex-cli",
+  "id": "2026-11-30-pm",
+  "intro": "11월 30일 저녁 주요 뉴스입니다.",
+  "keywords": [
+    "코스피",
+    "북중관계",
+    "법관대표회의"
+  ],
+  "overview": [
+    "코스피가 5,000선을 회복했고, 김정은의 중국 국빈 방문이 공식 발표됐습니다.",
+    "법관대표회의는 대법원장 탄핵 추진 반대 입장을 채택했고, 한덕수 전 총리는 헌법재판관 미임명 사건에서 1심 실형을 선고받았습니다."
+  ],
+  "recordId": "2026-11-30-pm",
+  "scheduledFor": "2026-11-30T21:00:00+09:00",
+  "schemaVersion": 1,
+  "stories": [
+    {
+      "category": "경제",
+      "emphasis": [
+        "5,221.17"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "11월 30일에 확인된 내용입니다.",
+      "factsHash": "e737f80838a5e4b6840f5d7ab247e5b983c92a2261b81c4852a805639172290f",
+      "followUp": {
+        "delta": "코스피가 전 거래일보다 6.21% 오른 5,221.17에 거래를 마쳤습니다.",
+        "editionId": "2026-11-27-pm",
+        "storyId": "kospi-4900-recovery-20261127"
+      },
+      "id": "kospi-5221-close-20261130",
+      "keyFacts": {
+        "detail": "4거래일 만에 5,000선을 되찾았습니다. 증안펀드 가동 기대와 기술주 매수세가 배경으로 꼽혔습니다.",
+        "result": "코스피가 전 거래일보다 6.21% 오른 5,221.17에 거래를 마쳤습니다."
+      },
+      "publishedAt": "2026-11-30T16:16:37+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img3.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113017820001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-11-30T16:16:37+09:00",
+          "title": "코스피, 증안펀드 기대감에 6.2% 급등…'5천피' 탈환(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261130137800008",
+          "verifiedAt": "2026-11-30T21:00:05.836417+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261130137800008",
+      "score": 95.5,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 100,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "4거래일 만에 5,000선을 되찾았습니다. 증안펀드 가동 기대와 기술주 매수세가 배경으로 꼽혔습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img3.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113017820001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-11-30T16:16:37+09:00",
+          "title": "코스피, 증안펀드 기대감에 6.2% 급등…'5천피' 탈환(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261130137800008",
+          "verifiedAt": "2026-11-30T21:00:05.836417+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "코스피가 전 거래일보다 6.21% 오른 5,221.17에 거래를 마쳤습니다.",
+        "4거래일 만에 5,000선을 되찾았습니다. 증안펀드 가동 기대와 기술주 매수세가 배경으로 꼽혔습니다."
+      ],
+      "timeline": {
+        "change": "코스피가 전 거래일보다 6.21% 오른 5,221.17에 거래를 마쳤습니다.",
+        "eventDate": "2026-11-30",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "korea-equities-flows",
+        "issueTitle": "한국 증시와 외국인 수급",
+        "stage": "결과"
+      },
+      "title": "코스피 6.21% 상승…5,221.17 마감",
+      "topicKey": "kr-stock-market-november-2026",
+      "uncertainty": "후속 상황은 추가 확인이 필요합니다.",
+      "whatChanged": "코스피가 전 거래일보다 6.21% 오른 5,221.17에 거래를 마쳤습니다.",
+      "whyItMatters": "4거래일 만에 5,000선을 되찾았습니다. 증안펀드 가동 기대와 기술주 매수세가 배경으로 꼽혔습니다."
+    },
+    {
+      "category": "국제·외교",
+      "emphasis": [
+        "국빈 방문"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "11월 30일에 확인된 내용입니다.",
+      "factsHash": "68936fba3d37750911d80227134b5f7a5d09c6919208d9c4e9e68d403d302521",
+      "id": "kim-china-state-visit-20261130",
+      "keyFacts": {
+        "detail": "집권 이후 일곱 번째 방중으로, 국빈 자격 방문은 이번이 처음입니다.",
+        "result": "김정은 북한 국무위원장의 중국 국빈 방문이 30일 공식 발표됐습니다."
+      },
+      "publishedAt": "2026-11-30T16:42:40+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img5.yna.co.kr/photo/yna/YH/2025/09/02/PYH2025090221430004200_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-11-30T16:42:40+09:00",
+          "title": "김정은 국빈방중 대규모 수행단 꾸릴 듯…주애 동행 여부 주목 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261130141800504",
+          "verifiedAt": "2026-11-30T21:00:05.827409+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261130141800504",
+      "score": 95.15,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 99,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "집권 이후 일곱 번째 방중으로, 국빈 자격 방문은 이번이 처음입니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img5.yna.co.kr/photo/yna/YH/2025/09/02/PYH2025090221430004200_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-11-30T16:42:40+09:00",
+          "title": "김정은 국빈방중 대규모 수행단 꾸릴 듯…주애 동행 여부 주목 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261130141800504",
+          "verifiedAt": "2026-11-30T21:00:05.827409+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "김정은 북한 국무위원장의 중국 국빈 방문이 30일 공식 발표됐습니다.",
+        "집권 이후 일곱 번째 방중으로, 국빈 자격 방문은 이번이 처음입니다."
+      ],
+      "timeline": {
+        "change": "김정은 북한 국무위원장의 중국 국빈 방문이 30일 공식 발표됐습니다.",
+        "eventDate": "2026-11-30",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "kim-china-state-visit-20261130",
+        "issueTitle": "김정은 첫 중국 국빈 방문 공식 발표",
+        "stage": "결과"
+      },
+      "title": "김정은 첫 중국 국빈 방문 공식 발표",
+      "topicKey": "kim-china-state-visit-20261130",
+      "uncertainty": "후속 상황은 추가 확인이 필요합니다.",
+      "whatChanged": "김정은 북한 국무위원장의 중국 국빈 방문이 30일 공식 발표됐습니다.",
+      "whyItMatters": "집권 이후 일곱 번째 방중으로, 국빈 자격 방문은 이번이 처음입니다."
+    },
+    {
+      "category": "사법",
+      "emphasis": [
+        "91명이 찬성"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "11월 30일에 확인된 내용입니다.",
+      "factsHash": "519c9adb77ac8d8cd9a99f8b07c24d32022a5d98574fe494032456eb07d40797",
+      "followUp": {
+        "delta": "전국법관대표회의가 조희대 대법원장 탄핵 추진에 반대하는 공동 입장을 채택했습니다.",
+        "editionId": "2026-11-29-am",
+        "storyId": "judges-council-early-meeting-20261129"
+      },
+      "id": "judges-impeachment-statement-20261130",
+      "keyFacts": {
+        "detail": "표결에 참여한 110명 중 91명이 찬성했고, 14명이 반대하고 5명이 기권했습니다.",
+        "result": "전국법관대표회의가 조희대 대법원장 탄핵 추진에 반대하는 공동 입장을 채택했습니다."
+      },
+      "publishedAt": "2026-11-30T20:20:23+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img3.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113008480001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-11-30T20:20:23+09:00",
+          "title": "법관대표들, 조희대 탄핵 공동 규탄…\"재판독립 뿌리째 흔들어\"(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261130170051004",
+          "verifiedAt": "2026-11-30T21:00:05.807057+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261130170051004",
+      "score": 94.8,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 98,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "표결에 참여한 110명 중 91명이 찬성했고, 14명이 반대하고 5명이 기권했습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img3.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113008480001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-11-30T20:20:23+09:00",
+          "title": "법관대표들, 조희대 탄핵 공동 규탄…\"재판독립 뿌리째 흔들어\"(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261130170051004",
+          "verifiedAt": "2026-11-30T21:00:05.807057+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "전국법관대표회의가 조희대 대법원장 탄핵 추진에 반대하는 공동 입장을 채택했습니다.",
+        "표결에 참여한 110명 중 91명이 찬성했고, 14명이 반대하고 5명이 기권했습니다."
+      ],
+      "timeline": {
+        "change": "전국법관대표회의가 조희대 대법원장 탄핵 추진에 반대하는 공동 입장을 채택했습니다.",
+        "eventDate": "2026-11-30",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "cho-hee-dae-impeachment-2026",
+        "issueTitle": "조희대 대법원장 탄핵 추진",
+        "stage": "결과"
+      },
+      "title": "법관대표회의, 조희대 대법원장 탄핵 추진 반대 입장 채택",
+      "topicKey": "cho-hee-dae-impeachment",
+      "uncertainty": "후속 상황은 추가 확인이 필요합니다.",
+      "whatChanged": "전국법관대표회의가 조희대 대법원장 탄핵 추진에 반대하는 공동 입장을 채택했습니다.",
+      "whyItMatters": "표결에 참여한 110명 중 91명이 찬성했고, 14명이 반대하고 5명이 기권했습니다."
+    },
+    {
+      "category": "사법",
+      "emphasis": [
+        "징역 3년"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "11월 30일에 확인된 내용입니다.",
+      "factsHash": "64add67a35283445967b79426b87835b6c4e3cc139cf8bccba9eadd76ef072b1",
+      "followUp": {
+        "delta": "서울중앙지법은 직무유기 등 혐의로 기소된 한덕수 전 국무총리에게 징역 3년을 선고했습니다.",
+        "editionId": "2026-11-30-am",
+        "storyId": "han-justice-appointments-verdict-scheduled-20261130"
+      },
+      "id": "han-justice-appointments-verdict-20261130",
+      "keyFacts": {
+        "detail": "함께 기소된 정진석 전 대통령 비서실장과 김주현 전 대통령실 민정수석은 각각 징역 2년을 선고받았습니다.",
+        "result": "서울중앙지법은 직무유기 등 혐의로 기소된 한덕수 전 국무총리에게 징역 3년을 선고했습니다."
+      },
+      "publishedAt": "2026-11-30T16:33:29+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2026/01/21/PYH2026012110890001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-11-30T16:33:29+09:00",
+          "title": "'헌법재판관 미임명' 한덕수 1심 징역3년…\"尹탄핵 막으려는 의도\"(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261130126851004",
+          "verifiedAt": "2026-11-30T21:00:05.792457+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261130126851004",
+      "score": 94.45,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 97,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "함께 기소된 정진석 전 대통령 비서실장과 김주현 전 대통령실 민정수석은 각각 징역 2년을 선고받았습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2026/01/21/PYH2026012110890001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-11-30T16:33:29+09:00",
+          "title": "'헌법재판관 미임명' 한덕수 1심 징역3년…\"尹탄핵 막으려는 의도\"(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261130126851004",
+          "verifiedAt": "2026-11-30T21:00:05.792457+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "서울중앙지법은 직무유기 등 혐의로 기소된 한덕수 전 국무총리에게 징역 3년을 선고했습니다.",
+        "함께 기소된 정진석 전 대통령 비서실장과 김주현 전 대통령실 민정수석은 각각 징역 2년을 선고받았습니다."
+      ],
+      "timeline": {
+        "change": "서울중앙지법은 직무유기 등 혐의로 기소된 한덕수 전 국무총리에게 징역 3년을 선고했습니다.",
+        "eventDate": "2026-11-30",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "han-justice-appointments-verdict-scheduled-20261130",
+        "issueTitle": "한덕수 헌법재판관 미임명 사건 오늘 1심 선고",
+        "stage": "결과"
+      },
+      "title": "한덕수, 헌법재판관 미임명 사건 1심 징역 3년",
+      "topicKey": "han-justice-appointments-verdict-scheduled-20261130",
+      "uncertainty": "후속 상황은 추가 확인이 필요합니다.",
+      "whatChanged": "서울중앙지법은 직무유기 등 혐의로 기소된 한덕수 전 국무총리에게 징역 3년을 선고했습니다.",
+      "whyItMatters": "함께 기소된 정진석 전 대통령 비서실장과 김주현 전 대통령실 민정수석은 각각 징역 2년을 선고받았습니다."
+    },
+    {
+      "category": "사회",
+      "emphasis": [
+        "교직원 2명"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "11월 30일에 확인된 내용입니다.",
+      "factsHash": "94593f7e7c0c5f0ea93315b14dda204a39b905d858fc93f5fdf15a098ec77b08",
+      "id": "sejong-school-attack-20261130",
+      "keyFacts": {
+        "detail": "경찰은 현장에서 체포한 전직 교육청 직원의 사건 경위를 조사하고 있습니다.",
+        "result": "세종시의 한 중학교에서 교사와 행정실 직원 등 교직원 2명이 중상을 입었습니다."
+      },
+      "publishedAt": "2026-11-30T15:44:54+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img1.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113009900001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-11-30T15:44:54+09:00",
+          "title": "스토킹으로 파면…일주일만에 피해자 학교 찾아가 애먼 교직원에 칼부림(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261130090851063",
+          "verifiedAt": "2026-11-30T21:00:05.965541+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261130090851063",
+      "score": 94.1,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 96,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "경찰은 현장에서 체포한 전직 교육청 직원의 사건 경위를 조사하고 있습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img1.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113009900001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-11-30T15:44:54+09:00",
+          "title": "스토킹으로 파면…일주일만에 피해자 학교 찾아가 애먼 교직원에 칼부림(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261130090851063",
+          "verifiedAt": "2026-11-30T21:00:05.965541+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "세종시의 한 중학교에서 교사와 행정실 직원 등 교직원 2명이 중상을 입었습니다.",
+        "경찰은 현장에서 체포한 전직 교육청 직원의 사건 경위를 조사하고 있습니다."
+      ],
+      "timeline": {
+        "change": "세종시의 한 중학교에서 교사와 행정실 직원 등 교직원 2명이 중상을 입었습니다.",
+        "eventDate": "2026-11-30",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "sejong-school-attack-20261130",
+        "issueTitle": "세종 중학교 교직원 2명 중상…경찰, 전직 교육청 직원 체포",
+        "stage": "결과"
+      },
+      "title": "세종 중학교 교직원 2명 중상…경찰, 전직 교육청 직원 체포",
+      "topicKey": "sejong-school-attack-20261130",
+      "uncertainty": "후속 상황은 추가 확인이 필요합니다.",
+      "whatChanged": "세종시의 한 중학교에서 교사와 행정실 직원 등 교직원 2명이 중상을 입었습니다.",
+      "whyItMatters": "경찰은 현장에서 체포한 전직 교육청 직원의 사건 경위를 조사하고 있습니다."
+    },
+    {
+      "category": "교육",
+      "emphasis": [
+        "1년에서 10년"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "11월 30일에 확인된 내용입니다.",
+      "factsHash": "9e63ed5089a2285475d9758e8b7b2c1290faded2a351f36577732ca79aa97085",
+      "id": "exam-ban-subcommittee-20261130",
+      "keyFacts": {
+        "detail": "교육위 전체회의 등 후속 입법 절차가 남아 있습니다.",
+        "result": "국회 교육위 법안소위가 수능 중대 부정행위자의 응시 자격 정지 기간을 1년에서 10년으로 늘리는 개정안을 의결했습니다."
+      },
+      "publishedAt": "2026-11-30T16:28:38+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img2.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113013700001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-11-30T16:28:38+09:00",
+          "title": "수능 부정행위시 응시제한 '1년→10년' 법안…교육위 소위 통과 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261130084900001",
+          "verifiedAt": "2026-11-30T21:00:05.687584+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261130084900001",
+      "score": 93.75,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 95,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "교육위 전체회의 등 후속 입법 절차가 남아 있습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img2.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113013700001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-11-30T16:28:38+09:00",
+          "title": "수능 부정행위시 응시제한 '1년→10년' 법안…교육위 소위 통과 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261130084900001",
+          "verifiedAt": "2026-11-30T21:00:05.687584+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "국회 교육위 법안소위가 수능 중대 부정행위자의 응시 자격 정지 기간을 1년에서 10년으로 늘리는 개정안을 의결했습니다.",
+        "교육위 전체회의 등 후속 입법 절차가 남아 있습니다."
+      ],
+      "timeline": {
+        "change": "국회 교육위 법안소위가 수능 중대 부정행위자의 응시 자격 정지 기간을 1년에서 10년으로 늘리는 개정안을 의결했습니다.",
+        "eventDate": "2026-11-30",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "exam-ban-subcommittee-20261130",
+        "issueTitle": "수능 중대 부정행위 응시 제한 10년 법안, 국회 소위 통과",
+        "stage": "결과"
+      },
+      "title": "수능 중대 부정행위 응시 제한 10년 법안, 국회 소위 통과",
+      "topicKey": "exam-ban-subcommittee-20261130",
+      "uncertainty": "후속 상황은 추가 확인이 필요합니다.",
+      "whatChanged": "국회 교육위 법안소위가 수능 중대 부정행위자의 응시 자격 정지 기간을 1년에서 10년으로 늘리는 개정안을 의결했습니다.",
+      "whyItMatters": "교육위 전체회의 등 후속 입법 절차가 남아 있습니다."
+    },
+    {
+      "category": "국방",
+      "emphasis": [
+        "대장 진급"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "11월 30일에 확인된 내용입니다.",
+      "factsHash": "0e3b57010035e6cd4dbac0139aaabf3422feaf1ca447910a3f1b65fb46012792",
+      "id": "marines-four-star-personnel-20261130",
+      "keyFacts": {
+        "detail": "해병대에서는 해군 흡수·통합 이후 처음으로 대장이 나오게 됐고, 합참의장에는 김규하 육군참모총장이 내정됐습니다.",
+        "result": "국방부가 주일석 해병대사령관의 대장 진급 인선을 발표했습니다."
+      },
+      "publishedAt": "2026-11-30T12:31:56+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img6.yna.co.kr/etc/inner/KR/2026/11/30/AKR20261130083651504_01_i_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-11-30T12:31:56+09:00",
+          "title": "'준4군' 추진 해병대 55년 만에 대장 탄생…주일석 현 사령관(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261130083651504",
+          "verifiedAt": "2026-11-30T21:00:05.972172+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261130083651504",
+      "score": 93.4,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 94,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "해병대에서는 해군 흡수·통합 이후 처음으로 대장이 나오게 됐고, 합참의장에는 김규하 육군참모총장이 내정됐습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img6.yna.co.kr/etc/inner/KR/2026/11/30/AKR20261130083651504_01_i_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-11-30T12:31:56+09:00",
+          "title": "'준4군' 추진 해병대 55년 만에 대장 탄생…주일석 현 사령관(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261130083651504",
+          "verifiedAt": "2026-11-30T21:00:05.972172+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "국방부가 주일석 해병대사령관의 대장 진급 인선을 발표했습니다.",
+        "해병대에서는 해군 흡수·통합 이후 처음으로 대장이 나오게 됐고, 합참의장에는 김규하 육군참모총장이 내정됐습니다."
+      ],
+      "timeline": {
+        "change": "국방부가 주일석 해병대사령관의 대장 진급 인선을 발표했습니다.",
+        "eventDate": "2026-11-30",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "marines-four-star-personnel-20261130",
+        "issueTitle": "해병대 주일석 사령관 대장 진급 예정…합참의장 김규하 내정",
+        "stage": "결과"
+      },
+      "title": "해병대 주일석 사령관 대장 진급 예정…합참의장 김규하 내정",
+      "topicKey": "marines-four-star-personnel-20261130",
+      "uncertainty": "후속 상황은 추가 확인이 필요합니다.",
+      "whatChanged": "국방부가 주일석 해병대사령관의 대장 진급 인선을 발표했습니다.",
+      "whyItMatters": "해병대에서는 해군 흡수·통합 이후 처음으로 대장이 나오게 됐고, 합참의장에는 김규하 육군참모총장이 내정됐습니다."
+    },
+    {
+      "category": "사회",
+      "emphasis": [
+        "개인정보보호위원회에 신고"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "11월 30일에 확인된 내용입니다.",
+      "factsHash": "91f7354f3b01f03b189c1a59f0856ed13721dc0bd0e8a50363258a14ac484305",
+      "id": "mofa-email-attachment-leak-20261130",
+      "keyFacts": {
+        "detail": "외교부는 이달 13일 개인정보보호위원회에 신고하고 관련 정보 주체에게 개별 통지했다고 밝혔습니다.",
+        "result": "외교부는 일부 수신 이메일 첨부파일이 해외 바이러스 검사 사이트에 노출됐다고 밝혔습니다."
+      },
+      "publishedAt": "2026-11-30T16:13:21+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img8.yna.co.kr/photo/cms/2023/03/17/86/PCM20230317000086990_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-11-30T16:13:21+09:00",
+          "title": "외교부 이메일 첨부파일 내 개인정보 추가 유출…주민번호 등 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261130138800504",
+          "verifiedAt": "2026-11-30T21:00:05.846343+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261130138800504",
+      "score": 93.05,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 93,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "외교부는 이달 13일 개인정보보호위원회에 신고하고 관련 정보 주체에게 개별 통지했다고 밝혔습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img8.yna.co.kr/photo/cms/2023/03/17/86/PCM20230317000086990_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-11-30T16:13:21+09:00",
+          "title": "외교부 이메일 첨부파일 내 개인정보 추가 유출…주민번호 등 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261130138800504",
+          "verifiedAt": "2026-11-30T21:00:05.846343+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "외교부는 일부 수신 이메일 첨부파일이 해외 바이러스 검사 사이트에 노출됐다고 밝혔습니다.",
+        "외교부는 이달 13일 개인정보보호위원회에 신고하고 관련 정보 주체에게 개별 통지했다고 밝혔습니다."
+      ],
+      "timeline": {
+        "change": "외교부는 일부 수신 이메일 첨부파일이 해외 바이러스 검사 사이트에 노출됐다고 밝혔습니다.",
+        "eventDate": "2026-11-30",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "mofa-email-attachment-leak-20261130",
+        "issueTitle": "외교부 이메일 첨부파일 개인정보 유출 확인",
+        "stage": "결과"
+      },
+      "title": "외교부 이메일 첨부파일 개인정보 유출 확인",
+      "topicKey": "mofa-email-attachment-leak-20261130",
+      "uncertainty": "후속 상황은 추가 확인이 필요합니다.",
+      "whatChanged": "외교부는 일부 수신 이메일 첨부파일이 해외 바이러스 검사 사이트에 노출됐다고 밝혔습니다.",
+      "whyItMatters": "외교부는 이달 13일 개인정보보호위원회에 신고하고 관련 정보 주체에게 개별 통지했다고 밝혔습니다."
+    }
+  ],
+  "timezone": "Asia/Seoul"
+}

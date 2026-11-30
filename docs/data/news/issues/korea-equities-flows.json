@@ -1686,6 +1686,59 @@
       "uncertainty": "후속 상황은 추가 확인이 필요합니다."
     },
     {
+      "briefingPath": "2026-11-30/pm.json",
+      "category": "경제",
+      "change": "코스피가 전 거래일보다 6.21% 오른 5,221.17에 거래를 마쳤습니다.",
+      "correctionOf": null,
+      "coveredAt": "2026-11-30T21:00:05.972884+09:00",
+      "coveredOn": "2026-11-30",
+      "edition": "pm",
+      "editionDate": "2026-11-30",
+      "editionId": "2026-11-30-pm",
+      "eventAt": null,
+      "eventDate": "2026-11-30",
+      "eventEndDate": null,
+      "eventTimeNote": "11월 30일에 확인된 내용입니다.",
+      "eventTimezone": "Asia/Seoul",
+      "followUp": {
+        "delta": "코스피가 전 거래일보다 6.21% 오른 5,221.17에 거래를 마쳤습니다.",
+        "editionId": "2026-11-27-pm",
+        "storyId": "kospi-4900-recovery-20261127"
+      },
+      "id": "2026-11-30-pm/kospi-5221-close-20261130",
+      "keyFacts": {
+        "detail": "4거래일 만에 5,000선을 되찾았습니다. 증안펀드 가동 기대와 기술주 매수세가 배경으로 꼽혔습니다.",
+        "result": "코스피가 전 거래일보다 6.21% 오른 5,221.17에 거래를 마쳤습니다."
+      },
+      "previous": {
+        "editionId": "2026-11-27-pm",
+        "storyId": "kospi-4900-recovery-20261127"
+      },
+      "publishedAt": "2026-11-30T16:16:37+09:00",
+      "sources": [
+        {
+          "imageUrl": "https://img3.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113017820001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-11-30T16:16:37+09:00",
+          "title": "코스피, 증안펀드 기대감에 6.2% 급등…'5천피' 탈환(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261130137800008",
+          "verifiedAt": "2026-11-30T21:00:05.836417+09:00"
+        }
+      ],
+      "stage": "결과",
+      "status": "보도",
+      "storyId": "kospi-5221-close-20261130",
+      "summary": [
+        "코스피가 전 거래일보다 6.21% 오른 5,221.17에 거래를 마쳤습니다.",
+        "4거래일 만에 5,000선을 되찾았습니다. 증안펀드 가동 기대와 기술주 매수세가 배경으로 꼽혔습니다."
+      ],
+      "supersededBy": [],
+      "title": "코스피 6.21% 상승…5,221.17 마감",
+      "uncertainty": "후속 상황은 추가 확인이 필요합니다."
+    },
+    {
       "archive": {
         "importedAt": "2026-10-02T12:34:33+09:00",
         "lineEnd": 39,
@@ -2584,5 +2637,5 @@
   "id": "korea-equities-flows",
   "schemaVersion": 1,
   "title": "한국 증시와 외국인 수급",
-  "updatedAt": "2026-11-30T09:04:28.509444+09:00"
+  "updatedAt": "2026-11-30T21:00:05.972884+09:00"
 }
