@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-11-30",
-  "collectedAt": "2026-11-30T13:26:26.915985+00:00",
+  "collectedAt": "2026-11-30T13:28:05.029108+00:00",
   "windowEnd": "2026-11-30T22:26:26.502731+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -8806,6 +8806,64 @@
       "firstPublishedAt": "2026-11-30T07:11:22.628114+00:00"
     },
     {
+      "id": "aagag-1673685-0",
+      "url": "https://aagag.com/issue/?idx=1673685",
+      "source": "애객",
+      "title": "발차기 누나",
+      "publishedAt": "2026-11-30T22:18:11+09:00",
+      "content": [
+        {
+          "type": "video",
+          "src": "https://i.aagag.com/L8J5S.mp4",
+          "poster": ""
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "images": [],
+      "videos": [
+        {
+          "src": "https://i.aagag.com/L8J5S.mp4",
+          "poster": "",
+          "type": "video/mp4"
+        }
+      ],
+      "excerpt": ".",
+      "reportedCommentCount": 2,
+      "commentsPartial": false,
+      "kCount": 0,
+      "commentCount": 2,
+      "laughingComments": 0,
+      "score": 0,
+      "kPerComment": 0.0,
+      "portalLinks": [],
+      "comments": [
+        {
+          "id": "9048102",
+          "text": ""
+        },
+        {
+          "id": "9048113",
+          "text": "AI 아니지요?"
+        }
+      ],
+      "commentsFetchedAt": "2026-11-30T22:27:55.827444+09:00",
+      "sourceTitles": [
+        "ㅇㅎ 발차기 누나",
+        "발차기 누나",
+        "엄청난 킥력[약후]",
+        "ㅇㅎ) 발길질의 달인",
+        "ㅇㅎ) 발길질의 달인"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 5,
+      "sourceTitlesFetchedAt": "2026-11-30T13:28:04.890555+00:00",
+      "collectedAt": "2026-11-30T22:28:04.890573+09:00",
+      "firstPublishedAt": "2026-11-30T13:28:05.075543+00:00"
+    },
+    {
       "id": "aagag-1673671-0",
       "url": "https://aagag.com/issue/?idx=1673671",
       "source": "애객",
@@ -9230,7 +9288,7 @@
     }
   ],
   "partialCommentPosts": 4,
-  "candidateCount": 0,
+  "candidateCount": 22,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
