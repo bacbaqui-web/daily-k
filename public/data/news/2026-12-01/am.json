@@ -1,0 +1,585 @@
+{
+  "cutoffAt": "2026-12-01T09:00:00+09:00",
+  "date": "2026-12-01",
+  "edition": "am",
+  "events": [],
+  "finalizedAt": "2026-12-01T09:00:36.293006+09:00",
+  "generatedAt": "2026-12-01T09:00:22.362364+09:00",
+  "generationMode": "codex-cli",
+  "id": "2026-12-01-am",
+  "intro": "12월 1일 아침 주요 뉴스입니다.",
+  "keywords": [
+    "강릉 산불",
+    "북중관계",
+    "미국 관세"
+  ],
+  "overview": [
+    "강릉에서 산불이 번져 국가소방동원령이 내려졌고, 북한은 김정은 국무위원장의 방중 출발을 확인했습니다.",
+    "정부는 미국의 과잉생산 관세에 대응할 민관회의를 엽니다. 뉴욕증시에서는 기술주가 상승세를 이어갔습니다."
+  ],
+  "recordId": "2026-12-01-am",
+  "scheduledFor": "2026-12-01T09:00:00+09:00",
+  "schemaVersion": 1,
+  "stories": [
+    {
+      "category": "사회",
+      "emphasis": [
+        "국가소방동원령"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "821eed618d9a0d8c9d6da831b97b4cfb2773180c46d218e3f3216bfc8f592387",
+      "id": "gangneung-wildfire-20261201",
+      "keyFacts": {
+        "detail": "소방청은 오전 5시 55분 국가소방동원령을 내려 다른 지역 인력과 장비를 투입했습니다.",
+        "result": "강릉시 성산면에서 새벽에 발생한 산불이 강풍을 타고 번져 주민과 학생들이 대피했습니다."
+      },
+      "publishedAt": "2026-12-01T07:28:50+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2026/12/01/PYH2026120100950006200_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-01T07:28:50+09:00",
+          "title": "강릉 산불에 주민·학생 478명 대피…축구장 32개 면적 피해 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261201011654062",
+          "verifiedAt": "2026-12-01T09:00:22.298899+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261201011654062",
+      "score": 95.5,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 100,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "소방청은 오전 5시 55분 국가소방동원령을 내려 다른 지역 인력과 장비를 투입했습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2026/12/01/PYH2026120100950006200_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-01T07:28:50+09:00",
+          "title": "강릉 산불에 주민·학생 478명 대피…축구장 32개 면적 피해 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261201011654062",
+          "verifiedAt": "2026-12-01T09:00:22.298899+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "강릉시 성산면에서 새벽에 발생한 산불이 강풍을 타고 번져 주민과 학생들이 대피했습니다.",
+        "소방청은 오전 5시 55분 국가소방동원령을 내려 다른 지역 인력과 장비를 투입했습니다."
+      ],
+      "timeline": {
+        "change": "강릉시 성산면에서 새벽에 발생한 산불이 강풍을 타고 번져 주민과 학생들이 대피했습니다.",
+        "eventDate": "2026-12-01",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "gangneung-wildfire-20261201",
+        "issueTitle": "강릉 산불 확산…국가소방동원령 발령",
+        "stage": "보도"
+      },
+      "title": "강릉 산불 확산…국가소방동원령 발령",
+      "topicKey": "gangneung-wildfire-20261201",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "강릉시 성산면에서 새벽에 발생한 산불이 강풍을 타고 번져 주민과 학생들이 대피했습니다.",
+      "whyItMatters": "소방청은 오전 5시 55분 국가소방동원령을 내려 다른 지역 인력과 장비를 투입했습니다."
+    },
+    {
+      "category": "외교",
+      "emphasis": [
+        "평양을 출발"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "195308039359b2e5f6b9cd2981cc5108feebd2a112dbfbe8e23f8909f19db26b",
+      "followUp": {
+        "delta": "북한 매체는 김정은 국무위원장이 중국 국빈 방문을 위해 전용열차로 평양을 출발했다고 확인했습니다.",
+        "editionId": "2026-11-30-pm",
+        "storyId": "kim-china-state-visit-20261130"
+      },
+      "id": "kim-china-departure-20261201",
+      "keyFacts": {
+        "detail": "방문 계획 발표에 이어 실제 출발이 확인됐습니다. 중국은 시진핑 국가주석과의 공식 회담을 예고했습니다.",
+        "result": "북한 매체는 김정은 국무위원장이 중국 국빈 방문을 위해 전용열차로 평양을 출발했다고 확인했습니다."
+      },
+      "publishedAt": "2026-12-01T06:07:56+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img6.yna.co.kr/photo/yna/YH/2026/06/24/PYH2026062407770004200_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-01T06:07:56+09:00",
+          "title": "[속보] 北, 김정은 전용열차로 방중 출발 확인 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261201008300504",
+          "verifiedAt": "2026-12-01T09:00:22.238410+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261201008300504",
+      "score": 95.15,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 99,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "방문 계획 발표에 이어 실제 출발이 확인됐습니다. 중국은 시진핑 국가주석과의 공식 회담을 예고했습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img6.yna.co.kr/photo/yna/YH/2026/06/24/PYH2026062407770004200_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-01T06:07:56+09:00",
+          "title": "[속보] 北, 김정은 전용열차로 방중 출발 확인 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261201008300504",
+          "verifiedAt": "2026-12-01T09:00:22.238410+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "북한 매체는 김정은 국무위원장이 중국 국빈 방문을 위해 전용열차로 평양을 출발했다고 확인했습니다.",
+        "방문 계획 발표에 이어 실제 출발이 확인됐습니다. 중국은 시진핑 국가주석과의 공식 회담을 예고했습니다."
+      ],
+      "timeline": {
+        "change": "북한 매체는 김정은 국무위원장이 중국 국빈 방문을 위해 전용열차로 평양을 출발했다고 확인했습니다.",
+        "eventDate": "2026-12-01",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "kim-china-state-visit-20261130",
+        "issueTitle": "김정은 첫 중국 국빈 방문 공식 발표",
+        "stage": "보도"
+      },
+      "title": "북한, 김정은 국빈 방중 출발 확인",
+      "topicKey": "kim-china-state-visit-20261130",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "북한 매체는 김정은 국무위원장이 중국 국빈 방문을 위해 전용열차로 평양을 출발했다고 확인했습니다.",
+      "whyItMatters": "방문 계획 발표에 이어 실제 출발이 확인됐습니다. 중국은 시진핑 국가주석과의 공식 회담을 예고했습니다."
+    },
+    {
+      "category": "경제·통상",
+      "emphasis": [
+        "관계부처와 업계"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "d3b1361b83d930fe0b12648873aac61a5a5a257ff220505bae2cc5d62561ebbe",
+      "followUp": {
+        "delta": "산업통상부가 미국 과잉생산 관세 조사에 대응하기 위해 1일 관계부처와 업계가 참여하는 회의를 엽니다.",
+        "editionId": "2026-11-26-am",
+        "storyId": "20261126-am-tariff"
+      },
+      "id": "korea-tariff-task-force-meeting-20261201",
+      "keyFacts": {
+        "detail": "미국 보고서의 한국 관련 주장과 대미 수출·공급망에 미칠 영향을 점검할 계획입니다.",
+        "result": "산업통상부가 미국 과잉생산 관세 조사에 대응하기 위해 1일 관계부처와 업계가 참여하는 회의를 엽니다."
+      },
+      "publishedAt": "2026-12-01T06:00:05+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img7.yna.co.kr/photo/yna/YH/2026/09/21/PYH2026092126220001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-01T06:00:05+09:00",
+          "title": "정부, 미국 301조 과잉생산 관세 대응 민관합동 회의 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261130155600003",
+          "verifiedAt": "2026-12-01T09:00:22.361457+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261130155600003",
+      "score": 94.8,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 98,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "미국 보고서의 한국 관련 주장과 대미 수출·공급망에 미칠 영향을 점검할 계획입니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img7.yna.co.kr/photo/yna/YH/2026/09/21/PYH2026092126220001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-01T06:00:05+09:00",
+          "title": "정부, 미국 301조 과잉생산 관세 대응 민관합동 회의 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261130155600003",
+          "verifiedAt": "2026-12-01T09:00:22.361457+09:00"
+        }
+      ],
+      "status": "예정",
+      "summary": [
+        "산업통상부가 미국 과잉생산 관세 조사에 대응하기 위해 1일 관계부처와 업계가 참여하는 회의를 엽니다.",
+        "미국 보고서의 한국 관련 주장과 대미 수출·공급망에 미칠 영향을 점검할 계획입니다."
+      ],
+      "timeline": {
+        "change": "산업통상부가 미국 과잉생산 관세 조사에 대응하기 위해 1일 관계부처와 업계가 참여하는 회의를 엽니다.",
+        "eventDate": "2026-12-01",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "us-section-301-excess-production-tariffs-2026",
+        "issueTitle": "미국 무역법 301조 과잉생산 관세 조사",
+        "stage": "예정"
+      },
+      "title": "정부, 미국 과잉생산 관세 대응 민관회의",
+      "topicKey": "us-section-301-excess-production-tariffs-2026",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "산업통상부가 미국 과잉생산 관세 조사에 대응하기 위해 1일 관계부처와 업계가 참여하는 회의를 엽니다.",
+      "whyItMatters": "미국 보고서의 한국 관련 주장과 대미 수출·공급망에 미칠 영향을 점검할 계획입니다."
+    },
+    {
+      "category": "국제·경제",
+      "emphasis": [
+        "1.45%"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "6ec5b5b5732472e17afaa54c9d4446bdc1eee12af690df371584754137e6f532",
+      "id": "nasdaq-november-close-20261201",
+      "keyFacts": {
+        "detail": "인공지능 관련 기술주가 강세를 이어갔고, S&P 500도 0.65% 올랐습니다.",
+        "result": "미국 현지 30일 뉴욕증시에서 나스닥이 1.45% 오른 24,479.21에 마감했습니다."
+      },
+      "publishedAt": "2026-12-01T07:03:53+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img8.yna.co.kr/photo/etc/up/2026/12/01/PUP20261201004701009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-01T07:03:53+09:00",
+          "title": "뉴욕증시, AI주 반등세 이어져…나스닥 1.45% 상승(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261201009651072",
+          "verifiedAt": "2026-12-01T09:00:22.326974+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261201009651072",
+      "score": 94.45,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 97,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "인공지능 관련 기술주가 강세를 이어갔고, S&P 500도 0.65% 올랐습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img8.yna.co.kr/photo/etc/up/2026/12/01/PUP20261201004701009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-01T07:03:53+09:00",
+          "title": "뉴욕증시, AI주 반등세 이어져…나스닥 1.45% 상승(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261201009651072",
+          "verifiedAt": "2026-12-01T09:00:22.326974+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "미국 현지 30일 뉴욕증시에서 나스닥이 1.45% 오른 24,479.21에 마감했습니다.",
+        "인공지능 관련 기술주가 강세를 이어갔고, S&P 500도 0.65% 올랐습니다."
+      ],
+      "timeline": {
+        "change": "미국 현지 30일 뉴욕증시에서 나스닥이 1.45% 오른 24,479.21에 마감했습니다.",
+        "eventDate": "2026-11-30",
+        "eventEndDate": null,
+        "eventTimezone": "America/New_York",
+        "issueId": "nasdaq-november-close-20261201",
+        "issueTitle": "뉴욕증시 상승…나스닥 1.45% 올라",
+        "stage": "보도"
+      },
+      "title": "뉴욕증시 상승…나스닥 1.45% 올라",
+      "topicKey": "nasdaq-november-close-20261201",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "미국 현지 30일 뉴욕증시에서 나스닥이 1.45% 오른 24,479.21에 마감했습니다.",
+      "whyItMatters": "인공지능 관련 기술주가 강세를 이어갔고, S&P 500도 0.65% 올랐습니다."
+    },
+    {
+      "category": "정치",
+      "emphasis": [
+        "2일 본회의"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "666ce339f08225d5aef67fa7f99a76951cd96d84d62896e2fd161fea6bd05f78",
+      "followUp": {
+        "delta": "더불어민주당이 1일 의원총회를 열어 내년도 예산안 심사 상황과 처리 방향을 보고합니다.",
+        "editionId": "2026-11-29-am",
+        "storyId": "budget-deadline-three-days-20261129"
+      },
+      "id": "budget-ruling-party-caucus-20261201",
+      "keyFacts": {
+        "detail": "당은 법정 처리 시한인 2일 본회의에서 예산안을 처리한다는 방침입니다.",
+        "result": "더불어민주당이 1일 의원총회를 열어 내년도 예산안 심사 상황과 처리 방향을 보고합니다."
+      },
+      "publishedAt": "2026-12-01T05:00:03+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img3.yna.co.kr/photo/yna/YH/2026/11/17/PYH2026111711800001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-01T05:00:03+09:00",
+          "title": "與, 오늘 의총서 예산안 논의…'曺 탄핵안' 보고 가능성도 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261130171200001",
+          "verifiedAt": "2026-12-01T09:00:22.222595+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261130171200001",
+      "score": 93.75,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 95,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "당은 법정 처리 시한인 2일 본회의에서 예산안을 처리한다는 방침입니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img3.yna.co.kr/photo/yna/YH/2026/11/17/PYH2026111711800001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-01T05:00:03+09:00",
+          "title": "與, 오늘 의총서 예산안 논의…'曺 탄핵안' 보고 가능성도 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261130171200001",
+          "verifiedAt": "2026-12-01T09:00:22.222595+09:00"
+        }
+      ],
+      "status": "예정",
+      "summary": [
+        "더불어민주당이 1일 의원총회를 열어 내년도 예산안 심사 상황과 처리 방향을 보고합니다.",
+        "당은 법정 처리 시한인 2일 본회의에서 예산안을 처리한다는 방침입니다."
+      ],
+      "timeline": {
+        "change": "더불어민주당이 1일 의원총회를 열어 내년도 예산안 심사 상황과 처리 방향을 보고합니다.",
+        "eventDate": "2026-12-01",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "budget-deadline-three-days-20261129",
+        "issueTitle": "예산안 처리 시한 사흘 앞…미래대응기금 이견 여전",
+        "stage": "예정"
+      },
+      "title": "민주당, 예산안 처리 시한 앞두고 의원총회",
+      "topicKey": "budget-deadline-three-days-20261129",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "더불어민주당이 1일 의원총회를 열어 내년도 예산안 심사 상황과 처리 방향을 보고합니다.",
+      "whyItMatters": "당은 법정 처리 시한인 2일 본회의에서 예산안을 처리한다는 방침입니다."
+    },
+    {
+      "category": "복지",
+      "emphasis": [
+        "1만 2천 명"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "5c74c6764ffa2c18aabb07f9f4e85456f5b778b3cdf7393c4f5eced43a491131",
+      "id": "pension-childbirth-credit-20261201",
+      "keyFacts": {
+        "detail": "수급자의 97%는 남성이었습니다. 국민연금공단은 출산 즉시 가입기간을 인정하는 방식으로 개편을 추진합니다.",
+        "result": "출산·입양 부모의 국민연금 가입기간을 더해주는 출산크레딧 수급자가 반기 기준 처음으로 1만 2천 명을 넘었습니다."
+      },
+      "publishedAt": "2026-12-01T06:11:01+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img3.yna.co.kr/photo/yna/YH/2023/01/27/PYH2023012708710001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-01T06:11:01+09:00",
+          "title": "국민연금 출산크레딧 수급자 1만2천명 돌파…97%가 남성 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261130131200530",
+          "verifiedAt": "2026-12-01T09:00:22.186454+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261130131200530",
+      "score": 93.4,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 94,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "수급자의 97%는 남성이었습니다. 국민연금공단은 출산 즉시 가입기간을 인정하는 방식으로 개편을 추진합니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img3.yna.co.kr/photo/yna/YH/2023/01/27/PYH2023012708710001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-01T06:11:01+09:00",
+          "title": "국민연금 출산크레딧 수급자 1만2천명 돌파…97%가 남성 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261130131200530",
+          "verifiedAt": "2026-12-01T09:00:22.186454+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "출산·입양 부모의 국민연금 가입기간을 더해주는 출산크레딧 수급자가 반기 기준 처음으로 1만 2천 명을 넘었습니다.",
+        "수급자의 97%는 남성이었습니다. 국민연금공단은 출산 즉시 가입기간을 인정하는 방식으로 개편을 추진합니다."
+      ],
+      "timeline": {
+        "change": "출산·입양 부모의 국민연금 가입기간을 더해주는 출산크레딧 수급자가 반기 기준 처음으로 1만 2천 명을 넘었습니다.",
+        "eventDate": "2026-12-01",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "pension-childbirth-credit-20261201",
+        "issueTitle": "국민연금 출산크레딧 수급자 1만 2천 명 넘어",
+        "stage": "보도"
+      },
+      "title": "국민연금 출산크레딧 수급자 1만 2천 명 넘어",
+      "topicKey": "pension-childbirth-credit-20261201",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "출산·입양 부모의 국민연금 가입기간을 더해주는 출산크레딧 수급자가 반기 기준 처음으로 1만 2천 명을 넘었습니다.",
+      "whyItMatters": "수급자의 97%는 남성이었습니다. 국민연금공단은 출산 즉시 가입기간을 인정하는 방식으로 개편을 추진합니다."
+    },
+    {
+      "category": "산업",
+      "emphasis": [
+        "156곳 중 128곳"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "1d0481f7e36d1a4d7c5eb84f78a410357d31cfd9d00607fc90f7310052e1410b",
+      "id": "exports-survey-20261201",
+      "keyFacts": {
+        "detail": "업종별 수출 증가율 전망은 조선 9.2%, 반도체 6.5%로 집계됐습니다.",
+        "result": "한국경제인협회 조사에 응답한 기업 156곳 중 128곳이 내년 수출이 올해보다 늘 것으로 예상했습니다."
+      },
+      "publishedAt": "2026-12-01T06:00:17+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/11/26/PYH2026112617140005100_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-01T06:00:17+09:00",
+          "title": "기업 82% \"내년 수출 증가할 것\"…반도체·조선 '쌍끌이' 기대 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261130121400003",
+          "verifiedAt": "2026-12-01T09:00:22.292043+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261130121400003",
+      "score": 92.35,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 91,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "업종별 수출 증가율 전망은 조선 9.2%, 반도체 6.5%로 집계됐습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/11/26/PYH2026112617140005100_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-01T06:00:17+09:00",
+          "title": "기업 82% \"내년 수출 증가할 것\"…반도체·조선 '쌍끌이' 기대 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261130121400003",
+          "verifiedAt": "2026-12-01T09:00:22.292043+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "한국경제인협회 조사에 응답한 기업 156곳 중 128곳이 내년 수출이 올해보다 늘 것으로 예상했습니다.",
+        "업종별 수출 증가율 전망은 조선 9.2%, 반도체 6.5%로 집계됐습니다."
+      ],
+      "timeline": {
+        "change": "한국경제인협회 조사에 응답한 기업 156곳 중 128곳이 내년 수출이 올해보다 늘 것으로 예상했습니다.",
+        "eventDate": "2026-12-01",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "exports-survey-20261201",
+        "issueTitle": "수출 주력 업종 설문…응답 기업 82.1% 내년 수출 증가 전망",
+        "stage": "보도"
+      },
+      "title": "수출 주력 업종 설문…응답 기업 82.1% 내년 수출 증가 전망",
+      "topicKey": "exports-survey-20261201",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "한국경제인협회 조사에 응답한 기업 156곳 중 128곳이 내년 수출이 올해보다 늘 것으로 예상했습니다.",
+      "whyItMatters": "업종별 수출 증가율 전망은 조선 9.2%, 반도체 6.5%로 집계됐습니다."
+    },
+    {
+      "category": "사법",
+      "emphasis": [
+        "징역 1년 6개월"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "e8131047cfd41577c07d2642c7479d6f801e78dbf844b690e655ba56900018e0",
+      "id": "nam-first-verdict-20261201",
+      "keyFacts": {
+        "detail": "국민참여재판 배심원단은 만장일치로 유죄 의견을 냈습니다.",
+        "result": "서울중앙지법이 피감독자간음 혐의로 기소된 뮤지컬 배우 남경주에게 징역 1년 6개월을 선고했습니다."
+      },
+      "publishedAt": "2026-12-01T02:15:15+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img1.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113002310001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-01T02:15:15+09:00",
+          "title": "'제자 성폭행' 남경주 1심 징역 1년6개월…\"우월적 지위 남용\"(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261201001251004",
+          "verifiedAt": "2026-12-01T09:00:22.186642+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261201001251004",
+      "score": 92.0,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 90,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "국민참여재판 배심원단은 만장일치로 유죄 의견을 냈습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img1.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113002310001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-01T02:15:15+09:00",
+          "title": "'제자 성폭행' 남경주 1심 징역 1년6개월…\"우월적 지위 남용\"(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261201001251004",
+          "verifiedAt": "2026-12-01T09:00:22.186642+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "서울중앙지법이 피감독자간음 혐의로 기소된 뮤지컬 배우 남경주에게 징역 1년 6개월을 선고했습니다.",
+        "국민참여재판 배심원단은 만장일치로 유죄 의견을 냈습니다."
+      ],
+      "timeline": {
+        "change": "서울중앙지법이 피감독자간음 혐의로 기소된 뮤지컬 배우 남경주에게 징역 1년 6개월을 선고했습니다.",
+        "eventDate": "2026-12-01",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "nam-first-verdict-20261201",
+        "issueTitle": "남경주, 제자 피감독자간음 혐의 1심 징역 1년 6개월",
+        "stage": "보도"
+      },
+      "title": "남경주, 제자 피감독자간음 혐의 1심 징역 1년 6개월",
+      "topicKey": "nam-first-verdict-20261201",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "서울중앙지법이 피감독자간음 혐의로 기소된 뮤지컬 배우 남경주에게 징역 1년 6개월을 선고했습니다.",
+      "whyItMatters": "국민참여재판 배심원단은 만장일치로 유죄 의견을 냈습니다."
+    }
+  ],
+  "timezone": "Asia/Seoul"
+}

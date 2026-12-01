@@ -54,6 +54,59 @@
       "uncertainty": "관세안은 의견 수렴을 거쳐 확정될 예정입니다."
     },
     {
+      "briefingPath": "2026-12-01/am.json",
+      "category": "경제·통상",
+      "change": "산업통상부가 미국 과잉생산 관세 조사에 대응하기 위해 1일 관계부처와 업계가 참여하는 회의를 엽니다.",
+      "correctionOf": null,
+      "coveredAt": "2026-12-01T09:00:22.362364+09:00",
+      "coveredOn": "2026-12-01",
+      "edition": "am",
+      "editionDate": "2026-12-01",
+      "editionId": "2026-12-01-am",
+      "eventAt": null,
+      "eventDate": "2026-12-01",
+      "eventEndDate": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "eventTimezone": "Asia/Seoul",
+      "followUp": {
+        "delta": "산업통상부가 미국 과잉생산 관세 조사에 대응하기 위해 1일 관계부처와 업계가 참여하는 회의를 엽니다.",
+        "editionId": "2026-11-26-am",
+        "storyId": "20261126-am-tariff"
+      },
+      "id": "2026-12-01-am/korea-tariff-task-force-meeting-20261201",
+      "keyFacts": {
+        "detail": "미국 보고서의 한국 관련 주장과 대미 수출·공급망에 미칠 영향을 점검할 계획입니다.",
+        "result": "산업통상부가 미국 과잉생산 관세 조사에 대응하기 위해 1일 관계부처와 업계가 참여하는 회의를 엽니다."
+      },
+      "previous": {
+        "editionId": "2026-11-26-am",
+        "storyId": "20261126-am-tariff"
+      },
+      "publishedAt": "2026-12-01T06:00:05+09:00",
+      "sources": [
+        {
+          "imageUrl": "https://img7.yna.co.kr/photo/yna/YH/2026/09/21/PYH2026092126220001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-01T06:00:05+09:00",
+          "title": "정부, 미국 301조 과잉생산 관세 대응 민관합동 회의 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261130155600003",
+          "verifiedAt": "2026-12-01T09:00:22.361457+09:00"
+        }
+      ],
+      "stage": "예정",
+      "status": "예정",
+      "storyId": "korea-tariff-task-force-meeting-20261201",
+      "summary": [
+        "산업통상부가 미국 과잉생산 관세 조사에 대응하기 위해 1일 관계부처와 업계가 참여하는 회의를 엽니다.",
+        "미국 보고서의 한국 관련 주장과 대미 수출·공급망에 미칠 영향을 점검할 계획입니다."
+      ],
+      "supersededBy": [],
+      "title": "정부, 미국 과잉생산 관세 대응 민관회의",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다."
+    },
+    {
       "briefingPath": "2026-11-25/am.json",
       "category": "국제·무역",
       "change": "미국의 과잉생산 관세 조사 결과 발표가 임박했다는 보도와 한국에 대한 15% 관세 상한 유지 전망이 나왔습니다.",
@@ -108,5 +161,5 @@
   "id": "us-section-301-excess-production-tariffs-2026",
   "schemaVersion": 1,
   "title": "미국 무역법 301조 과잉생산 관세 조사",
-  "updatedAt": "2026-11-30T21:00:05.972884+09:00"
+  "updatedAt": "2026-12-01T09:00:22.362364+09:00"
 }

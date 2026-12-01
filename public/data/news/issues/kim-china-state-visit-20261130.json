@@ -45,10 +45,63 @@
       "supersededBy": [],
       "title": "김정은 첫 중국 국빈 방문 공식 발표",
       "uncertainty": "후속 상황은 추가 확인이 필요합니다."
+    },
+    {
+      "briefingPath": "2026-12-01/am.json",
+      "category": "외교",
+      "change": "북한 매체는 김정은 국무위원장이 중국 국빈 방문을 위해 전용열차로 평양을 출발했다고 확인했습니다.",
+      "correctionOf": null,
+      "coveredAt": "2026-12-01T09:00:22.362364+09:00",
+      "coveredOn": "2026-12-01",
+      "edition": "am",
+      "editionDate": "2026-12-01",
+      "editionId": "2026-12-01-am",
+      "eventAt": null,
+      "eventDate": "2026-12-01",
+      "eventEndDate": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "eventTimezone": "Asia/Seoul",
+      "followUp": {
+        "delta": "북한 매체는 김정은 국무위원장이 중국 국빈 방문을 위해 전용열차로 평양을 출발했다고 확인했습니다.",
+        "editionId": "2026-11-30-pm",
+        "storyId": "kim-china-state-visit-20261130"
+      },
+      "id": "2026-12-01-am/kim-china-departure-20261201",
+      "keyFacts": {
+        "detail": "방문 계획 발표에 이어 실제 출발이 확인됐습니다. 중국은 시진핑 국가주석과의 공식 회담을 예고했습니다.",
+        "result": "북한 매체는 김정은 국무위원장이 중국 국빈 방문을 위해 전용열차로 평양을 출발했다고 확인했습니다."
+      },
+      "previous": {
+        "editionId": "2026-11-30-pm",
+        "storyId": "kim-china-state-visit-20261130"
+      },
+      "publishedAt": "2026-12-01T06:07:56+09:00",
+      "sources": [
+        {
+          "imageUrl": "https://img6.yna.co.kr/photo/yna/YH/2026/06/24/PYH2026062407770004200_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-01T06:07:56+09:00",
+          "title": "[속보] 北, 김정은 전용열차로 방중 출발 확인 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261201008300504",
+          "verifiedAt": "2026-12-01T09:00:22.238410+09:00"
+        }
+      ],
+      "stage": "보도",
+      "status": "보도",
+      "storyId": "kim-china-departure-20261201",
+      "summary": [
+        "북한 매체는 김정은 국무위원장이 중국 국빈 방문을 위해 전용열차로 평양을 출발했다고 확인했습니다.",
+        "방문 계획 발표에 이어 실제 출발이 확인됐습니다. 중국은 시진핑 국가주석과의 공식 회담을 예고했습니다."
+      ],
+      "supersededBy": [],
+      "title": "북한, 김정은 국빈 방중 출발 확인",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다."
     }
   ],
   "id": "kim-china-state-visit-20261130",
   "schemaVersion": 1,
   "title": "김정은 첫 중국 국빈 방문 공식 발표",
-  "updatedAt": "2026-11-30T21:00:05.972884+09:00"
+  "updatedAt": "2026-12-01T09:00:22.362364+09:00"
 }
