@@ -45,10 +45,63 @@
       "supersededBy": [],
       "title": "강릉 산불 확산…국가소방동원령 발령",
       "uncertainty": "후속 발표를 확인할 필요가 있습니다."
+    },
+    {
+      "briefingPath": "2026-12-01/pm.json",
+      "category": "사회",
+      "change": "산림·소방 당국이 강릉시 성산면 산불의 큰 불길을 약 7시간 만에 잡았습니다.",
+      "correctionOf": null,
+      "coveredAt": "2026-12-01T21:01:35.838615+09:00",
+      "coveredOn": "2026-12-01",
+      "edition": "pm",
+      "editionDate": "2026-12-01",
+      "editionId": "2026-12-01-pm",
+      "eventAt": null,
+      "eventDate": "2026-12-01",
+      "eventEndDate": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "eventTimezone": "Asia/Seoul",
+      "followUp": {
+        "delta": "산림·소방 당국이 강릉시 성산면 산불의 큰 불길을 약 7시간 만에 잡았습니다.",
+        "editionId": "2026-12-01-am",
+        "storyId": "gangneung-wildfire-20261201"
+      },
+      "id": "2026-12-01-pm/gangneung-wildfire-contained-20261201",
+      "keyFacts": {
+        "detail": "산림 피해는 약 37㏊로 추정됩니다. 당국은 잔불과 재발화 위험을 살핍니다.",
+        "result": "산림·소방 당국이 강릉시 성산면 산불의 큰 불길을 약 7시간 만에 잡았습니다."
+      },
+      "previous": {
+        "editionId": "2026-12-01-am",
+        "storyId": "gangneung-wildfire-20261201"
+      },
+      "publishedAt": "2026-12-01T11:31:27+09:00",
+      "sources": [
+        {
+          "imageUrl": "https://img5.yna.co.kr/photo/yna/YH/2026/12/01/PYH2026120111880006200_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-01T11:31:27+09:00",
+          "title": "강릉 산불 7시간 만에 주불 진화 완료…산림 37㏊ 피해(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261201090600062",
+          "verifiedAt": "2026-12-01T21:01:35.571301+09:00"
+        }
+      ],
+      "stage": "보도",
+      "status": "보도",
+      "storyId": "gangneung-wildfire-contained-20261201",
+      "summary": [
+        "산림·소방 당국이 강릉시 성산면 산불의 큰 불길을 약 7시간 만에 잡았습니다.",
+        "산림 피해는 약 37㏊로 추정됩니다. 당국은 잔불과 재발화 위험을 살핍니다."
+      ],
+      "supersededBy": [],
+      "title": "강릉 산불, 7시간 만에 큰불 잡혀",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다."
     }
   ],
   "id": "gangneung-wildfire-20261201",
   "schemaVersion": 1,
   "title": "강릉 산불 확산…국가소방동원령 발령",
-  "updatedAt": "2026-12-01T09:00:22.362364+09:00"
+  "updatedAt": "2026-12-01T21:01:35.838615+09:00"
 }

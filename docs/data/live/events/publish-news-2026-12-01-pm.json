@@ -1,0 +1,583 @@
+{
+  "command": "publish-news",
+  "payload": {
+    "brief": {
+      "cutoffAt": "2026-12-01T21:00:00+09:00",
+      "date": "2026-12-01",
+      "edition": "pm",
+      "events": [],
+      "generatedAt": "2026-12-01T21:01:35.838615+09:00",
+      "generationMode": "codex-cli",
+      "id": "2026-12-01-pm",
+      "intro": "12월 1일 저녁 주요 뉴스입니다.",
+      "keywords": [
+        "강릉 산불",
+        "북중관계",
+        "미국 관세"
+      ],
+      "overview": [
+        "강릉 산불의 큰 불길이 잡혔고, 김정은 북한 국무위원장은 베이징에 도착했습니다.",
+        "11월 수출은 역대 최대였고, 여야는 예산안 시한을 앞두고 협의를 이어갔습니다."
+      ],
+      "schemaVersion": 1,
+      "stories": [
+        {
+          "category": "사회",
+          "emphasis": [
+            "약 37㏊"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "산림·소방 당국이 강릉시 성산면 산불의 큰 불길을 약 7시간 만에 잡았습니다.",
+            "editionId": "2026-12-01-am",
+            "storyId": "gangneung-wildfire-20261201"
+          },
+          "id": "gangneung-wildfire-contained-20261201",
+          "keyFacts": {
+            "detail": "산림 피해는 약 37㏊로 추정됩니다. 당국은 잔불과 재발화 위험을 살핍니다.",
+            "result": "산림·소방 당국이 강릉시 성산면 산불의 큰 불길을 약 7시간 만에 잡았습니다."
+          },
+          "publishedAt": "2026-12-01T11:31:27+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/yna/YH/2026/12/01/PYH2026120111880006200_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-01T11:31:27+09:00",
+              "title": "강릉 산불 7시간 만에 주불 진화 완료…산림 37㏊ 피해(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261201090600062",
+              "verifiedAt": "2026-12-01T21:01:35.571301+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261201090600062",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 100,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "산림 피해는 약 37㏊로 추정됩니다. 당국은 잔불과 재발화 위험을 살핍니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/yna/YH/2026/12/01/PYH2026120111880006200_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-01T11:31:27+09:00",
+              "title": "강릉 산불 7시간 만에 주불 진화 완료…산림 37㏊ 피해(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261201090600062",
+              "verifiedAt": "2026-12-01T21:01:35.571301+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "산림·소방 당국이 강릉시 성산면 산불의 큰 불길을 약 7시간 만에 잡았습니다.",
+            "산림 피해는 약 37㏊로 추정됩니다. 당국은 잔불과 재발화 위험을 살핍니다."
+          ],
+          "timeline": {
+            "change": "산림·소방 당국이 강릉시 성산면 산불의 큰 불길을 약 7시간 만에 잡았습니다.",
+            "eventDate": "2026-12-01",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "gangneung-wildfire-20261201",
+            "issueTitle": "강릉 산불 확산…국가소방동원령 발령",
+            "stage": "보도"
+          },
+          "title": "강릉 산불, 7시간 만에 큰불 잡혀",
+          "topicKey": "gangneung-wildfire-20261201",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "산림·소방 당국이 강릉시 성산면 산불의 큰 불길을 약 7시간 만에 잡았습니다.",
+          "whyItMatters": "산림 피해는 약 37㏊로 추정됩니다. 당국은 잔불과 재발화 위험을 살핍니다."
+        },
+        {
+          "category": "외교",
+          "emphasis": [
+            "44년 만"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "김정은 북한 국무위원장이 탄 열차가 한국시간 오후 2시 55분쯤 베이징역에 도착했습니다.",
+            "editionId": "2026-12-01-am",
+            "storyId": "kim-china-departure-20261201"
+          },
+          "id": "kim-beijing-arrival-20261201",
+          "keyFacts": {
+            "detail": "북한 지도자의 중국 국빈 방문은 1982년 김일성 이후 44년 만입니다.",
+            "result": "김정은 북한 국무위원장이 탄 열차가 한국시간 오후 2시 55분쯤 베이징역에 도착했습니다."
+          },
+          "publishedAt": "2026-12-01T16:09:42+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/reuters/2026/12/01/PRU20261201119701009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-01T16:09:42+09:00",
+              "title": "北김정은, 베이징 도착…'첫 中 국빈방문' 일정 돌입(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261201134751083",
+              "verifiedAt": "2026-12-01T21:01:35.837827+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261201134751083",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 99,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "북한 지도자의 중국 국빈 방문은 1982년 김일성 이후 44년 만입니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/reuters/2026/12/01/PRU20261201119701009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-01T16:09:42+09:00",
+              "title": "北김정은, 베이징 도착…'첫 中 국빈방문' 일정 돌입(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261201134751083",
+              "verifiedAt": "2026-12-01T21:01:35.837827+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "김정은 북한 국무위원장이 탄 열차가 한국시간 오후 2시 55분쯤 베이징역에 도착했습니다.",
+            "북한 지도자의 중국 국빈 방문은 1982년 김일성 이후 44년 만입니다."
+          ],
+          "timeline": {
+            "change": "김정은 북한 국무위원장이 탄 열차가 한국시간 오후 2시 55분쯤 베이징역에 도착했습니다.",
+            "eventDate": "2026-12-01",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "kim-china-state-visit-20261130",
+            "issueTitle": "김정은 첫 중국 국빈 방문 공식 발표",
+            "stage": "보도"
+          },
+          "title": "김정은 베이징 도착…첫 국빈 방중 일정 시작",
+          "topicKey": "kim-china-state-visit-20261130",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "김정은 북한 국무위원장이 탄 열차가 한국시간 오후 2시 55분쯤 베이징역에 도착했습니다.",
+          "whyItMatters": "북한 지도자의 중국 국빈 방문은 1982년 김일성 이후 44년 만입니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "1,216억 4천만 달러"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "korea-november-exports-20261201",
+          "keyFacts": {
+            "detail": "반도체 수출이 629억 8천만 달러로 전체의 절반을 넘겼고, 올해 누적 수출은 처음 1조 달러를 돌파했습니다.",
+            "result": "산업통상부에 따르면 11월 수출액은 1,216억 4천만 달러로, 지난해 같은 달보다 100.2% 늘었습니다."
+          },
+          "publishedAt": "2026-12-01T11:37:08+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/11/26/PYH2026112617140005100_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-01T11:37:08+09:00",
+              "title": "11월 수출 1천216억달러 사상 최대…반도체 비중 50% 넘겨(종합2보) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261201034353003",
+              "verifiedAt": "2026-12-01T21:01:35.770081+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261201034353003",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 98,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "반도체 수출이 629억 8천만 달러로 전체의 절반을 넘겼고, 올해 누적 수출은 처음 1조 달러를 돌파했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/11/26/PYH2026112617140005100_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-01T11:37:08+09:00",
+              "title": "11월 수출 1천216억달러 사상 최대…반도체 비중 50% 넘겨(종합2보) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261201034353003",
+              "verifiedAt": "2026-12-01T21:01:35.770081+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "산업통상부에 따르면 11월 수출액은 1,216억 4천만 달러로, 지난해 같은 달보다 100.2% 늘었습니다.",
+            "반도체 수출이 629억 8천만 달러로 전체의 절반을 넘겼고, 올해 누적 수출은 처음 1조 달러를 돌파했습니다."
+          ],
+          "timeline": {
+            "change": "산업통상부에 따르면 11월 수출액은 1,216억 4천만 달러로, 지난해 같은 달보다 100.2% 늘었습니다.",
+            "eventDate": "2026-12-01",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "korea-november-exports-20261201",
+            "issueTitle": "11월 수출 1,216억 달러…역대 월간 최대",
+            "stage": "보도"
+          },
+          "title": "11월 수출 1,216억 달러…역대 월간 최대",
+          "topicKey": "korea-november-exports-20261201",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "산업통상부에 따르면 11월 수출액은 1,216억 4천만 달러로, 지난해 같은 달보다 100.2% 늘었습니다.",
+          "whyItMatters": "반도체 수출이 629억 8천만 달러로 전체의 절반을 넘겼고, 올해 누적 수출은 처음 1조 달러를 돌파했습니다."
+        },
+        {
+          "category": "정치",
+          "emphasis": [
+            "합의하지 못했습니다"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "여야가 내년도 예산안을 놓고 오전과 오후에 협의했지만, 오후 5시 17분 보도 시점까지 핵심 쟁점에서 합의하지 못했습니다.",
+            "editionId": "2026-12-01-am",
+            "storyId": "budget-ruling-party-caucus-20261201"
+          },
+          "id": "budget-negotiations-afternoon-20261201",
+          "keyFacts": {
+            "detail": "지방교부세와 국채 상환 규모, 미래대응기금 운용이 주요 쟁점입니다.",
+            "result": "여야가 내년도 예산안을 놓고 오전과 오후에 협의했지만, 오후 5시 17분 보도 시점까지 핵심 쟁점에서 합의하지 못했습니다."
+          },
+          "publishedAt": "2026-12-01T17:17:28+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img7.yna.co.kr/photo/yna/YH/2026/12/01/PYH2026120109500001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-01T17:17:28+09:00",
+              "title": "여야, 예산 시한 하루 앞두고 벼랑 끝 논의…막판 신경전(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261201087651001",
+              "verifiedAt": "2026-12-01T21:01:35.487841+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261201087651001",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 97,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "지방교부세와 국채 상환 규모, 미래대응기금 운용이 주요 쟁점입니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img7.yna.co.kr/photo/yna/YH/2026/12/01/PYH2026120109500001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-01T17:17:28+09:00",
+              "title": "여야, 예산 시한 하루 앞두고 벼랑 끝 논의…막판 신경전(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261201087651001",
+              "verifiedAt": "2026-12-01T21:01:35.487841+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "여야가 내년도 예산안을 놓고 오전과 오후에 협의했지만, 오후 5시 17분 보도 시점까지 핵심 쟁점에서 합의하지 못했습니다.",
+            "지방교부세와 국채 상환 규모, 미래대응기금 운용이 주요 쟁점입니다."
+          ],
+          "timeline": {
+            "change": "여야가 내년도 예산안을 놓고 오전과 오후에 협의했지만, 오후 5시 17분 보도 시점까지 핵심 쟁점에서 합의하지 못했습니다.",
+            "eventDate": "2026-12-01",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "budget-deadline-three-days-20261129",
+            "issueTitle": "예산안 처리 시한 사흘 앞…미래대응기금 이견 여전",
+            "stage": "보도"
+          },
+          "title": "예산안 시한 하루 앞두고 여야 이견 계속",
+          "topicKey": "budget-deadline-three-days-20261129",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "여야가 내년도 예산안을 놓고 오전과 오후에 협의했지만, 오후 5시 17분 보도 시점까지 핵심 쟁점에서 합의하지 못했습니다.",
+          "whyItMatters": "지방교부세와 국채 상환 규모, 미래대응기금 운용이 주요 쟁점입니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "학교의 출입 관리 체계"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "세종시교육청이 피습으로 숨진 교직원을 위한 분향소를 마련하고 장례와 피해자 지원에 나섰습니다.",
+            "editionId": "2026-11-30-pm",
+            "storyId": "sejong-school-attack-20261130"
+          },
+          "id": "sejong-school-support-20261201",
+          "keyFacts": {
+            "detail": "교육청은 학생과 교직원의 심리 치료를 지원하고, 관내 모든 학교의 출입 관리 체계도 점검하기로 했습니다.",
+            "result": "세종시교육청이 피습으로 숨진 교직원을 위한 분향소를 마련하고 장례와 피해자 지원에 나섰습니다."
+          },
+          "publishedAt": "2026-12-01T15:30:16+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/yna/YH/2026/12/01/PYH2026120113360006300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-01T15:30:16+09:00",
+              "title": "세종 중학교 흉기난동 희생자 분향소 설치…피해자 지원 추진(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261201094851063",
+              "verifiedAt": "2026-12-01T21:01:35.820812+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261201094851063",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 96,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "교육청은 학생과 교직원의 심리 치료를 지원하고, 관내 모든 학교의 출입 관리 체계도 점검하기로 했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/yna/YH/2026/12/01/PYH2026120113360006300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-01T15:30:16+09:00",
+              "title": "세종 중학교 흉기난동 희생자 분향소 설치…피해자 지원 추진(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261201094851063",
+              "verifiedAt": "2026-12-01T21:01:35.820812+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "세종시교육청이 피습으로 숨진 교직원을 위한 분향소를 마련하고 장례와 피해자 지원에 나섰습니다.",
+            "교육청은 학생과 교직원의 심리 치료를 지원하고, 관내 모든 학교의 출입 관리 체계도 점검하기로 했습니다."
+          ],
+          "timeline": {
+            "change": "세종시교육청이 피습으로 숨진 교직원을 위한 분향소를 마련하고 장례와 피해자 지원에 나섰습니다.",
+            "eventDate": "2026-12-01",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "sejong-school-attack-20261130",
+            "issueTitle": "세종 중학교 교직원 2명 중상…경찰, 전직 교육청 직원 체포",
+            "stage": "보도"
+          },
+          "title": "세종 중학교 피습 사망자 분향소…학생·교직원 지원",
+          "topicKey": "sejong-school-attack-20261130",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "세종시교육청이 피습으로 숨진 교직원을 위한 분향소를 마련하고 장례와 피해자 지원에 나섰습니다.",
+          "whyItMatters": "교육청은 학생과 교직원의 심리 치료를 지원하고, 관내 모든 학교의 출입 관리 체계도 점검하기로 했습니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "5,284.58"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "코스피가 전 거래일보다 1.21% 오른 5,284.58에 마감했습니다.",
+            "editionId": "2026-11-30-pm",
+            "storyId": "kospi-5221-close-20261130"
+          },
+          "id": "kospi-december-first-close-20261201",
+          "keyFacts": {
+            "detail": "외국인 매수세가 이어졌습니다. 코스닥은 0.66% 내린 731.72에 마감했습니다.",
+            "result": "코스피가 전 거래일보다 1.21% 오른 5,284.58에 마감했습니다."
+          },
+          "publishedAt": "2026-12-01T16:02:38+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/photo/yna/YH/2026/12/01/PYH2026120116450001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-01T16:02:38+09:00",
+              "title": "외국인 '사자' 지속…코스피, 1.2% 올라 4거래일째 상승(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261201144051008",
+              "verifiedAt": "2026-12-01T21:01:35.165656+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261201144051008",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 95,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "외국인 매수세가 이어졌습니다. 코스닥은 0.66% 내린 731.72에 마감했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/photo/yna/YH/2026/12/01/PYH2026120116450001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-01T16:02:38+09:00",
+              "title": "외국인 '사자' 지속…코스피, 1.2% 올라 4거래일째 상승(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261201144051008",
+              "verifiedAt": "2026-12-01T21:01:35.165656+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "코스피가 전 거래일보다 1.21% 오른 5,284.58에 마감했습니다.",
+            "외국인 매수세가 이어졌습니다. 코스닥은 0.66% 내린 731.72에 마감했습니다."
+          ],
+          "timeline": {
+            "change": "코스피가 전 거래일보다 1.21% 오른 5,284.58에 마감했습니다.",
+            "eventDate": "2026-12-01",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "korea-equities-flows",
+            "issueTitle": "한국 증시와 외국인 수급",
+            "stage": "보도"
+          },
+          "title": "코스피 5,284.58 마감…4거래일 연속 상승",
+          "topicKey": "kr-stock-market-november-2026",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "코스피가 전 거래일보다 1.21% 오른 5,284.58에 마감했습니다.",
+          "whyItMatters": "외국인 매수세가 이어졌습니다. 코스닥은 0.66% 내린 731.72에 마감했습니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "827.87원"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "won-yen-low-20261201",
+          "keyFacts": {
+            "detail": "장중 한때 827.87원까지 내려 2007년 12월 이후 가장 낮은 수준을 기록했습니다.",
+            "result": "원화 환산 100엔 가격은 오후 3시 30분 기준 829.33원이었습니다."
+          },
+          "publishedAt": "2026-12-01T15:47:43+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/yna/YH/2026/12/01/PYH2026120116430001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-01T15:47:43+09:00",
+              "title": "원/달러 환율 소폭 상승…원/엔 또 19년만 최저치 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261201145600002",
+              "verifiedAt": "2026-12-01T21:01:35.802915+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261201145600002",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 94,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "장중 한때 827.87원까지 내려 2007년 12월 이후 가장 낮은 수준을 기록했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/yna/YH/2026/12/01/PYH2026120116430001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-01T15:47:43+09:00",
+              "title": "원/달러 환율 소폭 상승…원/엔 또 19년만 최저치 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261201145600002",
+              "verifiedAt": "2026-12-01T21:01:35.802915+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "원화 환산 100엔 가격은 오후 3시 30분 기준 829.33원이었습니다.",
+            "장중 한때 827.87원까지 내려 2007년 12월 이후 가장 낮은 수준을 기록했습니다."
+          ],
+          "timeline": {
+            "change": "원화 환산 100엔 가격은 오후 3시 30분 기준 829.33원이었습니다.",
+            "eventDate": "2026-12-01",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "won-yen-low-20261201",
+            "issueTitle": "100엔당 829.33원…장중 19년 만의 최저",
+            "stage": "보도"
+          },
+          "title": "100엔당 829.33원…장중 19년 만의 최저",
+          "topicKey": "won-yen-low-20261201",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "원화 환산 100엔 가격은 오후 3시 30분 기준 829.33원이었습니다.",
+          "whyItMatters": "장중 한때 827.87원까지 내려 2007년 12월 이후 가장 낮은 수준을 기록했습니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "선원 15명"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "baltic-leader-report-20261201",
+          "keyFacts": {
+            "detail": "인근 화물선이 선원 15명을 구조한 것으로 전해졌습니다. 공격 주체와 선박 침몰 여부는 확인되지 않았습니다.",
+            "result": "러시아 화물선 발틱 리더가 11월 11일 이집트 앞바다에서 조난 신호를 보낸 뒤 연락이 끊겼다고 1일 보도됐습니다."
+          },
+          "publishedAt": "2026-12-01T15:41:31+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/reuters/2026/11/24/PRU20261124226201009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-01T15:41:31+09:00",
+              "title": "러 화물선 이집트 해역서 피격…우크라 지중해 확전 우려 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261201143000009",
+              "verifiedAt": "2026-12-01T21:01:35.771854+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261201143000009",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 93,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "인근 화물선이 선원 15명을 구조한 것으로 전해졌습니다. 공격 주체와 선박 침몰 여부는 확인되지 않았습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/reuters/2026/11/24/PRU20261124226201009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-01T15:41:31+09:00",
+              "title": "러 화물선 이집트 해역서 피격…우크라 지중해 확전 우려 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261201143000009",
+              "verifiedAt": "2026-12-01T21:01:35.771854+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "러시아 화물선 발틱 리더가 11월 11일 이집트 앞바다에서 조난 신호를 보낸 뒤 연락이 끊겼다고 1일 보도됐습니다.",
+            "인근 화물선이 선원 15명을 구조한 것으로 전해졌습니다. 공격 주체와 선박 침몰 여부는 확인되지 않았습니다."
+          ],
+          "timeline": {
+            "change": "러시아 화물선 발틱 리더가 11월 11일 이집트 앞바다에서 조난 신호를 보낸 뒤 연락이 끊겼다고 1일 보도됐습니다.",
+            "eventDate": "2026-11-11",
+            "eventEndDate": null,
+            "eventTimezone": "Africa/Cairo",
+            "issueId": "baltic-leader-report-20261201",
+            "issueTitle": "러시아 화물선, 이집트 앞바다서 피격 정황 보도",
+            "stage": "보도"
+          },
+          "title": "러시아 화물선, 이집트 앞바다서 피격 정황 보도",
+          "topicKey": "baltic-leader-report-20261201",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "러시아 화물선 발틱 리더가 11월 11일 이집트 앞바다에서 조난 신호를 보낸 뒤 연락이 끊겼다고 1일 보도됐습니다.",
+          "whyItMatters": "인근 화물선이 선원 15명을 구조한 것으로 전해졌습니다. 공격 주체와 선박 침몰 여부는 확인되지 않았습니다."
+        }
+      ],
+      "timezone": "Asia/Seoul"
+    },
+    "operationId": "publish-news-2026-12-01-pm",
+    "schemaVersion": 1
+  },
+  "recordedAt": "2026-12-01T21:04:46.669026+09:00",
+  "result": {
+    "id": "2026-12-01-pm",
+    "operationId": "publish-news-2026-12-01-pm",
+    "recordedAt": "2026-12-01T21:04:46.669026+09:00",
+    "sha256": "f5d5df7ddc73c14dab54770f97dfd690d8dfb36677af13301c20fd3258931deb",
+    "windowId": "2026-12-01-pm"
+  }
+}
