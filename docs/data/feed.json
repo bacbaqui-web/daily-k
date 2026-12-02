@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-02",
-  "collectedAt": "2026-12-02T10:34:03.980821+00:00",
+  "collectedAt": "2026-12-02T10:36:45.557387+00:00",
   "windowEnd": "2026-12-02T19:34:03.552615+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -17384,6 +17384,72 @@
       "firstPublishedAt": "2026-12-01T12:58:01.522917+00:00"
     },
     {
+      "id": "aagag-1674135-0",
+      "url": "https://aagag.com/issue/?idx=1674135",
+      "source": "애객",
+      "title": "토끼귀 산타 카리나.mp4",
+      "publishedAt": "2026-12-02T19:22:25+09:00",
+      "content": [
+        {
+          "type": "video",
+          "src": "https://i.aagag.com/L8OoS.mp4",
+          "poster": ""
+        },
+        {
+          "type": "text",
+          "text": "어흐 어흐흐\n티-------원"
+        }
+      ],
+      "images": [],
+      "videos": [
+        {
+          "src": "https://i.aagag.com/L8OoS.mp4",
+          "poster": "",
+          "type": "video/mp4"
+        }
+      ],
+      "excerpt": "어흐 어흐흐\n티-------원",
+      "reportedCommentCount": 4,
+      "commentsPartial": false,
+      "kCount": 0,
+      "commentCount": 4,
+      "laughingComments": 0,
+      "score": 0,
+      "kPerComment": 0.0,
+      "portalLinks": [],
+      "comments": [
+        {
+          "id": "9056681",
+          "text": "아 줴줴야"
+        },
+        {
+          "id": "9056683",
+          "text": "왜 지겹지가 않지"
+        },
+        {
+          "id": "9056685",
+          "text": "귀가 있었군"
+        },
+        {
+          "id": "9056690",
+          "text": "봐도 봐도 질리지 않는다"
+        }
+      ],
+      "commentsFetchedAt": "2026-12-02T19:36:34.306600+09:00",
+      "sourceTitles": [
+        "토끼귀 산타 카리나",
+        "산타 카리나 다른 각도 .mp4",
+        "토끼귀 산타 카리나.mp4",
+        "ㅇㅎ?) 오른쪽에서 본 산타걸 카리나.mp4",
+        "ㅇㅎ?) 나는 처음 보는 각도 토끼귀 산타 카리나"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 5,
+      "sourceTitlesFetchedAt": "2026-12-02T10:36:45.393954+00:00",
+      "collectedAt": "2026-12-02T19:36:45.393973+09:00",
+      "firstPublishedAt": "2026-12-02T10:36:45.606078+00:00"
+    },
+    {
       "id": "aagag-1674001-0",
       "url": "https://aagag.com/issue/?idx=1674001",
       "source": "애객",
@@ -17982,7 +18048,7 @@
     }
   ],
   "partialCommentPosts": 2,
-  "candidateCount": 0,
+  "candidateCount": 22,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
