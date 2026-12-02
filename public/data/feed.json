@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-03",
-  "collectedAt": "2026-12-02T17:38:49.877049+00:00",
+  "collectedAt": "2026-12-02T17:40:25.142462+00:00",
   "windowEnd": "2026-12-03T02:38:49.480966+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -6071,6 +6071,56 @@
       "firstPublishedAt": "2026-12-02T03:22:10.636547+00:00"
     },
     {
+      "id": "aagag-1674179-0",
+      "url": "https://aagag.com/issue/?idx=1674179",
+      "source": "애객",
+      "title": "산타 카리나 초고화질 ~~",
+      "publishedAt": "2026-12-03T02:27:38+09:00",
+      "content": [
+        {
+          "type": "video",
+          "src": "https://i.aagag.com/L8g2L.mp4",
+          "poster": ""
+        }
+      ],
+      "images": [],
+      "videos": [
+        {
+          "src": "https://i.aagag.com/L8g2L.mp4",
+          "poster": "",
+          "type": "video/mp4"
+        }
+      ],
+      "excerpt": "",
+      "reportedCommentCount": 1,
+      "commentsPartial": false,
+      "kCount": 0,
+      "commentCount": 1,
+      "laughingComments": 0,
+      "score": 0,
+      "kPerComment": 0.0,
+      "portalLinks": [],
+      "comments": [
+        {
+          "id": "9057758",
+          "text": "이제 내수차별이니 그딴 소리 하지 말아야지"
+        }
+      ],
+      "commentsFetchedAt": "2026-12-03T02:40:16.936423+09:00",
+      "sourceTitles": [
+        "산타 카리나 초고화질 ~~",
+        "데뷔전 학창시절 카리나.jpg",
+        "산타 카리나 고화질 짤 하나 .gif",
+        "ㅇㅎ?) 처음보는 거 같은 산타걸 카리나 한장",
+        "찰랑이는 카리나"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 5,
+      "sourceTitlesFetchedAt": "2026-12-02T17:40:25.014677+00:00",
+      "collectedAt": "2026-12-03T02:40:25.014695+09:00",
+      "firstPublishedAt": "2026-12-02T17:40:25.211701+00:00"
+    },
+    {
       "id": "aagag-1673964-0",
       "url": "https://aagag.com/issue/?idx=1673964",
       "source": "애객",
@@ -6326,7 +6376,7 @@
     }
   ],
   "partialCommentPosts": 2,
-  "candidateCount": 0,
+  "candidateCount": 22,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
