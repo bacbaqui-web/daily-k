@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-02",
-  "collectedAt": "2026-12-02T01:23:55.381867+00:00",
+  "collectedAt": "2026-12-02T01:25:19.662849+00:00",
   "windowEnd": "2026-12-02T10:23:54.996587+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -15671,7 +15671,7 @@
     }
   ],
   "partialCommentPosts": 0,
-  "candidateCount": 0,
+  "candidateCount": 22,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
@@ -15698,6 +15698,73 @@
   },
   "mode": "snapshot",
   "comicPosts": [
+    {
+      "id": "aagag-1673998-0",
+      "url": "https://aagag.com/issue/?idx=1673998",
+      "source": "애객",
+      "title": "여친이랑 아빠 이름 똑같아서 짜증남",
+      "publishedAt": "2026-12-02T10:12:22+09:00",
+      "content": [
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/L8aUw.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/L8aUy.webp",
+          "alt": ""
+        }
+      ],
+      "images": [
+        "https://i.aagag.com/o/L8aUw.webp",
+        "https://i.aagag.com/o/L8aUy.webp"
+      ],
+      "videos": [],
+      "excerpt": "",
+      "reportedCommentCount": 5,
+      "commentsPartial": false,
+      "kCount": 2,
+      "commentCount": 5,
+      "laughingComments": 1,
+      "score": 2,
+      "kPerComment": 0.4,
+      "portalLinks": [],
+      "comments": [
+        {
+          "id": "9054076",
+          "text": "그만해 뀨뀨들아"
+        },
+        {
+          "id": "9054078",
+          "text": "그림까지 표현해줄 필요는 없자나 ㅜㅜ"
+        },
+        {
+          "id": "9054085",
+          "text": "애들 뀨뀨 것만 가져오는 거 진짜 어디서 가져오는 거냐? 내가 모르는 좆토피아라도 있냐? 진짜 퍼내도 퍼내도 새로운 것을 가져오네"
+        },
+        {
+          "id": "9054122",
+          "text": "출처에 ㅈ토피아가 하나 있네옄ㅋㅋ"
+        },
+        {
+          "id": "9054100",
+          "text": "하이씨이건또뭐야"
+        }
+      ],
+      "commentsFetchedAt": "2026-12-02T10:25:13.466429+09:00",
+      "sourceTitles": [
+        "여친이랑 아빠이름이랑 똑같아서 짜증남.manhwa",
+        "여친이랑 아빠 이름 똑같아서 짜증난다.jpg",
+        "유머) 여친이랑 아빠 이름 똑같아서 짜증남",
+        "여친이랑 아빠 이름 똑같아서 짜증남"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 4,
+      "sourceTitlesFetchedAt": "2026-12-02T01:25:19.550415+00:00",
+      "collectedAt": "2026-12-02T10:25:19.550434+09:00",
+      "firstPublishedAt": "2026-12-02T01:25:19.870038+00:00"
+    },
     {
       "id": "aagag-1673991-0",
       "url": "https://aagag.com/issue/?idx=1673991",
