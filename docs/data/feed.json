@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-02",
-  "collectedAt": "2026-12-02T07:00:58.529477+00:00",
+  "collectedAt": "2026-12-02T07:02:07.394285+00:00",
   "windowEnd": "2026-12-02T16:00:57.969704+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -17851,7 +17851,7 @@
     }
   ],
   "partialCommentPosts": 2,
-  "candidateCount": 0,
+  "candidateCount": 22,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
@@ -17878,6 +17878,54 @@
   },
   "mode": "snapshot",
   "comicPosts": [
+    {
+      "id": "aagag-1674091-0",
+      "url": "https://aagag.com/issue/?idx=1674091",
+      "source": "애객",
+      "title": "아빠가 꿈에서 알려준 로또번호",
+      "publishedAt": "2026-12-02T15:58:25+09:00",
+      "content": [
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/L8N1I.jpg",
+          "alt": ""
+        }
+      ],
+      "images": [
+        "https://i.aagag.com/o/L8N1I.jpg"
+      ],
+      "videos": [],
+      "excerpt": "",
+      "reportedCommentCount": 2,
+      "commentsPartial": false,
+      "kCount": 0,
+      "commentCount": 2,
+      "laughingComments": 0,
+      "score": 0,
+      "kPerComment": 0.0,
+      "portalLinks": [],
+      "comments": [
+        {
+          "id": "9055761",
+          "text": "https://m.youtube.com/shorts/LT7ft9YKC2k?si=LaCHm4utxoErTBrw"
+        },
+        {
+          "id": "9055777",
+          "text": "이런거 너무 좋아"
+        }
+      ],
+      "commentsFetchedAt": "2026-12-02T16:01:56.585674+09:00",
+      "sourceTitles": [
+        "아빠가 꿈에서 알려준 로또번호",
+        "아빠가 꿈에서 알려준 로또번호.manhwa",
+        "아빠가 꿈에서 알려준 로또번호.manhwa"
+      ],
+      "sourceHistoryPartial": true,
+      "sourceHistoryCount": 4,
+      "sourceTitlesFetchedAt": "2026-12-02T07:02:07.284320+00:00",
+      "collectedAt": "2026-12-02T16:02:07.284338+09:00",
+      "firstPublishedAt": "2026-12-02T07:02:07.615932+00:00"
+    },
     {
       "id": "aagag-1674047-0",
       "url": "https://aagag.com/issue/?idx=1674047",
