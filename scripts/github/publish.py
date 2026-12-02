@@ -87,14 +87,17 @@ def validate(state):
                        'image': {'src': f"/daily-k/data/github/images/{date}/{image['file']}", **{k: image[k] for k in ['alt', 'caption', 'sourceUrl']}}})
     picks = analysis.get('recommendations', [])
     if 'recommendations' in analysis:
-        repos = {item['repo'] for item in output}
+        repos = {item['repo'].lower() for item in output}
         require(isinstance(picks, list) and len(picks) == 3 and all(
-            isinstance(pick, dict) and nonempty(pick.get('repo')) and pick['repo'] in repos
+            isinstance(pick, dict) and nonempty(pick.get('repo'))
+            and re.fullmatch(r'[\w.-]+/[\w.-]+', pick['repo']) and pick['repo'].lower() not in repos
+            and nonempty(pick.get('title')) and nonempty(pick.get('imageUrl'))
+            and re.fullmatch(r'https://avatars\.githubusercontent\.com/u/\d+\?v=4', pick['imageUrl'])
             and nonempty(pick.get('reason')) and len(pick['reason'].splitlines()) == 1
             for pick in picks
-        ) and len({pick['repo'] for pick in picks}) == 3, 'Expected three distinct recommendations with one-line reasons')
+        ) and len({pick['repo'].lower() for pick in picks}) == 3, 'Expected three distinct recommendations outside the official ranking')
     return {'schemaVersion': 1, 'date': date, **({'itemCount': count} if 'itemCount' in snapshot else {}), 'capturedAt': snapshot['capturedAt'],
-            **({'recommendations': [{'repo': pick['repo'], 'reason': pick['reason']} for pick in picks]} if picks else {}),
+            **({'recommendations': [{k: pick[k] for k in ('repo', 'title', 'reason', 'imageUrl')} for pick in picks]} if picks else {}),
             'publishedAt': datetime.now(ZoneInfo('Asia/Seoul')).isoformat(),
             'rankingUrl': snapshot['rankingUrl'], 'intro': analysis['intro'], 'items': output}, images
 

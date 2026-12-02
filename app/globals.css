@@ -266,7 +266,7 @@ header{justify-content:space-between}.sources-button{font-size:14px;color:#59666
 .github-recommendations h2{margin-block:1rem .5rem;font-size:1.125rem;font-weight:700}
 .github-recommendations h3{margin-block:.5rem;font-size:.95rem;font-weight:700;overflow-wrap:anywhere}
 .github-recommendations p{margin:0;font-size:.875rem}
-.github-recommendations .github-hero{padding-block-start:0}
+.github-pick-image{display:block;inline-size:100%;aspect-ratio:16/7;object-fit:contain;background:var(--muted);border-radius:.5rem}
 .github-briefing .news-stories{--source-color:var(--tab-github)}
 .news-controls.github-controls{grid-template-columns:auto minmax(min-content,max-content) auto}
 .github-briefing .news-story-title a{text-decoration:none}

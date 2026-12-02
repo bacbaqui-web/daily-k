@@ -58,15 +58,13 @@ export function GitHubBriefing({search, onNavigate}: {search: string; onNavigate
     {brief?.date === date && brief?.recommendations && <section className="github-recommendations" aria-labelledby="github-picks">
       <h2 id="github-picks">오늘의 추천</h2>
       <Grid columns={{minWidth: 210, max: 3}} gap={2}>
-        {brief.recommendations.map(({repo, reason}) => {
-          const item = brief.items.find(item => item.repo === repo);
-          if (!item) return null;
-          return <Card key={repo} padding={2}>
-            <ProjectImage item={item}/>
-            <h3><a href={item.url}>{repo.split('/')[1]} · {item.title}</a></h3>
+        {brief.recommendations.map(({repo, title, reason, imageUrl}) => (
+          <Card key={repo} padding={2}><article>
+            <img className="github-pick-image" src={imageUrl} alt="" decoding="async"/>
+            <h3><a href={`https://github.com/${repo}`}>{repo.split('/')[1]} · {title}</a></h3>
             <p>{reason}</p>
-          </Card>;
-        })}
+          </article></Card>
+        ))}
       </Grid>
       <h2>GitHub 공식 일간 순위</h2>
     </section>}
