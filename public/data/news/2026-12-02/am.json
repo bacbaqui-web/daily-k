@@ -1,0 +1,580 @@
+{
+  "cutoffAt": "2026-12-02T09:00:00+09:00",
+  "date": "2026-12-02",
+  "edition": "am",
+  "events": [],
+  "finalizedAt": "2026-12-02T09:02:29.472909+09:00",
+  "generatedAt": "2026-12-02T09:02:19.510669+09:00",
+  "generationMode": "codex-cli",
+  "id": "2026-12-02-am",
+  "intro": "12월 2일 아침 주요 뉴스입니다.",
+  "keywords": [
+    "북중 정상회담",
+    "예산안",
+    "유엔"
+  ],
+  "overview": [
+    "북중 정상은 베이징에서 협력 강화를 확인했습니다. 여야는 예산안 처리 시한을 앞두고 자정을 넘겨 협상했습니다.",
+    "유엔 사무총장은 임기 연장을 거부했고, 미국의 10월 구인 건수는 2년 5개월 만에 가장 많았습니다."
+  ],
+  "recordId": "2026-12-02-am",
+  "scheduledFor": "2026-12-02T09:00:00+09:00",
+  "schemaVersion": 1,
+  "stories": [
+    {
+      "category": "외교",
+      "emphasis": [
+        "협력을 강화"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "79aa532e1203b9cf21deec7596ca17b78bb3ed7cc333b8761a59ed8bab391cdd",
+      "followUp": {
+        "delta": "김정은 북한 국무위원장과 시진핑 중국 국가주석이 1일 베이징에서 6개월 만에 정상회담을 열었습니다.",
+        "editionId": "2026-12-01-pm",
+        "storyId": "kim-beijing-arrival-20261201"
+      },
+      "id": "kim-xi-summit-20261202",
+      "keyFacts": {
+        "detail": "양측은 북중우호조약 체결 65주년을 맞아 협력을 강화하기로 했습니다. 공개 발표에는 핵 문제나 북미 대화에 대한 언급이 없었습니다.",
+        "result": "김정은 북한 국무위원장과 시진핑 중국 국가주석이 1일 베이징에서 6개월 만에 정상회담을 열었습니다."
+      },
+      "publishedAt": "2026-12-02T00:16:28+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img1.yna.co.kr/photo/ap/2026/12/02/PAP20261202011501009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-02T00:16:28+09:00",
+          "title": "북중 정상, 6개월만에 만나 밀착 과시…\"확고한 지지\" 재확인(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261201190451083",
+          "verifiedAt": "2026-12-02T09:02:19.509703+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261201190451083",
+      "score": 95.5,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 100,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "양측은 북중우호조약 체결 65주년을 맞아 협력을 강화하기로 했습니다. 공개 발표에는 핵 문제나 북미 대화에 대한 언급이 없었습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img1.yna.co.kr/photo/ap/2026/12/02/PAP20261202011501009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-02T00:16:28+09:00",
+          "title": "북중 정상, 6개월만에 만나 밀착 과시…\"확고한 지지\" 재확인(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261201190451083",
+          "verifiedAt": "2026-12-02T09:02:19.509703+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "김정은 북한 국무위원장과 시진핑 중국 국가주석이 1일 베이징에서 6개월 만에 정상회담을 열었습니다.",
+        "양측은 북중우호조약 체결 65주년을 맞아 협력을 강화하기로 했습니다. 공개 발표에는 핵 문제나 북미 대화에 대한 언급이 없었습니다."
+      ],
+      "timeline": {
+        "change": "김정은 북한 국무위원장과 시진핑 중국 국가주석이 1일 베이징에서 6개월 만에 정상회담을 열었습니다.",
+        "eventDate": "2026-12-01",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Shanghai",
+        "issueId": "kim-china-state-visit-20261130",
+        "issueTitle": "김정은 첫 중국 국빈 방문 공식 발표",
+        "stage": "보도"
+      },
+      "title": "김정은·시진핑, 베이징 회담서 협력 강화 확인",
+      "topicKey": "kim-china-state-visit-20261130",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "김정은 북한 국무위원장과 시진핑 중국 국가주석이 1일 베이징에서 6개월 만에 정상회담을 열었습니다.",
+      "whyItMatters": "양측은 북중우호조약 체결 65주년을 맞아 협력을 강화하기로 했습니다. 공개 발표에는 핵 문제나 북미 대화에 대한 언급이 없었습니다."
+    },
+    {
+      "category": "정치",
+      "emphasis": [
+        "약 5조 3천억 원"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "a01f063e2ab5d1120d730fb05e6a6819d85549cbb596f6ab54635f597913f1ac",
+      "followUp": {
+        "delta": "여야가 자정을 넘겨 협상했지만 미래대응기금 등 핵심 쟁점에서 합의하지 못했습니다.",
+        "editionId": "2026-12-01-pm",
+        "storyId": "budget-negotiations-afternoon-20261201"
+      },
+      "id": "budget-midnight-talks-20261202",
+      "keyFacts": {
+        "detail": "국회 예결위 협상에서 약 5조 3천억 원 감액에 잠정 합의했지만 전체 감액과 증액 규모는 유동적입니다.",
+        "result": "여야가 자정을 넘겨 협상했지만 미래대응기금 등 핵심 쟁점에서 합의하지 못했습니다."
+      },
+      "publishedAt": "2026-12-02T01:01:45+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img7.yna.co.kr/photo/yna/YH/2026/12/01/PYH2026120109500001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-02T01:01:45+09:00",
+          "title": "'예산 처리시한 D-1' 여야 자정까지 막판 담판…\"계속 논의\"(종합2보) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261201087652001",
+          "verifiedAt": "2026-12-02T09:02:19.269815+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261201087652001",
+      "score": 95.15,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 99,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "국회 예결위 협상에서 약 5조 3천억 원 감액에 잠정 합의했지만 전체 감액과 증액 규모는 유동적입니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img7.yna.co.kr/photo/yna/YH/2026/12/01/PYH2026120109500001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-02T01:01:45+09:00",
+          "title": "'예산 처리시한 D-1' 여야 자정까지 막판 담판…\"계속 논의\"(종합2보) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261201087652001",
+          "verifiedAt": "2026-12-02T09:02:19.269815+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "여야가 자정을 넘겨 협상했지만 미래대응기금 등 핵심 쟁점에서 합의하지 못했습니다.",
+        "국회 예결위 협상에서 약 5조 3천억 원 감액에 잠정 합의했지만 전체 감액과 증액 규모는 유동적입니다."
+      ],
+      "timeline": {
+        "change": "여야가 자정을 넘겨 협상했지만 미래대응기금 등 핵심 쟁점에서 합의하지 못했습니다.",
+        "eventDate": "2026-12-02",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "budget-deadline-three-days-20261129",
+        "issueTitle": "예산안 처리 시한 사흘 앞…미래대응기금 이견 여전",
+        "stage": "보도"
+      },
+      "title": "예산안 처리 시한 당일…여야 심야 협상에도 이견",
+      "topicKey": "budget-deadline-three-days-20261129",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "여야가 자정을 넘겨 협상했지만 미래대응기금 등 핵심 쟁점에서 합의하지 못했습니다.",
+      "whyItMatters": "국회 예결위 협상에서 약 5조 3천억 원 감액에 잠정 합의했지만 전체 감액과 증액 규모는 유동적입니다."
+    },
+    {
+      "category": "경제",
+      "emphasis": [
+        "2.7%"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "bf7c8d9478e9a09da2415f6265552032595495605af965b3f373b119b19cfb67",
+      "id": "korea-november-cpi-20261202",
+      "keyFacts": {
+        "detail": "석유류는 11.1%, 가공식품은 3.2% 올랐고 채소류는 13.4% 내렸습니다.",
+        "result": "국가데이터처가 발표한 11월 소비자물가는 지난해 같은 달보다 2.7% 올랐습니다."
+      },
+      "publishedAt": "2026-12-02T08:00:05+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img6.yna.co.kr/photo/yna/YH/2026/11/26/PYH2026112615380001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-02T08:00:05+09:00",
+          "title": "[2보] 11월 물가 2.7% 올라…석유류 11.1%↑, 가공식품도 상승세 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261202023700002",
+          "verifiedAt": "2026-12-02T09:02:19.370334+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261202023700002",
+      "score": 94.8,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 98,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "석유류는 11.1%, 가공식품은 3.2% 올랐고 채소류는 13.4% 내렸습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img6.yna.co.kr/photo/yna/YH/2026/11/26/PYH2026112615380001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-02T08:00:05+09:00",
+          "title": "[2보] 11월 물가 2.7% 올라…석유류 11.1%↑, 가공식품도 상승세 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261202023700002",
+          "verifiedAt": "2026-12-02T09:02:19.370334+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "국가데이터처가 발표한 11월 소비자물가는 지난해 같은 달보다 2.7% 올랐습니다.",
+        "석유류는 11.1%, 가공식품은 3.2% 올랐고 채소류는 13.4% 내렸습니다."
+      ],
+      "timeline": {
+        "change": "국가데이터처가 발표한 11월 소비자물가는 지난해 같은 달보다 2.7% 올랐습니다.",
+        "eventDate": "2026-12-02",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "korea-november-cpi-20261202",
+        "issueTitle": "11월 소비자물가 2.7% 상승…석유류 11.1% 올라",
+        "stage": "보도"
+      },
+      "title": "11월 소비자물가 2.7% 상승…석유류 11.1% 올라",
+      "topicKey": "korea-november-cpi-20261202",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "국가데이터처가 발표한 11월 소비자물가는 지난해 같은 달보다 2.7% 올랐습니다.",
+      "whyItMatters": "석유류는 11.1%, 가공식품은 3.2% 올랐고 채소류는 13.4% 내렸습니다."
+    },
+    {
+      "category": "국제",
+      "emphasis": [
+        "예정대로 퇴임"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "6e6aacdc8a588da62c606a23e8cd11f0d3a964590bc9b2e3171e360b27cbba19",
+      "id": "un-secretary-term-20261202",
+      "keyFacts": {
+        "detail": "후임 인선 교착이 이어지면서 유엔이 약 65년 만에 수장 공백을 맞을 가능성이 제기됐습니다.",
+        "result": "안토니우 구테흐스 유엔 사무총장은 안보리가 후임을 정하지 못하더라도 이달 말 예정대로 퇴임하겠다고 밝혔습니다."
+      },
+      "publishedAt": "2026-12-02T02:37:51+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img2.yna.co.kr/photo/reuters/2026/12/01/PRU20261201197801009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-02T02:37:51+09:00",
+          "title": "유엔 65년만의 '수장 공백' 위기…구테흐스, 임기 연장 일축 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261202004600072",
+          "verifiedAt": "2026-12-02T09:02:19.474075+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261202004600072",
+      "score": 94.45,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 97,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "후임 인선 교착이 이어지면서 유엔이 약 65년 만에 수장 공백을 맞을 가능성이 제기됐습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img2.yna.co.kr/photo/reuters/2026/12/01/PRU20261201197801009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-02T02:37:51+09:00",
+          "title": "유엔 65년만의 '수장 공백' 위기…구테흐스, 임기 연장 일축 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261202004600072",
+          "verifiedAt": "2026-12-02T09:02:19.474075+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "안토니우 구테흐스 유엔 사무총장은 안보리가 후임을 정하지 못하더라도 이달 말 예정대로 퇴임하겠다고 밝혔습니다.",
+        "후임 인선 교착이 이어지면서 유엔이 약 65년 만에 수장 공백을 맞을 가능성이 제기됐습니다."
+      ],
+      "timeline": {
+        "change": "안토니우 구테흐스 유엔 사무총장은 안보리가 후임을 정하지 못하더라도 이달 말 예정대로 퇴임하겠다고 밝혔습니다.",
+        "eventDate": "2026-12-01",
+        "eventEndDate": null,
+        "eventTimezone": "America/New_York",
+        "issueId": "un-secretary-term-20261202",
+        "issueTitle": "구테흐스, 후임 공백에도 유엔 사무총장 임기 연장 거부",
+        "stage": "보도"
+      },
+      "title": "구테흐스, 후임 공백에도 유엔 사무총장 임기 연장 거부",
+      "topicKey": "un-secretary-term-20261202",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "안토니우 구테흐스 유엔 사무총장은 안보리가 후임을 정하지 못하더라도 이달 말 예정대로 퇴임하겠다고 밝혔습니다.",
+      "whyItMatters": "후임 인선 교착이 이어지면서 유엔이 약 65년 만에 수장 공백을 맞을 가능성이 제기됐습니다."
+    },
+    {
+      "category": "국제",
+      "emphasis": [
+        "영국 대사관저"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "6ae0913fe2993d81fabebbc2ef0036813d1faccd187e76e03d54f025ece7db94",
+      "id": "uk-ambassador-residence-kyiv-20261202",
+      "keyFacts": {
+        "detail": "러시아의 우크라이나 공습 피해가 외교시설로까지 번졌습니다.",
+        "result": "앤디 버넘 영국 총리는 우크라이나 키이우에 있는 영국 대사관저가 러시아 공습의 파편에 맞았다고 밝혔습니다."
+      },
+      "publishedAt": "2026-12-02T00:27:07+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img9.yna.co.kr/photo/reuters/2026/11/21/PRU20261121194601009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-02T00:27:07+09:00",
+          "title": "러 공습 파편에 주우크라 영국 대사관저도 피해 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261202001200085",
+          "verifiedAt": "2026-12-02T09:02:19.189483+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261202001200085",
+      "score": 94.1,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 96,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "러시아의 우크라이나 공습 피해가 외교시설로까지 번졌습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img9.yna.co.kr/photo/reuters/2026/11/21/PRU20261121194601009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-02T00:27:07+09:00",
+          "title": "러 공습 파편에 주우크라 영국 대사관저도 피해 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261202001200085",
+          "verifiedAt": "2026-12-02T09:02:19.189483+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "앤디 버넘 영국 총리는 우크라이나 키이우에 있는 영국 대사관저가 러시아 공습의 파편에 맞았다고 밝혔습니다.",
+        "러시아의 우크라이나 공습 피해가 외교시설로까지 번졌습니다."
+      ],
+      "timeline": {
+        "change": "앤디 버넘 영국 총리는 우크라이나 키이우에 있는 영국 대사관저가 러시아 공습의 파편에 맞았다고 밝혔습니다.",
+        "eventDate": "2026-12-01",
+        "eventEndDate": null,
+        "eventTimezone": "Europe/Kyiv",
+        "issueId": "uk-ambassador-residence-kyiv-20261202",
+        "issueTitle": "러시아 공습으로 키이우 영국 대사관저 피해",
+        "stage": "보도"
+      },
+      "title": "러시아 공습으로 키이우 영국 대사관저 피해",
+      "topicKey": "uk-ambassador-residence-kyiv-20261202",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "앤디 버넘 영국 총리는 우크라이나 키이우에 있는 영국 대사관저가 러시아 공습의 파편에 맞았다고 밝혔습니다.",
+      "whyItMatters": "러시아의 우크라이나 공습 피해가 외교시설로까지 번졌습니다."
+    },
+    {
+      "category": "국제",
+      "emphasis": [
+        "원유 수출도 차단"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "a728bd9a79c1139b0b32f5f64758c9304158942474852affb494babaeb81ba2b",
+      "id": "iran-oil-export-warning-20261202",
+      "keyFacts": {
+        "detail": "종전 협상이 이어지는 가운데 나온 발언으로, 실제 차단 조치가 확인된 것은 아닙니다.",
+        "result": "이란의 종전 협상단장인 모하마드 바게르 갈리바프 의회 의장이 미국의 해상봉쇄에 맞서 다른 나라의 원유 수출도 차단할 수 있다고 경고했습니다."
+      },
+      "publishedAt": "2026-12-02T02:05:53+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img1.yna.co.kr/etc/inner/KR/2026/12/02/AKR20261202003800079_01_i_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-02T02:05:53+09:00",
+          "title": "이란 협상단장 \"우리가 석유 수출 못 하면 아무도 못 해\" | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261202003800079",
+          "verifiedAt": "2026-12-02T09:02:19.405052+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261202003800079",
+      "score": 93.75,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 95,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "종전 협상이 이어지는 가운데 나온 발언으로, 실제 차단 조치가 확인된 것은 아닙니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img1.yna.co.kr/etc/inner/KR/2026/12/02/AKR20261202003800079_01_i_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-02T02:05:53+09:00",
+          "title": "이란 협상단장 \"우리가 석유 수출 못 하면 아무도 못 해\" | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261202003800079",
+          "verifiedAt": "2026-12-02T09:02:19.405052+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "이란의 종전 협상단장인 모하마드 바게르 갈리바프 의회 의장이 미국의 해상봉쇄에 맞서 다른 나라의 원유 수출도 차단할 수 있다고 경고했습니다.",
+        "종전 협상이 이어지는 가운데 나온 발언으로, 실제 차단 조치가 확인된 것은 아닙니다."
+      ],
+      "timeline": {
+        "change": "이란의 종전 협상단장인 모하마드 바게르 갈리바프 의회 의장이 미국의 해상봉쇄에 맞서 다른 나라의 원유 수출도 차단할 수 있다고 경고했습니다.",
+        "eventDate": "2026-12-02",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "iran-oil-export-warning-20261202",
+        "issueTitle": "이란 협상단장, 미 해상봉쇄에 원유 수출 차단 경고",
+        "stage": "보도"
+      },
+      "title": "이란 협상단장, 미 해상봉쇄에 원유 수출 차단 경고",
+      "topicKey": "iran-oil-export-warning-20261202",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "이란의 종전 협상단장인 모하마드 바게르 갈리바프 의회 의장이 미국의 해상봉쇄에 맞서 다른 나라의 원유 수출도 차단할 수 있다고 경고했습니다.",
+      "whyItMatters": "종전 협상이 이어지는 가운데 나온 발언으로, 실제 차단 조치가 확인된 것은 아닙니다."
+    },
+    {
+      "category": "경제",
+      "emphasis": [
+        "773만 9천 건"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "28fbcfd5777c3b939bc876e417d1e69de26a9ac08f51d0c1f859e31bf033c37d",
+      "id": "us-october-job-openings-20261202",
+      "keyFacts": {
+        "detail": "구인율은 4.6%였습니다. 신규 채용 건수는 전월과 큰 차이가 없었습니다.",
+        "result": "미 노동부에 따르면 10월 구인 건수는 773만 9천 건으로 전월보다 21만 4천 건 늘었습니다."
+      },
+      "publishedAt": "2026-12-02T01:13:40+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img1.yna.co.kr/etc/inner/KR/2026/12/02/AKR20261202002700072_02_i_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-02T01:13:40+09:00",
+          "title": "美 10월 구인 774만건…2년 5개월 만에 최대 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261202002700072",
+          "verifiedAt": "2026-12-02T09:02:19.475235+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261202002700072",
+      "score": 93.4,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 94,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "구인율은 4.6%였습니다. 신규 채용 건수는 전월과 큰 차이가 없었습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img1.yna.co.kr/etc/inner/KR/2026/12/02/AKR20261202002700072_02_i_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-02T01:13:40+09:00",
+          "title": "美 10월 구인 774만건…2년 5개월 만에 최대 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261202002700072",
+          "verifiedAt": "2026-12-02T09:02:19.475235+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "미 노동부에 따르면 10월 구인 건수는 773만 9천 건으로 전월보다 21만 4천 건 늘었습니다.",
+        "구인율은 4.6%였습니다. 신규 채용 건수는 전월과 큰 차이가 없었습니다."
+      ],
+      "timeline": {
+        "change": "미 노동부에 따르면 10월 구인 건수는 773만 9천 건으로 전월보다 21만 4천 건 늘었습니다.",
+        "eventDate": "2026-12-01",
+        "eventEndDate": null,
+        "eventTimezone": "America/New_York",
+        "issueId": "us-october-job-openings-20261202",
+        "issueTitle": "미국 10월 구인 774만 건…2년 5개월 만에 최대",
+        "stage": "보도"
+      },
+      "title": "미국 10월 구인 774만 건…2년 5개월 만에 최대",
+      "topicKey": "us-october-job-openings-20261202",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "미 노동부에 따르면 10월 구인 건수는 773만 9천 건으로 전월보다 21만 4천 건 늘었습니다.",
+      "whyItMatters": "구인율은 4.6%였습니다. 신규 채용 건수는 전월과 큰 차이가 없었습니다."
+    },
+    {
+      "category": "산업",
+      "emphasis": [
+        "일자리 약 2,300개"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "ed4a42e5779ccb638a596770ff99c9aed079297cfbf605ea292a4f7b1c126311",
+      "id": "ford-cologne-production-end-20261202",
+      "keyFacts": {
+        "detail": "독일에서 약 100년 이어온 포드의 완성차 생산이 끝나며 일자리 약 2,300개가 영향을 받을 전망입니다.",
+        "result": "포드가 2028년 6월 독일 쾰른에서 완성차 생산을 종료하기로 했다고 AFP 등이 보도했습니다."
+      },
+      "publishedAt": "2026-12-02T01:57:24+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img5.yna.co.kr/photo/etc/epa/2026/12/01/PEP20261201137601009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-02T01:57:24+09:00",
+          "title": "포드, 독일서 100년 만에 車생산 접는다…\"고비용·中경쟁 탓\" | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261202003400098",
+          "verifiedAt": "2026-12-02T09:02:19.366459+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261202003400098",
+      "score": 93.05,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 93,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "독일에서 약 100년 이어온 포드의 완성차 생산이 끝나며 일자리 약 2,300개가 영향을 받을 전망입니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img5.yna.co.kr/photo/etc/epa/2026/12/01/PEP20261201137601009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-02T01:57:24+09:00",
+          "title": "포드, 독일서 100년 만에 車생산 접는다…\"고비용·中경쟁 탓\" | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261202003400098",
+          "verifiedAt": "2026-12-02T09:02:19.366459+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "포드가 2028년 6월 독일 쾰른에서 완성차 생산을 종료하기로 했다고 AFP 등이 보도했습니다.",
+        "독일에서 약 100년 이어온 포드의 완성차 생산이 끝나며 일자리 약 2,300개가 영향을 받을 전망입니다."
+      ],
+      "timeline": {
+        "change": "포드가 2028년 6월 독일 쾰른에서 완성차 생산을 종료하기로 했다고 AFP 등이 보도했습니다.",
+        "eventDate": "2026-12-01",
+        "eventEndDate": null,
+        "eventTimezone": "Europe/Berlin",
+        "issueId": "ford-cologne-production-end-20261202",
+        "issueTitle": "포드, 2028년 독일 쾰른 완성차 생산 종료",
+        "stage": "보도"
+      },
+      "title": "포드, 2028년 독일 쾰른 완성차 생산 종료",
+      "topicKey": "ford-cologne-production-end-20261202",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "포드가 2028년 6월 독일 쾰른에서 완성차 생산을 종료하기로 했다고 AFP 등이 보도했습니다.",
+      "whyItMatters": "독일에서 약 100년 이어온 포드의 완성차 생산이 끝나며 일자리 약 2,300개가 영향을 받을 전망입니다."
+    }
+  ],
+  "timezone": "Asia/Seoul"
+}
