@@ -85,7 +85,16 @@ def validate(state):
                        'emphasis': emphasis, 'url': f'https://github.com/{repo}', 'starsToday': original['starsToday'],
                        **{k: original[k] for k in ['starsTotal', 'forks', 'language'] if k in original},
                        'image': {'src': f"/daily-k/data/github/images/{date}/{image['file']}", **{k: image[k] for k in ['alt', 'caption', 'sourceUrl']}}})
+    picks = analysis.get('recommendations', [])
+    if 'recommendations' in analysis:
+        repos = {item['repo'] for item in output}
+        require(isinstance(picks, list) and len(picks) == 3 and all(
+            isinstance(pick, dict) and nonempty(pick.get('repo')) and pick['repo'] in repos
+            and nonempty(pick.get('reason')) and len(pick['reason'].splitlines()) == 1
+            for pick in picks
+        ) and len({pick['repo'] for pick in picks}) == 3, 'Expected three distinct recommendations with one-line reasons')
     return {'schemaVersion': 1, 'date': date, **({'itemCount': count} if 'itemCount' in snapshot else {}), 'capturedAt': snapshot['capturedAt'],
+            **({'recommendations': [{'repo': pick['repo'], 'reason': pick['reason']} for pick in picks]} if picks else {}),
             'publishedAt': datetime.now(ZoneInfo('Asia/Seoul')).isoformat(),
             'rankingUrl': snapshot['rankingUrl'], 'intro': analysis['intro'], 'items': output}, images
 

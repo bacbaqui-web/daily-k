@@ -1,5 +1,7 @@
 'use client';
 import {useEffect, useState} from 'react';
+import {Grid} from '@astryxdesign/core/Grid';
+import {Card} from '@astryxdesign/core/Card';
 import {BriefCopyButton} from './news-question-button';
 import {buildGitHubQuestion} from '../lib/github-question';
 import {emphasisParts} from '../lib/news';
@@ -53,6 +55,21 @@ export function GitHubBriefing({search, onNavigate}: {search: string; onNavigate
       <button className="news-date-arrow" aria-label="다음 날짜" disabled={!next} onClick={() => next && choose(next)}>→</button>
     </section>
     <h1 className="sr-only">{date} GitHub Trending{brief ? ` ${brief.items.length}개` : ''}</h1>
+    {brief?.date === date && brief?.recommendations && <section className="github-recommendations" aria-labelledby="github-picks">
+      <h2 id="github-picks">오늘의 추천</h2>
+      <Grid columns={{minWidth: 210, max: 3}} gap={2}>
+        {brief.recommendations.map(({repo, reason}) => {
+          const item = brief.items.find(item => item.repo === repo);
+          if (!item) return null;
+          return <Card key={repo} padding={2}>
+            <ProjectImage item={item}/>
+            <h3><a href={item.url}>{repo.split('/')[1]} · {item.title}</a></h3>
+            <p>{reason}</p>
+          </Card>;
+        })}
+      </Grid>
+      <h2>GitHub 공식 일간 순위</h2>
+    </section>}
     {error ? <section className="news-message" role="alert"><p>{error}</p><button onClick={() => setRetry(n => n + 1)}>다시 불러오기</button></section> : missing ? <p className="news-message" role="status">이 날짜에는 발행된 분석이 없습니다. 다른 날짜를 선택해 주세요.</p> : !brief || brief.date !== date ? <p className="news-message" role="status">분석을 불러오고 있습니다.</p> : <ol className="posts news-stories">
       {brief.items.map(item => <li key={`${date}:${item.repo}`}><article>
         <ProjectImage item={item}/>

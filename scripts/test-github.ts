@@ -33,7 +33,8 @@ for (const entry of index.editions) {
 console.log(`GitHub: ${index.editions.length} edition(s), full ranking, safe links and image parity verified`);
 
 const sample = JSON.parse(readFileSync(new URL(index.editions[0].path, root), 'utf8'));
-const variable = {...sample, itemCount: 7, items: sample.items.slice(0, 7).map((item: object) => ({...item, starsTotal: 1234, forks: 56, language: null}))};
+const variable = {...sample, recommendations: undefined, itemCount: 7, items: sample.items.slice(0, 7).map((item: object) => ({...item, starsTotal: 1234, forks: 56, language: null}))};
+assert.equal(isGitHubBrief({...sample, recommendations: [{repo: sample.items[0].repo, reason: '한 줄 추천'}]}), false);
 assert.ok(isGitHubBrief(variable, 7), 'Any complete count and unspecified language are valid');
 assert.equal(isGitHubBrief(variable, 10), false, 'Index and edition counts must agree');
 assert.ok(isGitHubIndex({schemaVersion: 1, editions: [{date: sample.date, path: `${sample.date}.json`, count: 7}]}));
