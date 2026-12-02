@@ -1,0 +1,580 @@
+{
+  "cutoffAt": "2026-12-02T21:00:00+09:00",
+  "date": "2026-12-02",
+  "edition": "pm",
+  "events": [],
+  "finalizedAt": "2026-12-02T21:00:58.476532+09:00",
+  "generatedAt": "2026-12-02T21:00:48.418475+09:00",
+  "generationMode": "codex-cli",
+  "id": "2026-12-02-pm",
+  "intro": "12월 2일 저녁 주요 뉴스입니다.",
+  "keywords": [
+    "예산안",
+    "워런 버핏",
+    "한지"
+  ],
+  "overview": [
+    "여야가 825조 원 규모 내년 예산안에 합의했습니다. 워런 버핏 버크셔해서웨이 명예회장이 96세로 별세했습니다.",
+    "한지 제작 전통이 유네스코 인류무형유산에 등재됐고, 정부는 기존 주택을 사들여 임대 공급을 늘리는 방안을 내놨습니다."
+  ],
+  "recordId": "2026-12-02-pm",
+  "scheduledFor": "2026-12-02T21:00:00+09:00",
+  "schemaVersion": 1,
+  "stories": [
+    {
+      "category": "정치",
+      "emphasis": [
+        "825조 원"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "b8095ada3ac409bbc080746bc3f2c19c61d0cb0fe81cd8a9e006b9998433884e",
+      "followUp": {
+        "delta": "여야가 법정 처리 시한인 2일 정부안보다 4조 1천억 원 늘어난 825조 원 규모의 내년도 예산안에 합의했습니다.",
+        "editionId": "2026-12-02-am",
+        "storyId": "budget-midnight-talks-20261202"
+      },
+      "id": "budget-825trillion-agreement-20261202",
+      "keyFacts": {
+        "detail": "쟁점이던 미래대응기금은 신설하되 정부가 국회 의결 없이 운용계획을 바꿀 수 있는 범위를 30%에서 20%로 줄이기로 했습니다.",
+        "result": "여야가 법정 처리 시한인 2일 정부안보다 4조 1천억 원 늘어난 825조 원 규모의 내년도 예산안에 합의했습니다."
+      },
+      "publishedAt": "2026-12-02T10:41:48+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img5.yna.co.kr/photo/yna/YH/2026/12/02/PYH2026120204080001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-02T10:41:48+09:00",
+          "title": "내년 예산 정부안比 4.1조 순증…미래기금 자체변경 20%로 축소(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261202051351001",
+          "verifiedAt": "2026-12-02T21:00:48.404810+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261202051351001",
+      "score": 92.5,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 100,
+        "interest": 85,
+        "recency": 85,
+        "reliability": 95
+      },
+      "scoreReason": "쟁점이던 미래대응기금은 신설하되 정부가 국회 의결 없이 운용계획을 바꿀 수 있는 범위를 30%에서 20%로 줄이기로 했습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img5.yna.co.kr/photo/yna/YH/2026/12/02/PYH2026120204080001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-02T10:41:48+09:00",
+          "title": "내년 예산 정부안比 4.1조 순증…미래기금 자체변경 20%로 축소(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261202051351001",
+          "verifiedAt": "2026-12-02T21:00:48.404810+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "여야가 법정 처리 시한인 2일 정부안보다 4조 1천억 원 늘어난 825조 원 규모의 내년도 예산안에 합의했습니다.",
+        "쟁점이던 미래대응기금은 신설하되 정부가 국회 의결 없이 운용계획을 바꿀 수 있는 범위를 30%에서 20%로 줄이기로 했습니다."
+      ],
+      "timeline": {
+        "change": "여야가 법정 처리 시한인 2일 정부안보다 4조 1천억 원 늘어난 825조 원 규모의 내년도 예산안에 합의했습니다.",
+        "eventDate": "2026-12-02",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "budget-deadline-three-days-20261129",
+        "issueTitle": "예산안 처리 시한 사흘 앞…미래대응기금 이견 여전",
+        "stage": "보도"
+      },
+      "title": "여야, 825조 원 규모 내년 예산안 합의",
+      "topicKey": "budget-deadline-three-days-20261129",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "여야가 법정 처리 시한인 2일 정부안보다 4조 1천억 원 늘어난 825조 원 규모의 내년도 예산안에 합의했습니다.",
+      "whyItMatters": "쟁점이던 미래대응기금은 신설하되 정부가 국회 의결 없이 운용계획을 바꿀 수 있는 범위를 30%에서 20%로 줄이기로 했습니다."
+    },
+    {
+      "category": "국제·경제",
+      "emphasis": [
+        "96세"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "95514c8f70dc147ee6cbb3570d7991c9344da15492cd6057a424f09f5bc45dab",
+      "id": "warren-buffett-dies-20261202",
+      "keyFacts": {
+        "detail": "버핏은 섬유업체였던 버크셔를 시가총액 1조 달러가 넘는 기업으로 키웠고, 재산 대부분을 사회에 환원하겠다고 약속했습니다.",
+        "result": "버크셔해서웨이 명예회장 워런 버핏이 96세로 별세했습니다."
+      },
+      "publishedAt": "2026-12-02T14:06:43+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img6.yna.co.kr/etc/inner/KR/2026/12/02/AKR20261202105200704_02_i_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-02T14:06:43+09:00",
+          "title": "[영상] '오마하의 현인' 워런 버핏 별세…향년 96세 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261202105200704",
+          "verifiedAt": "2026-12-02T21:00:48.207922+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261202105200704",
+      "score": 95.15,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 99,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "버핏은 섬유업체였던 버크셔를 시가총액 1조 달러가 넘는 기업으로 키웠고, 재산 대부분을 사회에 환원하겠다고 약속했습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img6.yna.co.kr/etc/inner/KR/2026/12/02/AKR20261202105200704_02_i_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-02T14:06:43+09:00",
+          "title": "[영상] '오마하의 현인' 워런 버핏 별세…향년 96세 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261202105200704",
+          "verifiedAt": "2026-12-02T21:00:48.207922+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "버크셔해서웨이 명예회장 워런 버핏이 96세로 별세했습니다.",
+        "버핏은 섬유업체였던 버크셔를 시가총액 1조 달러가 넘는 기업으로 키웠고, 재산 대부분을 사회에 환원하겠다고 약속했습니다."
+      ],
+      "timeline": {
+        "change": "버크셔해서웨이 명예회장 워런 버핏이 96세로 별세했습니다.",
+        "eventDate": null,
+        "eventEndDate": null,
+        "eventTimezone": null,
+        "issueId": "warren-buffett-dies-20261202",
+        "issueTitle": "워런 버핏, 96세로 별세",
+        "stage": "보도"
+      },
+      "title": "워런 버핏, 96세로 별세",
+      "topicKey": "warren-buffett-dies-20261202",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "버크셔해서웨이 명예회장 워런 버핏이 96세로 별세했습니다.",
+      "whyItMatters": "버핏은 섬유업체였던 버크셔를 시가총액 1조 달러가 넘는 기업으로 키웠고, 재산 대부분을 사회에 환원하겠다고 약속했습니다."
+    },
+    {
+      "category": "문화",
+      "emphasis": [
+        "24번째 인류무형유산"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "cfc997dfa66815a0f64354086faadca95d6cccd7cba633288c26bae0212d584e",
+      "id": "hanji-unesco-inscription-20261202",
+      "keyFacts": {
+        "detail": "한지는 한국의 24번째 인류무형유산이 됐습니다.",
+        "result": "유네스코 정부간위원회가 중국 샤먼에서 열린 회의에서 한국의 한지 제작 지식과 기술을 인류무형유산 대표 목록에 올렸습니다."
+      },
+      "publishedAt": "2026-12-02T14:02:19+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img4.yna.co.kr/etc/inner/KR/2026/12/02/AKR20261202015151005_16_i_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-02T14:02:19+09:00",
+          "title": "자연과 정성이 빚은 종이…한지, 한국 24번째 인류무형유산 됐다(종합2보) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261202015151005",
+          "verifiedAt": "2026-12-02T21:00:48.340253+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261202015151005",
+      "score": 94.8,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 98,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "한지는 한국의 24번째 인류무형유산이 됐습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img4.yna.co.kr/etc/inner/KR/2026/12/02/AKR20261202015151005_16_i_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-02T14:02:19+09:00",
+          "title": "자연과 정성이 빚은 종이…한지, 한국 24번째 인류무형유산 됐다(종합2보) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261202015151005",
+          "verifiedAt": "2026-12-02T21:00:48.340253+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "유네스코 정부간위원회가 중국 샤먼에서 열린 회의에서 한국의 한지 제작 지식과 기술을 인류무형유산 대표 목록에 올렸습니다.",
+        "한지는 한국의 24번째 인류무형유산이 됐습니다."
+      ],
+      "timeline": {
+        "change": "유네스코 정부간위원회가 중국 샤먼에서 열린 회의에서 한국의 한지 제작 지식과 기술을 인류무형유산 대표 목록에 올렸습니다.",
+        "eventDate": "2026-12-02",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Shanghai",
+        "issueId": "hanji-unesco-inscription-20261202",
+        "issueTitle": "한지 제작 전통, 유네스코 인류무형유산 등재",
+        "stage": "보도"
+      },
+      "title": "한지 제작 전통, 유네스코 인류무형유산 등재",
+      "topicKey": "hanji-unesco-inscription-20261202",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "유네스코 정부간위원회가 중국 샤먼에서 열린 회의에서 한국의 한지 제작 지식과 기술을 인류무형유산 대표 목록에 올렸습니다.",
+      "whyItMatters": "한지는 한국의 24번째 인류무형유산이 됐습니다."
+    },
+    {
+      "category": "주거",
+      "emphasis": [
+        "무주택자에게 임대"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "6961f611e28720304979c143c02b5b5c0209cd3997e3a03e3f0b5dbe4e523246",
+      "id": "existing-homes-public-rental-20261202",
+      "keyFacts": {
+        "detail": "주택금융공사와 한국토지주택공사가 매입을 맡습니다. 새 주택 준공을 기다리는 동안 전월세 공급을 늘리려는 조치입니다.",
+        "result": "정부가 기존 주택을 사들여 무주택자에게 임대하는 방안을 발표했습니다."
+      },
+      "publishedAt": "2026-12-02T08:30:04+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/07/13/PYH2026071309150001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-02T08:30:04+09:00",
+          "title": "공공이 기존주택 사들여 무주택자에 임대…전월세 공급 늘린다 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261201187400003",
+          "verifiedAt": "2026-12-02T21:00:48.171329+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261201187400003",
+      "score": 84.45,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 97,
+        "interest": 85,
+        "recency": 50,
+        "reliability": 95
+      },
+      "scoreReason": "주택금융공사와 한국토지주택공사가 매입을 맡습니다. 새 주택 준공을 기다리는 동안 전월세 공급을 늘리려는 조치입니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/07/13/PYH2026071309150001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-02T08:30:04+09:00",
+          "title": "공공이 기존주택 사들여 무주택자에 임대…전월세 공급 늘린다 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261201187400003",
+          "verifiedAt": "2026-12-02T21:00:48.171329+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "정부가 기존 주택을 사들여 무주택자에게 임대하는 방안을 발표했습니다.",
+        "주택금융공사와 한국토지주택공사가 매입을 맡습니다. 새 주택 준공을 기다리는 동안 전월세 공급을 늘리려는 조치입니다."
+      ],
+      "timeline": {
+        "change": "정부가 기존 주택을 사들여 무주택자에게 임대하는 방안을 발표했습니다.",
+        "eventDate": "2026-12-02",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "existing-homes-public-rental-20261202",
+        "issueTitle": "정부, 기존 주택 사들여 공공임대 공급 확대",
+        "stage": "보도"
+      },
+      "title": "정부, 기존 주택 사들여 공공임대 공급 확대",
+      "topicKey": "existing-homes-public-rental-20261202",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "정부가 기존 주택을 사들여 무주택자에게 임대하는 방안을 발표했습니다.",
+      "whyItMatters": "주택금융공사와 한국토지주택공사가 매입을 맡습니다. 새 주택 준공을 기다리는 동안 전월세 공급을 늘리려는 조치입니다."
+    },
+    {
+      "category": "산업",
+      "emphasis": [
+        "전기차 생산 200만 대"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "dec4c09b0eea3440211e9568509d1f48ce3768c765cf10fa092f3881685b5973",
+      "id": "ev-industry-support-plan-20261202",
+      "keyFacts": {
+        "detail": "2030년 국내 전기차 생산 200만 대를 목표로 자율주행 데이터 활용 규제도 완화할 방침입니다.",
+        "result": "정부가 국내 전기차와 핵심부품 생산에 세액공제를 적용하고 배터리 리스제도 도입하는 방안을 발표했습니다."
+      },
+      "publishedAt": "2026-12-02T08:30:06+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img5.yna.co.kr/photo/yna/YH/2026/12/02/PYH2026120212520001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-02T08:30:06+09:00",
+          "title": "전기차·핵심부품 생산세액공제…배터리 리스제 도입 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261201187000002",
+          "verifiedAt": "2026-12-02T21:00:48.417648+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261201187000002",
+      "score": 84.1,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 96,
+        "interest": 85,
+        "recency": 50,
+        "reliability": 95
+      },
+      "scoreReason": "2030년 국내 전기차 생산 200만 대를 목표로 자율주행 데이터 활용 규제도 완화할 방침입니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img5.yna.co.kr/photo/yna/YH/2026/12/02/PYH2026120212520001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-02T08:30:06+09:00",
+          "title": "전기차·핵심부품 생산세액공제…배터리 리스제 도입 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261201187000002",
+          "verifiedAt": "2026-12-02T21:00:48.417648+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "정부가 국내 전기차와 핵심부품 생산에 세액공제를 적용하고 배터리 리스제도 도입하는 방안을 발표했습니다.",
+        "2030년 국내 전기차 생산 200만 대를 목표로 자율주행 데이터 활용 규제도 완화할 방침입니다."
+      ],
+      "timeline": {
+        "change": "정부가 국내 전기차와 핵심부품 생산에 세액공제를 적용하고 배터리 리스제도 도입하는 방안을 발표했습니다.",
+        "eventDate": "2026-12-02",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "ev-industry-support-plan-20261202",
+        "issueTitle": "정부, 전기차·핵심부품 생산 세액공제 추진",
+        "stage": "보도"
+      },
+      "title": "정부, 전기차·핵심부품 생산 세액공제 추진",
+      "topicKey": "ev-industry-support-plan-20261202",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "정부가 국내 전기차와 핵심부품 생산에 세액공제를 적용하고 배터리 리스제도 도입하는 방안을 발표했습니다.",
+      "whyItMatters": "2030년 국내 전기차 생산 200만 대를 목표로 자율주행 데이터 활용 규제도 완화할 방침입니다."
+    },
+    {
+      "category": "교통",
+      "emphasis": [
+        "103조 6천억 원"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "f41f31548503f22a06a921aabcc95109a31453e338f6ac885524d830c97cd44e",
+      "id": "rail-network-plan-103trillion-20261202",
+      "keyFacts": {
+        "detail": "이는 4차 계획의 신규 사업 규모인 약 43조 원의 2.4배입니다.",
+        "result": "정부가 당정협의에서 2035년까지의 제5차 국가철도망 구축계획에 103조 6천억 원이 들 것으로 보고했습니다."
+      },
+      "publishedAt": "2026-12-02T09:08:33+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2026/12/02/PYH2026120202080001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-02T09:08:33+09:00",
+          "title": "당정 \"5차 철도망 계획 103.6조원 규모로…비수도권 60% 반영\"(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261202032051001",
+          "verifiedAt": "2026-12-02T21:00:48.338513+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261202032051001",
+      "score": 90.75,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 95,
+        "interest": 85,
+        "recency": 85,
+        "reliability": 95
+      },
+      "scoreReason": "이는 4차 계획의 신규 사업 규모인 약 43조 원의 2.4배입니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2026/12/02/PYH2026120202080001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-02T09:08:33+09:00",
+          "title": "당정 \"5차 철도망 계획 103.6조원 규모로…비수도권 60% 반영\"(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261202032051001",
+          "verifiedAt": "2026-12-02T21:00:48.338513+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "정부가 당정협의에서 2035년까지의 제5차 국가철도망 구축계획에 103조 6천억 원이 들 것으로 보고했습니다.",
+        "이는 4차 계획의 신규 사업 규모인 약 43조 원의 2.4배입니다."
+      ],
+      "timeline": {
+        "change": "정부가 당정협의에서 2035년까지의 제5차 국가철도망 구축계획에 103조 6천억 원이 들 것으로 보고했습니다.",
+        "eventDate": "2026-12-02",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "rail-network-plan-103trillion-20261202",
+        "issueTitle": "당정, 5차 철도망 계획 103조 6천억 원 규모 제시",
+        "stage": "보도"
+      },
+      "title": "당정, 5차 철도망 계획 103조 6천억 원 규모 제시",
+      "topicKey": "rail-network-plan-103trillion-20261202",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "정부가 당정협의에서 2035년까지의 제5차 국가철도망 구축계획에 103조 6천억 원이 들 것으로 보고했습니다.",
+      "whyItMatters": "이는 4차 계획의 신규 사업 규모인 약 43조 원의 2.4배입니다."
+    },
+    {
+      "category": "경제",
+      "emphasis": [
+        "5,348.86"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "1dbebafbbcc2857ddc13384e56780aca03601f37d13da2b048e8b8bec2c5eaeb",
+      "followUp": {
+        "delta": "코스피가 1.22% 올라 5,348.86에 거래를 마쳤습니다.",
+        "editionId": "2026-12-01-pm",
+        "storyId": "kospi-december-first-close-20261201"
+      },
+      "id": "kospi-december-second-close-20261202",
+      "keyFacts": {
+        "detail": "종가 기준으로 14거래일 만에 5,300선을 회복했습니다.",
+        "result": "코스피가 1.22% 올라 5,348.86에 거래를 마쳤습니다."
+      },
+      "publishedAt": "2026-12-02T16:06:55+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img3.yna.co.kr/photo/yna/YH/2026/12/02/PYH2026120216450001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-02T16:06:55+09:00",
+          "title": "코스피, 1.22% 올라 5,300선 회복…5거래일 연속 상승(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261202147300008",
+          "verifiedAt": "2026-12-02T21:00:48.302826+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261202147300008",
+      "score": 93.4,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 94,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "종가 기준으로 14거래일 만에 5,300선을 회복했습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img3.yna.co.kr/photo/yna/YH/2026/12/02/PYH2026120216450001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-02T16:06:55+09:00",
+          "title": "코스피, 1.22% 올라 5,300선 회복…5거래일 연속 상승(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261202147300008",
+          "verifiedAt": "2026-12-02T21:00:48.302826+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "코스피가 1.22% 올라 5,348.86에 거래를 마쳤습니다.",
+        "종가 기준으로 14거래일 만에 5,300선을 회복했습니다."
+      ],
+      "timeline": {
+        "change": "코스피가 1.22% 올라 5,348.86에 거래를 마쳤습니다.",
+        "eventDate": "2026-12-02",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "korea-equities-flows",
+        "issueTitle": "한국 증시와 외국인 수급",
+        "stage": "보도"
+      },
+      "title": "코스피 5,348.86 마감…5거래일 연속 상승",
+      "topicKey": "kr-stock-market-november-2026",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "코스피가 1.22% 올라 5,348.86에 거래를 마쳤습니다.",
+      "whyItMatters": "종가 기준으로 14거래일 만에 5,300선을 회복했습니다."
+    },
+    {
+      "category": "사법",
+      "emphasis": [
+        "군 관련 사건 11건"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "bd6673aa448a3fbce673aeb0a36d46544bed371e945550c2f59a6a299ef3e353",
+      "id": "insurrection-probe-defense-coordination-20261202",
+      "keyFacts": {
+        "detail": "특수본은 3일 국방부 조사본부를 찾아 박정훈 조사본부장과 협의할 예정입니다.",
+        "result": "내란 특수본이 군 관련 사건 11건을 놓고 국방부 조사본부와 수사 협력 방안을 논의한다고 밝혔습니다."
+      },
+      "publishedAt": "2026-12-02T13:59:59+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2026/12/01/PYH2026120107850001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-02T13:59:59+09:00",
+          "title": "내란특수본, 군 관련 11건 수사 공조…내일 국방부와 협의 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261202114300004",
+          "verifiedAt": "2026-12-02T21:00:48.339825+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261202114300004",
+      "score": 93.05,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 93,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "특수본은 3일 국방부 조사본부를 찾아 박정훈 조사본부장과 협의할 예정입니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2026/12/01/PYH2026120107850001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-02T13:59:59+09:00",
+          "title": "내란특수본, 군 관련 11건 수사 공조…내일 국방부와 협의 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261202114300004",
+          "verifiedAt": "2026-12-02T21:00:48.339825+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "내란 특수본이 군 관련 사건 11건을 놓고 국방부 조사본부와 수사 협력 방안을 논의한다고 밝혔습니다.",
+        "특수본은 3일 국방부 조사본부를 찾아 박정훈 조사본부장과 협의할 예정입니다."
+      ],
+      "timeline": {
+        "change": "내란 특수본이 군 관련 사건 11건을 놓고 국방부 조사본부와 수사 협력 방안을 논의한다고 밝혔습니다.",
+        "eventDate": "2026-12-02",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "insurrection-probe-defense-coordination-20261202",
+        "issueTitle": "내란 특수본, 군 관련 11건 수사 공조 추진",
+        "stage": "보도"
+      },
+      "title": "내란 특수본, 군 관련 11건 수사 공조 추진",
+      "topicKey": "insurrection-probe-defense-coordination-20261202",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "내란 특수본이 군 관련 사건 11건을 놓고 국방부 조사본부와 수사 협력 방안을 논의한다고 밝혔습니다.",
+      "whyItMatters": "특수본은 3일 국방부 조사본부를 찾아 박정훈 조사본부장과 협의할 예정입니다."
+    }
+  ],
+  "timezone": "Asia/Seoul"
+}
