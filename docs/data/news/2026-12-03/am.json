@@ -1,0 +1,580 @@
+{
+  "cutoffAt": "2026-12-03T09:00:00+09:00",
+  "date": "2026-12-03",
+  "edition": "am",
+  "events": [],
+  "finalizedAt": "2026-12-03T09:01:02.698773+09:00",
+  "generatedAt": "2026-12-03T09:00:19.453033+09:00",
+  "generationMode": "codex-cli",
+  "id": "2026-12-03-am",
+  "intro": "12월 3일 아침 주요 뉴스입니다.",
+  "keywords": [
+    "예산안",
+    "북중관계",
+    "반도체 수출 통제"
+  ],
+  "overview": [
+    "국회가 내년 예산을 825조 원으로 확정했습니다. 김정은 북한 국무위원장은 첫 국빈 방중을 마치고 귀국길에 오른 것으로 보입니다.",
+    "미국 국무장관은 수출 통제 대상 AI 칩의 중국 유입 의혹에 대해 책임 규명을 요구했습니다."
+  ],
+  "recordId": "2026-12-03-am",
+  "scheduledFor": "2026-12-03T09:00:00+09:00",
+  "schemaVersion": 1,
+  "stories": [
+    {
+      "category": "정치",
+      "emphasis": [
+        "825조 원"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "9fb185e1fe023952a5240ec9822e99d6033a372676d98e00a6c0f6129085cd27",
+      "followUp": {
+        "delta": "국회가 2일 밤 본회의에서 825조 원 규모의 2027년도 예산안을 가결했습니다.",
+        "editionId": "2026-12-02-pm",
+        "storyId": "budget-825trillion-agreement-20261202"
+      },
+      "id": "budget-final-vote-20261203",
+      "keyFacts": {
+        "detail": "찬성 181명, 반대 34명, 기권 36명이었습니다. 총지출은 정부안보다 4조 1,300억 원 늘었습니다.",
+        "result": "국회가 2일 밤 본회의에서 825조 원 규모의 2027년도 예산안을 가결했습니다."
+      },
+      "publishedAt": "2026-12-03T01:04:57+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img5.yna.co.kr/photo/yna/YH/2026/12/03/PYH2026120300060001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-03T01:04:57+09:00",
+          "title": "여야, 미래기금 절충하다 슈퍼예산에 4조원 더…밀실예산 비판도 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261203001100001",
+          "verifiedAt": "2026-12-03T09:00:19.452058+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261203001100001",
+      "score": 95.5,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 100,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "찬성 181명, 반대 34명, 기권 36명이었습니다. 총지출은 정부안보다 4조 1,300억 원 늘었습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img5.yna.co.kr/photo/yna/YH/2026/12/03/PYH2026120300060001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-03T01:04:57+09:00",
+          "title": "여야, 미래기금 절충하다 슈퍼예산에 4조원 더…밀실예산 비판도 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261203001100001",
+          "verifiedAt": "2026-12-03T09:00:19.452058+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "국회가 2일 밤 본회의에서 825조 원 규모의 2027년도 예산안을 가결했습니다.",
+        "찬성 181명, 반대 34명, 기권 36명이었습니다. 총지출은 정부안보다 4조 1,300억 원 늘었습니다."
+      ],
+      "timeline": {
+        "change": "국회가 2일 밤 본회의에서 825조 원 규모의 2027년도 예산안을 가결했습니다.",
+        "eventDate": "2026-12-02",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "budget-deadline-three-days-20261129",
+        "issueTitle": "예산안 처리 시한 사흘 앞…미래대응기금 이견 여전",
+        "stage": "보도"
+      },
+      "title": "국회, 내년도 예산 825조 원 확정",
+      "topicKey": "budget-deadline-three-days-20261129",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "국회가 2일 밤 본회의에서 825조 원 규모의 2027년도 예산안을 가결했습니다.",
+      "whyItMatters": "찬성 181명, 반대 34명, 기권 36명이었습니다. 총지출은 정부안보다 4조 1,300억 원 늘었습니다."
+    },
+    {
+      "category": "외교",
+      "emphasis": [
+        "톈진에서 전용열차"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "4226ad950e86011f21ef08b901c024d26bdd870aa1cd1eb5c1f71c58885fdf8d",
+      "followUp": {
+        "delta": "김정은 북한 국무위원장이 2일 중국 톈진에서 전용열차를 타고 귀국길에 오른 것으로 보인다고 연합뉴스가 보도했습니다.",
+        "editionId": "2026-12-02-am",
+        "storyId": "kim-xi-summit-20261202"
+      },
+      "id": "kim-tianjin-departure-20261203",
+      "keyFacts": {
+        "detail": "첫 국빈 방중 일정을 마무리한 것으로 보입니다. 북중 양측은 귀국 경로를 공개하지 않았습니다.",
+        "result": "김정은 북한 국무위원장이 2일 중국 톈진에서 전용열차를 타고 귀국길에 오른 것으로 보인다고 연합뉴스가 보도했습니다."
+      },
+      "publishedAt": "2026-12-03T00:18:57+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img4.yna.co.kr/photo/yna/YH/2026/12/02/PYH2026120201310004200_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-03T00:18:57+09:00",
+          "title": "김정은, 中톈진서 귀국길 오른 듯…첫 국빈방중 마무리 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261203000200083",
+          "verifiedAt": "2026-12-03T09:00:19.404374+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261203000200083",
+      "score": 95.15,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 99,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "첫 국빈 방중 일정을 마무리한 것으로 보입니다. 북중 양측은 귀국 경로를 공개하지 않았습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img4.yna.co.kr/photo/yna/YH/2026/12/02/PYH2026120201310004200_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-03T00:18:57+09:00",
+          "title": "김정은, 中톈진서 귀국길 오른 듯…첫 국빈방중 마무리 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261203000200083",
+          "verifiedAt": "2026-12-03T09:00:19.404374+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "김정은 북한 국무위원장이 2일 중국 톈진에서 전용열차를 타고 귀국길에 오른 것으로 보인다고 연합뉴스가 보도했습니다.",
+        "첫 국빈 방중 일정을 마무리한 것으로 보입니다. 북중 양측은 귀국 경로를 공개하지 않았습니다."
+      ],
+      "timeline": {
+        "change": "김정은 북한 국무위원장이 2일 중국 톈진에서 전용열차를 타고 귀국길에 오른 것으로 보인다고 연합뉴스가 보도했습니다.",
+        "eventDate": "2026-12-02",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Shanghai",
+        "issueId": "kim-china-state-visit-20261130",
+        "issueTitle": "김정은 첫 중국 국빈 방문 공식 발표",
+        "stage": "보도"
+      },
+      "title": "김정은, 톈진서 귀국길 오른 듯",
+      "topicKey": "kim-china-state-visit-20261130",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "김정은 북한 국무위원장이 2일 중국 톈진에서 전용열차를 타고 귀국길에 오른 것으로 보인다고 연합뉴스가 보도했습니다.",
+      "whyItMatters": "첫 국빈 방중 일정을 마무리한 것으로 보입니다. 북중 양측은 귀국 경로를 공개하지 않았습니다."
+    },
+    {
+      "category": "통상·기술",
+      "emphasis": [
+        "책임 소재"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "6ab109d4d48562bdd5bb3cf5ae67e185872c8361cd2367229a8aebd5fb2aa47d",
+      "id": "rubio-ai-chip-diversion-20261203",
+      "keyFacts": {
+        "detail": "루비오 장관은 벨기에 브뤼셀에서 젠슨 황 엔비디아 최고경영자의 의회 증언에 관한 질문을 받고 재발 방지를 강조했습니다.",
+        "result": "마코 루비오 미국 국무장관은 수출 통제 대상 엔비디아 AI 칩이 중국에 흘러들어갔다는 의혹의 책임 소재를 밝혀야 한다고 말했습니다."
+      },
+      "publishedAt": "2026-12-03T01:33:13+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img2.yna.co.kr/etc/inner/KR/2026/12/03/AKR20261203001900071_01_i_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-03T01:33:13+09:00",
+          "title": "美국무 \"반도체 中 유입 책임소재 규명해야…재발방지 중요\" | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261203001900071",
+          "verifiedAt": "2026-12-03T09:00:19.342602+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261203001900071",
+      "score": 94.8,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 98,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "루비오 장관은 벨기에 브뤼셀에서 젠슨 황 엔비디아 최고경영자의 의회 증언에 관한 질문을 받고 재발 방지를 강조했습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img2.yna.co.kr/etc/inner/KR/2026/12/03/AKR20261203001900071_01_i_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-03T01:33:13+09:00",
+          "title": "美국무 \"반도체 中 유입 책임소재 규명해야…재발방지 중요\" | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261203001900071",
+          "verifiedAt": "2026-12-03T09:00:19.342602+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "마코 루비오 미국 국무장관은 수출 통제 대상 엔비디아 AI 칩이 중국에 흘러들어갔다는 의혹의 책임 소재를 밝혀야 한다고 말했습니다.",
+        "루비오 장관은 벨기에 브뤼셀에서 젠슨 황 엔비디아 최고경영자의 의회 증언에 관한 질문을 받고 재발 방지를 강조했습니다."
+      ],
+      "timeline": {
+        "change": "마코 루비오 미국 국무장관은 수출 통제 대상 엔비디아 AI 칩이 중국에 흘러들어갔다는 의혹의 책임 소재를 밝혀야 한다고 말했습니다.",
+        "eventDate": "2026-12-02",
+        "eventEndDate": null,
+        "eventTimezone": "Europe/Brussels",
+        "issueId": "rubio-ai-chip-diversion-20261203",
+        "issueTitle": "미 국무장관, 엔비디아 칩 중국 유입 의혹에 책임 규명 요구",
+        "stage": "보도"
+      },
+      "title": "미 국무장관, 엔비디아 칩 중국 유입 의혹에 책임 규명 요구",
+      "topicKey": "rubio-ai-chip-diversion-20261203",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "마코 루비오 미국 국무장관은 수출 통제 대상 엔비디아 AI 칩이 중국에 흘러들어갔다는 의혹의 책임 소재를 밝혀야 한다고 말했습니다.",
+      "whyItMatters": "루비오 장관은 벨기에 브뤼셀에서 젠슨 황 엔비디아 최고경영자의 의회 증언에 관한 질문을 받고 재발 방지를 강조했습니다."
+    },
+    {
+      "category": "국제",
+      "emphasis": [
+        "키이우를 떠나라고"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "c2d60468578eaf357ef125e2e8398bb54451f3003cc6ef993892df390b7ccab4",
+      "id": "russia-kyiv-diplomats-warning-20261203",
+      "keyFacts": {
+        "detail": "전날에는 러시아 공습 파편으로 키이우의 영국 대사관저가 피해를 입었다는 발표가 나왔습니다.",
+        "result": "러시아가 우크라이나 주재 외교관에게 수도 키이우를 떠나라고 재차 촉구했습니다."
+      },
+      "publishedAt": "2026-12-03T00:30:35+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img7.yna.co.kr/photo/etc/af/2026/12/02/PAF20261202050701009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-03T00:30:35+09:00",
+          "title": "'키이우 떠나라'…러, 우크라 주재 외교관들에 거듭 철수 촉구(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261202179951109",
+          "verifiedAt": "2026-12-03T09:00:19.300146+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261202179951109",
+      "score": 94.45,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 97,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "전날에는 러시아 공습 파편으로 키이우의 영국 대사관저가 피해를 입었다는 발표가 나왔습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img7.yna.co.kr/photo/etc/af/2026/12/02/PAF20261202050701009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-03T00:30:35+09:00",
+          "title": "'키이우 떠나라'…러, 우크라 주재 외교관들에 거듭 철수 촉구(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261202179951109",
+          "verifiedAt": "2026-12-03T09:00:19.300146+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "러시아가 우크라이나 주재 외교관에게 수도 키이우를 떠나라고 재차 촉구했습니다.",
+        "전날에는 러시아 공습 파편으로 키이우의 영국 대사관저가 피해를 입었다는 발표가 나왔습니다."
+      ],
+      "timeline": {
+        "change": "러시아가 우크라이나 주재 외교관에게 수도 키이우를 떠나라고 재차 촉구했습니다.",
+        "eventDate": "2026-12-02",
+        "eventEndDate": null,
+        "eventTimezone": "Europe/Moscow",
+        "issueId": "russia-kyiv-diplomats-warning-20261203",
+        "issueTitle": "러시아, 우크라이나 주재 외교관에 키이우 철수 재차 촉구",
+        "stage": "보도"
+      },
+      "title": "러시아, 우크라이나 주재 외교관에 키이우 철수 재차 촉구",
+      "topicKey": "russia-kyiv-diplomats-warning-20261203",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "러시아가 우크라이나 주재 외교관에게 수도 키이우를 떠나라고 재차 촉구했습니다.",
+      "whyItMatters": "전날에는 러시아 공습 파편으로 키이우의 영국 대사관저가 피해를 입었다는 발표가 나왔습니다."
+    },
+    {
+      "category": "국제",
+      "emphasis": [
+        "회원국 영토로 번질 위험"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "3eb031918d1f63c6e8f91b1c9f0ad2253ad31c84a47e9162bc66f9631dc430bc",
+      "id": "rubio-nato-spillover-20261203",
+      "keyFacts": {
+        "detail": "우크라이나 밖으로 충돌이 확대될 가능성을 미국 국무장관이 공개적으로 언급했습니다.",
+        "result": "마코 루비오 미국 국무장관은 우크라이나 전쟁이 북대서양조약기구 회원국 영토로 번질 위험이 커졌다고 말했습니다."
+      },
+      "publishedAt": "2026-12-03T00:05:54+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img9.yna.co.kr/etc/inner/KR/2026/12/02/AKR20261202182551098_01_i_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-03T00:05:54+09:00",
+          "title": "루비오 美국무 \"우크라전, 나토 영토로 번질 위험 커져\"(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261202182551098",
+          "verifiedAt": "2026-12-03T09:00:19.302227+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261202182551098",
+      "score": 94.1,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 96,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "우크라이나 밖으로 충돌이 확대될 가능성을 미국 국무장관이 공개적으로 언급했습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img9.yna.co.kr/etc/inner/KR/2026/12/02/AKR20261202182551098_01_i_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-03T00:05:54+09:00",
+          "title": "루비오 美국무 \"우크라전, 나토 영토로 번질 위험 커져\"(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261202182551098",
+          "verifiedAt": "2026-12-03T09:00:19.302227+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "마코 루비오 미국 국무장관은 우크라이나 전쟁이 북대서양조약기구 회원국 영토로 번질 위험이 커졌다고 말했습니다.",
+        "우크라이나 밖으로 충돌이 확대될 가능성을 미국 국무장관이 공개적으로 언급했습니다."
+      ],
+      "timeline": {
+        "change": "마코 루비오 미국 국무장관은 우크라이나 전쟁이 북대서양조약기구 회원국 영토로 번질 위험이 커졌다고 말했습니다.",
+        "eventDate": "2026-12-02",
+        "eventEndDate": null,
+        "eventTimezone": "Europe/Brussels",
+        "issueId": "rubio-nato-spillover-20261203",
+        "issueTitle": "루비오, 우크라이나 전쟁의 나토 확산 위험 경고",
+        "stage": "보도"
+      },
+      "title": "루비오, 우크라이나 전쟁의 나토 확산 위험 경고",
+      "topicKey": "rubio-nato-spillover-20261203",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "마코 루비오 미국 국무장관은 우크라이나 전쟁이 북대서양조약기구 회원국 영토로 번질 위험이 커졌다고 말했습니다.",
+      "whyItMatters": "우크라이나 밖으로 충돌이 확대될 가능성을 미국 국무장관이 공개적으로 언급했습니다."
+    },
+    {
+      "category": "환경",
+      "emphasis": [
+        "삼림 화재의 16%"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "8eb0e83f225a85cf9b5e53fd57c926937535f8e256c1cac2df006c74f13baa55",
+      "id": "amazon-forest-land-clearing-fires-20261203",
+      "keyFacts": {
+        "detail": "올해 아마존 삼림 화재의 16%가 원시림에서 발생한 것으로 보도됐습니다.",
+        "result": "브라질 당국과 연구진은 아마존에서 불을 질러 토지를 불법 개간하는 사례가 늘고 있다고 밝혔습니다."
+      },
+      "publishedAt": "2026-12-03T03:28:20+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img9.yna.co.kr/photo/ap/2026/10/16/PAP20261016164801009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-03T03:28:20+09:00",
+          "title": "지구의 허파 아마존이 불탄다…\"전기톱 대신 방화로 밀림 훼손\" | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261203004200087",
+          "verifiedAt": "2026-12-03T09:00:19.373831+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261203004200087",
+      "score": 93.75,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 95,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "올해 아마존 삼림 화재의 16%가 원시림에서 발생한 것으로 보도됐습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img9.yna.co.kr/photo/ap/2026/10/16/PAP20261016164801009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-03T03:28:20+09:00",
+          "title": "지구의 허파 아마존이 불탄다…\"전기톱 대신 방화로 밀림 훼손\" | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261203004200087",
+          "verifiedAt": "2026-12-03T09:00:19.373831+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "브라질 당국과 연구진은 아마존에서 불을 질러 토지를 불법 개간하는 사례가 늘고 있다고 밝혔습니다.",
+        "올해 아마존 삼림 화재의 16%가 원시림에서 발생한 것으로 보도됐습니다."
+      ],
+      "timeline": {
+        "change": "브라질 당국과 연구진은 아마존에서 불을 질러 토지를 불법 개간하는 사례가 늘고 있다고 밝혔습니다.",
+        "eventDate": "2026-12-02",
+        "eventEndDate": null,
+        "eventTimezone": "America/Sao_Paulo",
+        "issueId": "amazon-forest-land-clearing-fires-20261203",
+        "issueTitle": "브라질 당국, 아마존 불법 개간에 방화 늘었다고 지적",
+        "stage": "보도"
+      },
+      "title": "브라질 당국, 아마존 불법 개간에 방화 늘었다고 지적",
+      "topicKey": "amazon-forest-land-clearing-fires-20261203",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "브라질 당국과 연구진은 아마존에서 불을 질러 토지를 불법 개간하는 사례가 늘고 있다고 밝혔습니다.",
+      "whyItMatters": "올해 아마존 삼림 화재의 16%가 원시림에서 발생한 것으로 보도됐습니다."
+    },
+    {
+      "category": "기술",
+      "emphasis": [
+        "신규 기능 3종"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "6146012e02979a8956b4d8d4d7a3704656f10aa0f7daee10dfb261f8a68a19ff",
+      "id": "aws-data-tools-reinvent-20261203",
+      "keyFacts": {
+        "detail": "AWS는 오로라와 S3 테이블을 연동해 AI 에이전트가 최신 거래 데이터와 과거 기록을 함께 분석할 수 있게 한다고 설명했습니다.",
+        "result": "아마존웹서비스가 미국 라스베이거스에서 열린 리인벤트 2026에서 오로라 포스트그레SQL 신규 기능 3종을 공개했습니다."
+      },
+      "publishedAt": "2026-12-03T02:52:27+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img7.yna.co.kr/etc/inner/KR/2026/12/03/AKR20261203003800017_01_i_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-03T02:52:27+09:00",
+          "title": "AI가 수백개 아이디어 동시 테스트…AWS, 데이터 신기술 공개 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261203003800017",
+          "verifiedAt": "2026-12-03T09:00:19.373908+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261203003800017",
+      "score": 93.4,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 94,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "AWS는 오로라와 S3 테이블을 연동해 AI 에이전트가 최신 거래 데이터와 과거 기록을 함께 분석할 수 있게 한다고 설명했습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img7.yna.co.kr/etc/inner/KR/2026/12/03/AKR20261203003800017_01_i_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-03T02:52:27+09:00",
+          "title": "AI가 수백개 아이디어 동시 테스트…AWS, 데이터 신기술 공개 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261203003800017",
+          "verifiedAt": "2026-12-03T09:00:19.373908+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "아마존웹서비스가 미국 라스베이거스에서 열린 리인벤트 2026에서 오로라 포스트그레SQL 신규 기능 3종을 공개했습니다.",
+        "AWS는 오로라와 S3 테이블을 연동해 AI 에이전트가 최신 거래 데이터와 과거 기록을 함께 분석할 수 있게 한다고 설명했습니다."
+      ],
+      "timeline": {
+        "change": "아마존웹서비스가 미국 라스베이거스에서 열린 리인벤트 2026에서 오로라 포스트그레SQL 신규 기능 3종을 공개했습니다.",
+        "eventDate": "2026-12-02",
+        "eventEndDate": null,
+        "eventTimezone": "America/Los_Angeles",
+        "issueId": "aws-data-tools-reinvent-20261203",
+        "issueTitle": "AWS, 오로라 데이터베이스 새 기능 3종 공개",
+        "stage": "보도"
+      },
+      "title": "AWS, 오로라 데이터베이스 새 기능 3종 공개",
+      "topicKey": "aws-data-tools-reinvent-20261203",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "아마존웹서비스가 미국 라스베이거스에서 열린 리인벤트 2026에서 오로라 포스트그레SQL 신규 기능 3종을 공개했습니다.",
+      "whyItMatters": "AWS는 오로라와 S3 테이블을 연동해 AI 에이전트가 최신 거래 데이터와 과거 기록을 함께 분석할 수 있게 한다고 설명했습니다."
+    },
+    {
+      "category": "국제",
+      "emphasis": [
+        "약 3톤"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "bd5c85d26938e2e567223915eb6a07af82ae2034ffa2871b3052b69e3092f4b5",
+      "id": "mexico-navy-cocaine-seizure-20261203",
+      "keyFacts": {
+        "detail": "멕시코에서 해상 마약 단속으로 대규모 물량이 적발됐습니다.",
+        "result": "멕시코 해군이 태평양 연안에서 코카인 약 3톤을 압수했다고 밝혔습니다."
+      },
+      "publishedAt": "2026-12-03T01:09:48+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img0.yna.co.kr/photo/etc/epa/2026/02/20/PEP20260220207901009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-03T01:09:48+09:00",
+          "title": "멕시코 해군, 태평양 연안서 코카인 약 3t 압수 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261203001600087",
+          "verifiedAt": "2026-12-03T09:00:19.272430+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261203001600087",
+      "score": 93.05,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 93,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "멕시코에서 해상 마약 단속으로 대규모 물량이 적발됐습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img0.yna.co.kr/photo/etc/epa/2026/02/20/PEP20260220207901009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-03T01:09:48+09:00",
+          "title": "멕시코 해군, 태평양 연안서 코카인 약 3t 압수 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261203001600087",
+          "verifiedAt": "2026-12-03T09:00:19.272430+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "멕시코 해군이 태평양 연안에서 코카인 약 3톤을 압수했다고 밝혔습니다.",
+        "멕시코에서 해상 마약 단속으로 대규모 물량이 적발됐습니다."
+      ],
+      "timeline": {
+        "change": "멕시코 해군이 태평양 연안에서 코카인 약 3톤을 압수했다고 밝혔습니다.",
+        "eventDate": "2026-12-02",
+        "eventEndDate": null,
+        "eventTimezone": "America/Mexico_City",
+        "issueId": "mexico-navy-cocaine-seizure-20261203",
+        "issueTitle": "멕시코 해군, 태평양 연안서 코카인 약 3톤 압수",
+        "stage": "보도"
+      },
+      "title": "멕시코 해군, 태평양 연안서 코카인 약 3톤 압수",
+      "topicKey": "mexico-navy-cocaine-seizure-20261203",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "멕시코 해군이 태평양 연안에서 코카인 약 3톤을 압수했다고 밝혔습니다.",
+      "whyItMatters": "멕시코에서 해상 마약 단속으로 대규모 물량이 적발됐습니다."
+    }
+  ],
+  "timezone": "Asia/Seoul"
+}
