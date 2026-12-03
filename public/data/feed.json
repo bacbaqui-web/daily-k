@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-03",
-  "collectedAt": "2026-12-03T05:29:34.223636+00:00",
+  "collectedAt": "2026-12-03T05:31:38.653682+00:00",
   "windowEnd": "2026-12-03T14:29:33.877953+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -5101,7 +5101,7 @@
     }
   ],
   "partialCommentPosts": 3,
-  "candidateCount": 0,
+  "candidateCount": 22,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
@@ -5128,6 +5128,98 @@
   },
   "mode": "snapshot",
   "comicPosts": [
+    {
+      "id": "aagag-1674318-0",
+      "url": "https://aagag.com/issue/?idx=1674318",
+      "source": "애객",
+      "title": "일본은 사촌끼리 결혼할 수 있다",
+      "publishedAt": "2026-12-03T14:20:19+09:00",
+      "content": [
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/L8lFT.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/L8lFb.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/L8lFf.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/L8lFi.webp",
+          "alt": ""
+        },
+        {
+          "type": "text",
+          "text": "그렇다면 유전학적 근친혼은?"
+        }
+      ],
+      "images": [
+        "https://i.aagag.com/o/L8lFT.webp",
+        "https://i.aagag.com/o/L8lFb.webp",
+        "https://i.aagag.com/o/L8lFf.webp",
+        "https://i.aagag.com/o/L8lFi.webp"
+      ],
+      "videos": [],
+      "excerpt": "그렇다면 유전학적 근친혼은?",
+      "reportedCommentCount": 7,
+      "commentsPartial": false,
+      "kCount": 0,
+      "commentCount": 7,
+      "laughingComments": 0,
+      "score": 0,
+      "kPerComment": 0.0,
+      "portalLinks": [],
+      "comments": [
+        {
+          "id": "9060058",
+          "text": "라는 장르의 애니 추천좀"
+        },
+        {
+          "id": "9060061",
+          "text": "유전자에 각인된 일관된 취향"
+        },
+        {
+          "id": "9060067",
+          "text": "가능하지 않을까??"
+        },
+        {
+          "id": "9060068",
+          "text": "유전병...도요?"
+        },
+        {
+          "id": "9060071",
+          "text": "유전자로 보면 이란성 쌍둥이가 결혼하는거랑 같은거 아닌가? ㄷ ㄷ ㄷ"
+        },
+        {
+          "id": "9060084",
+          "text": "이제 밤에 남편이 바껴도 모르는건가?"
+        },
+        {
+          "id": "9060098",
+          "text": "친오빠여도 안이상한 유전자회로인데 ㄷㄷ"
+        }
+      ],
+      "commentsFetchedAt": "2026-12-03T14:31:27.376870+09:00",
+      "sourceTitles": [
+        "\"사촌끼리는 결혼할 수 있는 걸?\".manhwa",
+        "사촌사이에 가능한것",
+        "일본은 사촌끼리 결혼이 가능하다고 한다.",
+        "일본은 사촌끼리 결혼이 가능하다고 한다.",
+        "일본은 사촌끼리 결혼할 수 있다"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 5,
+      "sourceTitlesFetchedAt": "2026-12-03T05:31:38.583259+00:00",
+      "collectedAt": "2026-12-03T14:31:38.583275+09:00",
+      "firstPublishedAt": "2026-12-03T05:31:38.708463+00:00"
+    },
     {
       "id": "aagag-1271016-0",
       "url": "https://aagag.com/issue/?idx=1271016",
