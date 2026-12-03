@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-03",
-  "collectedAt": "2026-12-03T13:46:16.405223+09:00",
-  "windowEnd": "2026-12-03T13:35:57.076660+09:00",
+  "collectedAt": "2026-12-03T04:56:45.977777+00:00",
+  "windowEnd": "2026-12-03T13:56:45.594763+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -4433,62 +4433,6 @@
       "firstPublishedAt": "2026-12-02T16:12:28.922181+00:00"
     },
     {
-      "id": "aagag-1674047-0",
-      "url": "https://aagag.com/issue/?idx=1674047",
-      "source": "애객",
-      "title": "ㅇㅆㅇㅆ)친자확률 결과가 이상하게 나온 만화",
-      "publishedAt": "2026-12-02T13:36:20+09:00",
-      "content": [
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/L8dqS.webp",
-          "alt": ""
-        }
-      ],
-      "images": [
-        "https://i.aagag.com/o/L8dqS.webp"
-      ],
-      "videos": [],
-      "excerpt": "",
-      "reportedCommentCount": 3,
-      "commentsPartial": false,
-      "kCount": 15,
-      "commentCount": 3,
-      "laughingComments": 2,
-      "score": 15,
-      "kPerComment": 5.0,
-      "portalLinks": [],
-      "comments": [
-        {
-          "id": "9055132",
-          "text": "ㅋㅋㅋㅋㅋ 점점 발전하네 ㄷㄷ"
-        },
-        {
-          "id": "9055182",
-          "text": "아 씨X 이번건 웃었다 ....ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ"
-        },
-        {
-          "id": "9055205",
-          "text": "어디가... 웃기죠 선생님...?"
-        }
-      ],
-      "commentsFetchedAt": "2026-12-02T13:55:58.392362+09:00",
-      "sourceTitles": [
-        "친자확률 결과가 이상하게 나온 만화",
-        "ㅇㅇㅎ) 친자확률 결과가 이상하게 나온 만화",
-        "ㅇㅎ) 친자확률 결과가 이상하게 나온 만화",
-        "ㅇㅎ) 친자확률 결과가 이상하게 나온 만화",
-        "ㅇㅆㅇㅆ)친자확률 결과가 이상하게 나온 만화",
-        "ㅇㅎ) 친자확률 결과가 이상하게 나온 만화",
-        "ㅇㅆㅇㅆ)친자확률 결과가 이상하게 나온 만화"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 7,
-      "sourceTitlesFetchedAt": "2026-12-02T04:56:10.553427+00:00",
-      "collectedAt": "2026-12-02T13:56:10.553445+09:00",
-      "firstPublishedAt": "2026-12-02T04:56:10.805205+00:00"
-    },
-    {
       "id": "aagag-1674292-0",
       "url": "https://aagag.com/issue/?idx=1674292",
       "source": "애객",
@@ -5048,9 +4992,9 @@
     }
   ],
   "partialCommentPosts": 3,
-  "candidateCount": 303,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
