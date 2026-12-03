@@ -1845,6 +1845,59 @@
       "uncertainty": "후속 발표를 확인할 필요가 있습니다."
     },
     {
+      "briefingPath": "2026-12-03/pm.json",
+      "category": "증시",
+      "change": "코스피가 3일 장중 3% 가까이 오르며 5,500선을 회복했습니다.",
+      "correctionOf": null,
+      "coveredAt": "2026-12-03T21:00:16.777651+09:00",
+      "coveredOn": "2026-12-03",
+      "edition": "pm",
+      "editionDate": "2026-12-03",
+      "editionId": "2026-12-03-pm",
+      "eventAt": null,
+      "eventDate": "2026-12-03",
+      "eventEndDate": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "eventTimezone": "Asia/Seoul",
+      "followUp": {
+        "delta": "코스피가 3일 장중 3% 가까이 오르며 5,500선을 회복했습니다.",
+        "editionId": "2026-12-02-pm",
+        "storyId": "kospi-december-second-close-20261202"
+      },
+      "id": "2026-12-03-pm/kospi-intraday-5500-20261203",
+      "keyFacts": {
+        "detail": "전날 종가는 5,348.86이었습니다. 5,500선 회복은 이날 오후 장중 보도 기준입니다.",
+        "result": "코스피가 3일 장중 3% 가까이 오르며 5,500선을 회복했습니다."
+      },
+      "previous": {
+        "editionId": "2026-12-02-pm",
+        "storyId": "kospi-december-second-close-20261202"
+      },
+      "publishedAt": "2026-12-03T12:38:44+09:00",
+      "sources": [
+        {
+          "imageUrl": "https://img3.yna.co.kr/photo/yna/YH/2026/12/03/PYH2026120302680001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-03T12:38:44+09:00",
+          "title": "코스피, 상승폭 확대해 장중 5,500선 탈환 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261203102600008",
+          "verifiedAt": "2026-12-03T21:00:16.601698+09:00"
+        }
+      ],
+      "stage": "보도",
+      "status": "보도",
+      "storyId": "kospi-intraday-5500-20261203",
+      "summary": [
+        "코스피가 3일 장중 3% 가까이 오르며 5,500선을 회복했습니다.",
+        "전날 종가는 5,348.86이었습니다. 5,500선 회복은 이날 오후 장중 보도 기준입니다."
+      ],
+      "supersededBy": [],
+      "title": "코스피, 장중 5,500선 회복",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다."
+    },
+    {
       "archive": {
         "importedAt": "2026-10-02T12:34:33+09:00",
         "lineEnd": 39,
@@ -2743,5 +2796,5 @@
   "id": "korea-equities-flows",
   "schemaVersion": 1,
   "title": "한국 증시와 외국인 수급",
-  "updatedAt": "2026-12-03T09:00:19.453033+09:00"
+  "updatedAt": "2026-12-03T21:00:16.777651+09:00"
 }

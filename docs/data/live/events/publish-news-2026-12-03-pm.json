@@ -1,0 +1,568 @@
+{
+  "command": "publish-news",
+  "payload": {
+    "brief": {
+      "cutoffAt": "2026-12-03T21:00:00+09:00",
+      "date": "2026-12-03",
+      "edition": "pm",
+      "events": [],
+      "generatedAt": "2026-12-03T21:00:16.777651+09:00",
+      "generationMode": "codex-cli",
+      "id": "2026-12-03-pm",
+      "intro": "12월 3일 저녁 주요 뉴스입니다.",
+      "keywords": [
+        "대법원",
+        "가계소득",
+        "비상계엄"
+      ],
+      "overview": [
+        "대법원이 김건희 씨의 알선수재 사건에서 징역 5년을 확정했습니다. 지난해 소득 상·하위 20% 격차는 5.8배로 벌어졌습니다.",
+        "비상계엄 2년을 맞아 이재명 대통령이 메시지를 냈고, 외교부는 북중 정상회담 이후 북한 핵 보유 용인 관측에 선을 그었습니다."
+      ],
+      "schemaVersion": 1,
+      "stories": [
+        {
+          "category": "사법",
+          "emphasis": [
+            "징역 5년"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "kim-keonhee-graft-final-20261203",
+          "keyFacts": {
+            "detail": "귀금속과 그림, 디올백 수수 혐의 일부는 유죄로 인정됐고 바쉐론 콘스탄틴 시계 수수 혐의는 무죄가 유지됐습니다.",
+            "result": "대법원이 김건희 씨의 알선수재 사건에서 징역 5년을 선고한 원심을 확정했습니다."
+          },
+          "publishedAt": "2026-12-03T12:45:36+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/cms/2025/09/25/21/PCM20250925000121990_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-03T12:45:36+09:00",
+              "title": "비상계엄 2년 되는 날 김건희 '매관매직' 징역 5년 확정(종합2보) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261203088152004",
+              "verifiedAt": "2026-12-03T21:00:16.704686+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261203088152004",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 100,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "귀금속과 그림, 디올백 수수 혐의 일부는 유죄로 인정됐고 바쉐론 콘스탄틴 시계 수수 혐의는 무죄가 유지됐습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/cms/2025/09/25/21/PCM20250925000121990_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-03T12:45:36+09:00",
+              "title": "비상계엄 2년 되는 날 김건희 '매관매직' 징역 5년 확정(종합2보) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261203088152004",
+              "verifiedAt": "2026-12-03T21:00:16.704686+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "대법원이 김건희 씨의 알선수재 사건에서 징역 5년을 선고한 원심을 확정했습니다.",
+            "귀금속과 그림, 디올백 수수 혐의 일부는 유죄로 인정됐고 바쉐론 콘스탄틴 시계 수수 혐의는 무죄가 유지됐습니다."
+          ],
+          "timeline": {
+            "change": "대법원이 김건희 씨의 알선수재 사건에서 징역 5년을 선고한 원심을 확정했습니다.",
+            "eventDate": "2026-12-03",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "kim-keonhee-graft-final-20261203",
+            "issueTitle": "대법원, 김건희 알선수재 사건 징역 5년 확정",
+            "stage": "보도"
+          },
+          "title": "대법원, 김건희 알선수재 사건 징역 5년 확정",
+          "topicKey": "kim-keonhee-graft-final-20261203",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "대법원이 김건희 씨의 알선수재 사건에서 징역 5년을 선고한 원심을 확정했습니다.",
+          "whyItMatters": "귀금속과 그림, 디올백 수수 혐의 일부는 유죄로 인정됐고 바쉐론 콘스탄틴 시계 수수 혐의는 무죄가 유지됐습니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "5.8배"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "household-income-gap-20261203",
+          "keyFacts": {
+            "detail": "가구 평균소득은 7,587만 원으로 2.1% 늘었지만 임시·일용직 가구의 소득은 감소했습니다.",
+            "result": "국가데이터처 조사에서 지난해 소득 상위 20%와 하위 20%의 격차가 5.8배로 벌어졌습니다."
+          },
+          "publishedAt": "2026-12-03T12:00:06+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2023/05/14/PYH2023051405880001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-03T12:00:06+09:00",
+              "title": "작년 상·하위 20% 소득 격차 5.8배…4년 만에 최대 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261203090100002",
+              "verifiedAt": "2026-12-03T21:00:16.776720+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261203090100002",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 99,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "가구 평균소득은 7,587만 원으로 2.1% 늘었지만 임시·일용직 가구의 소득은 감소했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2023/05/14/PYH2023051405880001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-03T12:00:06+09:00",
+              "title": "작년 상·하위 20% 소득 격차 5.8배…4년 만에 최대 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261203090100002",
+              "verifiedAt": "2026-12-03T21:00:16.776720+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "국가데이터처 조사에서 지난해 소득 상위 20%와 하위 20%의 격차가 5.8배로 벌어졌습니다.",
+            "가구 평균소득은 7,587만 원으로 2.1% 늘었지만 임시·일용직 가구의 소득은 감소했습니다."
+          ],
+          "timeline": {
+            "change": "국가데이터처 조사에서 지난해 소득 상위 20%와 하위 20%의 격차가 5.8배로 벌어졌습니다.",
+            "eventDate": "2026-12-03",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "household-income-gap-20261203",
+            "issueTitle": "소득 상·하위 20% 격차 5.8배…4년 만에 최대",
+            "stage": "보도"
+          },
+          "title": "소득 상·하위 20% 격차 5.8배…4년 만에 최대",
+          "topicKey": "household-income-gap-20261203",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "국가데이터처 조사에서 지난해 소득 상위 20%와 하위 20%의 격차가 5.8배로 벌어졌습니다.",
+          "whyItMatters": "가구 평균소득은 7,587만 원으로 2.1% 늘었지만 임시·일용직 가구의 소득은 감소했습니다."
+        },
+        {
+          "category": "정치",
+          "emphasis": [
+            "계엄을 막은 시민"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "martial-law-two-years-president-20261203",
+          "keyFacts": {
+            "detail": "이 대통령은 국민의 뜻에 따라 국정을 운영하겠다고 밝혔습니다.",
+            "result": "이재명 대통령이 12·3 비상계엄 2년을 맞아 계엄을 막은 시민과 국회 관계자들에게 감사를 전했습니다."
+          },
+          "publishedAt": "2026-12-03T09:18:22+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/photo/yna/YH/2026/12/01/PYH2026120106320001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-03T09:18:22+09:00",
+              "title": "李대통령 \"친위쿠데타 저지한 국민의 뜻 따라 분골쇄신할 것\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261203042500001",
+              "verifiedAt": "2026-12-03T21:00:16.642591+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261203042500001",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 98,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "이 대통령은 국민의 뜻에 따라 국정을 운영하겠다고 밝혔습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/photo/yna/YH/2026/12/01/PYH2026120106320001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-03T09:18:22+09:00",
+              "title": "李대통령 \"친위쿠데타 저지한 국민의 뜻 따라 분골쇄신할 것\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261203042500001",
+              "verifiedAt": "2026-12-03T21:00:16.642591+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "이재명 대통령이 12·3 비상계엄 2년을 맞아 계엄을 막은 시민과 국회 관계자들에게 감사를 전했습니다.",
+            "이 대통령은 국민의 뜻에 따라 국정을 운영하겠다고 밝혔습니다."
+          ],
+          "timeline": {
+            "change": "이재명 대통령이 12·3 비상계엄 2년을 맞아 계엄을 막은 시민과 국회 관계자들에게 감사를 전했습니다.",
+            "eventDate": "2026-12-03",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "martial-law-two-years-president-20261203",
+            "issueTitle": "비상계엄 2년, 이 대통령 “국민 뜻 따라 분골쇄신”",
+            "stage": "보도"
+          },
+          "title": "비상계엄 2년, 이 대통령 “국민 뜻 따라 분골쇄신”",
+          "topicKey": "martial-law-two-years-president-20261203",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "이재명 대통령이 12·3 비상계엄 2년을 맞아 계엄을 막은 시민과 국회 관계자들에게 감사를 전했습니다.",
+          "whyItMatters": "이 대통령은 국민의 뜻에 따라 국정을 운영하겠다고 밝혔습니다."
+        },
+        {
+          "category": "외교",
+          "emphasis": [
+            "용인했다고 보지 않는다"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "박윤주 외교부 1차관은 국회에서 중국이 북한의 핵 보유를 용인했다고 보지 않는다고 밝혔습니다.",
+            "editionId": "2026-12-03-am",
+            "storyId": "kim-tianjin-departure-20261203"
+          },
+          "id": "rok-nuclear-assessment-after-summit-20261203",
+          "keyFacts": {
+            "detail": "북중 정상회담 뒤 나온 외교부의 공개 설명으로, 박 차관은 국제 비확산 체제도 고려할 사안이라고 말했습니다.",
+            "result": "박윤주 외교부 1차관은 국회에서 중국이 북한의 핵 보유를 용인했다고 보지 않는다고 밝혔습니다."
+          },
+          "publishedAt": "2026-12-03T12:10:59+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/yna/YH/2026/09/17/PYH2026091711230001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-03T12:10:59+09:00",
+              "title": "외교차관 \"중국이 북핵 용인했다고 보지 않는다\"(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261203081351504",
+              "verifiedAt": "2026-12-03T21:00:16.739088+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261203081351504",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 97,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "북중 정상회담 뒤 나온 외교부의 공개 설명으로, 박 차관은 국제 비확산 체제도 고려할 사안이라고 말했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/yna/YH/2026/09/17/PYH2026091711230001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-03T12:10:59+09:00",
+              "title": "외교차관 \"중국이 북핵 용인했다고 보지 않는다\"(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261203081351504",
+              "verifiedAt": "2026-12-03T21:00:16.739088+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "박윤주 외교부 1차관은 국회에서 중국이 북한의 핵 보유를 용인했다고 보지 않는다고 밝혔습니다.",
+            "북중 정상회담 뒤 나온 외교부의 공개 설명으로, 박 차관은 국제 비확산 체제도 고려할 사안이라고 말했습니다."
+          ],
+          "timeline": {
+            "change": "박윤주 외교부 1차관은 국회에서 중국이 북한의 핵 보유를 용인했다고 보지 않는다고 밝혔습니다.",
+            "eventDate": "2026-12-03",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "kim-china-state-visit-20261130",
+            "issueTitle": "김정은 첫 중국 국빈 방문 공식 발표",
+            "stage": "보도"
+          },
+          "title": "외교차관 “중국이 북한 핵 보유 용인했다고 보지 않아”",
+          "topicKey": "kim-china-state-visit-20261130",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "박윤주 외교부 1차관은 국회에서 중국이 북한의 핵 보유를 용인했다고 보지 않는다고 밝혔습니다.",
+          "whyItMatters": "북중 정상회담 뒤 나온 외교부의 공개 설명으로, 박 차관은 국제 비확산 체제도 고려할 사안이라고 말했습니다."
+        },
+        {
+          "category": "국방",
+          "emphasis": [
+            "연합사 해체"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "military-opcon-structure-response-20261203",
+          "keyFacts": {
+            "detail": "한국군과 미군이 각각 지휘권을 행사하는 구조로 가닥이 잡혔다는 관측에 대한 정부 입장입니다.",
+            "result": "국방부는 한미가 전시작전통제권 전환 과정에서 병렬형 지휘체계나 연합사 해체를 전제로 논의 중이라는 보도를 부인했습니다."
+          },
+          "publishedAt": "2026-12-03T10:57:25+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/yna/YH/2026/08/10/PYH2026081006000001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-03T10:57:25+09:00",
+              "title": "국방부 \"내란 2년…軍, 헌법수호 국민보호 본연 임무에 집중\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261203079900504",
+              "verifiedAt": "2026-12-03T21:00:16.566525+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261203079900504",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 96,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "한국군과 미군이 각각 지휘권을 행사하는 구조로 가닥이 잡혔다는 관측에 대한 정부 입장입니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/yna/YH/2026/08/10/PYH2026081006000001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-03T10:57:25+09:00",
+              "title": "국방부 \"내란 2년…軍, 헌법수호 국민보호 본연 임무에 집중\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261203079900504",
+              "verifiedAt": "2026-12-03T21:00:16.566525+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "국방부는 한미가 전시작전통제권 전환 과정에서 병렬형 지휘체계나 연합사 해체를 전제로 논의 중이라는 보도를 부인했습니다.",
+            "한국군과 미군이 각각 지휘권을 행사하는 구조로 가닥이 잡혔다는 관측에 대한 정부 입장입니다."
+          ],
+          "timeline": {
+            "change": "국방부는 한미가 전시작전통제권 전환 과정에서 병렬형 지휘체계나 연합사 해체를 전제로 논의 중이라는 보도를 부인했습니다.",
+            "eventDate": "2026-12-03",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "military-opcon-structure-response-20261203",
+            "issueTitle": "국방부, 한미 병렬 지휘체계 기정사실화 부인",
+            "stage": "보도"
+          },
+          "title": "국방부, 한미 병렬 지휘체계 기정사실화 부인",
+          "topicKey": "military-opcon-structure-response-20261203",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "국방부는 한미가 전시작전통제권 전환 과정에서 병렬형 지휘체계나 연합사 해체를 전제로 논의 중이라는 보도를 부인했습니다.",
+          "whyItMatters": "한국군과 미군이 각각 지휘권을 행사하는 구조로 가닥이 잡혔다는 관측에 대한 정부 입장입니다."
+        },
+        {
+          "category": "사법",
+          "emphasis": [
+            "첫 공판"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "chae-secret-leak-first-trial-20261203",
+          "keyFacts": {
+            "detail": "이시원 전 대통령실 공직기강비서관과 임기훈 전 국가안보실 국방비서관이 재판을 받고 있습니다.",
+            "result": "서울중앙지법이 채 상병 순직 사건과 관련한 공무상비밀누설 혐의 첫 공판을 열었습니다."
+          },
+          "publishedAt": "2026-12-03T12:51:46+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2026/07/15/PYH2026071506110001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-03T12:51:46+09:00",
+              "title": "법원 \"종합특검, 공소유지 어떡하려고…자료 덜컥내면 증거오염\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261203103700004",
+              "verifiedAt": "2026-12-03T21:00:16.602498+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261203103700004",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 95,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "이시원 전 대통령실 공직기강비서관과 임기훈 전 국가안보실 국방비서관이 재판을 받고 있습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2026/07/15/PYH2026071506110001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-03T12:51:46+09:00",
+              "title": "법원 \"종합특검, 공소유지 어떡하려고…자료 덜컥내면 증거오염\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261203103700004",
+              "verifiedAt": "2026-12-03T21:00:16.602498+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "서울중앙지법이 채 상병 순직 사건과 관련한 공무상비밀누설 혐의 첫 공판을 열었습니다.",
+            "이시원 전 대통령실 공직기강비서관과 임기훈 전 국가안보실 국방비서관이 재판을 받고 있습니다."
+          ],
+          "timeline": {
+            "change": "서울중앙지법이 채 상병 순직 사건과 관련한 공무상비밀누설 혐의 첫 공판을 열었습니다.",
+            "eventDate": "2026-12-03",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "chae-secret-leak-first-trial-20261203",
+            "issueTitle": "채 상병 사건 기밀누설 혐의 첫 공판",
+            "stage": "보도"
+          },
+          "title": "채 상병 사건 기밀누설 혐의 첫 공판",
+          "topicKey": "chae-secret-leak-first-trial-20261203",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "서울중앙지법이 채 상병 순직 사건과 관련한 공무상비밀누설 혐의 첫 공판을 열었습니다.",
+          "whyItMatters": "이시원 전 대통령실 공직기강비서관과 임기훈 전 국가안보실 국방비서관이 재판을 받고 있습니다."
+        },
+        {
+          "category": "금융",
+          "emphasis": [
+            "747조 원"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "self-employed-variable-loans-20261203",
+          "keyFacts": {
+            "detail": "변동금리 대출은 기준이 되는 금리가 오르면 차주의 이자 부담도 커질 수 있습니다.",
+            "result": "한국은행이 국회에 제출한 자료에 따르면 올해 6월 말 자영업자 변동금리 대출 잔액은 747조 원입니다."
+          },
+          "publishedAt": "2026-12-03T09:59:12+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img7.yna.co.kr/photo/yna/YH/2021/07/13/PYH2021071304220001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-03T09:59:12+09:00",
+              "title": "DL이앤씨, 회장 직접 업무지시 제한…6일만에 법인이 미봉책(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261203042951003",
+              "verifiedAt": "2026-12-03T21:00:16.636800+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261203042951003",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 94,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "변동금리 대출은 기준이 되는 금리가 오르면 차주의 이자 부담도 커질 수 있습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img7.yna.co.kr/photo/yna/YH/2021/07/13/PYH2021071304220001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-03T09:59:12+09:00",
+              "title": "DL이앤씨, 회장 직접 업무지시 제한…6일만에 법인이 미봉책(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261203042951003",
+              "verifiedAt": "2026-12-03T21:00:16.636800+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "한국은행이 국회에 제출한 자료에 따르면 올해 6월 말 자영업자 변동금리 대출 잔액은 747조 원입니다.",
+            "변동금리 대출은 기준이 되는 금리가 오르면 차주의 이자 부담도 커질 수 있습니다."
+          ],
+          "timeline": {
+            "change": "한국은행이 국회에 제출한 자료에 따르면 올해 6월 말 자영업자 변동금리 대출 잔액은 747조 원입니다.",
+            "eventDate": "2026-12-03",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "self-employed-variable-loans-20261203",
+            "issueTitle": "자영업자 변동금리 대출 747조 원",
+            "stage": "보도"
+          },
+          "title": "자영업자 변동금리 대출 747조 원",
+          "topicKey": "self-employed-variable-loans-20261203",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "한국은행이 국회에 제출한 자료에 따르면 올해 6월 말 자영업자 변동금리 대출 잔액은 747조 원입니다.",
+          "whyItMatters": "변동금리 대출은 기준이 되는 금리가 오르면 차주의 이자 부담도 커질 수 있습니다."
+        },
+        {
+          "category": "증시",
+          "emphasis": [
+            "5,500선"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "코스피가 3일 장중 3% 가까이 오르며 5,500선을 회복했습니다.",
+            "editionId": "2026-12-02-pm",
+            "storyId": "kospi-december-second-close-20261202"
+          },
+          "id": "kospi-intraday-5500-20261203",
+          "keyFacts": {
+            "detail": "전날 종가는 5,348.86이었습니다. 5,500선 회복은 이날 오후 장중 보도 기준입니다.",
+            "result": "코스피가 3일 장중 3% 가까이 오르며 5,500선을 회복했습니다."
+          },
+          "publishedAt": "2026-12-03T12:38:44+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/photo/yna/YH/2026/12/03/PYH2026120302680001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-03T12:38:44+09:00",
+              "title": "코스피, 상승폭 확대해 장중 5,500선 탈환 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261203102600008",
+              "verifiedAt": "2026-12-03T21:00:16.601698+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261203102600008",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 93,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "전날 종가는 5,348.86이었습니다. 5,500선 회복은 이날 오후 장중 보도 기준입니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/photo/yna/YH/2026/12/03/PYH2026120302680001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-03T12:38:44+09:00",
+              "title": "코스피, 상승폭 확대해 장중 5,500선 탈환 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261203102600008",
+              "verifiedAt": "2026-12-03T21:00:16.601698+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "코스피가 3일 장중 3% 가까이 오르며 5,500선을 회복했습니다.",
+            "전날 종가는 5,348.86이었습니다. 5,500선 회복은 이날 오후 장중 보도 기준입니다."
+          ],
+          "timeline": {
+            "change": "코스피가 3일 장중 3% 가까이 오르며 5,500선을 회복했습니다.",
+            "eventDate": "2026-12-03",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "korea-equities-flows",
+            "issueTitle": "한국 증시와 외국인 수급",
+            "stage": "보도"
+          },
+          "title": "코스피, 장중 5,500선 회복",
+          "topicKey": "kr-stock-market-november-2026",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "코스피가 3일 장중 3% 가까이 오르며 5,500선을 회복했습니다.",
+          "whyItMatters": "전날 종가는 5,348.86이었습니다. 5,500선 회복은 이날 오후 장중 보도 기준입니다."
+        }
+      ],
+      "timezone": "Asia/Seoul"
+    },
+    "operationId": "publish-news-2026-12-03-pm",
+    "schemaVersion": 1
+  },
+  "recordedAt": "2026-12-03T21:00:27.001410+09:00",
+  "result": {
+    "id": "2026-12-03-pm",
+    "operationId": "publish-news-2026-12-03-pm",
+    "recordedAt": "2026-12-03T21:00:27.001410+09:00",
+    "sha256": "82a61604ae3d358ebffc75484537528252fa0982b058c8dc1164c2fefcd310e6",
+    "windowId": "2026-12-03-pm"
+  }
+}

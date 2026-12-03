@@ -257,10 +257,63 @@
       "supersededBy": [],
       "title": "김정은, 톈진서 귀국길 오른 듯",
       "uncertainty": "후속 발표를 확인할 필요가 있습니다."
+    },
+    {
+      "briefingPath": "2026-12-03/pm.json",
+      "category": "외교",
+      "change": "박윤주 외교부 1차관은 국회에서 중국이 북한의 핵 보유를 용인했다고 보지 않는다고 밝혔습니다.",
+      "correctionOf": null,
+      "coveredAt": "2026-12-03T21:00:16.777651+09:00",
+      "coveredOn": "2026-12-03",
+      "edition": "pm",
+      "editionDate": "2026-12-03",
+      "editionId": "2026-12-03-pm",
+      "eventAt": null,
+      "eventDate": "2026-12-03",
+      "eventEndDate": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "eventTimezone": "Asia/Seoul",
+      "followUp": {
+        "delta": "박윤주 외교부 1차관은 국회에서 중국이 북한의 핵 보유를 용인했다고 보지 않는다고 밝혔습니다.",
+        "editionId": "2026-12-03-am",
+        "storyId": "kim-tianjin-departure-20261203"
+      },
+      "id": "2026-12-03-pm/rok-nuclear-assessment-after-summit-20261203",
+      "keyFacts": {
+        "detail": "북중 정상회담 뒤 나온 외교부의 공개 설명으로, 박 차관은 국제 비확산 체제도 고려할 사안이라고 말했습니다.",
+        "result": "박윤주 외교부 1차관은 국회에서 중국이 북한의 핵 보유를 용인했다고 보지 않는다고 밝혔습니다."
+      },
+      "previous": {
+        "editionId": "2026-12-03-am",
+        "storyId": "kim-tianjin-departure-20261203"
+      },
+      "publishedAt": "2026-12-03T12:10:59+09:00",
+      "sources": [
+        {
+          "imageUrl": "https://img2.yna.co.kr/photo/yna/YH/2026/09/17/PYH2026091711230001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-03T12:10:59+09:00",
+          "title": "외교차관 \"중국이 북핵 용인했다고 보지 않는다\"(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261203081351504",
+          "verifiedAt": "2026-12-03T21:00:16.739088+09:00"
+        }
+      ],
+      "stage": "보도",
+      "status": "보도",
+      "storyId": "rok-nuclear-assessment-after-summit-20261203",
+      "summary": [
+        "박윤주 외교부 1차관은 국회에서 중국이 북한의 핵 보유를 용인했다고 보지 않는다고 밝혔습니다.",
+        "북중 정상회담 뒤 나온 외교부의 공개 설명으로, 박 차관은 국제 비확산 체제도 고려할 사안이라고 말했습니다."
+      ],
+      "supersededBy": [],
+      "title": "외교차관 “중국이 북한 핵 보유 용인했다고 보지 않아”",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다."
     }
   ],
   "id": "kim-china-state-visit-20261130",
   "schemaVersion": 1,
   "title": "김정은 첫 중국 국빈 방문 공식 발표",
-  "updatedAt": "2026-12-03T09:00:19.453033+09:00"
+  "updatedAt": "2026-12-03T21:00:16.777651+09:00"
 }
