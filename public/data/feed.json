@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-03",
-  "collectedAt": "2026-12-03T01:17:56.597780+00:00",
+  "collectedAt": "2026-12-03T01:19:00.067561+00:00",
   "windowEnd": "2026-12-03T10:17:56.206969+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -5005,6 +5005,63 @@
       "firstPublishedAt": "2026-12-02T03:23:19.708317+00:00"
     },
     {
+      "id": "aagag-1674259-0",
+      "url": "https://aagag.com/issue/?idx=1674259",
+      "source": "애객",
+      "title": "헬스장에서 춤추는 댄스녀",
+      "publishedAt": "2026-12-03T10:16:08+09:00",
+      "content": [
+        {
+          "type": "video",
+          "src": "https://i.aagag.com/L8o3B.mp4",
+          "poster": ""
+        }
+      ],
+      "images": [],
+      "videos": [
+        {
+          "src": "https://i.aagag.com/L8o3B.mp4",
+          "poster": "",
+          "type": "video/mp4"
+        }
+      ],
+      "excerpt": "",
+      "reportedCommentCount": 3,
+      "commentsPartial": false,
+      "kCount": 0,
+      "commentCount": 3,
+      "laughingComments": 0,
+      "score": 0,
+      "kPerComment": 0.0,
+      "portalLinks": [],
+      "comments": [
+        {
+          "id": "9058855",
+          "text": "얼굴에 맞겠다.."
+        },
+        {
+          "id": "9058860",
+          "text": "ㅗㅜㅑ.. 바이오 더블 요요"
+        },
+        {
+          "id": "9058861",
+          "text": "얘 그때 그 중국인 같은데"
+        }
+      ],
+      "commentsFetchedAt": "2026-12-03T10:18:46.324483+09:00",
+      "sourceTitles": [
+        "ㅇㅎ) 헬스장에서 춤추는 댄스녀",
+        "춤 추는 누나",
+        "헬스장에서 춤추는 댄스녀",
+        "ㅇㅎ) 헬스장에서 춤추는 댄스녀"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 4,
+      "sourceTitlesFetchedAt": "2026-12-03T01:18:59.995331+00:00",
+      "collectedAt": "2026-12-03T10:18:59.995350+09:00",
+      "firstPublishedAt": "2026-12-03T01:19:00.260688+00:00"
+    },
+    {
       "id": "aagag-1674176-0",
       "url": "https://aagag.com/issue/?idx=1674176",
       "source": "애객",
@@ -5684,7 +5741,7 @@
     }
   ],
   "partialCommentPosts": 4,
-  "candidateCount": 0,
+  "candidateCount": 22,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
