@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-03",
-  "collectedAt": "2026-12-03T13:47:33.067780+00:00",
+  "collectedAt": "2026-12-03T13:48:28.117588+00:00",
   "windowEnd": "2026-12-03T22:47:32.734090+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -6235,7 +6235,7 @@
     }
   ],
   "partialCommentPosts": 3,
-  "candidateCount": 0,
+  "candidateCount": 22,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
@@ -6262,6 +6262,110 @@
   },
   "mode": "snapshot",
   "comicPosts": [
+    {
+      "id": "aagag-1674438-0",
+      "url": "https://aagag.com/issue/?idx=1674438",
+      "source": "애객",
+      "title": "어느 선원 이야기(실화)",
+      "publishedAt": "2026-12-03T22:40:05+09:00",
+      "content": [
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/L8qSl.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/L8qSq.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/L8qSt.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/L8qSw.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/L8qSy.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/L8qT0.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/L8qT1.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/L8qT2.webp",
+          "alt": ""
+        }
+      ],
+      "images": [
+        "https://i.aagag.com/o/L8qSl.webp",
+        "https://i.aagag.com/o/L8qSq.webp",
+        "https://i.aagag.com/o/L8qSt.webp",
+        "https://i.aagag.com/o/L8qSw.webp",
+        "https://i.aagag.com/o/L8qSy.webp",
+        "https://i.aagag.com/o/L8qT0.webp",
+        "https://i.aagag.com/o/L8qT1.webp",
+        "https://i.aagag.com/o/L8qT2.webp"
+      ],
+      "videos": [],
+      "excerpt": "",
+      "reportedCommentCount": 5,
+      "commentsPartial": false,
+      "kCount": 5,
+      "commentCount": 5,
+      "laughingComments": 1,
+      "score": 5,
+      "kPerComment": 1.0,
+      "portalLinks": [],
+      "comments": [
+        {
+          "id": "9062195",
+          "text": "???????? 실화라고?????"
+        },
+        {
+          "id": "9062196",
+          "text": "뭐?? 말하는 멍멍이를 곰이 구했다고?"
+        },
+        {
+          "id": "9062199",
+          "text": "말하는멍멍이가 배에서 한잔했다고?"
+        },
+        {
+          "id": "9062201",
+          "text": "거북이가 소주 병나발을 웃으면서 재꼈다고???"
+        },
+        {
+          "id": "9062203",
+          "text": "댓글읽다가 뭐지 했는데 어휴...이 아재들 ㅋㅋㅋㅋㅋ"
+        }
+      ],
+      "commentsFetchedAt": "2026-12-03T22:48:18.627405+09:00",
+      "sourceTitles": [
+        "어느 선원 이야기(실화)",
+        "어느 선원 이야기(실화)",
+        "어느 선원 이야기.manhwa",
+        "어느 선원 이야기(실화)",
+        "거북이가 살려준 썰"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 5,
+      "sourceTitlesFetchedAt": "2026-12-03T13:48:28.056075+00:00",
+      "collectedAt": "2026-12-03T22:48:28.056091+09:00",
+      "firstPublishedAt": "2026-12-03T13:48:28.156610+00:00"
+    },
     {
       "id": "aagag-1674379-0",
       "url": "https://aagag.com/issue/?idx=1674379",
