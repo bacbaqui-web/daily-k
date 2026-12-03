@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-03",
-  "collectedAt": "2026-12-03T09:15:07.804404+00:00",
+  "collectedAt": "2026-12-03T09:15:55.380898+00:00",
   "windowEnd": "2026-12-03T18:15:07.397384+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -6518,7 +6518,7 @@
     }
   ],
   "partialCommentPosts": 3,
-  "candidateCount": 0,
+  "candidateCount": 22,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
@@ -6545,6 +6545,75 @@
   },
   "mode": "snapshot",
   "comicPosts": [
+    {
+      "id": "aagag-1674379-0",
+      "url": "https://aagag.com/issue/?idx=1674379",
+      "source": "애객",
+      "title": "ㅆㄷ)이세계 잡지식 무쌍",
+      "publishedAt": "2026-12-03T18:02:04+09:00",
+      "content": [
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/K3pNM.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/K3pNN.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/K3pNR.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/K3pNS.webp",
+          "alt": ""
+        }
+      ],
+      "images": [
+        "https://i.aagag.com/o/K3pNM.webp",
+        "https://i.aagag.com/o/K3pNN.webp",
+        "https://i.aagag.com/o/K3pNR.webp",
+        "https://i.aagag.com/o/K3pNS.webp"
+      ],
+      "videos": [],
+      "excerpt": "",
+      "reportedCommentCount": 2,
+      "commentsPartial": false,
+      "kCount": 2,
+      "commentCount": 2,
+      "laughingComments": 1,
+      "score": 2,
+      "kPerComment": 1.0,
+      "portalLinks": [],
+      "comments": [
+        {
+          "id": "9061259",
+          "text": "반지 받고도 세척법부터 떠올리는 거 보니 살림 본능이 제대로네요 ㅋㅋ"
+        },
+        {
+          "id": "9061261",
+          "text": "왜 유용함?"
+        }
+      ],
+      "commentsFetchedAt": "2026-12-03T18:15:47.076029+09:00",
+      "sourceTitles": [
+        "이세계 잡지식 무쌍.manhwa",
+        "이세계 잡지식 무쌍",
+        "ㅆㄷ)이세계 잡지식 무쌍",
+        "ㅆㄷ)이세계 잡지식 무쌍",
+        "이세계에서 현대 지식으로 무쌍찍는 만화.manhwa",
+        "현대인 천재론 까는 만화"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 6,
+      "sourceTitlesFetchedAt": "2026-12-03T09:15:55.297453+00:00",
+      "collectedAt": "2026-12-03T18:15:55.297471+09:00",
+      "firstPublishedAt": "2026-12-03T09:15:55.426690+00:00"
+    },
     {
       "id": "aagag-1674318-0",
       "url": "https://aagag.com/issue/?idx=1674318",
