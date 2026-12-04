@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-05",
-  "collectedAt": "2026-12-04T23:41:29.337552+00:00",
+  "collectedAt": "2026-12-04T23:42:16.298700+00:00",
   "windowEnd": "2026-12-05T08:41:28.790503+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -9043,6 +9043,59 @@
       "firstPublishedAt": "2026-12-03T23:53:33.714503+00:00"
     },
     {
+      "id": "aagag-1674760-0",
+      "url": "https://aagag.com/issue/?idx=1674760",
+      "source": "애객",
+      "title": "누나 산타걸 해줘요~",
+      "publishedAt": "2026-12-05T08:38:35+09:00",
+      "content": [
+        {
+          "type": "video",
+          "src": "https://i.aagag.com/L8UUd.mp4",
+          "poster": ""
+        }
+      ],
+      "images": [],
+      "videos": [
+        {
+          "src": "https://i.aagag.com/L8UUd.mp4",
+          "poster": "",
+          "type": "video/mp4"
+        }
+      ],
+      "excerpt": "",
+      "reportedCommentCount": 2,
+      "commentsPartial": false,
+      "kCount": 0,
+      "commentCount": 2,
+      "laughingComments": 0,
+      "score": 0,
+      "kPerComment": 0.0,
+      "portalLinks": [],
+      "comments": [
+        {
+          "id": "9067406",
+          "text": "산타의 사전적 정의부터 개정해야 한다"
+        },
+        {
+          "id": "9067410",
+          "text": "그러고보니 수염이고 머고 없었네 산타라고 속일 마음이 전혀 없었네요 하지만 아무도 신경쓰지 않았구요."
+        }
+      ],
+      "commentsFetchedAt": "2026-12-05T08:42:10.332441+09:00",
+      "sourceTitles": [
+        "(후방) 카리나가 쏘아올린 효과.mp4",
+        "(ㅎㅂ) 산타 카리나가 끼친 영향력",
+        "누나 산타걸 해줘요",
+        "누나 산타걸 해줘요~"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 4,
+      "sourceTitlesFetchedAt": "2026-12-04T23:42:16.196841+00:00",
+      "collectedAt": "2026-12-05T08:42:16.196859+09:00",
+      "firstPublishedAt": "2026-12-04T23:42:16.347755+00:00"
+    },
+    {
       "id": "aagag-1674729-0",
       "url": "https://aagag.com/issue/?idx=1674729",
       "source": "애객",
@@ -9485,7 +9538,7 @@
     }
   ],
   "partialCommentPosts": 0,
-  "candidateCount": 0,
+  "candidateCount": 22,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
