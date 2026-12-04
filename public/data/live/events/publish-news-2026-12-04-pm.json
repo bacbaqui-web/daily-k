@@ -1,0 +1,578 @@
+{
+  "command": "publish-news",
+  "payload": {
+    "brief": {
+      "cutoffAt": "2026-12-04T21:00:00+09:00",
+      "date": "2026-12-04",
+      "edition": "pm",
+      "events": [],
+      "generatedAt": "2026-12-04T21:06:34.510691+09:00",
+      "generationMode": "codex-cli",
+      "id": "2026-12-04-pm",
+      "intro": "12월 4일 저녁 주요 뉴스입니다.",
+      "keywords": [
+        "평양 무인기 항소심",
+        "코스피",
+        "국가철도망"
+      ],
+      "overview": [
+        "평양 무인기 사건 항소심에서 윤석열 전 대통령과 김용현 전 국방부 장관에게 각각 징역 23년이 선고됐습니다.",
+        "코스피는 5% 넘게 내렸고, 정부는 GTX 신규 노선을 포함한 제5차 철도망 계획의 세부 사업을 공개했습니다."
+      ],
+      "schemaVersion": 1,
+      "stories": [
+        {
+          "category": "사법",
+          "emphasis": [
+            "징역 23년"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "yoon-pyongyang-drone-appeal-20261204",
+          "keyFacts": {
+            "detail": "1심의 징역 30년보다 각각 7년 줄었습니다. 항소심 재판부는 비상계엄 선포 여건을 만들 목적이 있었다고 판단했습니다.",
+            "result": "서울고법이 평양 무인기 사건에서 윤석열 전 대통령과 김용현 전 국방부 장관에게 각각 징역 23년을 선고했습니다."
+          },
+          "publishedAt": "2026-12-04T17:45:34+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/photo/cms/2026/06/18/06/PCM20260618000206990_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-04T17:45:34+09:00",
+              "title": "'평양 무인기' 尹 2심 징역 23년으로 7년 깎여…\"계엄 목적\"(종합2보) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261204129452004",
+              "verifiedAt": "2026-12-04T21:06:34.504632+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261204129452004",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 100,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "1심의 징역 30년보다 각각 7년 줄었습니다. 항소심 재판부는 비상계엄 선포 여건을 만들 목적이 있었다고 판단했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/photo/cms/2026/06/18/06/PCM20260618000206990_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-04T17:45:34+09:00",
+              "title": "'평양 무인기' 尹 2심 징역 23년으로 7년 깎여…\"계엄 목적\"(종합2보) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261204129452004",
+              "verifiedAt": "2026-12-04T21:06:34.504632+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "서울고법이 평양 무인기 사건에서 윤석열 전 대통령과 김용현 전 국방부 장관에게 각각 징역 23년을 선고했습니다.",
+            "1심의 징역 30년보다 각각 7년 줄었습니다. 항소심 재판부는 비상계엄 선포 여건을 만들 목적이 있었다고 판단했습니다."
+          ],
+          "timeline": {
+            "change": "서울고법이 평양 무인기 사건에서 윤석열 전 대통령과 김용현 전 국방부 장관에게 각각 징역 23년을 선고했습니다.",
+            "eventDate": "2026-12-04",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "yoon-pyongyang-drone-appeal-20261204",
+            "issueTitle": "평양 무인기 사건 2심, 윤석열·김용현 징역 23년",
+            "stage": "보도"
+          },
+          "title": "평양 무인기 사건 2심, 윤석열·김용현 징역 23년",
+          "topicKey": "yoon-pyongyang-drone-appeal-20261204",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "서울고법이 평양 무인기 사건에서 윤석열 전 대통령과 김용현 전 국방부 장관에게 각각 징역 23년을 선고했습니다.",
+          "whyItMatters": "1심의 징역 30년보다 각각 7년 줄었습니다. 항소심 재판부는 비상계엄 선포 여건을 만들 목적이 있었다고 판단했습니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "5,241.55"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "코스피가 전 거래일보다 5.01% 내린 5,241.55에 마감했습니다.",
+            "editionId": "2026-12-03-pm",
+            "storyId": "kospi-intraday-5500-20261203"
+          },
+          "id": "kospi-dec4-selloff-20261204",
+          "keyFacts": {
+            "detail": "상승 출발했지만 장중 하락으로 돌아서 6거래일 연속 오름세를 끝냈습니다.",
+            "result": "코스피가 전 거래일보다 5.01% 내린 5,241.55에 마감했습니다."
+          },
+          "publishedAt": "2026-12-04T15:36:45+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/yna/YH/2026/12/04/PYH2026120413180001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-04T15:36:45+09:00",
+              "title": "코스피, 7거래일 만에 상승세 꺾여…5% 급락 마감 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261204125300008",
+              "verifiedAt": "2026-12-04T21:06:34.439381+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261204125300008",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 99,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "상승 출발했지만 장중 하락으로 돌아서 6거래일 연속 오름세를 끝냈습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/yna/YH/2026/12/04/PYH2026120413180001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-04T15:36:45+09:00",
+              "title": "코스피, 7거래일 만에 상승세 꺾여…5% 급락 마감 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261204125300008",
+              "verifiedAt": "2026-12-04T21:06:34.439381+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "코스피가 전 거래일보다 5.01% 내린 5,241.55에 마감했습니다.",
+            "상승 출발했지만 장중 하락으로 돌아서 6거래일 연속 오름세를 끝냈습니다."
+          ],
+          "timeline": {
+            "change": "코스피가 전 거래일보다 5.01% 내린 5,241.55에 마감했습니다.",
+            "eventDate": "2026-12-04",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "korea-equities-flows",
+            "issueTitle": "한국 증시와 외국인 수급",
+            "stage": "보도"
+          },
+          "title": "코스피 5.01% 급락…5,241.55 마감",
+          "topicKey": "kr-stock-market-november-2026",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "코스피가 전 거래일보다 5.01% 내린 5,241.55에 마감했습니다.",
+          "whyItMatters": "상승 출발했지만 장중 하락으로 돌아서 6거래일 연속 오름세를 끝냈습니다."
+        },
+        {
+          "category": "교통",
+          "emphasis": [
+            "GTX D·E·F 신설"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "국토교통부가 공청회에서 2035년까지 추진할 제5차 국가철도망 구축계획의 사업 내용을 공개했습니다.",
+            "editionId": "2026-12-02-pm",
+            "storyId": "rail-network-plan-103trillion-20261202"
+          },
+          "id": "rail-network-hearing-20261204",
+          "keyFacts": {
+            "detail": "신규 사업비는 103조 6천억 원 규모입니다. 수도권 GTX D·E·F 신설과 비수도권 산업 거점 연결 사업이 포함됐습니다.",
+            "result": "국토교통부가 공청회에서 2035년까지 추진할 제5차 국가철도망 구축계획의 사업 내용을 공개했습니다."
+          },
+          "publishedAt": "2026-12-04T11:45:14+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/09/15/PYH2026091523030006100_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-04T11:45:14+09:00",
+              "title": "부천∼강남 55→18분·서울∼사천 259→141분…GTX도 신설(종합2보) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261203182502003",
+              "verifiedAt": "2026-12-04T21:06:34.473357+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261203182502003",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 98,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "신규 사업비는 103조 6천억 원 규모입니다. 수도권 GTX D·E·F 신설과 비수도권 산업 거점 연결 사업이 포함됐습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/09/15/PYH2026091523030006100_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-04T11:45:14+09:00",
+              "title": "부천∼강남 55→18분·서울∼사천 259→141분…GTX도 신설(종합2보) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261203182502003",
+              "verifiedAt": "2026-12-04T21:06:34.473357+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "국토교통부가 공청회에서 2035년까지 추진할 제5차 국가철도망 구축계획의 사업 내용을 공개했습니다.",
+            "신규 사업비는 103조 6천억 원 규모입니다. 수도권 GTX D·E·F 신설과 비수도권 산업 거점 연결 사업이 포함됐습니다."
+          ],
+          "timeline": {
+            "change": "국토교통부가 공청회에서 2035년까지 추진할 제5차 국가철도망 구축계획의 사업 내용을 공개했습니다.",
+            "eventDate": "2026-12-04",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "rail-network-plan-103trillion-20261202",
+            "issueTitle": "당정, 5차 철도망 계획 103조 6천억 원 규모 제시",
+            "stage": "보도"
+          },
+          "title": "정부, GTX D·E·F 포함 5차 철도망 사업 공개",
+          "topicKey": "rail-network-plan-103trillion-20261202",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "국토교통부가 공청회에서 2035년까지 추진할 제5차 국가철도망 구축계획의 사업 내용을 공개했습니다.",
+          "whyItMatters": "신규 사업비는 103조 6천억 원 규모입니다. 수도권 GTX D·E·F 신설과 비수도권 산업 거점 연결 사업이 포함됐습니다."
+        },
+        {
+          "category": "노동",
+          "emphasis": [
+            "121억 6천만 원"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "seoul-bus-ordinary-wages-20261204",
+          "keyFacts": {
+            "detail": "두 회사가 추가로 지급할 임금은 총 121억 6천만 원입니다.",
+            "result": "서울중앙지법이 시내버스 회사 두 곳을 상대로 낸 통상임금 소송에서 기사들의 청구를 일부 받아들였습니다."
+          },
+          "publishedAt": "2026-12-04T15:20:43+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/yna/YH/2026/12/04/PYH2026120408670001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-04T15:20:43+09:00",
+              "title": "통상임금 판결에 시험대 오른 '버스 준공영제'…요금 인상 압박도 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261204117000004",
+              "verifiedAt": "2026-12-04T21:06:34.189687+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261204117000004",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 97,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "두 회사가 추가로 지급할 임금은 총 121억 6천만 원입니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/yna/YH/2026/12/04/PYH2026120408670001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-04T15:20:43+09:00",
+              "title": "통상임금 판결에 시험대 오른 '버스 준공영제'…요금 인상 압박도 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261204117000004",
+              "verifiedAt": "2026-12-04T21:06:34.189687+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "서울중앙지법이 시내버스 회사 두 곳을 상대로 낸 통상임금 소송에서 기사들의 청구를 일부 받아들였습니다.",
+            "두 회사가 추가로 지급할 임금은 총 121억 6천만 원입니다."
+          ],
+          "timeline": {
+            "change": "서울중앙지법이 시내버스 회사 두 곳을 상대로 낸 통상임금 소송에서 기사들의 청구를 일부 받아들였습니다.",
+            "eventDate": "2026-12-04",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "seoul-bus-ordinary-wages-20261204",
+            "issueTitle": "서울 시내버스 통상임금 소송 첫 1심, 기사 일부 승소",
+            "stage": "보도"
+          },
+          "title": "서울 시내버스 통상임금 소송 첫 1심, 기사 일부 승소",
+          "topicKey": "seoul-bus-ordinary-wages-20261204",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "서울중앙지법이 시내버스 회사 두 곳을 상대로 낸 통상임금 소송에서 기사들의 청구를 일부 받아들였습니다.",
+          "whyItMatters": "두 회사가 추가로 지급할 임금은 총 121억 6천만 원입니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "피의자 신상을 공개"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "세종경찰청 심의위원회가 중학교 교직원 1명이 숨지고 1명이 중상을 입은 사건의 피의자 신상을 공개하기로 했습니다.",
+            "editionId": "2026-12-01-pm",
+            "storyId": "sejong-school-support-20261201"
+          },
+          "id": "sejong-school-disclosure-20261204",
+          "keyFacts": {
+            "detail": "심의위는 범죄 예방과 재범 방지 등 공익상 필요가 있다고 판단했습니다.",
+            "result": "세종경찰청 심의위원회가 중학교 교직원 1명이 숨지고 1명이 중상을 입은 사건의 피의자 신상을 공개하기로 했습니다."
+          },
+          "publishedAt": "2026-12-04T16:12:08+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/photo/yna/YH/2026/12/02/PYH2026120211980006301_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-04T16:12:08+09:00",
+              "title": "세종시 중학교 무단침입 후 흉기난동 피의자, 신상 공개 결정 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261204132900063",
+              "verifiedAt": "2026-12-04T21:06:34.265706+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261204132900063",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 96,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "심의위는 범죄 예방과 재범 방지 등 공익상 필요가 있다고 판단했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/photo/yna/YH/2026/12/02/PYH2026120211980006301_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-04T16:12:08+09:00",
+              "title": "세종시 중학교 무단침입 후 흉기난동 피의자, 신상 공개 결정 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261204132900063",
+              "verifiedAt": "2026-12-04T21:06:34.265706+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "세종경찰청 심의위원회가 중학교 교직원 1명이 숨지고 1명이 중상을 입은 사건의 피의자 신상을 공개하기로 했습니다.",
+            "심의위는 범죄 예방과 재범 방지 등 공익상 필요가 있다고 판단했습니다."
+          ],
+          "timeline": {
+            "change": "세종경찰청 심의위원회가 중학교 교직원 1명이 숨지고 1명이 중상을 입은 사건의 피의자 신상을 공개하기로 했습니다.",
+            "eventDate": "2026-12-04",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "sejong-school-attack-20261130",
+            "issueTitle": "세종 중학교 교직원 2명 중상…경찰, 전직 교육청 직원 체포",
+            "stage": "보도"
+          },
+          "title": "세종 중학교 피습 사건, 경찰이 피의자 신상 공개 결정",
+          "topicKey": "sejong-school-attack-20261130",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "세종경찰청 심의위원회가 중학교 교직원 1명이 숨지고 1명이 중상을 입은 사건의 피의자 신상을 공개하기로 했습니다.",
+          "whyItMatters": "심의위는 범죄 예방과 재범 방지 등 공익상 필요가 있다고 판단했습니다."
+        },
+        {
+          "category": "사법",
+          "emphasis": [
+            "사법권 독립"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "전국 법원장들이 대법원에서 열린 회의에서 사법권 독립 문제를 논의하기로 했습니다.",
+            "editionId": "2026-11-30-pm",
+            "storyId": "judges-impeachment-statement-20261130"
+          },
+          "id": "court-leaders-independence-20261204",
+          "keyFacts": {
+            "detail": "조희대 대법원장 탄핵 추진에 대한 입장을 낼 가능성도 제기됐습니다.",
+            "result": "전국 법원장들이 대법원에서 열린 회의에서 사법권 독립 문제를 논의하기로 했습니다."
+          },
+          "publishedAt": "2026-12-04T16:16:59+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/yna/YH/2026/12/04/PYH2026120411860001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-04T16:16:59+09:00",
+              "title": "전국 법원장들 '사법권 독립' 논의키로…曺탄핵 입장 낼 듯(종합2보) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261204097852004",
+              "verifiedAt": "2026-12-04T21:06:34.365782+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261204097852004",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 95,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "조희대 대법원장 탄핵 추진에 대한 입장을 낼 가능성도 제기됐습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/yna/YH/2026/12/04/PYH2026120411860001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-04T16:16:59+09:00",
+              "title": "전국 법원장들 '사법권 독립' 논의키로…曺탄핵 입장 낼 듯(종합2보) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261204097852004",
+              "verifiedAt": "2026-12-04T21:06:34.365782+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "전국 법원장들이 대법원에서 열린 회의에서 사법권 독립 문제를 논의하기로 했습니다.",
+            "조희대 대법원장 탄핵 추진에 대한 입장을 낼 가능성도 제기됐습니다."
+          ],
+          "timeline": {
+            "change": "전국 법원장들이 대법원에서 열린 회의에서 사법권 독립 문제를 논의하기로 했습니다.",
+            "eventDate": "2026-12-04",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "cho-hee-dae-impeachment-2026",
+            "issueTitle": "조희대 대법원장 탄핵 추진",
+            "stage": "보도"
+          },
+          "title": "전국 법원장회의, 사법권 독립 논의",
+          "topicKey": "cho-hee-dae-impeachment",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "전국 법원장들이 대법원에서 열린 회의에서 사법권 독립 문제를 논의하기로 했습니다.",
+          "whyItMatters": "조희대 대법원장 탄핵 추진에 대한 입장을 낼 가능성도 제기됐습니다."
+        },
+        {
+          "category": "행정",
+          "emphasis": [
+            "법적 대응을 예고"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "audit-staff-response-20261204",
+          "keyFacts": {
+            "detail": "직원들은 입장문에서 정치감사나 표적 감사가 아니었다고 주장했습니다.",
+            "result": "과거 정부의 부동산 통계 조작 의혹 감사에 참여했다가 징계받은 감사원 직원 9명이 법적 대응을 예고했습니다."
+          },
+          "publishedAt": "2026-12-04T15:20:01+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/cms/2020/08/06/46/PCM20200806000146990_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-04T15:20:01+09:00",
+              "title": "감사원 직원 9명, '文정부 통계조작 감사 징계'에 \"불법·부당\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261204110900001",
+              "verifiedAt": "2026-12-04T21:06:34.434907+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261204110900001",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 94,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "직원들은 입장문에서 정치감사나 표적 감사가 아니었다고 주장했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/cms/2020/08/06/46/PCM20200806000146990_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-04T15:20:01+09:00",
+              "title": "감사원 직원 9명, '文정부 통계조작 감사 징계'에 \"불법·부당\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261204110900001",
+              "verifiedAt": "2026-12-04T21:06:34.434907+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "과거 정부의 부동산 통계 조작 의혹 감사에 참여했다가 징계받은 감사원 직원 9명이 법적 대응을 예고했습니다.",
+            "직원들은 입장문에서 정치감사나 표적 감사가 아니었다고 주장했습니다."
+          ],
+          "timeline": {
+            "change": "과거 정부의 부동산 통계 조작 의혹 감사에 참여했다가 징계받은 감사원 직원 9명이 법적 대응을 예고했습니다.",
+            "eventDate": "2026-12-04",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "audit-staff-response-20261204",
+            "issueTitle": "감사원 직원 9명, 부동산 통계 감사 징계에 법적 대응 예고",
+            "stage": "보도"
+          },
+          "title": "감사원 직원 9명, 부동산 통계 감사 징계에 법적 대응 예고",
+          "topicKey": "audit-staff-response-20261204",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "과거 정부의 부동산 통계 조작 의혹 감사에 참여했다가 징계받은 감사원 직원 9명이 법적 대응을 예고했습니다.",
+          "whyItMatters": "직원들은 입장문에서 정치감사나 표적 감사가 아니었다고 주장했습니다."
+        },
+        {
+          "category": "스포츠",
+          "emphasis": [
+            "공동 실무팀"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "football-election-joint-taskforce-20261204",
+          "keyFacts": {
+            "detail": "국제 축구기구와 국내 체육기구가 선거제도를 함께 검토하게 됐습니다.",
+            "result": "국제축구연맹과 아시아축구연맹, 대한체육회가 대한축구협회 선거제도를 살펴볼 공동 실무팀을 만들기로 했습니다."
+          },
+          "publishedAt": "2026-12-04T14:54:23+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/photo/yna/YH/2026/12/04/PYH2026120407400001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-04T14:54:23+09:00",
+              "title": "FIFA·AFC-대한체육회, 축구협회 선거제도 공동 TF 만들기로(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261204098151007",
+              "verifiedAt": "2026-12-04T21:06:34.509829+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261204098151007",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 93,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "국제 축구기구와 국내 체육기구가 선거제도를 함께 검토하게 됐습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/photo/yna/YH/2026/12/04/PYH2026120407400001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-04T14:54:23+09:00",
+              "title": "FIFA·AFC-대한체육회, 축구협회 선거제도 공동 TF 만들기로(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261204098151007",
+              "verifiedAt": "2026-12-04T21:06:34.509829+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "국제축구연맹과 아시아축구연맹, 대한체육회가 대한축구협회 선거제도를 살펴볼 공동 실무팀을 만들기로 했습니다.",
+            "국제 축구기구와 국내 체육기구가 선거제도를 함께 검토하게 됐습니다."
+          ],
+          "timeline": {
+            "change": "국제축구연맹과 아시아축구연맹, 대한체육회가 대한축구협회 선거제도를 살펴볼 공동 실무팀을 만들기로 했습니다.",
+            "eventDate": "2026-12-04",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "football-election-joint-taskforce-20261204",
+            "issueTitle": "FIFA·AFC·대한체육회, 축구협회 선거제도 공동 검토",
+            "stage": "보도"
+          },
+          "title": "FIFA·AFC·대한체육회, 축구협회 선거제도 공동 검토",
+          "topicKey": "football-election-joint-taskforce-20261204",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "국제축구연맹과 아시아축구연맹, 대한체육회가 대한축구협회 선거제도를 살펴볼 공동 실무팀을 만들기로 했습니다.",
+          "whyItMatters": "국제 축구기구와 국내 체육기구가 선거제도를 함께 검토하게 됐습니다."
+        }
+      ],
+      "timezone": "Asia/Seoul"
+    },
+    "operationId": "publish-news-2026-12-04-pm",
+    "schemaVersion": 1
+  },
+  "recordedAt": "2026-12-04T21:06:46.388592+09:00",
+  "result": {
+    "id": "2026-12-04-pm",
+    "operationId": "publish-news-2026-12-04-pm",
+    "recordedAt": "2026-12-04T21:06:46.388592+09:00",
+    "sha256": "f9960334cd6f236de23c6f61b4ab41d5dea09ecf8ea6f474f1358a3951449820",
+    "windowId": "2026-12-04-pm"
+  }
+}
