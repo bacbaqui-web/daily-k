@@ -1,0 +1,597 @@
+{
+  "activatedAt": "2026-10-09T12:20:40.979182+09:00",
+  "channel": "news",
+  "checks": [],
+  "empty": false,
+  "finalizedAt": "2026-12-04T09:26:51.705900+09:00",
+  "id": "2026-12-04-am",
+  "items": [],
+  "news": {
+    "brief": {
+      "cutoffAt": "2026-12-04T09:00:00+09:00",
+      "date": "2026-12-04",
+      "edition": "am",
+      "events": [],
+      "generatedAt": "2026-12-04T09:25:59.171387+09:00",
+      "generationMode": "codex-cli",
+      "id": "2026-12-04-am",
+      "intro": "12월 4일 아침 주요 뉴스입니다.",
+      "keywords": [
+        "엔비디아",
+        "엔화",
+        "비트코인"
+      ],
+      "overview": [
+        "젠슨 황 엔비디아 최고경영자가 상원 공개 청문회에서 자사 칩을 탑재한 컴퓨터의 중국 밀반입을 인정했습니다.",
+        "엔화가 달러 대비 4개월 만에 최저 수준으로 떨어졌고, 비트코인은 암호 보안 우려 속에 5만 달러선까지 내려갔습니다."
+      ],
+      "schemaVersion": 1,
+      "stories": [
+        {
+          "category": "통상·기술",
+          "emphasis": [
+            "미국 상원 공개 청문회"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "b9a4ec222a977d7c700d2ec59836611ee5663ea28a5323e161c88a9f2e3e5cbb",
+          "followUp": {
+            "delta": "젠슨 황 엔비디아 최고경영자가 미국 상원 공개 청문회에서 자사 칩을 탑재한 컴퓨터가 중국으로 밀반입되고 있다고 본다고 말했습니다.",
+            "editionId": "2026-12-03-am",
+            "storyId": "rubio-ai-chip-diversion-20261203"
+          },
+          "id": "huang-public-chip-testimony-20261204",
+          "keyFacts": {
+            "detail": "전날 미국 국무장관이 책임 규명을 요구한 뒤 나온 공개 증언입니다. 황 CEO는 제기된 다른 의혹 대부분은 부인했습니다.",
+            "result": "젠슨 황 엔비디아 최고경영자가 미국 상원 공개 청문회에서 자사 칩을 탑재한 컴퓨터가 중국으로 밀반입되고 있다고 본다고 말했습니다."
+          },
+          "publishedAt": "2026-12-04T01:42:20+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/ap/2026/12/04/PAP20261204018801009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-04T01:42:20+09:00",
+              "title": "젠슨황, 엔비디아칩 중국 밀반입 공개 인정…의혹 대부분은 부인 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261204002100071",
+              "verifiedAt": "2026-12-04T09:25:58.279825+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261204002100071",
+          "score": 95.5,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 100,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "전날 미국 국무장관이 책임 규명을 요구한 뒤 나온 공개 증언입니다. 황 CEO는 제기된 다른 의혹 대부분은 부인했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/ap/2026/12/04/PAP20261204018801009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-04T01:42:20+09:00",
+              "title": "젠슨황, 엔비디아칩 중국 밀반입 공개 인정…의혹 대부분은 부인 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261204002100071",
+              "verifiedAt": "2026-12-04T09:25:58.279825+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "젠슨 황 엔비디아 최고경영자가 미국 상원 공개 청문회에서 자사 칩을 탑재한 컴퓨터가 중국으로 밀반입되고 있다고 본다고 말했습니다.",
+            "전날 미국 국무장관이 책임 규명을 요구한 뒤 나온 공개 증언입니다. 황 CEO는 제기된 다른 의혹 대부분은 부인했습니다."
+          ],
+          "timeline": {
+            "change": "젠슨 황 엔비디아 최고경영자가 미국 상원 공개 청문회에서 자사 칩을 탑재한 컴퓨터가 중국으로 밀반입되고 있다고 본다고 말했습니다.",
+            "eventDate": "2026-12-03",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "rubio-ai-chip-diversion-20261203",
+            "issueTitle": "미 국무장관, 엔비디아 칩 중국 유입 의혹에 책임 규명 요구",
+            "stage": "보도"
+          },
+          "title": "젠슨 황, 상원 청문회서 엔비디아 칩 중국 밀반입 인정",
+          "topicKey": "rubio-ai-chip-diversion-20261203",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "젠슨 황 엔비디아 최고경영자가 미국 상원 공개 청문회에서 자사 칩을 탑재한 컴퓨터가 중국으로 밀반입되고 있다고 본다고 말했습니다.",
+          "whyItMatters": "전날 미국 국무장관이 책임 규명을 요구한 뒤 나온 공개 증언입니다. 황 CEO는 제기된 다른 의혹 대부분은 부인했습니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "4개월 만에 최저"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "69ae6c9d7321371c6564f3cd147906f696cc01d1bdddfbeda16a50e38887b780",
+          "id": "yen-us-japan-talks-20261204",
+          "keyFacts": {
+            "detail": "미국과 일본 재무장관은 화상 회담에서 외환시장 안정을 위해 긴밀히 협력하겠다는 뜻을 재확인했습니다.",
+            "result": "엔화 가치가 달러 대비 4개월 만에 최저 수준으로 떨어졌습니다."
+          },
+          "publishedAt": "2026-12-04T03:49:40+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204004000072_03_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-04T03:49:40+09:00",
+              "title": "엔화 4개월만에 최저에 美日 공조 재확인…\"저평가 바람직 안해\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261204004000072",
+              "verifiedAt": "2026-12-04T09:25:59.165763+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261204004000072",
+          "score": 95.15,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 99,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "미국과 일본 재무장관은 화상 회담에서 외환시장 안정을 위해 긴밀히 협력하겠다는 뜻을 재확인했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204004000072_03_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-04T03:49:40+09:00",
+              "title": "엔화 4개월만에 최저에 美日 공조 재확인…\"저평가 바람직 안해\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261204004000072",
+              "verifiedAt": "2026-12-04T09:25:59.165763+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "엔화 가치가 달러 대비 4개월 만에 최저 수준으로 떨어졌습니다.",
+            "미국과 일본 재무장관은 화상 회담에서 외환시장 안정을 위해 긴밀히 협력하겠다는 뜻을 재확인했습니다."
+          ],
+          "timeline": {
+            "change": "엔화 가치가 달러 대비 4개월 만에 최저 수준으로 떨어졌습니다.",
+            "eventDate": "2026-12-03",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "yen-us-japan-talks-20261204",
+            "issueTitle": "엔화 4개월 만에 최저…미·일 외환시장 공조 재확인",
+            "stage": "보도"
+          },
+          "title": "엔화 4개월 만에 최저…미·일 외환시장 공조 재확인",
+          "topicKey": "yen-us-japan-talks-20261204",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "엔화 가치가 달러 대비 4개월 만에 최저 수준으로 떨어졌습니다.",
+          "whyItMatters": "미국과 일본 재무장관은 화상 회담에서 외환시장 안정을 위해 긴밀히 협력하겠다는 뜻을 재확인했습니다."
+        },
+        {
+          "category": "금융",
+          "emphasis": [
+            "5만 달러선"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "4aab803e1c3c037878de513b6ddde83a83cb1cd90b3b77f06fae604f6cb4c213",
+          "id": "bitcoin-selloff-20261204",
+          "keyFacts": {
+            "detail": "인공지능과 양자컴퓨터의 발전이 기존 암호 체계에 미칠 영향을 두고 나온 보안 경고가 투자심리를 위축시켰습니다.",
+            "result": "비트코인 가격이 5만 달러선까지 떨어졌습니다."
+          },
+          "publishedAt": "2026-12-04T03:36:22+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/reuters/2026/12/03/PRU20261203359301009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-04T03:36:22+09:00",
+              "title": "비트코인 5만달러선까지 추락…美 양자·AI 보안경고에 시장공포 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261204003700091",
+              "verifiedAt": "2026-12-04T09:25:58.270960+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261204003700091",
+          "score": 94.8,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 98,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "인공지능과 양자컴퓨터의 발전이 기존 암호 체계에 미칠 영향을 두고 나온 보안 경고가 투자심리를 위축시켰습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/reuters/2026/12/03/PRU20261203359301009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-04T03:36:22+09:00",
+              "title": "비트코인 5만달러선까지 추락…美 양자·AI 보안경고에 시장공포 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261204003700091",
+              "verifiedAt": "2026-12-04T09:25:58.270960+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "비트코인 가격이 5만 달러선까지 떨어졌습니다.",
+            "인공지능과 양자컴퓨터의 발전이 기존 암호 체계에 미칠 영향을 두고 나온 보안 경고가 투자심리를 위축시켰습니다."
+          ],
+          "timeline": {
+            "change": "비트코인 가격이 5만 달러선까지 떨어졌습니다.",
+            "eventDate": "2026-12-03",
+            "eventEndDate": null,
+            "eventTimezone": "America/Los_Angeles",
+            "issueId": "bitcoin-selloff-20261204",
+            "issueTitle": "비트코인, 암호 보안 우려에 5만 달러선까지 하락",
+            "stage": "보도"
+          },
+          "title": "비트코인, 암호 보안 우려에 5만 달러선까지 하락",
+          "topicKey": "bitcoin-selloff-20261204",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "비트코인 가격이 5만 달러선까지 떨어졌습니다.",
+          "whyItMatters": "인공지능과 양자컴퓨터의 발전이 기존 암호 체계에 미칠 영향을 두고 나온 보안 경고가 투자심리를 위축시켰습니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "폴란드에 직접 반응"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "5fedc80470b506089f3711083cfd24aa2a81fcc96e7ad1706c7971cb41990ab4",
+          "followUp": {
+            "delta": "러시아는 나토 회원국으로 향하는 러시아 미사일을 우크라이나 영공에서 격추해야 한다는 폴란드 쪽 주장에 공개 경고했습니다.",
+            "editionId": "2026-12-03-am",
+            "storyId": "rubio-nato-spillover-20261203"
+          },
+          "id": "russia-poland-warning-20261204",
+          "keyFacts": {
+            "detail": "미국 국무장관이 우크라이나 전쟁의 나토 확산 가능성을 언급한 뒤 러시아가 폴란드에 직접 반응했습니다.",
+            "result": "러시아는 나토 회원국으로 향하는 러시아 미사일을 우크라이나 영공에서 격추해야 한다는 폴란드 쪽 주장에 공개 경고했습니다."
+          },
+          "publishedAt": "2026-12-04T00:36:07+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/photo/etc/ta/2026/12/02/PTA20261202024501009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-04T00:36:07+09:00",
+              "title": "\"우크라 영공서 러 미사일 격추 안돼\"…러, 폴란드에 경고(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261203192151109",
+              "verifiedAt": "2026-12-04T09:25:59.166244+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261203192151109",
+          "score": 94.45,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 97,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "미국 국무장관이 우크라이나 전쟁의 나토 확산 가능성을 언급한 뒤 러시아가 폴란드에 직접 반응했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/photo/etc/ta/2026/12/02/PTA20261202024501009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-04T00:36:07+09:00",
+              "title": "\"우크라 영공서 러 미사일 격추 안돼\"…러, 폴란드에 경고(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261203192151109",
+              "verifiedAt": "2026-12-04T09:25:59.166244+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "러시아는 나토 회원국으로 향하는 러시아 미사일을 우크라이나 영공에서 격추해야 한다는 폴란드 쪽 주장에 공개 경고했습니다.",
+            "미국 국무장관이 우크라이나 전쟁의 나토 확산 가능성을 언급한 뒤 러시아가 폴란드에 직접 반응했습니다."
+          ],
+          "timeline": {
+            "change": "러시아는 나토 회원국으로 향하는 러시아 미사일을 우크라이나 영공에서 격추해야 한다는 폴란드 쪽 주장에 공개 경고했습니다.",
+            "eventDate": "2026-12-03",
+            "eventEndDate": null,
+            "eventTimezone": "Europe/Moscow",
+            "issueId": "rubio-nato-spillover-20261203",
+            "issueTitle": "루비오, 우크라이나 전쟁의 나토 확산 위험 경고",
+            "stage": "보도"
+          },
+          "title": "러시아, 우크라이나 영공서 미사일 격추 주장한 폴란드에 경고",
+          "topicKey": "rubio-nato-spillover-20261203",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "러시아는 나토 회원국으로 향하는 러시아 미사일을 우크라이나 영공에서 격추해야 한다는 폴란드 쪽 주장에 공개 경고했습니다.",
+          "whyItMatters": "미국 국무장관이 우크라이나 전쟁의 나토 확산 가능성을 언급한 뒤 러시아가 폴란드에 직접 반응했습니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "공격했다고 주장"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "e932f19915019157a575b05aab693472321fefa85f4013f76ecc6b4c0086c6bc",
+          "id": "saudi-houthi-claim-20261204",
+          "keyFacts": {
+            "detail": "시리아 국방부는 별도로 사우디 해군기지에서 훈련을 참관하던 자국 장교들이 사고로 숨졌다고 밝혔습니다. 두 발표 사이의 관련성은 확인되지 않았습니다.",
+            "result": "예멘 후티 반군은 3일 사우디아라비아의 공항과 에너지·군사 시설을 공격했다고 주장했습니다."
+          },
+          "publishedAt": "2026-12-04T01:50:41+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/etc/epa/2026/12/01/PEP20261201021001009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-04T01:50:41+09:00",
+              "title": "후티 반군 \"사우디 군기지·송유관·리야드 공항 타격\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261204002300079",
+              "verifiedAt": "2026-12-04T09:25:58.571704+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261204002300079",
+          "score": 94.1,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 96,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "시리아 국방부는 별도로 사우디 해군기지에서 훈련을 참관하던 자국 장교들이 사고로 숨졌다고 밝혔습니다. 두 발표 사이의 관련성은 확인되지 않았습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/etc/epa/2026/12/01/PEP20261201021001009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-04T01:50:41+09:00",
+              "title": "후티 반군 \"사우디 군기지·송유관·리야드 공항 타격\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261204002300079",
+              "verifiedAt": "2026-12-04T09:25:58.571704+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "예멘 후티 반군은 3일 사우디아라비아의 공항과 에너지·군사 시설을 공격했다고 주장했습니다.",
+            "시리아 국방부는 별도로 사우디 해군기지에서 훈련을 참관하던 자국 장교들이 사고로 숨졌다고 밝혔습니다. 두 발표 사이의 관련성은 확인되지 않았습니다."
+          ],
+          "timeline": {
+            "change": "예멘 후티 반군은 3일 사우디아라비아의 공항과 에너지·군사 시설을 공격했다고 주장했습니다.",
+            "eventDate": "2026-12-03",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Riyadh",
+            "issueId": "saudi-houthi-claim-20261204",
+            "issueTitle": "후티, 사우디 시설 공격 주장…피해 확인은 엇갈려",
+            "stage": "보도"
+          },
+          "title": "후티, 사우디 시설 공격 주장…피해 확인은 엇갈려",
+          "topicKey": "saudi-houthi-claim-20261204",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "예멘 후티 반군은 3일 사우디아라비아의 공항과 에너지·군사 시설을 공격했다고 주장했습니다.",
+          "whyItMatters": "시리아 국방부는 별도로 사우디 해군기지에서 훈련을 참관하던 자국 장교들이 사고로 숨졌다고 밝혔습니다. 두 발표 사이의 관련성은 확인되지 않았습니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "55.8"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "9da905488c7b1d45c993b7df48efd737223de9068523cf933b26e0cb64c19c20",
+          "id": "us-services-ism-20261204",
+          "keyFacts": {
+            "detail": "고용지수는 48.9로 내려 석 달 만에 위축 구간에 들어갔습니다.",
+            "result": "미국 공급관리협회가 발표한 11월 서비스업 구매관리자지수는 55.8로 전월보다 1.3포인트 올랐습니다."
+          },
+          "publishedAt": "2026-12-04T01:33:50+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204001800072_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-04T01:33:50+09:00",
+              "title": "美 11월 서비스업 PMI 55.8…9개월 만에 최고 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261204001800072",
+              "verifiedAt": "2026-12-04T09:25:59.066001+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261204001800072",
+          "score": 93.75,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 95,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "고용지수는 48.9로 내려 석 달 만에 위축 구간에 들어갔습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204001800072_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-04T01:33:50+09:00",
+              "title": "美 11월 서비스업 PMI 55.8…9개월 만에 최고 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261204001800072",
+              "verifiedAt": "2026-12-04T09:25:59.066001+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "미국 공급관리협회가 발표한 11월 서비스업 구매관리자지수는 55.8로 전월보다 1.3포인트 올랐습니다.",
+            "고용지수는 48.9로 내려 석 달 만에 위축 구간에 들어갔습니다."
+          ],
+          "timeline": {
+            "change": "미국 공급관리협회가 발표한 11월 서비스업 구매관리자지수는 55.8로 전월보다 1.3포인트 올랐습니다.",
+            "eventDate": "2026-12-03",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "us-services-ism-20261204",
+            "issueTitle": "미국 서비스업 지수 55.8…9개월 만에 최고",
+            "stage": "보도"
+          },
+          "title": "미국 서비스업 지수 55.8…9개월 만에 최고",
+          "topicKey": "us-services-ism-20261204",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "미국 공급관리협회가 발표한 11월 서비스업 구매관리자지수는 55.8로 전월보다 1.3포인트 올랐습니다.",
+          "whyItMatters": "고용지수는 48.9로 내려 석 달 만에 위축 구간에 들어갔습니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "현직 시장 5명"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "bc02d49c814523d191e5f2daf9aba0f4a862312d554e7ddbb866aa9158000107",
+          "id": "mexico-mayors-arrests-20261204",
+          "keyFacts": {
+            "detail": "검거 대상에는 현직 시장 5명이 포함됐습니다.",
+            "result": "멕시코 연방정부가 범죄조직과 결탁해 주민에게 금품을 뜯어낸 혐의로 멕시코주 고위 공무원 13명을 검거했습니다."
+          },
+          "publishedAt": "2026-12-04T01:18:33+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204001500087_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-04T01:18:33+09:00",
+              "title": "멕시코 정부, 범죄조직과 결탁한 현직 시장 5명 체포 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261204001500087",
+              "verifiedAt": "2026-12-04T09:25:58.976618+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261204001500087",
+          "score": 93.4,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 94,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "검거 대상에는 현직 시장 5명이 포함됐습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204001500087_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-04T01:18:33+09:00",
+              "title": "멕시코 정부, 범죄조직과 결탁한 현직 시장 5명 체포 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261204001500087",
+              "verifiedAt": "2026-12-04T09:25:58.976618+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "멕시코 연방정부가 범죄조직과 결탁해 주민에게 금품을 뜯어낸 혐의로 멕시코주 고위 공무원 13명을 검거했습니다.",
+            "검거 대상에는 현직 시장 5명이 포함됐습니다."
+          ],
+          "timeline": {
+            "change": "멕시코 연방정부가 범죄조직과 결탁해 주민에게 금품을 뜯어낸 혐의로 멕시코주 고위 공무원 13명을 검거했습니다.",
+            "eventDate": "2026-12-03",
+            "eventEndDate": null,
+            "eventTimezone": "America/Mexico_City",
+            "issueId": "mexico-mayors-arrests-20261204",
+            "issueTitle": "멕시코, 범죄조직 결탁 혐의로 현직 시장 5명 체포",
+            "stage": "보도"
+          },
+          "title": "멕시코, 범죄조직 결탁 혐의로 현직 시장 5명 체포",
+          "topicKey": "mexico-mayors-arrests-20261204",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "멕시코 연방정부가 범죄조직과 결탁해 주민에게 금품을 뜯어낸 혐의로 멕시코주 고위 공무원 13명을 검거했습니다.",
+          "whyItMatters": "검거 대상에는 현직 시장 5명이 포함됐습니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "후임을 지명"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "f81cfb1a1944fce77bebd51c53e3e5c2fba281fb2bb56bc7553d0d36e8f0574f",
+          "id": "nobel-committee-seat-20261204",
+          "keyFacts": {
+            "detail": "트럼프 미국 대통령은 위원회가 정치적 영향을 받고 있다고 주장했습니다.",
+            "result": "노르웨이 의회가 요르겐 바트네 프뤼드네스 노벨위원회 위원장의 위원 임기를 갱신하지 않고 후임을 지명했다고 뉴욕타임스가 보도했습니다."
+          },
+          "publishedAt": "2026-12-04T00:07:10+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/etc/inner/KR/2026/12/03/AKR20261203199900071_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-04T00:07:10+09:00",
+              "title": "트럼프, 노벨위원장 해임에 \"정치적 통제 입증…내 수상 막아\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261203199900071",
+              "verifiedAt": "2026-12-04T09:25:58.974692+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261203199900071",
+          "score": 93.05,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 93,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "트럼프 미국 대통령은 위원회가 정치적 영향을 받고 있다고 주장했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/etc/inner/KR/2026/12/03/AKR20261203199900071_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-04T00:07:10+09:00",
+              "title": "트럼프, 노벨위원장 해임에 \"정치적 통제 입증…내 수상 막아\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261203199900071",
+              "verifiedAt": "2026-12-04T09:25:58.974692+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "노르웨이 의회가 요르겐 바트네 프뤼드네스 노벨위원회 위원장의 위원 임기를 갱신하지 않고 후임을 지명했다고 뉴욕타임스가 보도했습니다.",
+            "트럼프 미국 대통령은 위원회가 정치적 영향을 받고 있다고 주장했습니다."
+          ],
+          "timeline": {
+            "change": "노르웨이 의회가 요르겐 바트네 프뤼드네스 노벨위원회 위원장의 위원 임기를 갱신하지 않고 후임을 지명했다고 뉴욕타임스가 보도했습니다.",
+            "eventDate": "2026-12-03",
+            "eventEndDate": null,
+            "eventTimezone": "Europe/Oslo",
+            "issueId": "nobel-committee-seat-20261204",
+            "issueTitle": "노르웨이 의회, 노벨위원회 위원장 위원 임기 갱신 않기로",
+            "stage": "보도"
+          },
+          "title": "노르웨이 의회, 노벨위원회 위원장 위원 임기 갱신 않기로",
+          "topicKey": "nobel-committee-seat-20261204",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "노르웨이 의회가 요르겐 바트네 프뤼드네스 노벨위원회 위원장의 위원 임기를 갱신하지 않고 후임을 지명했다고 뉴욕타임스가 보도했습니다.",
+          "whyItMatters": "트럼프 미국 대통령은 위원회가 정치적 영향을 받고 있다고 주장했습니다."
+        }
+      ],
+      "timezone": "Asia/Seoul"
+    },
+    "recordedAt": "2026-12-04T09:26:51.705900+09:00",
+    "revision": 1
+  },
+  "newsInputSha256": "2a13f163520114ec6b9a80d9cf4fcde98ec36aa67b43efdc5732c8a3c0b36d8f",
+  "opensAt": "2026-12-03T21:00:00+09:00",
+  "publicationMode": "single-run",
+  "scheduledFor": "2026-12-04T09:00:00+09:00",
+  "schemaVersion": 1,
+  "status": "finalized",
+  "timezone": "Asia/Seoul"
+}
