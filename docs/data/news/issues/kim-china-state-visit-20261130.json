@@ -310,10 +310,63 @@
       "supersededBy": [],
       "title": "외교차관 “중국이 북한 핵 보유 용인했다고 보지 않아”",
       "uncertainty": "후속 발표를 확인할 필요가 있습니다."
+    },
+    {
+      "briefingPath": "2026-12-05/am.json",
+      "category": "외교",
+      "change": "도널드 트럼프 미국 대통령은 북중 정상회담에 관한 질문에 “우린 만날 것”이라고 답했습니다.",
+      "correctionOf": null,
+      "coveredAt": "2026-12-05T09:00:21.758738+09:00",
+      "coveredOn": "2026-12-05",
+      "edition": "am",
+      "editionDate": "2026-12-05",
+      "editionId": "2026-12-05-am",
+      "eventAt": null,
+      "eventDate": "2026-12-04",
+      "eventEndDate": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "eventTimezone": "America/New_York",
+      "followUp": {
+        "delta": "도널드 트럼프 미국 대통령은 북중 정상회담에 관한 질문에 “우린 만날 것”이라고 답했습니다.",
+        "editionId": "2026-12-03-pm",
+        "storyId": "rok-nuclear-assessment-after-summit-20261203"
+      },
+      "id": "2026-12-05-am/trump-remarks-after-kim-xi-20261205",
+      "keyFacts": {
+        "detail": "트럼프 대통령은 구체적인 회담 상대나 일정은 밝히지 않았습니다.",
+        "result": "도널드 트럼프 미국 대통령은 북중 정상회담에 관한 질문에 “우린 만날 것”이라고 답했습니다."
+      },
+      "previous": {
+        "editionId": "2026-12-03-pm",
+        "storyId": "rok-nuclear-assessment-after-summit-20261203"
+      },
+      "publishedAt": "2026-12-05T00:14:14+09:00",
+      "sources": [
+        {
+          "imageUrl": "https://img6.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204178000071_01_i_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-05T00:14:14+09:00",
+          "title": "트럼프, '북중회담' 물음에 대뜸 \"우린 만날 것\" 딱 한마디 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261204178000071",
+          "verifiedAt": "2026-12-05T09:00:21.647706+09:00"
+        }
+      ],
+      "stage": "보도",
+      "status": "보도",
+      "storyId": "trump-remarks-after-kim-xi-20261205",
+      "summary": [
+        "도널드 트럼프 미국 대통령은 북중 정상회담에 관한 질문에 “우린 만날 것”이라고 답했습니다.",
+        "트럼프 대통령은 구체적인 회담 상대나 일정은 밝히지 않았습니다."
+      ],
+      "supersededBy": [],
+      "title": "트럼프, 북중 회담 질문에 “우린 만날 것”",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다."
     }
   ],
   "id": "kim-china-state-visit-20261130",
   "schemaVersion": 1,
   "title": "김정은 첫 중국 국빈 방문 공식 발표",
-  "updatedAt": "2026-12-04T21:06:34.510691+09:00"
+  "updatedAt": "2026-12-05T09:00:21.758738+09:00"
 }
