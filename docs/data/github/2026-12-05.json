@@ -1,0 +1,321 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "itemCount": 10,
+  "capturedAt": "2026-12-05T09:00:19.317658+09:00",
+  "recommendations": [
+    {
+      "repo": "penpot/penpot",
+      "title": "앱 화면 함께 디자인하기",
+      "reason": "누적 별 6만 개 이상. 앱 화면 초안을 그리고 팀과 같은 시안을 보며 수정할 수 있어요.",
+      "imageUrl": "https://avatars.githubusercontent.com/u/30179644?v=4"
+    },
+    {
+      "repo": "FreeCAD/FreeCAD",
+      "title": "치수를 바꿀 수 있는 3D 설계",
+      "reason": "누적 별 3만 개 이상. 치수를 바꿔가며 3D 프린터용 부품을 설계할 때 좋아요.",
+      "imageUrl": "https://avatars.githubusercontent.com/u/2306237?v=4"
+    },
+    {
+      "repo": "OpenShot/openshot-qt",
+      "title": "영상 자르고 자막 넣기",
+      "reason": "무료 편집기로 짧은 영상의 순서를 바꾸고 제목과 음악을 넣을 수 있어요.",
+      "imageUrl": "https://avatars.githubusercontent.com/u/5551888?v=4"
+    }
+  ],
+  "publishedAt": "2026-12-05T09:01:07.480950+09:00",
+  "rankingUrl": "https://github.com/trending?since=daily",
+  "intro": "GitHub 공식 일간 순위가 바뀌었습니다. 오늘 원본에 표시된 전체 10개입니다.",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "mattpocock/skills",
+      "title": "코딩 AI에 작업법 알려주기",
+      "summary": "코딩 AI가 요구사항을 정리하고 테스트를 쓰도록 안내하는 지침 모음입니다.",
+      "explanation": [
+        "코딩 AI가 요구사항을 정리하고 테스트를 쓰도록 안내하는 지침 모음입니다."
+      ],
+      "useCase": "코딩 AI가 요구사항을 정리하고 테스트를 쓰도록 안내하는 지침 모음입니다.",
+      "requirements": "스킬을 지원하는 코딩 도구에 추가합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/mattpocock/skills/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/mattpocock/skills",
+      "starsToday": 694,
+      "starsTotal": 339510,
+      "forks": 28689,
+      "language": "Shell",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-05/1.png",
+        "alt": "mattpocock/skills 소개 이미지",
+        "caption": "공식 저장소 소개 이미지",
+        "sourceUrl": "https://opengraph.githubassets.com/855467eb2d7aba6de1f200dc03d5160f01a31291134df81e3bbcaefe620403d1/mattpocock/skills"
+      }
+    },
+    {
+      "rank": 2,
+      "repo": "bitcoin/bitcoin",
+      "title": "비트코인 네트워크 연결하기",
+      "summary": "비트코인 거래와 블록을 검증하고 네트워크에 참여하는 프로그램입니다.",
+      "explanation": [
+        "비트코인 거래와 블록을 검증하고 네트워크에 참여하는 프로그램입니다."
+      ],
+      "useCase": "비트코인 거래와 블록을 검증하고 네트워크에 참여하는 프로그램입니다.",
+      "requirements": "전체 기록을 보관하려면 저장 공간이 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/bitcoin/bitcoin/master/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/bitcoin/bitcoin",
+      "starsToday": 49,
+      "starsTotal": 91018,
+      "forks": 39522,
+      "language": "C++",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-05/2.png",
+        "alt": "bitcoin/bitcoin 소개 이미지",
+        "caption": "공식 저장소 소개 이미지",
+        "sourceUrl": "https://opengraph.githubassets.com/d560c5d9af8a5e9d93b125ae8ca152b1e16b8768959e6e46de653df86ce49658/bitcoin/bitcoin"
+      }
+    },
+    {
+      "rank": 3,
+      "repo": "thesysdev/openui",
+      "title": "AI 답변에 화면 만들기",
+      "summary": "AI 답변에 글뿐 아니라 버튼이나 표 같은 화면 요소도 표시할 수 있게 돕는 개발 도구입니다.",
+      "explanation": [
+        "AI 답변에 글뿐 아니라 버튼이나 표 같은 화면 요소도 표시할 수 있게 돕는 개발 도구입니다."
+      ],
+      "useCase": "AI 답변에 글뿐 아니라 버튼이나 표 같은 화면 요소도 표시할 수 있게 돕는 개발 도구입니다.",
+      "requirements": "앱에 사용할 화면 요소와 연결 코드를 준비해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/thesysdev/openui/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/thesysdev/openui",
+      "starsToday": 231,
+      "starsTotal": 17167,
+      "forks": 1194,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-05/3.png",
+        "alt": "thesysdev/openui 소개 이미지",
+        "caption": "공식 저장소 소개 이미지",
+        "sourceUrl": "https://repository-images.githubusercontent.com/897268988/21cdb909-ce01-468d-85bd-bfc455e47ebc"
+      }
+    },
+    {
+      "rank": 4,
+      "repo": "andrewyng/openworker",
+      "title": "내 컴퓨터에 AI 작업 맡기기",
+      "summary": "데스크톱 앱에서 AI와 대화하고 로컬 작업을 맡길 수 있는 프로젝트입니다.",
+      "explanation": [
+        "데스크톱 앱에서 AI와 대화하고 로컬 작업을 맡길 수 있는 프로젝트입니다."
+      ],
+      "useCase": "데스크톱 앱에서 AI와 대화하고 로컬 작업을 맡길 수 있는 프로젝트입니다.",
+      "requirements": "설치 안내와 모델 연결 조건을 확인해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/andrewyng/openworker/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/andrewyng/openworker",
+      "starsToday": 297,
+      "starsTotal": 20400,
+      "forks": 2953,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-05/4.png",
+        "alt": "andrewyng/openworker 소개 이미지",
+        "caption": "공식 저장소 소개 이미지",
+        "sourceUrl": "https://opengraph.githubassets.com/3dd5a91a8e5bfdb4d28d584cd8c2bb112a842392e9c11918acc7223616c4129f/andrewyng/openworker"
+      }
+    },
+    {
+      "rank": 5,
+      "repo": "Universidade-Livre/ciencia-da-computacao",
+      "title": "컴퓨터과학 독학하기",
+      "summary": "프로그래밍과 컴퓨터과학을 순서대로 공부할 수 있게 강의와 자료를 모았습니다.",
+      "explanation": [
+        "프로그래밍과 컴퓨터과학을 순서대로 공부할 수 있게 강의와 자료를 모았습니다."
+      ],
+      "useCase": "프로그래밍과 컴퓨터과학을 순서대로 공부할 수 있게 강의와 자료를 모았습니다.",
+      "requirements": "학습 자료는 주로 포르투갈어입니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/Universidade-Livre/ciencia-da-computacao/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+      "starsToday": 59,
+      "starsTotal": 21302,
+      "forks": 1733,
+      "language": null,
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-05/5.png",
+        "alt": "Universidade-Livre/ciencia-da-computacao 소개 이미지",
+        "caption": "공식 저장소 소개 이미지",
+        "sourceUrl": "https://opengraph.githubassets.com/730df53d1638f75192f63e42e0682af68200ab30fb0563f37ae46fbaffc53941/Universidade-Livre/ciencia-da-computacao"
+      }
+    },
+    {
+      "rank": 6,
+      "repo": "ravindu644/Droidspaces-OSS",
+      "title": "안드로이드에서 리눅스 실행하기",
+      "summary": "안드로이드 기기 안에 별도의 리눅스 환경을 만들어 사용하는 도구입니다.",
+      "explanation": [
+        "안드로이드 기기 안에 별도의 리눅스 환경을 만들어 사용하는 도구입니다."
+      ],
+      "useCase": "안드로이드 기기 안에 별도의 리눅스 환경을 만들어 사용하는 도구입니다.",
+      "requirements": "기기와 커널이 프로젝트의 요구사항을 충족해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/ravindu644/Droidspaces-OSS/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/ravindu644/Droidspaces-OSS",
+      "starsToday": 135,
+      "starsTotal": 3067,
+      "forks": 353,
+      "language": "Kotlin",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-05/6.png",
+        "alt": "ravindu644/Droidspaces-OSS 소개 이미지",
+        "caption": "공식 저장소 소개 이미지",
+        "sourceUrl": "https://opengraph.githubassets.com/196043302336fe1c6eb86fdfe9aeb0929a10986227f8e2e8ec0747c5c678cba6/ravindu644/Droidspaces-OSS"
+      }
+    },
+    {
+      "rank": 7,
+      "repo": "Infisical/infisical",
+      "title": "팀의 비밀값 한곳에서 관리하기",
+      "summary": "앱에 필요한 비밀번호와 인증키를 팀이 한곳에서 관리하고 배포할 수 있게 돕습니다.",
+      "explanation": [
+        "앱에 필요한 비밀번호와 인증키를 팀이 한곳에서 관리하고 배포할 수 있게 돕습니다."
+      ],
+      "useCase": "앱에 필요한 비밀번호와 인증키를 팀이 한곳에서 관리하고 배포할 수 있게 돕습니다.",
+      "requirements": "호스팅 서비스를 쓰거나 서버를 직접 운영할 수 있습니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/Infisical/infisical/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/Infisical/infisical",
+      "starsToday": 66,
+      "starsTotal": 31341,
+      "forks": 2563,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-05/7.png",
+        "alt": "Infisical/infisical 소개 이미지",
+        "caption": "공식 저장소 소개 이미지",
+        "sourceUrl": "https://repository-images.githubusercontent.com/521655652/f4dfe248-8d79-4dc0-a1c7-a368961856f5"
+      }
+    },
+    {
+      "rank": 8,
+      "repo": "cursor/plugins",
+      "title": "Cursor에 새 도구 붙이기",
+      "summary": "Cursor에 업무 서비스와 작업 지침을 연결할 수 있는 확장 기능을 모았습니다.",
+      "explanation": [
+        "Cursor에 업무 서비스와 작업 지침을 연결할 수 있는 확장 기능을 모았습니다."
+      ],
+      "useCase": "Cursor에 업무 서비스와 작업 지침을 연결할 수 있는 확장 기능을 모았습니다.",
+      "requirements": "Cursor가 필요하며 외부 서비스마다 로그인이나 권한이 필요할 수 있습니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/cursor/plugins/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/cursor/plugins",
+      "starsToday": 279,
+      "starsTotal": 21645,
+      "forks": 2621,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-05/8.png",
+        "alt": "cursor/plugins 소개 이미지",
+        "caption": "공식 저장소 소개 이미지",
+        "sourceUrl": "https://avatars.githubusercontent.com/u/126759922?s=400&v=4"
+      }
+    },
+    {
+      "rank": 9,
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "title": "코딩 AI로 웹 화면 점검하기",
+      "summary": "코딩 AI가 Chrome에서 열어 본 페이지의 동작과 성능을 살피도록 연결하는 도구입니다.",
+      "explanation": [
+        "코딩 AI가 Chrome에서 열어 본 페이지의 동작과 성능을 살피도록 연결하는 도구입니다."
+      ],
+      "useCase": "코딩 AI가 Chrome에서 열어 본 페이지의 동작과 성능을 살피도록 연결하는 도구입니다.",
+      "requirements": "호환되는 Chrome과 연결 가능한 코딩 AI가 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/ChromeDevTools/chrome-devtools-mcp/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "starsToday": 158,
+      "starsTotal": 60596,
+      "forks": 4901,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-05/9.png",
+        "alt": "ChromeDevTools/chrome-devtools-mcp 소개 이미지",
+        "caption": "공식 저장소 소개 이미지",
+        "sourceUrl": "https://opengraph.githubassets.com/6c7baa7d46a1ca306938f063079f23b2e0098267d81287dbd7bc7ef2b8916b14/ChromeDevTools/chrome-devtools-mcp"
+      }
+    },
+    {
+      "rank": 10,
+      "repo": "TauricResearch/TradingAgents",
+      "title": "투자 분석 방식 실험하기",
+      "summary": "여러 AI 역할이 시장 자료를 나눠 보고 의견을 종합하는 연구용 예제입니다.",
+      "explanation": [
+        "여러 AI 역할이 시장 자료를 나눠 보고 의견을 종합하는 연구용 예제입니다."
+      ],
+      "useCase": "여러 AI 역할이 시장 자료를 나눠 보고 의견을 종합하는 연구용 예제입니다.",
+      "requirements": "모델과 데이터 제공처에 따라 인증키나 비용이 필요합니다. 투자 성과는 보장되지 않습니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/TauricResearch/TradingAgents/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "starsToday": 215,
+      "starsTotal": 125083,
+      "forks": 23915,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-05/10.png",
+        "alt": "TauricResearch/TradingAgents 소개 이미지",
+        "caption": "공식 저장소 소개 이미지",
+        "sourceUrl": "https://repository-images.githubusercontent.com/909213664/8cfc671d-b54b-400e-beab-8ef0bbf39aa1"
+      }
+    }
+  ]
+}
