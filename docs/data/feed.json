@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-06",
-  "collectedAt": "2026-12-05T23:21:47.175957+00:00",
+  "collectedAt": "2026-12-05T23:22:43.477482+00:00",
   "windowEnd": "2026-12-06T08:21:46.832232+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -6943,7 +6943,7 @@
     }
   ],
   "partialCommentPosts": 4,
-  "candidateCount": 0,
+  "candidateCount": 22,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
@@ -6970,6 +6970,53 @@
   },
   "mode": "snapshot",
   "comicPosts": [
+    {
+      "id": "aagag-1674991-0",
+      "url": "https://aagag.com/issue/?idx=1674991",
+      "source": "애객",
+      "title": "올드보이전에 박찬욱 감독이 실사화 하려던 만화.jpg",
+      "publishedAt": "2026-12-06T08:21:20+09:00",
+      "content": [
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/L9EzT.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/L9EzZ.webp",
+          "alt": ""
+        }
+      ],
+      "images": [
+        "https://i.aagag.com/o/L9EzT.webp",
+        "https://i.aagag.com/o/L9EzZ.webp"
+      ],
+      "videos": [],
+      "excerpt": "",
+      "reportedCommentCount": 0,
+      "commentsPartial": false,
+      "kCount": 0,
+      "commentCount": 0,
+      "laughingComments": 0,
+      "score": 0,
+      "kPerComment": 0.0,
+      "portalLinks": [],
+      "comments": [],
+      "commentsFetchedAt": "2026-12-06T08:22:37.023774+09:00",
+      "sourceTitles": [
+        "올드보이전에 박찬욱 감독이 실사화 하려던 만화.jpg",
+        "올드보이전에 박찬욱 감독이 실사화 하려던 만화.jpg",
+        "올드보이전에 박찬욱 감독이 실사화 하려던 만화.jpg",
+        "박찬욱 감독이 올드보이 이전에 영화화하고 싶었던 만화",
+        "올드보이 전에 박찬욱 감독이 실사화 하려던 만화.jpg"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 5,
+      "sourceTitlesFetchedAt": "2026-12-05T23:22:43.358949+00:00",
+      "collectedAt": "2026-12-06T08:22:43.358965+09:00",
+      "firstPublishedAt": "2026-12-05T23:22:43.656618+00:00"
+    },
     {
       "id": "aagag-1674969-0",
       "url": "https://aagag.com/issue/?idx=1674969",
