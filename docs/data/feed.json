@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-06",
-  "collectedAt": "2026-12-05T18:45:02.986362+00:00",
+  "collectedAt": "2026-12-05T18:46:10.765507+00:00",
   "windowEnd": "2026-12-06T03:45:02.555183+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -7966,7 +7966,7 @@
     }
   ],
   "partialCommentPosts": 2,
-  "candidateCount": 0,
+  "candidateCount": 22,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
@@ -7993,6 +7993,56 @@
   },
   "mode": "snapshot",
   "comicPosts": [
+    {
+      "id": "aagag-1674947-0",
+      "url": "https://aagag.com/issue/?idx=1674947",
+      "source": "애객",
+      "title": "후배에게 쐬주 사주는.manhwa",
+      "publishedAt": "2026-12-06T03:35:01+09:00",
+      "content": [
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/IQ3zr.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/IQ3zt.jpg",
+          "alt": ""
+        }
+      ],
+      "images": [
+        "https://i.aagag.com/o/IQ3zr.webp",
+        "https://i.aagag.com/o/IQ3zt.jpg"
+      ],
+      "videos": [],
+      "excerpt": "",
+      "reportedCommentCount": 0,
+      "commentsPartial": false,
+      "kCount": 0,
+      "commentCount": 0,
+      "laughingComments": 0,
+      "score": 0,
+      "kPerComment": 0.0,
+      "portalLinks": [],
+      "comments": [],
+      "commentsFetchedAt": "2026-12-06T03:45:57.252122+09:00",
+      "sourceTitles": [
+        "후배에게 술 사주는 선배.manhwa",
+        "후배에게 쐬주 사주는.manhwa",
+        "후배에게 쐬주 사주는.manhwa",
+        "후배에게 쐬주 사주는.manhwa",
+        "후배에게 쐬주 사주는.manhwa",
+        "후배에게 쐬주 사주는.manhwa",
+        "후배에게 쐬주 사주는.manhwa",
+        "후배에게 쐬주 사주는.manhwa"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 8,
+      "sourceTitlesFetchedAt": "2026-12-05T18:46:10.656608+00:00",
+      "collectedAt": "2026-12-06T03:46:10.656626+09:00",
+      "firstPublishedAt": "2026-12-05T18:46:10.900928+00:00"
+    },
     {
       "id": "aagag-1674906-0",
       "url": "https://aagag.com/issue/?idx=1674906",
