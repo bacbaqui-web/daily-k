@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-07",
-  "collectedAt": "2026-12-06T20:39:57.514886+00:00",
+  "collectedAt": "2026-12-06T20:41:59.539470+00:00",
   "windowEnd": "2026-12-07T05:39:57.142320+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -6311,6 +6311,66 @@
       "firstPublishedAt": "2026-12-05T23:24:04.701733+00:00"
     },
     {
+      "id": "aagag-1675214-0",
+      "url": "https://aagag.com/issue/?idx=1675214",
+      "source": "애객",
+      "title": "AGF 웨딩 코스프레",
+      "publishedAt": "2026-12-07T05:37:35+09:00",
+      "content": [
+        {
+          "type": "video",
+          "src": "https://i.aagag.com/L9Kz4.mp4",
+          "poster": ""
+        },
+        {
+          "type": "video",
+          "src": "https://i.aagag.com/L9P7d.mp4",
+          "poster": ""
+        }
+      ],
+      "images": [],
+      "videos": [
+        {
+          "src": "https://i.aagag.com/L9Kz4.mp4",
+          "poster": "",
+          "type": "video/mp4"
+        },
+        {
+          "src": "https://i.aagag.com/L9P7d.mp4",
+          "poster": "",
+          "type": "video/mp4"
+        }
+      ],
+      "excerpt": "",
+      "reportedCommentCount": 1,
+      "commentsPartial": false,
+      "kCount": 0,
+      "commentCount": 1,
+      "laughingComments": 0,
+      "score": 0,
+      "kPerComment": 0.0,
+      "portalLinks": [],
+      "comments": [
+        {
+          "id": "9074088",
+          "text": "마리안 ㅠㅠ"
+        }
+      ],
+      "commentsFetchedAt": "2026-12-07T05:41:52.113705+09:00",
+      "sourceTitles": [
+        "AGF 웨딩 코스프레",
+        "ㅇㅎ) 어제자 AGF 웨딩 코스프레.mp4",
+        "한국 왕찌찌 코스프레녀",
+        "ㅇㅎ) 오늘 AGF 니케 코스프레 1황 누나ㄷㄷㄷ",
+        "ㅇㅎ) 코스프레한 누나들"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 5,
+      "sourceTitlesFetchedAt": "2026-12-06T20:41:59.434139+00:00",
+      "collectedAt": "2026-12-07T05:41:59.434157+09:00",
+      "firstPublishedAt": "2026-12-06T20:41:59.774931+00:00"
+    },
+    {
       "id": "aagag-1675175-0",
       "url": "https://aagag.com/issue/?idx=1675175",
       "source": "애객",
@@ -6485,7 +6545,7 @@
     }
   ],
   "partialCommentPosts": 2,
-  "candidateCount": 0,
+  "candidateCount": 22,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
