@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-06",
-  "collectedAt": "2026-12-06T10:30:45.103751+00:00",
+  "collectedAt": "2026-12-06T10:33:43.826259+00:00",
   "windowEnd": "2026-12-06T19:30:44.797832+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -7316,7 +7316,7 @@
     }
   ],
   "partialCommentPosts": 3,
-  "candidateCount": 0,
+  "candidateCount": 22,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
@@ -7343,6 +7343,69 @@
   },
   "mode": "snapshot",
   "comicPosts": [
+    {
+      "id": "aagag-1675134-0",
+      "url": "https://aagag.com/issue/?idx=1675134",
+      "source": "애객",
+      "title": "ㅆㄷ) 나를 싫어하는 여자칭구네 아줌마 한컷 만화.manhwa",
+      "publishedAt": "2026-12-06T19:16:49+09:00",
+      "content": [
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/L9K5q.webp",
+          "alt": ""
+        }
+      ],
+      "images": [
+        "https://i.aagag.com/o/L9K5q.webp"
+      ],
+      "videos": [],
+      "excerpt": "",
+      "reportedCommentCount": 5,
+      "commentsPartial": false,
+      "kCount": 8,
+      "commentCount": 5,
+      "laughingComments": 1,
+      "score": 8,
+      "kPerComment": 1.6,
+      "portalLinks": [],
+      "comments": [
+        {
+          "id": "9072938",
+          "text": "이런게 여기 안 떴으면 좋겠다.."
+        },
+        {
+          "id": "9072943",
+          "text": "넌 누구냐? 메갈에서온 암살자냐!?"
+        },
+        {
+          "id": "9072958",
+          "text": "그냥 이런것 여기서 보고 싶지 않다고 했는데 내가 왜 메갈에서 온 암살자인건데.."
+        },
+        {
+          "id": "9072940",
+          "text": "ㄹㄹㅇ 제일 먼저 올라온 본문 댓글을 보면 세계관 확장됨"
+        },
+        {
+          "id": "9072954",
+          "text": "친구 엄마에서 내 아이 엄마로 ㅋㅋㅋㅋㅋㅋㅋㅋ 아이고..."
+        }
+      ],
+      "commentsFetchedAt": "2026-12-06T19:33:32.899932+09:00",
+      "sourceTitles": [
+        "ㅆㄷ) 나를 싫어하는 여자칭구네 아줌마 한컷 만화.manhwa",
+        "나를 싫어하는 여자친구네 아줌마 한컷 만화.manhwa",
+        "ㅆㄸ) 나를 싫어하는 여자칭구네 아줌마 한컷 만화.manhwa",
+        "ㅆㄸ) 나를 싫어하는 여자칭구네 아줌마 한컷 만화.manhwa",
+        "나 싫어하는 친구엄마",
+        "나를 싫어하는 친구 엄마.jpg"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 6,
+      "sourceTitlesFetchedAt": "2026-12-06T10:33:43.756198+00:00",
+      "collectedAt": "2026-12-06T19:33:43.756216+09:00",
+      "firstPublishedAt": "2026-12-06T10:33:43.860635+00:00"
+    },
     {
       "id": "aagag-1675091-0",
       "url": "https://aagag.com/issue/?idx=1675091",
