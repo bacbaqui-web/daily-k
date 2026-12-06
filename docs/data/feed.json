@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-06",
-  "collectedAt": "2026-12-06T14:36:45.171431+00:00",
+  "collectedAt": "2026-12-06T14:38:20.778775+00:00",
   "windowEnd": "2026-12-06T23:36:44.823923+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -6759,7 +6759,7 @@
     }
   ],
   "partialCommentPosts": 4,
-  "candidateCount": 0,
+  "candidateCount": 22,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
@@ -6786,6 +6786,53 @@
   },
   "mode": "snapshot",
   "comicPosts": [
+    {
+      "id": "aagag-1675170-0",
+      "url": "https://aagag.com/issue/?idx=1675170",
+      "source": "애객",
+      "title": "스핑크스의 퀴즈 만화",
+      "publishedAt": "2026-12-06T23:36:05+09:00",
+      "content": [
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/L9Oek.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/L9Oeu.webp",
+          "alt": ""
+        }
+      ],
+      "images": [
+        "https://i.aagag.com/o/L9Oek.webp",
+        "https://i.aagag.com/o/L9Oeu.webp"
+      ],
+      "videos": [],
+      "excerpt": "",
+      "reportedCommentCount": 0,
+      "commentsPartial": false,
+      "kCount": 0,
+      "commentCount": 0,
+      "laughingComments": 0,
+      "score": 0,
+      "kPerComment": 0.0,
+      "portalLinks": [],
+      "comments": [],
+      "commentsFetchedAt": "2026-12-06T23:38:09.752874+09:00",
+      "sourceTitles": [
+        "스핑크스의 퀴즈.jpg",
+        "스핑크스의 퀴즈 만화",
+        "스핑크스의 퀴즈 만화",
+        "스핑크스의 퀴즈 만화",
+        "스핑크스의 퀴즈 만화"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 5,
+      "sourceTitlesFetchedAt": "2026-12-06T14:38:20.702348+00:00",
+      "collectedAt": "2026-12-06T23:38:20.702366+09:00",
+      "firstPublishedAt": "2026-12-06T14:38:20.832331+00:00"
+    },
     {
       "id": "aagag-1675143-0",
       "url": "https://aagag.com/issue/?idx=1675143",
