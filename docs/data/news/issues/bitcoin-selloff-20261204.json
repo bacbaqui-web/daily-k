@@ -45,10 +45,63 @@
       "supersededBy": [],
       "title": "비트코인, 암호 보안 우려에 5만 달러선까지 하락",
       "uncertainty": "후속 발표를 확인할 필요가 있습니다."
+    },
+    {
+      "briefingPath": "2026-12-06/am.json",
+      "category": "금융",
+      "change": "코인베이스에서 비트코인은 미국 동부시간 5일 정오에 4만 3,041달러로, 24시간 전보다 14.74% 내렸습니다.",
+      "correctionOf": null,
+      "coveredAt": "2026-12-06T09:25:54.654548+09:00",
+      "coveredOn": "2026-12-06",
+      "edition": "am",
+      "editionDate": "2026-12-06",
+      "editionId": "2026-12-06-am",
+      "eventAt": null,
+      "eventDate": "2026-12-05",
+      "eventEndDate": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "eventTimezone": "America/New_York",
+      "followUp": {
+        "delta": "코인베이스에서 비트코인은 미국 동부시간 5일 정오에 4만 3,041달러로, 24시간 전보다 14.74% 내렸습니다.",
+        "editionId": "2026-12-04-am",
+        "storyId": "bitcoin-selloff-20261204"
+      },
+      "id": "2026-12-06-am/bitcoin-43k-20261206",
+      "keyFacts": {
+        "detail": "양자컴퓨터가 기존 암호 체계에 미칠 영향이 부각되면서 바이낸스는 양자 보안 강화 계획을 발표했습니다.",
+        "result": "코인베이스에서 비트코인은 미국 동부시간 5일 정오에 4만 3,041달러로, 24시간 전보다 14.74% 내렸습니다."
+      },
+      "previous": {
+        "editionId": "2026-12-04-am",
+        "storyId": "bitcoin-selloff-20261204"
+      },
+      "publishedAt": "2026-12-06T03:46:47+09:00",
+      "sources": [
+        {
+          "imageUrl": "https://img7.yna.co.kr/photo/reuters/2026/12/05/PRU20261205049701009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-06T03:46:47+09:00",
+          "title": "비트코인 4만달러선까지 급락…양자 공포에 한달만에 반토막 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261206002000091",
+          "verifiedAt": "2026-12-06T09:25:54.625642+09:00"
+        }
+      ],
+      "stage": "보도",
+      "status": "보도",
+      "storyId": "bitcoin-43k-20261206",
+      "summary": [
+        "코인베이스에서 비트코인은 미국 동부시간 5일 정오에 4만 3,041달러로, 24시간 전보다 14.74% 내렸습니다.",
+        "양자컴퓨터가 기존 암호 체계에 미칠 영향이 부각되면서 바이낸스는 양자 보안 강화 계획을 발표했습니다."
+      ],
+      "supersededBy": [],
+      "title": "비트코인 4만 3천 달러대까지 하락",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다."
     }
   ],
   "id": "bitcoin-selloff-20261204",
   "schemaVersion": 1,
   "title": "비트코인, 암호 보안 우려에 5만 달러선까지 하락",
-  "updatedAt": "2026-12-05T21:15:56.942480+09:00"
+  "updatedAt": "2026-12-06T09:25:54.654548+09:00"
 }

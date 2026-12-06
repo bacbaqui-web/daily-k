@@ -45,10 +45,63 @@
       "supersededBy": [],
       "title": "제주 강풍 피해 17건 접수…비상 1단계 가동",
       "uncertainty": "후속 발표를 확인할 필요가 있습니다."
+    },
+    {
+      "briefingPath": "2026-12-06/am.json",
+      "category": "사회",
+      "change": "제주에 불어닥친 강풍으로 항공편 52편이 결항하고 183편이 지연됐습니다.",
+      "correctionOf": null,
+      "coveredAt": "2026-12-06T09:25:54.654548+09:00",
+      "coveredOn": "2026-12-06",
+      "edition": "am",
+      "editionDate": "2026-12-06",
+      "editionId": "2026-12-06-am",
+      "eventAt": null,
+      "eventDate": "2026-12-06",
+      "eventEndDate": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "eventTimezone": "Asia/Seoul",
+      "followUp": {
+        "delta": "제주에 불어닥친 강풍으로 항공편 52편이 결항하고 183편이 지연됐습니다.",
+        "editionId": "2026-12-05-pm",
+        "storyId": "jeju-wind-damage-20261205"
+      },
+      "id": "2026-12-06-am/jeju-wind-flight-cancellations-20261206",
+      "keyFacts": {
+        "detail": "제주소방은 5일 오전 11시부터 6일 오전 4시까지 강풍 관련 안전조치 42건을 했습니다.",
+        "result": "제주에 불어닥친 강풍으로 항공편 52편이 결항하고 183편이 지연됐습니다."
+      },
+      "previous": {
+        "editionId": "2026-12-05-pm",
+        "storyId": "jeju-wind-damage-20261205"
+      },
+      "publishedAt": "2026-12-06T08:02:26+09:00",
+      "sources": [
+        {
+          "imageUrl": "https://img8.yna.co.kr/etc/inner/KR/2026/12/06/AKR20261206004451056_02_i_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-06T08:02:26+09:00",
+          "title": "제주 강풍에 간판 떨어지고 나무 쓰러져…52편 결항(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261206004451056",
+          "verifiedAt": "2026-12-06T09:25:54.626524+09:00"
+        }
+      ],
+      "stage": "보도",
+      "status": "보도",
+      "storyId": "jeju-wind-flight-cancellations-20261206",
+      "summary": [
+        "제주에 불어닥친 강풍으로 항공편 52편이 결항하고 183편이 지연됐습니다.",
+        "제주소방은 5일 오전 11시부터 6일 오전 4시까지 강풍 관련 안전조치 42건을 했습니다."
+      ],
+      "supersededBy": [],
+      "title": "제주 강풍에 항공편 52편 결항·183편 지연",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다."
     }
   ],
   "id": "jeju-wind-damage-20261205",
   "schemaVersion": 1,
   "title": "제주 강풍 피해 17건 접수…비상 1단계 가동",
-  "updatedAt": "2026-12-05T21:15:56.942480+09:00"
+  "updatedAt": "2026-12-06T09:25:54.654548+09:00"
 }

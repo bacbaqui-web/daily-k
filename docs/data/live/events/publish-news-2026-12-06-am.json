@@ -1,0 +1,573 @@
+{
+  "command": "publish-news",
+  "payload": {
+    "brief": {
+      "cutoffAt": "2026-12-06T09:00:00+09:00",
+      "date": "2026-12-06",
+      "edition": "am",
+      "events": [],
+      "generatedAt": "2026-12-06T09:25:54.654548+09:00",
+      "generationMode": "codex-cli",
+      "id": "2026-12-06-am",
+      "intro": "12월 6일 아침 주요 뉴스입니다.",
+      "keywords": [
+        "강릉 산불",
+        "북중관계",
+        "미국 관세"
+      ],
+      "overview": [
+        "제주 강풍으로 항공편 52편이 결항했습니다. 비트코인은 4만 3천 달러대까지 하락했습니다.",
+        "이란 외무장관은 미국과의 긴장 악화 가능성을 경고했습니다."
+      ],
+      "schemaVersion": 1,
+      "stories": [
+        {
+          "category": "사회",
+          "emphasis": [
+            "52편이 결항"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "제주에 불어닥친 강풍으로 항공편 52편이 결항하고 183편이 지연됐습니다.",
+            "editionId": "2026-12-05-pm",
+            "storyId": "jeju-wind-damage-20261205"
+          },
+          "id": "jeju-wind-flight-cancellations-20261206",
+          "keyFacts": {
+            "detail": "제주소방은 5일 오전 11시부터 6일 오전 4시까지 강풍 관련 안전조치 42건을 했습니다.",
+            "result": "제주에 불어닥친 강풍으로 항공편 52편이 결항하고 183편이 지연됐습니다."
+          },
+          "publishedAt": "2026-12-06T08:02:26+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/etc/inner/KR/2026/12/06/AKR20261206004451056_02_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-06T08:02:26+09:00",
+              "title": "제주 강풍에 간판 떨어지고 나무 쓰러져…52편 결항(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261206004451056",
+              "verifiedAt": "2026-12-06T09:25:54.626524+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261206004451056",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 100,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "제주소방은 5일 오전 11시부터 6일 오전 4시까지 강풍 관련 안전조치 42건을 했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/etc/inner/KR/2026/12/06/AKR20261206004451056_02_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-06T08:02:26+09:00",
+              "title": "제주 강풍에 간판 떨어지고 나무 쓰러져…52편 결항(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261206004451056",
+              "verifiedAt": "2026-12-06T09:25:54.626524+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "제주에 불어닥친 강풍으로 항공편 52편이 결항하고 183편이 지연됐습니다.",
+            "제주소방은 5일 오전 11시부터 6일 오전 4시까지 강풍 관련 안전조치 42건을 했습니다."
+          ],
+          "timeline": {
+            "change": "제주에 불어닥친 강풍으로 항공편 52편이 결항하고 183편이 지연됐습니다.",
+            "eventDate": "2026-12-06",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "jeju-wind-damage-20261205",
+            "issueTitle": "제주 강풍 피해 17건 접수…비상 1단계 가동",
+            "stage": "보도"
+          },
+          "title": "제주 강풍에 항공편 52편 결항·183편 지연",
+          "topicKey": "jeju-wind-damage-20261205",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "제주에 불어닥친 강풍으로 항공편 52편이 결항하고 183편이 지연됐습니다.",
+          "whyItMatters": "제주소방은 5일 오전 11시부터 6일 오전 4시까지 강풍 관련 안전조치 42건을 했습니다."
+        },
+        {
+          "category": "금융",
+          "emphasis": [
+            "14.74%"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "코인베이스에서 비트코인은 미국 동부시간 5일 정오에 4만 3,041달러로, 24시간 전보다 14.74% 내렸습니다.",
+            "editionId": "2026-12-04-am",
+            "storyId": "bitcoin-selloff-20261204"
+          },
+          "id": "bitcoin-43k-20261206",
+          "keyFacts": {
+            "detail": "양자컴퓨터가 기존 암호 체계에 미칠 영향이 부각되면서 바이낸스는 양자 보안 강화 계획을 발표했습니다.",
+            "result": "코인베이스에서 비트코인은 미국 동부시간 5일 정오에 4만 3,041달러로, 24시간 전보다 14.74% 내렸습니다."
+          },
+          "publishedAt": "2026-12-06T03:46:47+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img7.yna.co.kr/photo/reuters/2026/12/05/PRU20261205049701009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-06T03:46:47+09:00",
+              "title": "비트코인 4만달러선까지 급락…양자 공포에 한달만에 반토막 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261206002000091",
+              "verifiedAt": "2026-12-06T09:25:54.625642+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261206002000091",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 99,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "양자컴퓨터가 기존 암호 체계에 미칠 영향이 부각되면서 바이낸스는 양자 보안 강화 계획을 발표했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img7.yna.co.kr/photo/reuters/2026/12/05/PRU20261205049701009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-06T03:46:47+09:00",
+              "title": "비트코인 4만달러선까지 급락…양자 공포에 한달만에 반토막 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261206002000091",
+              "verifiedAt": "2026-12-06T09:25:54.625642+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "코인베이스에서 비트코인은 미국 동부시간 5일 정오에 4만 3,041달러로, 24시간 전보다 14.74% 내렸습니다.",
+            "양자컴퓨터가 기존 암호 체계에 미칠 영향이 부각되면서 바이낸스는 양자 보안 강화 계획을 발표했습니다."
+          ],
+          "timeline": {
+            "change": "코인베이스에서 비트코인은 미국 동부시간 5일 정오에 4만 3,041달러로, 24시간 전보다 14.74% 내렸습니다.",
+            "eventDate": "2026-12-05",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "bitcoin-selloff-20261204",
+            "issueTitle": "비트코인, 암호 보안 우려에 5만 달러선까지 하락",
+            "stage": "보도"
+          },
+          "title": "비트코인 4만 3천 달러대까지 하락",
+          "topicKey": "bitcoin-selloff-20261204",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "코인베이스에서 비트코인은 미국 동부시간 5일 정오에 4만 3,041달러로, 24시간 전보다 14.74% 내렸습니다.",
+          "whyItMatters": "양자컴퓨터가 기존 암호 체계에 미칠 영향이 부각되면서 바이낸스는 양자 보안 강화 계획을 발표했습니다."
+        },
+        {
+          "category": "외교",
+          "emphasis": [
+            "종전 제안"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "iran-araghchi-doha-20261206",
+          "keyFacts": {
+            "detail": "이란의 종전 제안은 지난 6월 양해각서를 바탕으로 여전히 유효하다고 밝혔습니다.",
+            "result": "아바스 아라그치 이란 외무장관은 5일 도하 포럼에서 미국과의 긴장이 언제든 통제하기 어려워질 수 있다고 말했습니다."
+          },
+          "publishedAt": "2026-12-06T05:40:08+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/photo/etc/af/2026/12/05/PAF20261205237701009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-06T05:40:08+09:00",
+              "title": "이란 외무 \"미국과의 상황 언제든 통제불능 될 수 있어\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261206002900099",
+              "verifiedAt": "2026-12-06T09:25:54.479254+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261206002900099",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 98,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "이란의 종전 제안은 지난 6월 양해각서를 바탕으로 여전히 유효하다고 밝혔습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/photo/etc/af/2026/12/05/PAF20261205237701009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-06T05:40:08+09:00",
+              "title": "이란 외무 \"미국과의 상황 언제든 통제불능 될 수 있어\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261206002900099",
+              "verifiedAt": "2026-12-06T09:25:54.479254+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "아바스 아라그치 이란 외무장관은 5일 도하 포럼에서 미국과의 긴장이 언제든 통제하기 어려워질 수 있다고 말했습니다.",
+            "이란의 종전 제안은 지난 6월 양해각서를 바탕으로 여전히 유효하다고 밝혔습니다."
+          ],
+          "timeline": {
+            "change": "아바스 아라그치 이란 외무장관은 5일 도하 포럼에서 미국과의 긴장이 언제든 통제하기 어려워질 수 있다고 말했습니다.",
+            "eventDate": "2026-12-05",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Qatar",
+            "issueId": "iran-araghchi-doha-20261206",
+            "issueTitle": "이란 외무장관, 도하서 미국과의 긴장 악화 가능성 경고",
+            "stage": "보도"
+          },
+          "title": "이란 외무장관, 도하서 미국과의 긴장 악화 가능성 경고",
+          "topicKey": "iran-araghchi-doha-20261206",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "아바스 아라그치 이란 외무장관은 5일 도하 포럼에서 미국과의 긴장이 언제든 통제하기 어려워질 수 있다고 말했습니다.",
+          "whyItMatters": "이란의 종전 제안은 지난 6월 양해각서를 바탕으로 여전히 유효하다고 밝혔습니다."
+        },
+        {
+          "category": "정치",
+          "emphasis": [
+            "9일 의원총회"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "더불어민주당에서 조희대 대법원장 탄핵소추안을 9일 의원총회에 보고한 뒤 15일 국회에서 처리하는 방안이 거론됩니다.",
+            "editionId": "2026-12-04-pm",
+            "storyId": "court-leaders-independence-20261204"
+          },
+          "id": "cho-impeachment-caucus-plan-20261206",
+          "keyFacts": {
+            "detail": "지난 4일 전국법원장회의에서는 탄핵에 반대하는 입장이 나왔습니다.",
+            "result": "더불어민주당에서 조희대 대법원장 탄핵소추안을 9일 의원총회에 보고한 뒤 15일 국회에서 처리하는 방안이 거론됩니다."
+          },
+          "publishedAt": "2026-12-06T06:36:00+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/photo/yna/YH/2026/12/04/PYH2026120403870001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-06T06:36:00+09:00",
+              "title": "9일 의총 보고뒤 15일 국회 처리?…與, '曺탄핵 열차' 시동 임박 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261205045900001",
+              "verifiedAt": "2026-12-06T09:25:54.556326+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261205045900001",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 97,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "지난 4일 전국법원장회의에서는 탄핵에 반대하는 입장이 나왔습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/photo/yna/YH/2026/12/04/PYH2026120403870001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-06T06:36:00+09:00",
+              "title": "9일 의총 보고뒤 15일 국회 처리?…與, '曺탄핵 열차' 시동 임박 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261205045900001",
+              "verifiedAt": "2026-12-06T09:25:54.556326+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "더불어민주당에서 조희대 대법원장 탄핵소추안을 9일 의원총회에 보고한 뒤 15일 국회에서 처리하는 방안이 거론됩니다.",
+            "지난 4일 전국법원장회의에서는 탄핵에 반대하는 입장이 나왔습니다."
+          ],
+          "timeline": {
+            "change": "더불어민주당에서 조희대 대법원장 탄핵소추안을 9일 의원총회에 보고한 뒤 15일 국회에서 처리하는 방안이 거론됩니다.",
+            "eventDate": "2026-12-06",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "cho-hee-dae-impeachment-2026",
+            "issueTitle": "조희대 대법원장 탄핵 추진",
+            "stage": "보도"
+          },
+          "title": "민주당, 조희대 대법원장 탄핵안 일정 검토",
+          "topicKey": "cho-hee-dae-impeachment",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "더불어민주당에서 조희대 대법원장 탄핵소추안을 9일 의원총회에 보고한 뒤 15일 국회에서 처리하는 방안이 거론됩니다.",
+          "whyItMatters": "지난 4일 전국법원장회의에서는 탄핵에 반대하는 입장이 나왔습니다."
+        },
+        {
+          "category": "통상",
+          "emphasis": [
+            "북극항로 시범운항"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "korea-arctic-cooperation-week-20261206",
+          "keyFacts": {
+            "detail": "8일에는 한국의 북극항로 시범운항 경험을 공유하고 상업운항을 위한 국제 협력을 논의합니다.",
+            "result": "해양수산부와 외교부가 7일부터 9일까지 부산에서 북극협력주간을 엽니다."
+          },
+          "publishedAt": "2026-12-06T08:00:09+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img7.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204164600051_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-06T08:00:09+09:00",
+              "title": "부산서 '북극협력주간'…북극 관련 국제협력 논의 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261204164600051",
+              "verifiedAt": "2026-12-06T09:25:54.507461+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261204164600051",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 96,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "8일에는 한국의 북극항로 시범운항 경험을 공유하고 상업운항을 위한 국제 협력을 논의합니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img7.yna.co.kr/etc/inner/KR/2026/12/04/AKR20261204164600051_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-06T08:00:09+09:00",
+              "title": "부산서 '북극협력주간'…북극 관련 국제협력 논의 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261204164600051",
+              "verifiedAt": "2026-12-06T09:25:54.507461+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "해양수산부와 외교부가 7일부터 9일까지 부산에서 북극협력주간을 엽니다.",
+            "8일에는 한국의 북극항로 시범운항 경험을 공유하고 상업운항을 위한 국제 협력을 논의합니다."
+          ],
+          "timeline": {
+            "change": "해양수산부와 외교부가 7일부터 9일까지 부산에서 북극협력주간을 엽니다.",
+            "eventDate": "2026-12-06",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "korea-arctic-cooperation-week-20261206",
+            "issueTitle": "부산서 7~9일 북극협력주간…북극항로 상업운항 논의",
+            "stage": "보도"
+          },
+          "title": "부산서 7~9일 북극협력주간…북극항로 상업운항 논의",
+          "topicKey": "korea-arctic-cooperation-week-20261206",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "해양수산부와 외교부가 7일부터 9일까지 부산에서 북극협력주간을 엽니다.",
+          "whyItMatters": "8일에는 한국의 북극항로 시범운항 경험을 공유하고 상업운항을 위한 국제 협력을 논의합니다."
+        },
+        {
+          "category": "주거",
+          "emphasis": [
+            "재건축 이주"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "gangnam-rental-redevelopment-outlook-20261206",
+          "keyFacts": {
+            "detail": "서초구 대단지 입주가 전셋값을 낮추는 데 영향을 줬지만, 그 효과가 약해지는 시점에 이주 수요가 겹칠 수 있다는 분석입니다.",
+            "result": "서울 강남권에서 내년 재건축 이주가 시작되면 전월세 수급이 불균형해질 가능성이 제기됐습니다."
+          },
+          "publishedAt": "2026-12-06T08:28:09+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/07/13/PYH2026071309150001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-06T08:28:09+09:00",
+              "title": "재건축 이주·학군수요…내년 강남발 전월세 수급 '뇌관' | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261206002300003",
+              "verifiedAt": "2026-12-06T09:25:54.515451+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261206002300003",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 95,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "서초구 대단지 입주가 전셋값을 낮추는 데 영향을 줬지만, 그 효과가 약해지는 시점에 이주 수요가 겹칠 수 있다는 분석입니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/07/13/PYH2026071309150001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-06T08:28:09+09:00",
+              "title": "재건축 이주·학군수요…내년 강남발 전월세 수급 '뇌관' | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261206002300003",
+              "verifiedAt": "2026-12-06T09:25:54.515451+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "서울 강남권에서 내년 재건축 이주가 시작되면 전월세 수급이 불균형해질 가능성이 제기됐습니다.",
+            "서초구 대단지 입주가 전셋값을 낮추는 데 영향을 줬지만, 그 효과가 약해지는 시점에 이주 수요가 겹칠 수 있다는 분석입니다."
+          ],
+          "timeline": {
+            "change": "서울 강남권에서 내년 재건축 이주가 시작되면 전월세 수급이 불균형해질 가능성이 제기됐습니다.",
+            "eventDate": "2026-12-06",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "gangnam-rental-redevelopment-outlook-20261206",
+            "issueTitle": "강남권 전월세, 내년 재건축 이주로 수급 압박 가능성",
+            "stage": "보도"
+          },
+          "title": "강남권 전월세, 내년 재건축 이주로 수급 압박 가능성",
+          "topicKey": "gangnam-rental-redevelopment-outlook-20261206",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "서울 강남권에서 내년 재건축 이주가 시작되면 전월세 수급이 불균형해질 가능성이 제기됐습니다.",
+          "whyItMatters": "서초구 대단지 입주가 전셋값을 낮추는 데 영향을 줬지만, 그 효과가 약해지는 시점에 이주 수요가 겹칠 수 있다는 분석입니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "40여 건"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "rome-explosions-report-20261206",
+          "keyFacts": {
+            "detail": "카페와 빵집 등이 피해를 입었고, 범죄조직 간 다툼이 배경일 가능성이 제기됐습니다.",
+            "result": "이탈리아 로마에서 최근 넉 달간 사제 폭발물 사건이 40여 건 발생한 것으로 보도됐습니다."
+          },
+          "publishedAt": "2026-12-06T07:08:12+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/etc/af/2026/11/11/PAF20261111280401009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-06T07:08:12+09:00",
+              "title": "로마서 넉달간 사제폭탄 폭발 40여건…범죄조직 간 다툼 의심 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261206006300009",
+              "verifiedAt": "2026-12-06T09:25:54.653687+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261206006300009",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 94,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "카페와 빵집 등이 피해를 입었고, 범죄조직 간 다툼이 배경일 가능성이 제기됐습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/etc/af/2026/11/11/PAF20261111280401009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-06T07:08:12+09:00",
+              "title": "로마서 넉달간 사제폭탄 폭발 40여건…범죄조직 간 다툼 의심 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261206006300009",
+              "verifiedAt": "2026-12-06T09:25:54.653687+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "이탈리아 로마에서 최근 넉 달간 사제 폭발물 사건이 40여 건 발생한 것으로 보도됐습니다.",
+            "카페와 빵집 등이 피해를 입었고, 범죄조직 간 다툼이 배경일 가능성이 제기됐습니다."
+          ],
+          "timeline": {
+            "change": "이탈리아 로마에서 최근 넉 달간 사제 폭발물 사건이 40여 건 발생한 것으로 보도됐습니다.",
+            "eventDate": "2026-12-05",
+            "eventEndDate": null,
+            "eventTimezone": "Europe/Rome",
+            "issueId": "rome-explosions-report-20261206",
+            "issueTitle": "로마에서 넉 달간 사제 폭발물 사건 40여 건",
+            "stage": "보도"
+          },
+          "title": "로마에서 넉 달간 사제 폭발물 사건 40여 건",
+          "topicKey": "rome-explosions-report-20261206",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "이탈리아 로마에서 최근 넉 달간 사제 폭발물 사건이 40여 건 발생한 것으로 보도됐습니다.",
+          "whyItMatters": "카페와 빵집 등이 피해를 입었고, 범죄조직 간 다툼이 배경일 가능성이 제기됐습니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "81년 만"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "us-military-execution-hasan-20261206",
+          "keyFacts": {
+            "detail": "미군에서 사형이 집행된 것은 81년 만입니다.",
+            "result": "미군이 군기지 총격 사건으로 사형을 선고받은 니달 하산의 형을 집행했습니다."
+          },
+          "publishedAt": "2026-12-06T04:24:22+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/ap/2026/12/03/PAP20261203258501009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-06T04:24:22+09:00",
+              "title": "미군, '군기지 난사범' 니달 하산 총살형집행…81년만에 처음 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261206002200091",
+              "verifiedAt": "2026-12-06T09:25:54.585516+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261206002200091",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 93,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "미군에서 사형이 집행된 것은 81년 만입니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/ap/2026/12/03/PAP20261203258501009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-06T04:24:22+09:00",
+              "title": "미군, '군기지 난사범' 니달 하산 총살형집행…81년만에 처음 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261206002200091",
+              "verifiedAt": "2026-12-06T09:25:54.585516+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "미군이 군기지 총격 사건으로 사형을 선고받은 니달 하산의 형을 집행했습니다.",
+            "미군에서 사형이 집행된 것은 81년 만입니다."
+          ],
+          "timeline": {
+            "change": "미군이 군기지 총격 사건으로 사형을 선고받은 니달 하산의 형을 집행했습니다.",
+            "eventDate": "2026-12-05",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "us-military-execution-hasan-20261206",
+            "issueTitle": "미군, 니달 하산 사형 집행…군 사형 집행 81년 만",
+            "stage": "보도"
+          },
+          "title": "미군, 니달 하산 사형 집행…군 사형 집행 81년 만",
+          "topicKey": "us-military-execution-hasan-20261206",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "미군이 군기지 총격 사건으로 사형을 선고받은 니달 하산의 형을 집행했습니다.",
+          "whyItMatters": "미군에서 사형이 집행된 것은 81년 만입니다."
+        }
+      ],
+      "timezone": "Asia/Seoul"
+    },
+    "operationId": "publish-news-2026-12-06-am",
+    "schemaVersion": 1
+  },
+  "recordedAt": "2026-12-06T09:26:06.983163+09:00",
+  "result": {
+    "id": "2026-12-06-am",
+    "operationId": "publish-news-2026-12-06-am",
+    "recordedAt": "2026-12-06T09:26:06.983163+09:00",
+    "sha256": "dc253ed7835416b6c1a6cf7f3e02340322ef5f9c3afd4f8ea1c78481ac62997a",
+    "windowId": "2026-12-06-am"
+  }
+}
