@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-07",
-  "collectedAt": "2026-12-06T15:41:14.902567+00:00",
+  "collectedAt": "2026-12-06T15:42:04.553440+00:00",
   "windowEnd": "2026-12-07T00:41:14.551541+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -6323,6 +6323,60 @@
       "firstPublishedAt": "2026-12-06T08:47:54.787967+00:00"
     },
     {
+      "id": "aagag-1675182-0",
+      "url": "https://aagag.com/issue/?idx=1675182",
+      "source": "애객",
+      "title": "ㅇㅎ)팽이싸움 레전드",
+      "publishedAt": "2026-12-07T00:38:04+09:00",
+      "content": [
+        {
+          "type": "video",
+          "src": "https://i.aagag.com/L9Pbg.mp4",
+          "poster": ""
+        }
+      ],
+      "images": [],
+      "videos": [
+        {
+          "src": "https://i.aagag.com/L9Pbg.mp4",
+          "poster": "",
+          "type": "video/mp4"
+        }
+      ],
+      "excerpt": "",
+      "reportedCommentCount": 2,
+      "commentsPartial": false,
+      "kCount": 0,
+      "commentCount": 2,
+      "laughingComments": 0,
+      "score": 0,
+      "kPerComment": 0.0,
+      "portalLinks": [],
+      "comments": [
+        {
+          "id": "9073850",
+          "text": "어으.. 팽이주머니"
+        },
+        {
+          "id": "9073853",
+          "text": "저정도면 본인도 보여주는걸 즐기는거군"
+        }
+      ],
+      "commentsFetchedAt": "2026-12-07T00:41:57.557126+09:00",
+      "sourceTitles": [
+        "ㅇㅎ)어른이 해도 재밌는 탑블레이드 대결",
+        "ㅇㅎ 탑블레이드 대결",
+        "ㅇㅎ) 탑블레이드 대결",
+        "ㅇㅎ)팽이싸움 레전드",
+        "ㅇㅎ)팽이싸움 레전드"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 5,
+      "sourceTitlesFetchedAt": "2026-12-06T15:42:04.260661+00:00",
+      "collectedAt": "2026-12-07T00:42:04.260678+09:00",
+      "firstPublishedAt": "2026-12-06T15:42:04.708007+00:00"
+    },
+    {
       "id": "aagag-1675059-0",
       "url": "https://aagag.com/issue/?idx=1675059",
       "source": "애객",
@@ -6753,7 +6807,7 @@
     }
   ],
   "partialCommentPosts": 4,
-  "candidateCount": 0,
+  "candidateCount": 22,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
