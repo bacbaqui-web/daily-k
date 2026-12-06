@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-06",
-  "collectedAt": "2026-12-06T14:01:28.794941+00:00",
+  "collectedAt": "2026-12-06T14:03:16.016394+00:00",
   "windowEnd": "2026-12-06T23:01:28.578715+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -2821,6 +2821,60 @@
       "sourceTitlesFetchedAt": "2026-12-06T02:10:21.886119+00:00",
       "collectedAt": "2026-12-06T11:10:21.886136+09:00",
       "firstPublishedAt": "2026-12-06T02:10:21.996493+00:00"
+    },
+    {
+      "id": "aagag-1675163-0",
+      "url": "https://aagag.com/issue/?idx=1675163",
+      "source": "애객",
+      "title": "김의성 배우 본인이 극찬날린 댓글",
+      "publishedAt": "2026-12-06T22:45:01+09:00",
+      "content": [
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/L9OlS.webp",
+          "alt": ""
+        }
+      ],
+      "images": [
+        "https://i.aagag.com/o/L9OlS.webp"
+      ],
+      "videos": [],
+      "excerpt": "",
+      "reportedCommentCount": 3,
+      "commentsPartial": false,
+      "kCount": 19,
+      "commentCount": 3,
+      "laughingComments": 3,
+      "score": 19,
+      "kPerComment": 6.333333333333333,
+      "portalLinks": [],
+      "comments": [
+        {
+          "id": "9073572",
+          "text": "인정. ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ"
+        },
+        {
+          "id": "9073577",
+          "text": "애국노ㅋㅋㅋㅋ"
+        },
+        {
+          "id": "9073585",
+          "text": "언제 배신할지 기다리게 됨ㅋㅋ"
+        }
+      ],
+      "commentsFetchedAt": "2026-12-06T23:03:05.757337+09:00",
+      "sourceTitles": [
+        "김의성 배우 본인이 극찬날린 댓글",
+        "김의성 배우 본인이 극찬날린 댓글",
+        "김의성 배우 본인이 극찬날린 댓글",
+        "김의성 배우 본인이 극찬날린 댓글",
+        "??? : \"이 간나시끼 이게 그리도 좋더니?\""
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 5,
+      "sourceTitlesFetchedAt": "2026-12-06T14:03:15.964204+00:00",
+      "collectedAt": "2026-12-06T23:03:15.964223+09:00",
+      "firstPublishedAt": "2026-12-06T14:03:16.056198+00:00"
     },
     {
       "id": "aagag-1437845-0",
@@ -5766,7 +5820,7 @@
     }
   ],
   "partialCommentPosts": 3,
-  "candidateCount": 0,
+  "candidateCount": 22,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
