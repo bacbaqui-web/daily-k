@@ -1,0 +1,437 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-06",
+  "itemCount": 14,
+  "capturedAt": "2026-12-06T09:21:11.924856+09:00",
+  "recommendations": [
+    {
+      "repo": "syncthing/syncthing",
+      "title": "기기 사이 폴더 맞추기",
+      "reason": "누적 별 9만 개 이상. 두 컴퓨터에서 같은 작업 폴더를 맞춰 쓰기 좋아요.",
+      "imageUrl": "https://avatars.githubusercontent.com/u/7628018?v=4"
+    },
+    {
+      "repo": "olive-editor/olive",
+      "title": "무료 영상 편집하기",
+      "reason": "Windows·Mac·Linux에서 영상 클립을 타임라인에 배치하고 잘라 볼 수 있어요.",
+      "imageUrl": "https://avatars.githubusercontent.com/u/34836846?v=4"
+    },
+    {
+      "repo": "videolan/vlc",
+      "title": "다양한 영상 파일 재생하기",
+      "reason": "누적 별 2만 개 이상. 기본 플레이어에서 열리지 않는 영상이나 오디오를 재생할 때 유용해요.",
+      "imageUrl": "https://avatars.githubusercontent.com/u/1389585?v=4"
+    }
+  ],
+  "publishedAt": "2026-12-06T09:25:20.890929+09:00",
+  "rankingUrl": "https://github.com/trending?since=daily",
+  "intro": "12월 6일 GitHub 공식 일간 순위 14개입니다.",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "Infisical/infisical",
+      "title": "팀의 비밀값 한곳에서 관리하기",
+      "summary": "앱에 필요한 비밀번호와 인증키를 팀이 한곳에서 관리하고 배포할 수 있게 돕습니다.",
+      "explanation": [
+        "앱에 필요한 비밀번호와 인증키를 팀이 한곳에서 관리하고 배포할 수 있게 돕습니다."
+      ],
+      "useCase": "앱에 필요한 비밀번호와 인증키를 팀이 한곳에서 관리하고 배포할 수 있게 돕습니다.",
+      "requirements": "호스팅 서비스를 쓰거나 서버를 직접 운영할 수 있습니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/Infisical/infisical/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/Infisical/infisical",
+      "starsToday": 499,
+      "starsTotal": 31965,
+      "forks": 2723,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-06/1.png",
+        "alt": "Infisical/infisical 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://repository-images.githubusercontent.com/521655652/f4dfe248-8d79-4dc0-a1c7-a368961856f5"
+      }
+    },
+    {
+      "rank": 2,
+      "repo": "jundot/omlx",
+      "title": "Mac에서 AI 모델 돌리기",
+      "summary": "애플 칩이 들어간 Mac에서 AI 모델을 실행하고 다른 앱에서도 연결해 쓸 수 있게 합니다.",
+      "explanation": [
+        "애플 칩이 들어간 Mac에서 AI 모델을 실행하고 다른 앱에서도 연결해 쓸 수 있게 합니다."
+      ],
+      "useCase": "애플 칩이 들어간 Mac에서 AI 모델을 실행하고 다른 앱에서도 연결해 쓸 수 있게 합니다.",
+      "requirements": "Apple Silicon과 macOS 15 이상이 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/jundot/omlx/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/jundot/omlx",
+      "starsToday": 81,
+      "starsTotal": 24478,
+      "forks": 2356,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-06/2.png",
+        "alt": "jundot/omlx 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://opengraph.githubassets.com/d1f57592ef4b7c5047fe9438a11070119758c62f0b5d42e5bf65d65b56d9607e/jundot/omlx"
+      }
+    },
+    {
+      "rank": 3,
+      "repo": "unslothai/unsloth",
+      "title": "내 자료로 AI 모델 다듬기",
+      "summary": "준비한 예제에 맞춰 공개 AI 모델을 추가로 학습시키고 결과를 비교하는 도구입니다.",
+      "explanation": [
+        "준비한 예제에 맞춰 공개 AI 모델을 추가로 학습시키고 결과를 비교하는 도구입니다."
+      ],
+      "useCase": "준비한 예제에 맞춰 공개 AI 모델을 추가로 학습시키고 결과를 비교하는 도구입니다.",
+      "requirements": "모델 크기에 맞는 장비와 학습 자료가 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/unslothai/unsloth/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/unslothai/unsloth",
+      "starsToday": 181,
+      "starsTotal": 81205,
+      "forks": 7675,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-06/3.png",
+        "alt": "unslothai/unsloth 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://opengraph.githubassets.com/2d77c50ca5e86e20ec4b857d9020c4e92e668b1128f90f9ab62ff6b0fc6b404a/unslothai/unsloth"
+      }
+    },
+    {
+      "rank": 4,
+      "repo": "mattpocock/skills",
+      "title": "코딩 AI에 작업법 알려주기",
+      "summary": "코딩 AI가 요구사항을 정리하고 테스트를 쓰도록 안내하는 지침 모음입니다.",
+      "explanation": [
+        "코딩 AI가 요구사항을 정리하고 테스트를 쓰도록 안내하는 지침 모음입니다."
+      ],
+      "useCase": "코딩 AI가 요구사항을 정리하고 테스트를 쓰도록 안내하는 지침 모음입니다.",
+      "requirements": "스킬을 지원하는 코딩 도구에 추가합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/mattpocock/skills/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/mattpocock/skills",
+      "starsToday": 1125,
+      "starsTotal": 340472,
+      "forks": 28890,
+      "language": "Shell",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-06/4.png",
+        "alt": "mattpocock/skills 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://opengraph.githubassets.com/0e076c6702a7609a395203365fc0936eb43b3ee9f4b44868a5718c202cbae629/mattpocock/skills"
+      }
+    },
+    {
+      "rank": 5,
+      "repo": "bitcoin/bitcoin",
+      "title": "비트코인 네트워크 연결하기",
+      "summary": "비트코인 거래와 블록을 검증하고 네트워크에 참여하는 프로그램입니다.",
+      "explanation": [
+        "비트코인 거래와 블록을 검증하고 네트워크에 참여하는 프로그램입니다."
+      ],
+      "useCase": "비트코인 거래와 블록을 검증하고 네트워크에 참여하는 프로그램입니다.",
+      "requirements": "전체 기록을 보관하려면 저장 공간이 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/bitcoin/bitcoin/master/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/bitcoin/bitcoin",
+      "starsToday": 307,
+      "starsTotal": 91304,
+      "forks": 39661,
+      "language": "C++",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-06/5.png",
+        "alt": "bitcoin/bitcoin 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://opengraph.githubassets.com/bc7511be68fe2484d35cd94f7dce3b3a5dea429f93e6fd129eec4624de988db1/bitcoin/bitcoin"
+      }
+    },
+    {
+      "rank": 6,
+      "repo": "Niko1221/Strata",
+      "title": "PC에서 이미지와 AI 작업하기",
+      "summary": "내 컴퓨터에서 AI 모델을 실행해 대화하거나 코드를 살피고 이미지를 다루는 도구입니다.",
+      "explanation": [
+        "내 컴퓨터에서 AI 모델을 실행해 대화하거나 코드를 살피고 이미지를 다루는 도구입니다."
+      ],
+      "useCase": "내 컴퓨터에서 AI 모델을 실행해 대화하거나 코드를 살피고 이미지를 다루는 도구입니다.",
+      "requirements": "선택한 모델에 맞는 그래픽 메모리가 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/Niko1221/Strata/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/Niko1221/Strata",
+      "starsToday": 804,
+      "starsTotal": 51986,
+      "forks": 6022,
+      "language": "C++",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-06/6.png",
+        "alt": "Niko1221/Strata 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://opengraph.githubassets.com/acf2b864907d4fc28b51fe0a02ebea92a4cf60eb063faa319039bf08f611ae04/Niko1221/Strata"
+      }
+    },
+    {
+      "rank": 7,
+      "repo": "ggml-org/llama.cpp",
+      "title": "내 기기에서 언어 모델 실행하기",
+      "summary": "내려받은 언어 모델을 PC나 서버에서 실행해 대화 기능을 붙일 수 있는 개발 도구입니다.",
+      "explanation": [
+        "내려받은 언어 모델을 PC나 서버에서 실행해 대화 기능을 붙일 수 있는 개발 도구입니다."
+      ],
+      "useCase": "내려받은 언어 모델을 PC나 서버에서 실행해 대화 기능을 붙일 수 있는 개발 도구입니다.",
+      "requirements": "호환되는 모델 파일과 충분한 메모리가 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/master/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "starsToday": 173,
+      "starsTotal": 137632,
+      "forks": 26676,
+      "language": "C++",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-06/7.png",
+        "alt": "ggml-org/llama.cpp 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://repository-images.githubusercontent.com/612354784/8b9eb0ec-6517-44a9-8a3a-fccddc678e57"
+      }
+    },
+    {
+      "rank": 8,
+      "repo": "cursor/plugins",
+      "title": "Cursor에 새 도구 붙이기",
+      "summary": "Cursor에 업무 서비스와 작업 지침을 연결할 수 있는 확장 기능을 모았습니다.",
+      "explanation": [
+        "Cursor에 업무 서비스와 작업 지침을 연결할 수 있는 확장 기능을 모았습니다."
+      ],
+      "useCase": "Cursor에 업무 서비스와 작업 지침을 연결할 수 있는 확장 기능을 모았습니다.",
+      "requirements": "Cursor가 필요하며 외부 서비스마다 로그인이나 권한이 필요할 수 있습니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/cursor/plugins/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/cursor/plugins",
+      "starsToday": 274,
+      "starsTotal": 21892,
+      "forks": 2756,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-06/8.png",
+        "alt": "cursor/plugins 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://avatars.githubusercontent.com/u/126759922?s=400&v=4"
+      }
+    },
+    {
+      "rank": 9,
+      "repo": "thesysdev/openui",
+      "title": "AI 답변에 화면 만들기",
+      "summary": "AI 답변에 글뿐 아니라 버튼이나 표 같은 화면 요소도 표시할 수 있게 돕는 개발 도구입니다.",
+      "explanation": [
+        "AI 답변에 글뿐 아니라 버튼이나 표 같은 화면 요소도 표시할 수 있게 돕는 개발 도구입니다."
+      ],
+      "useCase": "AI 답변에 글뿐 아니라 버튼이나 표 같은 화면 요소도 표시할 수 있게 돕는 개발 도구입니다.",
+      "requirements": "앱에 사용할 화면 요소와 연결 코드를 준비해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/thesysdev/openui/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/thesysdev/openui",
+      "starsToday": 964,
+      "starsTotal": 18201,
+      "forks": 1338,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-06/9.png",
+        "alt": "thesysdev/openui 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://repository-images.githubusercontent.com/897268988/21cdb909-ce01-468d-85bd-bfc455e47ebc"
+      }
+    },
+    {
+      "rank": 10,
+      "repo": "Alishahryar1/free-claude-code",
+      "title": "코딩 AI에 다른 모델 연결하기",
+      "summary": "Claude Code가 다른 회사의 AI 모델이나 로컬 모델에 요청을 보내도록 중간에서 연결합니다.",
+      "explanation": [
+        "Claude Code가 다른 회사의 AI 모델이나 로컬 모델에 요청을 보내도록 중간에서 연결합니다."
+      ],
+      "useCase": "Claude Code가 다른 회사의 AI 모델이나 로컬 모델에 요청을 보내도록 중간에서 연결합니다.",
+      "requirements": "Claude Code와 연결할 모델이 필요하며 모델 사용료는 별도일 수 있습니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/Alishahryar1/free-claude-code/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "starsToday": 397,
+      "starsTotal": 77262,
+      "forks": 12086,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-06/10.png",
+        "alt": "Alishahryar1/free-claude-code 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://opengraph.githubassets.com/d28d9bbde5cf5d460be761975d72f6933bff2ba0516ae3eb9aaeec177be47cb7/Alishahryar1/free-claude-code"
+      }
+    },
+    {
+      "rank": 11,
+      "repo": "figma/mcp-server-guide",
+      "title": "Figma 시안을 코딩 AI에 전달하기",
+      "summary": "코딩 AI가 Figma 시안의 구조와 디자인 정보를 읽도록 연결하는 공식 안내 모음입니다.",
+      "explanation": [
+        "코딩 AI가 Figma 시안의 구조와 디자인 정보를 읽도록 연결하는 공식 안내 모음입니다."
+      ],
+      "useCase": "코딩 AI가 Figma 시안의 구조와 디자인 정보를 읽도록 연결하는 공식 안내 모음입니다.",
+      "requirements": "Figma와 연결을 지원하는 코딩 AI가 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/figma/mcp-server-guide/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/figma/mcp-server-guide",
+      "starsToday": 14,
+      "starsTotal": 2391,
+      "forks": 303,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-06/11.png",
+        "alt": "figma/mcp-server-guide 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://opengraph.githubassets.com/52df182efc8766ec4b438bacd0b9e5c2c8f7e55c94ef525596bba6f5a1e6bcd5/figma/mcp-server-guide"
+      }
+    },
+    {
+      "rank": 12,
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "title": "코딩 AI로 웹 화면 점검하기",
+      "summary": "코딩 AI가 Chrome에서 열어 본 페이지의 동작과 성능을 살피도록 연결하는 도구입니다.",
+      "explanation": [
+        "코딩 AI가 Chrome에서 열어 본 페이지의 동작과 성능을 살피도록 연결하는 도구입니다."
+      ],
+      "useCase": "코딩 AI가 Chrome에서 열어 본 페이지의 동작과 성능을 살피도록 연결하는 도구입니다.",
+      "requirements": "호환되는 Chrome과 연결 가능한 코딩 AI가 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/ChromeDevTools/chrome-devtools-mcp/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "starsToday": 345,
+      "starsTotal": 60976,
+      "forks": 5041,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-06/12.png",
+        "alt": "ChromeDevTools/chrome-devtools-mcp 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://opengraph.githubassets.com/e0fe12a9fb03231a06a5d91f6e4e3527ea2b06287463f1f0ee498df348bced6f/ChromeDevTools/chrome-devtools-mcp"
+      }
+    },
+    {
+      "rank": 13,
+      "repo": "VoltAgent/awesome-design-md",
+      "title": "웹 디자인 규칙 참고하기",
+      "summary": "여러 서비스의 색상과 글꼴, 버튼 스타일을 문서로 정리해 디자인 작업에 참고할 수 있어요.",
+      "explanation": [
+        "여러 서비스의 색상과 글꼴, 버튼 스타일을 문서로 정리해 디자인 작업에 참고할 수 있어요."
+      ],
+      "useCase": "여러 서비스의 색상과 글꼴, 버튼 스타일을 문서로 정리해 디자인 작업에 참고할 수 있어요.",
+      "requirements": "그대로 실행하는 앱이 아니라 참고 문서 모음입니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "starsToday": 1600,
+      "starsTotal": 134788,
+      "forks": 14830,
+      "language": null,
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-06/13.png",
+        "alt": "VoltAgent/awesome-design-md 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://opengraph.githubassets.com/e759eccdc9b2d5a7492cbe48759cac4cd28d44932b712e539b14c4c041ddecf2/VoltAgent/awesome-design-md"
+      }
+    },
+    {
+      "rank": 14,
+      "repo": "ArnasDon/wacrm",
+      "title": "WhatsApp 고객 문의 정리하기",
+      "summary": "WhatsApp으로 들어오는 고객 대화를 한곳에서 정리하고 상담 흐름을 관리하는 도구입니다.",
+      "explanation": [
+        "WhatsApp으로 들어오는 고객 대화를 한곳에서 정리하고 상담 흐름을 관리하는 도구입니다."
+      ],
+      "useCase": "WhatsApp으로 들어오는 고객 대화를 한곳에서 정리하고 상담 흐름을 관리하는 도구입니다.",
+      "requirements": "WhatsApp 연결과 자체 호스팅 설정이 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/ArnasDon/wacrm/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/ArnasDon/wacrm",
+      "starsToday": 167,
+      "starsTotal": 3265,
+      "forks": 7355,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-06/14.jpg",
+        "alt": "ArnasDon/wacrm 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://avatars.githubusercontent.com/u/61235555?v=4"
+      }
+    }
+  ]
+}
