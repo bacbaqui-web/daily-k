@@ -1,0 +1,54 @@
+{
+  "entries": [
+    {
+      "briefingPath": "2026-12-07/am.json",
+      "category": "기술",
+      "change": "NHN클라우드는 광주 데이터센터에서 외부인의 비인가 접근과 악성코드 설치를 확인했다고 밝혔습니다.",
+      "correctionOf": null,
+      "coveredAt": "2026-12-07T09:04:32.009798+09:00",
+      "coveredOn": "2026-12-07",
+      "edition": "am",
+      "editionDate": "2026-12-07",
+      "editionId": "2026-12-07-am",
+      "eventAt": null,
+      "eventDate": "2026-12-06",
+      "eventEndDate": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "eventTimezone": "Asia/Seoul",
+      "followUp": null,
+      "id": "2026-12-07-am/nhn-gwangju-incident",
+      "keyFacts": {
+        "detail": "개인정보가 유출됐는지는 확인되지 않았습니다.",
+        "result": "NHN클라우드는 광주 데이터센터에서 외부인의 비인가 접근과 악성코드 설치를 확인했다고 밝혔습니다."
+      },
+      "previous": null,
+      "publishedAt": "2026-12-07T08:05:06+09:00",
+      "sources": [
+        {
+          "imageUrl": "https://img4.yna.co.kr/photo/cms/2023/12/21/54/PCM20231221000254017_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-07T08:05:06+09:00",
+          "title": "NHN클라우드 광주 데이터센터 해킹…\"개인정보 유출은 미확인\" | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261207016800017",
+          "verifiedAt": "2026-12-07T09:04:32.004892+09:00"
+        }
+      ],
+      "stage": "보도",
+      "status": "보도",
+      "storyId": "nhn-gwangju-incident",
+      "summary": [
+        "NHN클라우드는 광주 데이터센터에서 외부인의 비인가 접근과 악성코드 설치를 확인했다고 밝혔습니다.",
+        "개인정보가 유출됐는지는 확인되지 않았습니다."
+      ],
+      "supersededBy": [],
+      "title": "NHN클라우드 광주 데이터센터 침해 사고 확인",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다."
+    }
+  ],
+  "id": "nhn-gwangju-incident",
+  "schemaVersion": 1,
+  "title": "NHN클라우드 광주 데이터센터 침해 사고 확인",
+  "updatedAt": "2026-12-07T09:04:32.009798+09:00"
+}

@@ -1,0 +1,563 @@
+{
+  "command": "publish-news",
+  "payload": {
+    "brief": {
+      "cutoffAt": "2026-12-07T09:00:00+09:00",
+      "date": "2026-12-07",
+      "edition": "am",
+      "events": [],
+      "generatedAt": "2026-12-07T09:04:32.009798+09:00",
+      "generationMode": "codex-cli",
+      "id": "2026-12-07-am",
+      "intro": "12월 7일 아침 주요 뉴스입니다.",
+      "keywords": [
+        "이스라엘",
+        "NHN클라우드",
+        "호르무즈"
+      ],
+      "overview": [
+        "이스라엘 야권이 소수정부 구성을 통보했습니다. NHN클라우드는 광주 데이터센터 침해 사고를 확인했습니다.",
+        "미군은 호르무즈 해협 F-16 추락에 대한 초기 조사 결과를 밝혔습니다."
+      ],
+      "schemaVersion": 1,
+      "stories": [
+        {
+          "category": "국제",
+          "emphasis": [
+            "의회 신임 표결"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "israel-eisenkot-coalition",
+          "keyFacts": {
+            "detail": "의회 신임 표결이 남아 있어 정권 교체 여부는 아직 결정되지 않았습니다.",
+            "result": "가디 아이젠코트 야샤르당 대표가 이츠하크 헤르조그 대통령에게 새 정부 구성을 통보했습니다."
+          },
+          "publishedAt": "2026-12-07T05:12:59+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/reuters/2026/12/07/PRU20261207108901009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-07T05:12:59+09:00",
+              "title": "이스라엘 아이젠코트, '소수 정부' 선언…네타냐후 실각 가시화(종합2보) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261207003152079",
+              "verifiedAt": "2026-12-07T09:04:31.392128+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261207003152079",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 100,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "의회 신임 표결이 남아 있어 정권 교체 여부는 아직 결정되지 않았습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/reuters/2026/12/07/PRU20261207108901009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-07T05:12:59+09:00",
+              "title": "이스라엘 아이젠코트, '소수 정부' 선언…네타냐후 실각 가시화(종합2보) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261207003152079",
+              "verifiedAt": "2026-12-07T09:04:31.392128+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "가디 아이젠코트 야샤르당 대표가 이츠하크 헤르조그 대통령에게 새 정부 구성을 통보했습니다.",
+            "의회 신임 표결이 남아 있어 정권 교체 여부는 아직 결정되지 않았습니다."
+          ],
+          "timeline": {
+            "change": "가디 아이젠코트 야샤르당 대표가 이츠하크 헤르조그 대통령에게 새 정부 구성을 통보했습니다.",
+            "eventDate": "2026-12-06",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Jerusalem",
+            "issueId": "israel-eisenkot-coalition",
+            "issueTitle": "아이젠코트, 이스라엘 소수정부 구성 통보",
+            "stage": "보도"
+          },
+          "title": "아이젠코트, 이스라엘 소수정부 구성 통보",
+          "topicKey": "israel-eisenkot-coalition",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "가디 아이젠코트 야샤르당 대표가 이츠하크 헤르조그 대통령에게 새 정부 구성을 통보했습니다.",
+          "whyItMatters": "의회 신임 표결이 남아 있어 정권 교체 여부는 아직 결정되지 않았습니다."
+        },
+        {
+          "category": "기술",
+          "emphasis": [
+            "비인가 접근"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "nhn-gwangju-incident",
+          "keyFacts": {
+            "detail": "개인정보가 유출됐는지는 확인되지 않았습니다.",
+            "result": "NHN클라우드는 광주 데이터센터에서 외부인의 비인가 접근과 악성코드 설치를 확인했다고 밝혔습니다."
+          },
+          "publishedAt": "2026-12-07T08:05:06+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/photo/cms/2023/12/21/54/PCM20231221000254017_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-07T08:05:06+09:00",
+              "title": "NHN클라우드 광주 데이터센터 해킹…\"개인정보 유출은 미확인\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261207016800017",
+              "verifiedAt": "2026-12-07T09:04:32.004892+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261207016800017",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 99,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "개인정보가 유출됐는지는 확인되지 않았습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/photo/cms/2023/12/21/54/PCM20231221000254017_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-07T08:05:06+09:00",
+              "title": "NHN클라우드 광주 데이터센터 해킹…\"개인정보 유출은 미확인\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261207016800017",
+              "verifiedAt": "2026-12-07T09:04:32.004892+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "NHN클라우드는 광주 데이터센터에서 외부인의 비인가 접근과 악성코드 설치를 확인했다고 밝혔습니다.",
+            "개인정보가 유출됐는지는 확인되지 않았습니다."
+          ],
+          "timeline": {
+            "change": "NHN클라우드는 광주 데이터센터에서 외부인의 비인가 접근과 악성코드 설치를 확인했다고 밝혔습니다.",
+            "eventDate": "2026-12-06",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "nhn-gwangju-incident",
+            "issueTitle": "NHN클라우드 광주 데이터센터 침해 사고 확인",
+            "stage": "보도"
+          },
+          "title": "NHN클라우드 광주 데이터센터 침해 사고 확인",
+          "topicKey": "nhn-gwangju-incident",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "NHN클라우드는 광주 데이터센터에서 외부인의 비인가 접근과 악성코드 설치를 확인했다고 밝혔습니다.",
+          "whyItMatters": "개인정보가 유출됐는지는 확인되지 않았습니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "아군의 오인 사격"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "hormuz-f16-inquiry",
+          "keyFacts": {
+            "detail": "이는 초기 조사 결과입니다. 조종사는 비상 탈출했습니다.",
+            "result": "미 중부사령부는 호르무즈 해협에서 발생한 F-16 추락이 아군의 오인 사격에 따른 것으로 보인다고 밝혔습니다."
+          },
+          "publishedAt": "2026-12-07T06:32:47+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/etc/inner/KR/2026/12/07/AKR20261207005700071_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-07T06:32:47+09:00",
+              "title": "아군 오인사격에 美 F-16 호르무즈서 추락…\"표적 오인 탓\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261207005700071",
+              "verifiedAt": "2026-12-07T09:04:31.975062+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261207005700071",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 98,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "이는 초기 조사 결과입니다. 조종사는 비상 탈출했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/etc/inner/KR/2026/12/07/AKR20261207005700071_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-07T06:32:47+09:00",
+              "title": "아군 오인사격에 美 F-16 호르무즈서 추락…\"표적 오인 탓\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261207005700071",
+              "verifiedAt": "2026-12-07T09:04:31.975062+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "미 중부사령부는 호르무즈 해협에서 발생한 F-16 추락이 아군의 오인 사격에 따른 것으로 보인다고 밝혔습니다.",
+            "이는 초기 조사 결과입니다. 조종사는 비상 탈출했습니다."
+          ],
+          "timeline": {
+            "change": "미 중부사령부는 호르무즈 해협에서 발생한 F-16 추락이 아군의 오인 사격에 따른 것으로 보인다고 밝혔습니다.",
+            "eventDate": "2026-12-06",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "hormuz-f16-inquiry",
+            "issueTitle": "미군, 호르무즈 F-16 추락에 아군 오인 사격 잠정 판단",
+            "stage": "보도"
+          },
+          "title": "미군, 호르무즈 F-16 추락에 아군 오인 사격 잠정 판단",
+          "topicKey": "hormuz-f16-inquiry",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "미 중부사령부는 호르무즈 해협에서 발생한 F-16 추락이 아군의 오인 사격에 따른 것으로 보인다고 밝혔습니다.",
+          "whyItMatters": "이는 초기 조사 결과입니다. 조종사는 비상 탈출했습니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "하루 23시간"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "us-exchange-overnight",
+          "keyFacts": {
+            "detail": "정규장과 시간외 거래를 합치면 주 5일, 하루 23시간 거래할 수 있게 됩니다.",
+            "result": "미국 나스닥과 뉴욕증권거래소 계열 거래소인 NYSE 아카가 한국시간 7일 오전 11시부터 새 야간 거래를 시작합니다."
+          },
+          "publishedAt": "2026-12-07T08:17:54+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/photo/reuters/2026/12/05/PRU20261205012901009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-07T08:17:54+09:00",
+              "title": "월가, 美증시 23시간 거래에 일단 '회의적' 시각 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261207018700009",
+              "verifiedAt": "2026-12-07T09:04:32.004502+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261207018700009",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 97,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "정규장과 시간외 거래를 합치면 주 5일, 하루 23시간 거래할 수 있게 됩니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/photo/reuters/2026/12/05/PRU20261205012901009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-07T08:17:54+09:00",
+              "title": "월가, 美증시 23시간 거래에 일단 '회의적' 시각 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261207018700009",
+              "verifiedAt": "2026-12-07T09:04:32.004502+09:00"
+            }
+          ],
+          "status": "예정",
+          "summary": [
+            "미국 나스닥과 뉴욕증권거래소 계열 거래소인 NYSE 아카가 한국시간 7일 오전 11시부터 새 야간 거래를 시작합니다.",
+            "정규장과 시간외 거래를 합치면 주 5일, 하루 23시간 거래할 수 있게 됩니다."
+          ],
+          "timeline": {
+            "change": "미국 나스닥과 뉴욕증권거래소 계열 거래소인 NYSE 아카가 한국시간 7일 오전 11시부터 새 야간 거래를 시작합니다.",
+            "eventDate": "2026-12-07",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "us-exchange-overnight",
+            "issueTitle": "나스닥·NYSE 아카, 야간 거래 시작",
+            "stage": "예정"
+          },
+          "title": "나스닥·NYSE 아카, 야간 거래 시작",
+          "topicKey": "us-exchange-overnight",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "미국 나스닥과 뉴욕증권거래소 계열 거래소인 NYSE 아카가 한국시간 7일 오전 11시부터 새 야간 거래를 시작합니다.",
+          "whyItMatters": "정규장과 시간외 거래를 합치면 주 5일, 하루 23시간 거래할 수 있게 됩니다."
+        },
+        {
+          "category": "사법",
+          "emphasis": [
+            "각각 회의"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "서울중앙지법 부장판사와 단독판사들이 7일 각각 회의를 열어 조희대 대법원장 탄핵 추진에 대한 대응을 논의합니다.",
+            "editionId": "2026-12-06-am",
+            "storyId": "cho-impeachment-caucus-plan-20261206"
+          },
+          "id": "seoul-court-judges-meet",
+          "keyFacts": {
+            "detail": "전국법원장회의 논의에 이어 일선 법원에서도 별도 회의가 열립니다.",
+            "result": "서울중앙지법 부장판사와 단독판사들이 7일 각각 회의를 열어 조희대 대법원장 탄핵 추진에 대한 대응을 논의합니다."
+          },
+          "publishedAt": "2026-12-07T05:55:00+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/yna/YH/2026/12/06/PYH2026120602190001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-07T05:55:00+09:00",
+              "title": "서울중앙지법 오늘 연쇄 판사회의…'曺탄핵 규탄' 입장 낼 듯 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261206046300004",
+              "verifiedAt": "2026-12-07T09:04:31.975422+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261206046300004",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 96,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "전국법원장회의 논의에 이어 일선 법원에서도 별도 회의가 열립니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/yna/YH/2026/12/06/PYH2026120602190001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-07T05:55:00+09:00",
+              "title": "서울중앙지법 오늘 연쇄 판사회의…'曺탄핵 규탄' 입장 낼 듯 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261206046300004",
+              "verifiedAt": "2026-12-07T09:04:31.975422+09:00"
+            }
+          ],
+          "status": "예정",
+          "summary": [
+            "서울중앙지법 부장판사와 단독판사들이 7일 각각 회의를 열어 조희대 대법원장 탄핵 추진에 대한 대응을 논의합니다.",
+            "전국법원장회의 논의에 이어 일선 법원에서도 별도 회의가 열립니다."
+          ],
+          "timeline": {
+            "change": "서울중앙지법 부장판사와 단독판사들이 7일 각각 회의를 열어 조희대 대법원장 탄핵 추진에 대한 대응을 논의합니다.",
+            "eventDate": "2026-12-07",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "cho-hee-dae-impeachment-2026",
+            "issueTitle": "조희대 대법원장 탄핵 추진",
+            "stage": "예정"
+          },
+          "title": "서울중앙지법 판사들, 대법원장 탄핵 추진 대응 논의 예정",
+          "topicKey": "cho-hee-dae-impeachment",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "서울중앙지법 부장판사와 단독판사들이 7일 각각 회의를 열어 조희대 대법원장 탄핵 추진에 대한 대응을 논의합니다.",
+          "whyItMatters": "전국법원장회의 논의에 이어 일선 법원에서도 별도 회의가 열립니다."
+        },
+        {
+          "category": "교육",
+          "emphasis": [
+            "외부 AI 도구 사용 금지"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "exam-ai-rules",
+          "keyFacts": {
+            "detail": "생성형 AI를 이용한 부정행위가 잇따르면서 시험 규정을 구체화해야 한다는 지적이 나옵니다.",
+            "result": "수능과 대학 논술, 국가자격시험 일부에서 외부 AI 도구 사용 금지를 별도로 명시하지 않은 것으로 연합뉴스가 분석했습니다."
+          },
+          "publishedAt": "2026-12-07T05:30:01+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111906440001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-07T05:30:01+09:00",
+              "title": "AI커닝 비상인데 국내 시험규정엔 'AI금지' 없어…\"기준 고쳐야\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261204160400017",
+              "verifiedAt": "2026-12-07T09:04:31.936363+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261204160400017",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 95,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "생성형 AI를 이용한 부정행위가 잇따르면서 시험 규정을 구체화해야 한다는 지적이 나옵니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111906440001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-07T05:30:01+09:00",
+              "title": "AI커닝 비상인데 국내 시험규정엔 'AI금지' 없어…\"기준 고쳐야\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261204160400017",
+              "verifiedAt": "2026-12-07T09:04:31.936363+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "수능과 대학 논술, 국가자격시험 일부에서 외부 AI 도구 사용 금지를 별도로 명시하지 않은 것으로 연합뉴스가 분석했습니다.",
+            "생성형 AI를 이용한 부정행위가 잇따르면서 시험 규정을 구체화해야 한다는 지적이 나옵니다."
+          ],
+          "timeline": {
+            "change": "수능과 대학 논술, 국가자격시험 일부에서 외부 AI 도구 사용 금지를 별도로 명시하지 않은 것으로 연합뉴스가 분석했습니다.",
+            "eventDate": "2026-12-07",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "exam-ai-rules",
+            "issueTitle": "주요 시험 규정에 외부 AI 사용 금지 명시 없어",
+            "stage": "보도"
+          },
+          "title": "주요 시험 규정에 외부 AI 사용 금지 명시 없어",
+          "topicKey": "exam-ai-rules",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "수능과 대학 논술, 국가자격시험 일부에서 외부 AI 도구 사용 금지를 별도로 명시하지 않은 것으로 연합뉴스가 분석했습니다.",
+          "whyItMatters": "생성형 AI를 이용한 부정행위가 잇따르면서 시험 규정을 구체화해야 한다는 지적이 나옵니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "67명이 대피"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "hanam-apartment-fire",
+          "keyFacts": {
+            "detail": "2명이 가벼운 부상을 입고 주민 67명이 대피했습니다.",
+            "result": "7일 새벽 경기도 하남시 덕풍동의 아파트에서 불이 났습니다."
+          },
+          "publishedAt": "2026-12-07T07:57:15+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/etc/inner/KR/2026/12/07/AKR20261207013500061_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-07T07:57:15+09:00",
+              "title": "새벽 하남 아파트서 불…2명 경상·67명 대피 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261207013500061",
+              "verifiedAt": "2026-12-07T09:04:31.941212+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261207013500061",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 94,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "2명이 가벼운 부상을 입고 주민 67명이 대피했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/etc/inner/KR/2026/12/07/AKR20261207013500061_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-07T07:57:15+09:00",
+              "title": "새벽 하남 아파트서 불…2명 경상·67명 대피 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261207013500061",
+              "verifiedAt": "2026-12-07T09:04:31.941212+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "7일 새벽 경기도 하남시 덕풍동의 아파트에서 불이 났습니다.",
+            "2명이 가벼운 부상을 입고 주민 67명이 대피했습니다."
+          ],
+          "timeline": {
+            "change": "7일 새벽 경기도 하남시 덕풍동의 아파트에서 불이 났습니다.",
+            "eventDate": "2026-12-07",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "hanam-apartment-fire",
+            "issueTitle": "하남 아파트 화재로 2명 경상·67명 대피",
+            "stage": "보도"
+          },
+          "title": "하남 아파트 화재로 2명 경상·67명 대피",
+          "topicKey": "hanam-apartment-fire",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "7일 새벽 경기도 하남시 덕풍동의 아파트에서 불이 났습니다.",
+          "whyItMatters": "2명이 가벼운 부상을 입고 주민 67명이 대피했습니다."
+        },
+        {
+          "category": "문화",
+          "emphasis": [
+            "15개"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "culture-exchange-grants",
+          "keyFacts": {
+            "detail": "지원 사업을 15개로 늘렸고 신청은 내년 1월 8일까지 받습니다.",
+            "result": "문화체육관광부와 한국국제문화교류진흥원이 국내외 문화예술단체의 협업 사업을 공모합니다."
+          },
+          "publishedAt": "2026-12-07T08:00:01+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/etc/inner/KR/2026/12/07/AKR20261207011900005_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-07T08:00:01+09:00",
+              "title": "문체부, 국내외 문화단체 교류 공모…지원사업 15개로 확대 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261207011900005",
+              "verifiedAt": "2026-12-07T09:04:32.008952+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261207011900005",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 93,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "지원 사업을 15개로 늘렸고 신청은 내년 1월 8일까지 받습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/etc/inner/KR/2026/12/07/AKR20261207011900005_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-07T08:00:01+09:00",
+              "title": "문체부, 국내외 문화단체 교류 공모…지원사업 15개로 확대 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261207011900005",
+              "verifiedAt": "2026-12-07T09:04:32.008952+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "문화체육관광부와 한국국제문화교류진흥원이 국내외 문화예술단체의 협업 사업을 공모합니다.",
+            "지원 사업을 15개로 늘렸고 신청은 내년 1월 8일까지 받습니다."
+          ],
+          "timeline": {
+            "change": "문화체육관광부와 한국국제문화교류진흥원이 국내외 문화예술단체의 협업 사업을 공모합니다.",
+            "eventDate": "2026-12-07",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "culture-exchange-grants",
+            "issueTitle": "문체부, 국내외 문화예술 교류 지원 15개로 확대",
+            "stage": "보도"
+          },
+          "title": "문체부, 국내외 문화예술 교류 지원 15개로 확대",
+          "topicKey": "culture-exchange-grants",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "문화체육관광부와 한국국제문화교류진흥원이 국내외 문화예술단체의 협업 사업을 공모합니다.",
+          "whyItMatters": "지원 사업을 15개로 늘렸고 신청은 내년 1월 8일까지 받습니다."
+        }
+      ],
+      "timezone": "Asia/Seoul"
+    },
+    "operationId": "publish-news-2026-12-07-am",
+    "schemaVersion": 1
+  },
+  "recordedAt": "2026-12-07T09:04:42.813007+09:00",
+  "result": {
+    "id": "2026-12-07-am",
+    "operationId": "publish-news-2026-12-07-am",
+    "recordedAt": "2026-12-07T09:04:42.813007+09:00",
+    "sha256": "f76aeb9c43c0dd4e3eb5f66b4e3e960baff7c1b1d6c3105db1870f7bece37080",
+    "windowId": "2026-12-07-am"
+  }
+}
