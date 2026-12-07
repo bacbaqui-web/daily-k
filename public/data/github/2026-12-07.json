@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-07",
+  "itemCount": 12,
+  "capturedAt": "2026-12-07T09:00:03.087857+09:00",
+  "recommendations": [
+    {
+      "repo": "HandBrake/HandBrake",
+      "title": "영상 파일 형식 바꾸기",
+      "reason": "누적 별 2만 개 이상. 큰 영상을 공유하기 쉬운 MP4로 변환할 때 유용해요.",
+      "imageUrl": "https://avatars.githubusercontent.com/u/627269?v=4"
+    },
+    {
+      "repo": "audacity/audacity",
+      "title": "녹음 편집하기",
+      "reason": "누적 별 1만 개 이상. 녹음에서 실수한 구간을 잘라내고 여러 음성을 한 파일로 합칠 수 있어요.",
+      "imageUrl": "https://avatars.githubusercontent.com/u/11648186?v=4"
+    },
+    {
+      "repo": "jellyfin/jellyfin",
+      "title": "집에서 영상 서버 운영하기",
+      "reason": "누적 별 6만 개 이상. 내 영상 파일을 모아 두고 TV나 다른 기기에서 볼 수 있어요.",
+      "imageUrl": "https://avatars.githubusercontent.com/u/45698031?v=4"
+    }
+  ],
+  "publishedAt": "2026-12-07T09:00:39.071682+09:00",
+  "rankingUrl": "https://github.com/trending?since=daily",
+  "intro": "12월 7일 GitHub 공식 일간 순위에 표시된 12개입니다.",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "Niko1221/Strata",
+      "title": "PC에서 이미지와 AI 작업하기",
+      "summary": "내 컴퓨터에서 AI 모델을 실행해 대화하거나 코드를 살피고 이미지를 다루는 도구입니다.",
+      "explanation": [
+        "내 컴퓨터에서 AI 모델을 실행해 대화하거나 코드를 살피고 이미지를 다루는 도구입니다."
+      ],
+      "useCase": "내 컴퓨터에서 AI 모델을 실행해 대화하거나 코드를 살피고 이미지를 다루는 도구입니다.",
+      "requirements": "선택한 모델에 맞는 그래픽 메모리가 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/Niko1221/Strata/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/Niko1221/Strata",
+      "starsToday": 1170,
+      "starsTotal": 53771,
+      "forks": 6203,
+      "language": "C++",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-07/1.png",
+        "alt": "Niko1221/Strata 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://opengraph.githubassets.com/debd0b92413f7b8a5bafe2dff38148ffc4c15bf901bb236c596667570e9b4286/Niko1221/Strata"
+      }
+    },
+    {
+      "rank": 2,
+      "repo": "bitcoin/bitcoin",
+      "title": "비트코인 네트워크 연결하기",
+      "summary": "비트코인 거래와 블록을 검증하고 네트워크에 참여하는 프로그램입니다.",
+      "explanation": [
+        "비트코인 거래와 블록을 검증하고 네트워크에 참여하는 프로그램입니다."
+      ],
+      "useCase": "비트코인 거래와 블록을 검증하고 네트워크에 참여하는 프로그램입니다.",
+      "requirements": "전체 기록을 보관하려면 저장 공간이 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/bitcoin/bitcoin/master/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/bitcoin/bitcoin",
+      "starsToday": 276,
+      "starsTotal": 91683,
+      "forks": 39717,
+      "language": "C++",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-07/2.png",
+        "alt": "bitcoin/bitcoin 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://opengraph.githubassets.com/a6ac399362ee8a0cbad4dc0177ee32127c3d0d94cc091e10ce13d1797efcdf00/bitcoin/bitcoin"
+      }
+    },
+    {
+      "rank": 3,
+      "repo": "andrewyng/openworker",
+      "title": "내 컴퓨터에 AI 작업 맡기기",
+      "summary": "데스크톱 앱에서 AI와 대화하고 로컬 작업을 맡길 수 있는 프로젝트입니다.",
+      "explanation": [
+        "데스크톱 앱에서 AI와 대화하고 로컬 작업을 맡길 수 있는 프로젝트입니다."
+      ],
+      "useCase": "작업 폴더의 회의 메모를 읽혀 결정 사항과 다음 할 일을 요약할 수 있습니다.",
+      "requirements": "Apple Silicon Mac(macOS 12 이상) 또는 Windows 10·11(x64)에서 모델 키나 로컬 모델을 연결해 씁니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/andrewyng/openworker/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/andrewyng/openworker",
+      "starsToday": 427,
+      "starsTotal": 21343,
+      "forks": 3120,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-07/3.png",
+        "alt": "andrewyng/openworker 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://opengraph.githubassets.com/6ccce9c637bd8d503297f0efb5ea32d273df30f4bfc5f96fc2ab3a563e1bab6f/andrewyng/openworker"
+      }
+    },
+    {
+      "rank": 4,
+      "repo": "jundot/omlx",
+      "title": "Mac에서 AI 모델 돌리기",
+      "summary": "애플 칩이 들어간 Mac에서 AI 모델을 실행하고 다른 앱에서도 연결해 쓸 수 있게 합니다.",
+      "explanation": [
+        "애플 칩이 들어간 Mac에서 AI 모델을 실행하고 다른 앱에서도 연결해 쓸 수 있게 합니다."
+      ],
+      "useCase": "애플 칩이 들어간 Mac에서 AI 모델을 실행하고 다른 앱에서도 연결해 쓸 수 있게 합니다.",
+      "requirements": "Apple Silicon과 macOS 15 이상이 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/jundot/omlx/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/jundot/omlx",
+      "starsToday": 306,
+      "starsTotal": 24749,
+      "forks": 2423,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-07/4.png",
+        "alt": "jundot/omlx 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://opengraph.githubassets.com/f5928dd6addbcf9c7ebeb2ee7f595b6d1ab315b6fc30762c3218bb75cfa181f4/jundot/omlx"
+      }
+    },
+    {
+      "rank": 5,
+      "repo": "jesdga95/basalt",
+      "title": "PC에서 대형 AI 모델 실행하기",
+      "summary": "AI 모델을 내 PC에서 실행하며 그래픽 메모리가 모자라면 시스템 메모리도 함께 쓰는 도구입니다.",
+      "explanation": [
+        "AI 모델을 내 PC에서 실행하며 그래픽 메모리가 모자라면 시스템 메모리도 함께 쓰는 도구입니다."
+      ],
+      "useCase": "지원되는 PC에서 언어 모델을 실행해 응답 속도를 비교할 때 씁니다.",
+      "requirements": "지원되는 NVIDIA Blackwell 그래픽 장치와 충분한 메모리가 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/jesdga95/basalt/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/jesdga95/basalt",
+      "starsToday": 304,
+      "starsTotal": 3392,
+      "forks": 612,
+      "language": "C++",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-07/5.png",
+        "alt": "jesdga95/basalt 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://opengraph.githubassets.com/fe596aeb9b1528f8a05103223741585b73d7a9416e1541445930da869af4ab17/jesdga95/basalt"
+      }
+    },
+    {
+      "rank": 6,
+      "repo": "Infisical/infisical",
+      "title": "팀의 비밀값 한곳에서 관리하기",
+      "summary": "앱에 필요한 비밀번호와 인증키를 팀이 한곳에서 관리하고 배포할 수 있게 돕습니다.",
+      "explanation": [
+        "앱에 필요한 비밀번호와 인증키를 팀이 한곳에서 관리하고 배포할 수 있게 돕습니다."
+      ],
+      "useCase": "앱에 필요한 비밀번호와 인증키를 팀이 한곳에서 관리하고 배포할 수 있게 돕습니다.",
+      "requirements": "호스팅 서비스를 쓰거나 서버를 직접 운영할 수 있습니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/Infisical/infisical/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/Infisical/infisical",
+      "starsToday": 702,
+      "starsTotal": 32568,
+      "forks": 2793,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-07/6.png",
+        "alt": "Infisical/infisical 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://repository-images.githubusercontent.com/521655652/f4dfe248-8d79-4dc0-a1c7-a368961856f5"
+      }
+    },
+    {
+      "rank": 7,
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "title": "코딩 AI로 웹 화면 점검하기",
+      "summary": "코딩 AI가 Chrome에서 열어 본 페이지의 동작과 성능을 살피도록 연결하는 도구입니다.",
+      "explanation": [
+        "코딩 AI가 Chrome에서 열어 본 페이지의 동작과 성능을 살피도록 연결하는 도구입니다."
+      ],
+      "useCase": "코딩 AI가 Chrome에서 열어 본 페이지의 동작과 성능을 살피도록 연결하는 도구입니다.",
+      "requirements": "호환되는 Chrome과 연결 가능한 코딩 AI가 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/ChromeDevTools/chrome-devtools-mcp/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "starsToday": 405,
+      "starsTotal": 61327,
+      "forks": 5093,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-07/7.png",
+        "alt": "ChromeDevTools/chrome-devtools-mcp 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://opengraph.githubassets.com/fb563d45657f2065239164c137970a033581194296affb4799bd4fe4baf3fabb/ChromeDevTools/chrome-devtools-mcp"
+      }
+    },
+    {
+      "rank": 8,
+      "repo": "RinDig/icm-architect",
+      "title": "AI 작업 순서를 폴더로 정리하기",
+      "summary": "반복 업무를 단계별 폴더와 Markdown 지침으로 정리해 AI가 흐름을 따라가도록 돕습니다.",
+      "explanation": [
+        "반복 업무를 단계별 폴더와 Markdown 지침으로 정리해 AI가 흐름을 따라가도록 돕습니다."
+      ],
+      "useCase": "자료 수집, 초안 작성, 검토 순서로 반복 작업을 나눌 수 있습니다.",
+      "requirements": "스킬을 지원하는 AI 도구가 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/RinDig/icm-architect/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/RinDig/icm-architect",
+      "starsToday": 2723,
+      "starsTotal": 7262,
+      "forks": 634,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-07/8.png",
+        "alt": "RinDig/icm-architect 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://opengraph.githubassets.com/707c05fb3cdfc2aa0c6eb9c47bae00b4e2943d4df1fb998557703092ff97d883/RinDig/icm-architect"
+      }
+    },
+    {
+      "rank": 9,
+      "repo": "unslothai/unsloth",
+      "title": "내 자료로 AI 모델 다듬기",
+      "summary": "준비한 예제에 맞춰 공개 AI 모델을 추가로 학습시키고 결과를 비교하는 도구입니다.",
+      "explanation": [
+        "준비한 예제에 맞춰 공개 AI 모델을 추가로 학습시키고 결과를 비교하는 도구입니다."
+      ],
+      "useCase": "준비한 예제에 맞춰 공개 AI 모델을 추가로 학습시키고 결과를 비교하는 도구입니다.",
+      "requirements": "모델 크기에 맞는 장비와 학습 자료가 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/unslothai/unsloth/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/unslothai/unsloth",
+      "starsToday": 476,
+      "starsTotal": 81649,
+      "forks": 7730,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-07/9.png",
+        "alt": "unslothai/unsloth 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://opengraph.githubassets.com/4b9476ee19a7a6ec87b6e3008e08fe7e96fb0c36fc37a01cbc49aa345c75f485/unslothai/unsloth"
+      }
+    },
+    {
+      "rank": 10,
+      "repo": "thesysdev/openui",
+      "title": "AI 답변에 화면 만들기",
+      "summary": "AI 답변에 글뿐 아니라 버튼이나 표 같은 화면 요소도 표시할 수 있게 돕는 개발 도구입니다.",
+      "explanation": [
+        "AI 답변에 글뿐 아니라 버튼이나 표 같은 화면 요소도 표시할 수 있게 돕는 개발 도구입니다."
+      ],
+      "useCase": "AI 답변에 글뿐 아니라 버튼이나 표 같은 화면 요소도 표시할 수 있게 돕는 개발 도구입니다.",
+      "requirements": "앱에 사용할 화면 요소와 연결 코드를 준비해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/thesysdev/openui/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/thesysdev/openui",
+      "starsToday": 1056,
+      "starsTotal": 19258,
+      "forks": 1423,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-07/10.png",
+        "alt": "thesysdev/openui 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://repository-images.githubusercontent.com/897268988/21cdb909-ce01-468d-85bd-bfc455e47ebc"
+      }
+    },
+    {
+      "rank": 11,
+      "repo": "ArnasDon/wacrm",
+      "title": "WhatsApp 고객 문의 정리하기",
+      "summary": "WhatsApp으로 들어오는 고객 대화를 한곳에서 정리하고 상담 흐름을 관리하는 도구입니다.",
+      "explanation": [
+        "WhatsApp으로 들어오는 고객 대화를 한곳에서 정리하고 상담 흐름을 관리하는 도구입니다."
+      ],
+      "useCase": "WhatsApp으로 들어오는 고객 대화를 한곳에서 정리하고 상담 흐름을 관리하는 도구입니다.",
+      "requirements": "WhatsApp 연결과 자체 호스팅 설정이 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/ArnasDon/wacrm/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/ArnasDon/wacrm",
+      "starsToday": 357,
+      "starsTotal": 3569,
+      "forks": 7459,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-07/11.png",
+        "alt": "ArnasDon/wacrm 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://opengraph.githubassets.com/20ab2d205c942d45c66b318d9700a7aafe741731a42402add14d2d6c23819424/ArnasDon/wacrm"
+      }
+    },
+    {
+      "rank": 12,
+      "repo": "BitterSecurity/Decepticon",
+      "title": "보안 점검용 연구 프로젝트",
+      "summary": "허가된 환경의 보안 점검을 다루는 연구용 프로젝트입니다.",
+      "explanation": [
+        "허가된 환경의 보안 점검을 다루는 연구용 프로젝트입니다."
+      ],
+      "useCase": "보안 점검 과정의 기록과 검토 방식을 연구하는 데 참고할 수 있습니다.",
+      "requirements": "데스크톱 앱은 개발 중입니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "starsToday": 73,
+      "starsTotal": 7789,
+      "forks": 1562,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-07/12.png",
+        "alt": "BitterSecurity/Decepticon 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://opengraph.githubassets.com/0c6e22350225e0cd9093abc0e40b189923f10ff8eaa18f08918e400668b83bab/BitterSecurity/Decepticon"
+      }
+    }
+  ]
+}
