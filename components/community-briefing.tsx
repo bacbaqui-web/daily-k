@@ -1,4 +1,5 @@
 'use client';
+import {postShareUrl} from '../lib/share';
 import type {EditionSelection} from '../lib/edition-view';
 import {useEffect,useRef,useState} from 'react';
 import {Dialog,DialogContent} from './ui/dialog';
@@ -41,7 +42,7 @@ function SourceGraph({story}:{story:Story}){
 function CommunityShare({brief,story}:{brief:Brief;story:Story}){
  const [state,setState]=useState<'idle'|'copying'|'copied'|'manual'>('idle');
  const [link,setLink]=useState('');const manual=useRef<HTMLTextAreaElement|null>(null),button=useRef<HTMLButtonElement|null>(null);
- useEffect(()=>{const u=new URL(location.href);if(story.category==='ㅇㅎㅂ')u.searchParams.set('tab','tagged');else u.searchParams.delete('tab');u.searchParams.set('date',brief.date);u.searchParams.set('edition',brief.edition);u.searchParams.set('story',story.id);setLink(u.href)},[brief.id,story.id]);
+ useEffect(()=>{setLink(postShareUrl(story.id))},[story.id]);
  useEffect(()=>{if(state!=='copied')return;const t=setTimeout(()=>setState('idle'),6500);return()=>clearTimeout(t)},[state]);
  useEffect(()=>{if(state==='manual'){manual.current?.focus();manual.current?.select()}},[state]);
  async function copy(){setState('copying');try{await navigator.clipboard.writeText(link);setState('copied')}catch{setState('manual')}}
@@ -58,7 +59,7 @@ export function CommunityBriefing({selection,tagged=false}:{selection?:EditionSe
   const c=new AbortController();
   async function refresh(){try{
    const r=await fetch('/daily-k/data/community/index.json',{cache:'no-store',signal:c.signal});if(!r.ok)throw Error();
-   const index=await r.json(),latest=index.editions?.[0];if(!latest){setBrief(null);setLoading(false);return}
+   const index=await r.json() as {editions?:Entry[]},latest=index.editions?.[0];if(!latest){setBrief(null);setLoading(false);return}
    const response=await fetch(`/daily-k/data/community/${latest.path}`,{cache:'no-store',signal:c.signal});if(!response.ok)throw Error();
    const v=await response.json();if(!isBrief(v))throw Error();
    setBrief({...v,stories:prepareCommunityStories(v.stories)});setError('');setLoading(false);

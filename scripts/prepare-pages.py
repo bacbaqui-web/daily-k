@@ -15,3 +15,6 @@ for url in set(re.findall(r'(?:src|href)="([^"]+)"',(target/'index.html').read_t
  if url.startswith('/daily-k/'):
   assert (target/url.removeprefix('/daily-k/')).exists(),url
 print('GitHub Pages assets verified')
+# Sharing metadata must also be present in local export previews.
+import runpy
+runpy.run_path(str(root/'scripts/share-pages.py'),run_name='__main__')

@@ -1,4 +1,5 @@
 'use client';
+import {postShareUrl} from '../lib/share';
 import {useEffect,useRef,useState} from 'react';
 import {Dialog,DialogContent} from './ui/dialog';
 import {ReaderEdges} from './reader-edges';
@@ -16,7 +17,7 @@ function Picture({url,title}:{url:string;title:string}){
 function ComicShare({id}:{id:string}){
  const [link,setLink]=useState(''),[status,setStatus]=useState(''),[manual,setManual]=useState(false);
  const field=useRef<HTMLTextAreaElement|null>(null);
- useEffect(()=>{const url=new URL(location.pathname,location.origin);url.searchParams.set('tab','comics');url.searchParams.set('story',id);setLink(url.href)},[id]);
+ useEffect(()=>{setLink(postShareUrl(id,true))},[id]);
  useEffect(()=>{if(manual){field.current?.focus();field.current?.select()}},[manual]);
  useEffect(()=>{if(!status)return;const timer=setTimeout(()=>setStatus(''),6500);return()=>clearTimeout(timer)},[status]);
  async function copy(){try{await navigator.clipboard.writeText(link);setManual(false);setStatus('만화 링크를 복사했습니다.')}catch{setManual(true);setStatus('자동 복사가 되지 않았습니다. 아래 주소를 직접 복사해 주세요.')}}
