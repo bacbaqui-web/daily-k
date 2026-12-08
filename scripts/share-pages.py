@@ -2,7 +2,7 @@
 from pathlib import Path
 from html import escape
 from urllib.parse import urlencode, urlparse
-import json, re
+import json, re, hashlib, shutil, subprocess, tempfile, os
 ROOT=Path(__file__).resolve().parents[1]
 BASE='https://bacbaqui-web.github.io/daily-k/'
 def key(value):
@@ -19,6 +19,23 @@ def image(story):
  candidates += [i.get('url') if isinstance(i,dict) else i for i in story.get('bodyImages',story.get('images',[]))]
  candidates += [s.get('imageUrl') for s in story.get('sources',[])]
  return next((x for x in candidates if safe(x)),BASE+'share-default.png')
+def hosted_image(url,root):
+ # Cache public representative images only, never the whole image bundle.
+ if urlparse(url).hostname!='i.aagag.com' or not os.environ.get('CACHE_SHARE_IMAGES'):return url
+ digest=hashlib.sha256(url.encode()).hexdigest()[:24]
+ cache=root/'.share-cache';cache.mkdir(exist_ok=True)
+ cached=next(iter(cache.glob(digest+'.*')),None)
+ if not cached:
+  with tempfile.TemporaryDirectory() as tmp:
+   body=Path(tmp)/'body';headers=Path(tmp)/'headers'
+   result=subprocess.run(['curl','--fail','--silent','--show-error','--max-time','15','--max-filesize','5000000','--dump-header',str(headers),'--output',str(body),url],capture_output=True)
+   mime=re.findall(r'content-type:\s*([^;\s]+)',headers.read_text().lower()) if headers.exists() else []
+   extensions={'image/jpeg':'.jpg','image/png':'.png','image/webp':'.webp','image/gif':'.gif'}
+   if result.returncode or not mime or mime[-1] not in extensions:
+    print('Preview image unavailable:',url,flush=True);return BASE+'share-default.png'
+   cached=cache/(digest+extensions[mime[-1]]);shutil.copyfile(body,cached)
+ dest=root/'docs/share-images'/cached.name;dest.parent.mkdir(exist_ok=True);shutil.copyfile(cached,dest)
+ return BASE+'share-images/'+cached.name
 def render(title,description,img,url,target):
  e=escape
  # JSON escapes '<' so external text cannot close the script element.
@@ -42,7 +59,7 @@ def generate(root=ROOT):
   description=story.get('originalText') or story.get('excerpt') or ' '.join(story.get('summary',[]))
   description=' '.join(description.split())[:180] or f"{title} · 데일리케이에서 게시물을 확인하세요."
   target=BASE+'?'+urlencode(params)
-  pages[name]=render(title,description,image(story),BASE+'p/'+name+'/',target)
+  pages[name]=render(title,description,hosted_image(image(story),root),BASE+'p/'+name+'/',target)
  # Only the latest rolling feed is eligible; old posts remain subject to retention.
  index=json.loads((data/'community/index.json').read_text())
  if index.get('editions'):
