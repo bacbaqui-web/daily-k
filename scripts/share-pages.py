@@ -2,9 +2,10 @@
 from pathlib import Path
 from html import escape
 from urllib.parse import urlencode, urlparse
-import json, re, hashlib, shutil, subprocess, tempfile, os
+import json, re, hashlib, shutil, subprocess, tempfile, os, time
 ROOT=Path(__file__).resolve().parents[1]
 BASE='https://bacbaqui-web.github.io/daily-k/'
+IMAGE_DEADLINE=time.monotonic()+90
 def key(value):
  h=14695981039346656037
  for b in value.encode(): h=((h^b)*1099511628211)&((1<<64)-1)
@@ -25,10 +26,11 @@ def hosted_image(url,root):
  digest=hashlib.sha256(url.encode()).hexdigest()[:24]
  cache=root/'.share-cache';cache.mkdir(exist_ok=True)
  cached=next(iter(cache.glob(digest+'.*')),None)
+ if not cached and time.monotonic()>IMAGE_DEADLINE:return url
  if not cached:
   with tempfile.TemporaryDirectory() as tmp:
    body=Path(tmp)/'body';headers=Path(tmp)/'headers'
-   result=subprocess.run(['curl','--fail','--silent','--show-error','--max-time','15','--max-filesize','5000000','--dump-header',str(headers),'--output',str(body),url],capture_output=True)
+   result=subprocess.run(['curl','--fail','--silent','--show-error','--max-time','5','--max-filesize','5000000','--dump-header',str(headers),'--output',str(body),url],capture_output=True)
    mime=re.findall(r'content-type:\s*([^;\s]+)',headers.read_text().lower()) if headers.exists() else []
    extensions={'image/jpeg':'.jpg','image/png':'.png','image/webp':'.webp','image/gif':'.gif'}
    if result.returncode or not mime or mime[-1] not in extensions:
