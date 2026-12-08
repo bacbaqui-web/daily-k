@@ -98,10 +98,63 @@
       "supersededBy": [],
       "title": "비트코인 4만 3천 달러대까지 하락",
       "uncertainty": "후속 발표를 확인할 필요가 있습니다."
+    },
+    {
+      "briefingPath": "2026-12-08/am.json",
+      "category": "금융",
+      "change": "코인게코 집계에서 4~7일 국내 주요 가상자산 거래소 네 곳의 하루 평균 거래대금은 약 3조 7천억 원이었습니다.",
+      "correctionOf": null,
+      "coveredAt": "2026-12-08T09:00:16.357752+09:00",
+      "coveredOn": "2026-12-08",
+      "edition": "am",
+      "editionDate": "2026-12-08",
+      "editionId": "2026-12-08-am",
+      "eventAt": null,
+      "eventDate": "2026-12-08",
+      "eventEndDate": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "eventTimezone": "Asia/Seoul",
+      "followUp": {
+        "delta": "코인게코 집계에서 4~7일 국내 주요 가상자산 거래소 네 곳의 하루 평균 거래대금은 약 3조 7천억 원이었습니다.",
+        "editionId": "2026-12-06-am",
+        "storyId": "bitcoin-43k-20261206"
+      },
+      "id": "2026-12-08-am/bitcoin-korea-volume-20261208",
+      "keyFacts": {
+        "detail": "직전 나흘의 2.3배 수준입니다. 국내외 비트코인 가격 격차도 한때 5%에 가까워졌습니다.",
+        "result": "코인게코 집계에서 4~7일 국내 주요 가상자산 거래소 네 곳의 하루 평균 거래대금은 약 3조 7천억 원이었습니다."
+      },
+      "previous": {
+        "editionId": "2026-12-06-am",
+        "storyId": "bitcoin-43k-20261206"
+      },
+      "publishedAt": "2026-12-08T06:05:01+09:00",
+      "sources": [
+        {
+          "imageUrl": "https://img0.yna.co.kr/photo/yna/YH/2026/12/06/PYH2026120604070001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-08T06:05:01+09:00",
+          "title": "비트코인 급락에 국내 거래대금 2.3배…김치프리미엄 연중 최고 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261207154700002",
+          "verifiedAt": "2026-12-08T09:00:16.094789+09:00"
+        }
+      ],
+      "stage": "보도",
+      "status": "보도",
+      "storyId": "bitcoin-korea-volume-20261208",
+      "summary": [
+        "코인게코 집계에서 4~7일 국내 주요 가상자산 거래소 네 곳의 하루 평균 거래대금은 약 3조 7천억 원이었습니다.",
+        "직전 나흘의 2.3배 수준입니다. 국내외 비트코인 가격 격차도 한때 5%에 가까워졌습니다."
+      ],
+      "supersededBy": [],
+      "title": "비트코인 급락 뒤 국내 거래대금 2.3배",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다."
     }
   ],
   "id": "bitcoin-selloff-20261204",
   "schemaVersion": 1,
   "title": "비트코인, 암호 보안 우려에 5만 달러선까지 하락",
-  "updatedAt": "2026-12-07T09:04:32.009798+09:00"
+  "updatedAt": "2026-12-08T09:00:16.357752+09:00"
 }

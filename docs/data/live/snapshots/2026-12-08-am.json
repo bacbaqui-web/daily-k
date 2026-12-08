@@ -1,0 +1,597 @@
+{
+  "activatedAt": "2026-10-09T12:20:40.979182+09:00",
+  "channel": "news",
+  "checks": [],
+  "empty": false,
+  "finalizedAt": "2026-12-08T09:46:10.834997+09:00",
+  "id": "2026-12-08-am",
+  "items": [],
+  "news": {
+    "brief": {
+      "cutoffAt": "2026-12-08T09:00:00+09:00",
+      "date": "2026-12-08",
+      "edition": "am",
+      "events": [],
+      "generatedAt": "2026-12-08T09:00:16.357752+09:00",
+      "generationMode": "codex-cli",
+      "id": "2026-12-08-am",
+      "intro": "12월 8일 아침 주요 뉴스입니다.",
+      "keywords": [
+        "경상수지",
+        "민주당",
+        "미국 예산"
+      ],
+      "overview": [
+        "10월 경상수지 흑자가 역대 두 번째를 기록했습니다. 이재명 대통령은 김민석 대표와 정청래 전 대표에게 당내 갈등 해소를 주문했습니다.",
+        "미국 의회는 연방정부 예산 시한을 앞두고 협상을 이어가고 있습니다. 경북 동해안에서는 폭우로 제방 일부가 유실됐습니다."
+      ],
+      "schemaVersion": 1,
+      "stories": [
+        {
+          "category": "경제",
+          "emphasis": [
+            "503억 6천만 달러"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "65831b4bfcfc6af800d354431213bc08510ae0a11d5d14d099b1c2ce3c43cfa1",
+          "id": "korea-current-account-oct-20261208",
+          "keyFacts": {
+            "detail": "반도체 호황에 힘입어 상품 수출은 1년 전보다 두 배로 늘었습니다.",
+            "result": "한국은행 잠정 집계에서 10월 경상수지 흑자가 503억 6천만 달러로 역대 두 번째를 기록했습니다."
+          },
+          "publishedAt": "2026-12-08T08:00:02+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/11/26/PYH2026112616910005100_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-08T08:00:02+09:00",
+              "title": "반도체 호황에 10월 경상흑자 503억6천만달러…역대 2위 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261208018400002",
+              "verifiedAt": "2026-12-08T09:00:16.353619+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261208018400002",
+          "score": 95.5,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 100,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "반도체 호황에 힘입어 상품 수출은 1년 전보다 두 배로 늘었습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/11/26/PYH2026112616910005100_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-08T08:00:02+09:00",
+              "title": "반도체 호황에 10월 경상흑자 503억6천만달러…역대 2위 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261208018400002",
+              "verifiedAt": "2026-12-08T09:00:16.353619+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "한국은행 잠정 집계에서 10월 경상수지 흑자가 503억 6천만 달러로 역대 두 번째를 기록했습니다.",
+            "반도체 호황에 힘입어 상품 수출은 1년 전보다 두 배로 늘었습니다."
+          ],
+          "timeline": {
+            "change": "한국은행 잠정 집계에서 10월 경상수지 흑자가 503억 6천만 달러로 역대 두 번째를 기록했습니다.",
+            "eventDate": "2026-12-08",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "korea-current-account-oct-20261208",
+            "issueTitle": "10월 경상수지 503억 6천만 달러 흑자",
+            "stage": "보도"
+          },
+          "title": "10월 경상수지 503억 6천만 달러 흑자",
+          "topicKey": "korea-current-account-oct-20261208",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "한국은행 잠정 집계에서 10월 경상수지 흑자가 503억 6천만 달러로 역대 두 번째를 기록했습니다.",
+          "whyItMatters": "반도체 호황에 힘입어 상품 수출은 1년 전보다 두 배로 늘었습니다."
+        },
+        {
+          "category": "정치",
+          "emphasis": [
+            "당내 갈등 해소"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "f2e0f097ba9d24c1508fcd007d9c736d3e22c11d334d5032829c8e08cc6e014a",
+          "followUp": {
+            "delta": "이재명 대통령은 7일 민주당 중진 만찬 뒤 김민석 대표와 정청래 전 대표를 별도로 만나 당내 갈등 해소를 주문했습니다.",
+            "editionId": "2026-12-06-pm",
+            "storyId": "democratic-leadership-dispute-20261206"
+          },
+          "id": "democratic-leaders-presidential-dinner-20261208",
+          "keyFacts": {
+            "detail": "청와대는 정 전 대표가 이른바 반·분·신 논란에 사과와 재발 방지를 요구했고 김 대표가 수용 뜻을 밝혔다고 전했습니다.",
+            "result": "이재명 대통령은 7일 민주당 중진 만찬 뒤 김민석 대표와 정청래 전 대표를 별도로 만나 당내 갈등 해소를 주문했습니다."
+          },
+          "publishedAt": "2026-12-08T01:29:22+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/etc/inner/KR/2026/12/08/AKR20261208000951001_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-08T01:29:22+09:00",
+              "title": "李대통령 \"갈등해소 역할해야\"…鄭 '반분신 사과요구'에 金 수용(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261208000951001",
+              "verifiedAt": "2026-12-08T09:00:16.356861+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261208000951001",
+          "score": 94.8,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 98,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "청와대는 정 전 대표가 이른바 반·분·신 논란에 사과와 재발 방지를 요구했고 김 대표가 수용 뜻을 밝혔다고 전했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/etc/inner/KR/2026/12/08/AKR20261208000951001_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-08T01:29:22+09:00",
+              "title": "李대통령 \"갈등해소 역할해야\"…鄭 '반분신 사과요구'에 金 수용(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261208000951001",
+              "verifiedAt": "2026-12-08T09:00:16.356861+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "이재명 대통령은 7일 민주당 중진 만찬 뒤 김민석 대표와 정청래 전 대표를 별도로 만나 당내 갈등 해소를 주문했습니다.",
+            "청와대는 정 전 대표가 이른바 반·분·신 논란에 사과와 재발 방지를 요구했고 김 대표가 수용 뜻을 밝혔다고 전했습니다."
+          ],
+          "timeline": {
+            "change": "이재명 대통령은 7일 민주당 중진 만찬 뒤 김민석 대표와 정청래 전 대표를 별도로 만나 당내 갈등 해소를 주문했습니다.",
+            "eventDate": "2026-12-07",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "democratic-leadership-dispute-20261206",
+            "issueTitle": "정청래, 민주당 지도부 공개 비판…김민석 “원칙 있게 정리”",
+            "stage": "보도"
+          },
+          "title": "이 대통령, 김민석·정청래에 당내 갈등 해소 주문",
+          "topicKey": "democratic-leadership-dispute-20261206",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "이재명 대통령은 7일 민주당 중진 만찬 뒤 김민석 대표와 정청래 전 대표를 별도로 만나 당내 갈등 해소를 주문했습니다.",
+          "whyItMatters": "청와대는 정 전 대표가 이른바 반·분·신 논란에 사과와 재발 방지를 요구했고 김 대표가 수용 뜻을 밝혔다고 전했습니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "11일 연방정부 예산 시한"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "2ea818f4af26af883813ffbeac195d04d7309b607876a069b4dbb0111aaa9bba",
+          "id": "us-funding-deadline-20261208",
+          "keyFacts": {
+            "detail": "워싱턴포스트는 이란 전쟁 관련 자금 지원 등이 쟁점이어서 시한 내 합의가 불투명하다고 보도했습니다.",
+            "result": "미국 의회가 현지시간 11일 연방정부 예산 시한을 앞두고 업무 정지를 막기 위한 협상을 이어가고 있습니다."
+          },
+          "publishedAt": "2026-12-08T00:55:41+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/etc/gt/2026/02/24/PGT20260224003601009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-08T00:55:41+09:00",
+              "title": "美셧다운 시한 임박…\"이란전 예산 최대쟁점, 합의시간 부족\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261208000800071",
+              "verifiedAt": "2026-12-08T09:00:16.214410+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261208000800071",
+          "score": 94.45,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 97,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "워싱턴포스트는 이란 전쟁 관련 자금 지원 등이 쟁점이어서 시한 내 합의가 불투명하다고 보도했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/etc/gt/2026/02/24/PGT20260224003601009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-08T00:55:41+09:00",
+              "title": "美셧다운 시한 임박…\"이란전 예산 최대쟁점, 합의시간 부족\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261208000800071",
+              "verifiedAt": "2026-12-08T09:00:16.214410+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "미국 의회가 현지시간 11일 연방정부 예산 시한을 앞두고 업무 정지를 막기 위한 협상을 이어가고 있습니다.",
+            "워싱턴포스트는 이란 전쟁 관련 자금 지원 등이 쟁점이어서 시한 내 합의가 불투명하다고 보도했습니다."
+          ],
+          "timeline": {
+            "change": "미국 의회가 현지시간 11일 연방정부 예산 시한을 앞두고 업무 정지를 막기 위한 협상을 이어가고 있습니다.",
+            "eventDate": "2026-12-07",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "us-funding-deadline-20261208",
+            "issueTitle": "미 연방정부 예산 시한 11일…의회 협상 계속",
+            "stage": "보도"
+          },
+          "title": "미 연방정부 예산 시한 11일…의회 협상 계속",
+          "topicKey": "us-funding-deadline-20261208",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "미국 의회가 현지시간 11일 연방정부 예산 시한을 앞두고 업무 정지를 막기 위한 협상을 이어가고 있습니다.",
+          "whyItMatters": "워싱턴포스트는 이란 전쟁 관련 자금 지원 등이 쟁점이어서 시한 내 합의가 불투명하다고 보도했습니다."
+        },
+        {
+          "category": "산업",
+          "emphasis": [
+            "합병 논의가 결렬"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "299e2041dffeb8b0ad7e03248d53bf32a140984a7ba2cbba5d3175fb502518cd",
+          "id": "tesla-spacex-talks-end-20261208",
+          "keyFacts": {
+            "detail": "최근 테슬라 주가 상승으로 인수 가격 부담이 커졌다는 설명이 나왔습니다.",
+            "result": "테슬라와 스페이스X의 합병 논의가 결렬됐다고 연합뉴스가 외신을 인용해 보도했습니다."
+          },
+          "publishedAt": "2026-12-08T06:41:44+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/etc/inner/KR/2026/12/07/AKR20261207163852009_02_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-08T06:41:44+09:00",
+              "title": "테슬라·스페이스X 합병 무산…4천조원대 '머스크 제국' 제동(종합2보) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261207163852009",
+              "verifiedAt": "2026-12-08T09:00:16.325037+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261207163852009",
+          "score": 94.1,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 96,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "최근 테슬라 주가 상승으로 인수 가격 부담이 커졌다는 설명이 나왔습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/etc/inner/KR/2026/12/07/AKR20261207163852009_02_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-08T06:41:44+09:00",
+              "title": "테슬라·스페이스X 합병 무산…4천조원대 '머스크 제국' 제동(종합2보) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261207163852009",
+              "verifiedAt": "2026-12-08T09:00:16.325037+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "테슬라와 스페이스X의 합병 논의가 결렬됐다고 연합뉴스가 외신을 인용해 보도했습니다.",
+            "최근 테슬라 주가 상승으로 인수 가격 부담이 커졌다는 설명이 나왔습니다."
+          ],
+          "timeline": {
+            "change": "테슬라와 스페이스X의 합병 논의가 결렬됐다고 연합뉴스가 외신을 인용해 보도했습니다.",
+            "eventDate": "2026-12-07",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "tesla-spacex-talks-end-20261208",
+            "issueTitle": "테슬라·스페이스X 합병 협상 결렬 보도",
+            "stage": "보도"
+          },
+          "title": "테슬라·스페이스X 합병 협상 결렬 보도",
+          "topicKey": "tesla-spacex-talks-end-20261208",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "테슬라와 스페이스X의 합병 논의가 결렬됐다고 연합뉴스가 외신을 인용해 보도했습니다.",
+          "whyItMatters": "최근 테슬라 주가 상승으로 인수 가격 부담이 커졌다는 설명이 나왔습니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "회동저수지 제방 일부가 유실"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "486f62f5ba5809d1692ec86f30ba0c007b2506fb8225677d10de350a9b408f55",
+          "id": "yeongdeok-pohang-flooding-20261208",
+          "keyFacts": {
+            "detail": "포항에서는 하천이 넘쳐 인근 상가에 물이 들어가고 고립된 주민이 구조됐습니다.",
+            "result": "7일 경북 영덕에서 보강 공사 중이던 회동저수지 제방 일부가 유실돼 하류 주민이 대피했다가 귀가했습니다."
+          },
+          "publishedAt": "2026-12-08T05:17:58+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/yna/YH/2026/12/07/PYH2026120719470005300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-08T05:17:58+09:00",
+              "title": "겨울 폭우에 경북 동해안서 잇단 저수지 유실·하천 범람 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261208007400053",
+              "verifiedAt": "2026-12-08T09:00:16.251551+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261208007400053",
+          "score": 93.75,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 95,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "포항에서는 하천이 넘쳐 인근 상가에 물이 들어가고 고립된 주민이 구조됐습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/yna/YH/2026/12/07/PYH2026120719470005300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-08T05:17:58+09:00",
+              "title": "겨울 폭우에 경북 동해안서 잇단 저수지 유실·하천 범람 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261208007400053",
+              "verifiedAt": "2026-12-08T09:00:16.251551+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "7일 경북 영덕에서 보강 공사 중이던 회동저수지 제방 일부가 유실돼 하류 주민이 대피했다가 귀가했습니다.",
+            "포항에서는 하천이 넘쳐 인근 상가에 물이 들어가고 고립된 주민이 구조됐습니다."
+          ],
+          "timeline": {
+            "change": "7일 경북 영덕에서 보강 공사 중이던 회동저수지 제방 일부가 유실돼 하류 주민이 대피했다가 귀가했습니다.",
+            "eventDate": "2026-12-07",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "yeongdeok-pohang-flooding-20261208",
+            "issueTitle": "경북 동해안 폭우로 저수지 제방 유실·하천 범람",
+            "stage": "보도"
+          },
+          "title": "경북 동해안 폭우로 저수지 제방 유실·하천 범람",
+          "topicKey": "yeongdeok-pohang-flooding-20261208",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "7일 경북 영덕에서 보강 공사 중이던 회동저수지 제방 일부가 유실돼 하류 주민이 대피했다가 귀가했습니다.",
+          "whyItMatters": "포항에서는 하천이 넘쳐 인근 상가에 물이 들어가고 고립된 주민이 구조됐습니다."
+        },
+        {
+          "category": "문화",
+          "emphasis": [
+            "한국 배우 최초"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "be3402ddc46b316b2376b605dfefc276902804ea207062c15d0524c58153a23a",
+          "id": "possible-love-golden-globes-20261208",
+          "keyFacts": {
+            "detail": "전도연은 한국 배우 최초로 골든글로브 영화 여우주연상 후보가 됐습니다.",
+            "result": "이창동 감독의 영화 가능한 사랑이 골든글로브에서 드라마 작품상, 여우주연상, 각본상, 외국어 작품상 후보에 올랐습니다."
+          },
+          "publishedAt": "2026-12-08T01:07:32+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/ap/2026/12/05/PAP20261205111401009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-08T01:07:32+09:00",
+              "title": "전도연, 韓배우 첫 골든글로브 여우주연상 후보…연일 최초 기록(종합2보) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261207166053075",
+              "verifiedAt": "2026-12-08T09:00:16.020448+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261207166053075",
+          "score": 93.4,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 94,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "전도연은 한국 배우 최초로 골든글로브 영화 여우주연상 후보가 됐습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/ap/2026/12/05/PAP20261205111401009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-08T01:07:32+09:00",
+              "title": "전도연, 韓배우 첫 골든글로브 여우주연상 후보…연일 최초 기록(종합2보) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261207166053075",
+              "verifiedAt": "2026-12-08T09:00:16.020448+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "이창동 감독의 영화 가능한 사랑이 골든글로브에서 드라마 작품상, 여우주연상, 각본상, 외국어 작품상 후보에 올랐습니다.",
+            "전도연은 한국 배우 최초로 골든글로브 영화 여우주연상 후보가 됐습니다."
+          ],
+          "timeline": {
+            "change": "이창동 감독의 영화 가능한 사랑이 골든글로브에서 드라마 작품상, 여우주연상, 각본상, 외국어 작품상 후보에 올랐습니다.",
+            "eventDate": "2026-12-07",
+            "eventEndDate": null,
+            "eventTimezone": "America/Los_Angeles",
+            "issueId": "possible-love-golden-globes-20261208",
+            "issueTitle": "가능한 사랑, 골든글로브 4개 부문 후보",
+            "stage": "보도"
+          },
+          "title": "가능한 사랑, 골든글로브 4개 부문 후보",
+          "topicKey": "possible-love-golden-globes-20261208",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "이창동 감독의 영화 가능한 사랑이 골든글로브에서 드라마 작품상, 여우주연상, 각본상, 외국어 작품상 후보에 올랐습니다.",
+          "whyItMatters": "전도연은 한국 배우 최초로 골든글로브 영화 여우주연상 후보가 됐습니다."
+        },
+        {
+          "category": "금융",
+          "emphasis": [
+            "2.3배"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "b8c08a8bf7b8f9e3fc0d557bf521a5a302b26ccc34aafcd41b9ec50b34bd6b26",
+          "followUp": {
+            "delta": "코인게코 집계에서 4~7일 국내 주요 가상자산 거래소 네 곳의 하루 평균 거래대금은 약 3조 7천억 원이었습니다.",
+            "editionId": "2026-12-06-am",
+            "storyId": "bitcoin-43k-20261206"
+          },
+          "id": "bitcoin-korea-volume-20261208",
+          "keyFacts": {
+            "detail": "직전 나흘의 2.3배 수준입니다. 국내외 비트코인 가격 격차도 한때 5%에 가까워졌습니다.",
+            "result": "코인게코 집계에서 4~7일 국내 주요 가상자산 거래소 네 곳의 하루 평균 거래대금은 약 3조 7천억 원이었습니다."
+          },
+          "publishedAt": "2026-12-08T06:05:01+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/yna/YH/2026/12/06/PYH2026120604070001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-08T06:05:01+09:00",
+              "title": "비트코인 급락에 국내 거래대금 2.3배…김치프리미엄 연중 최고 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261207154700002",
+              "verifiedAt": "2026-12-08T09:00:16.094789+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261207154700002",
+          "score": 93.05,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 93,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "직전 나흘의 2.3배 수준입니다. 국내외 비트코인 가격 격차도 한때 5%에 가까워졌습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/yna/YH/2026/12/06/PYH2026120604070001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-08T06:05:01+09:00",
+              "title": "비트코인 급락에 국내 거래대금 2.3배…김치프리미엄 연중 최고 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261207154700002",
+              "verifiedAt": "2026-12-08T09:00:16.094789+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "코인게코 집계에서 4~7일 국내 주요 가상자산 거래소 네 곳의 하루 평균 거래대금은 약 3조 7천억 원이었습니다.",
+            "직전 나흘의 2.3배 수준입니다. 국내외 비트코인 가격 격차도 한때 5%에 가까워졌습니다."
+          ],
+          "timeline": {
+            "change": "코인게코 집계에서 4~7일 국내 주요 가상자산 거래소 네 곳의 하루 평균 거래대금은 약 3조 7천억 원이었습니다.",
+            "eventDate": "2026-12-08",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "bitcoin-selloff-20261204",
+            "issueTitle": "비트코인, 암호 보안 우려에 5만 달러선까지 하락",
+            "stage": "보도"
+          },
+          "title": "비트코인 급락 뒤 국내 거래대금 2.3배",
+          "topicKey": "bitcoin-selloff-20261204",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "코인게코 집계에서 4~7일 국내 주요 가상자산 거래소 네 곳의 하루 평균 거래대금은 약 3조 7천억 원이었습니다.",
+          "whyItMatters": "직전 나흘의 2.3배 수준입니다. 국내외 비트코인 가격 격차도 한때 5%에 가까워졌습니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "OECD 평균의 72%에서 98%"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "06d39598f39baa175f86036421158e8e57a1d3f84016b937d0eb674a36de0fb4",
+          "id": "korea-oecd-thirty-years-20261208",
+          "keyFacts": {
+            "detail": "물가 차이를 반영한 구매력 기준으로는 OECD 평균의 72%에서 98%까지 올랐습니다.",
+            "result": "대한상공회의소에 따르면 한국의 1인당 GDP는 1996년 1만 3,865달러에서 2025년 3만 6,408달러로 늘었습니다."
+          },
+          "publishedAt": "2026-12-08T07:00:05+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/yna/YH/2021/10/13/PYH2021101313770001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-08T07:00:05+09:00",
+              "title": "한국, OECD 가입 30년 1인당 GDP 2.6배로…출산율은 절반으로 뚝 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261207134600003",
+              "verifiedAt": "2026-12-08T09:00:16.315240+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261207134600003",
+          "score": 92.7,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 92,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "물가 차이를 반영한 구매력 기준으로는 OECD 평균의 72%에서 98%까지 올랐습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/yna/YH/2021/10/13/PYH2021101313770001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-08T07:00:05+09:00",
+              "title": "한국, OECD 가입 30년 1인당 GDP 2.6배로…출산율은 절반으로 뚝 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261207134600003",
+              "verifiedAt": "2026-12-08T09:00:16.315240+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "대한상공회의소에 따르면 한국의 1인당 GDP는 1996년 1만 3,865달러에서 2025년 3만 6,408달러로 늘었습니다.",
+            "물가 차이를 반영한 구매력 기준으로는 OECD 평균의 72%에서 98%까지 올랐습니다."
+          ],
+          "timeline": {
+            "change": "대한상공회의소에 따르면 한국의 1인당 GDP는 1996년 1만 3,865달러에서 2025년 3만 6,408달러로 늘었습니다.",
+            "eventDate": "2026-12-08",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "korea-oecd-thirty-years-20261208",
+            "issueTitle": "OECD 가입 30년…한국 1인당 GDP 2.6배",
+            "stage": "보도"
+          },
+          "title": "OECD 가입 30년…한국 1인당 GDP 2.6배",
+          "topicKey": "korea-oecd-thirty-years-20261208",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "대한상공회의소에 따르면 한국의 1인당 GDP는 1996년 1만 3,865달러에서 2025년 3만 6,408달러로 늘었습니다.",
+          "whyItMatters": "물가 차이를 반영한 구매력 기준으로는 OECD 평균의 72%에서 98%까지 올랐습니다."
+        }
+      ],
+      "timezone": "Asia/Seoul"
+    },
+    "recordedAt": "2026-12-08T09:46:10.834997+09:00",
+    "revision": 1
+  },
+  "newsInputSha256": "abb8727b3615c3bda7805d31dc82fd59de4d0deb45efbb53104c0031294fbe29",
+  "opensAt": "2026-12-07T21:00:00+09:00",
+  "publicationMode": "single-run",
+  "scheduledFor": "2026-12-08T09:00:00+09:00",
+  "schemaVersion": 1,
+  "status": "finalized",
+  "timezone": "Asia/Seoul"
+}
