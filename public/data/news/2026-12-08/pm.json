@@ -1,0 +1,576 @@
+{
+  "cutoffAt": "2026-12-08T21:00:00+09:00",
+  "date": "2026-12-08",
+  "edition": "pm",
+  "events": [],
+  "finalizedAt": "2026-12-08T21:00:25.475446+09:00",
+  "generatedAt": "2026-12-08T21:00:24.966811+09:00",
+  "generationMode": "codex-cli",
+  "id": "2026-12-08-pm",
+  "intro": "12월 8일 저녁 주요 뉴스입니다.",
+  "keywords": [
+    "대법원장 탄핵안",
+    "페이코 개인정보",
+    "촉법소년",
+    "철도 교섭"
+  ],
+  "overview": [
+    "민주당이 조희대 대법원장 탄핵안 발의 일정을 잡았습니다. 페이코는 개인회원 약 570만 명의 개인정보 유출을 확인했습니다.",
+    "법무부는 촉법소년 기준 연령을 낮추는 법 개정을 추진합니다. 철도 노조는 교섭에 진전이 없으면 10일 파업에 들어갈 방침입니다."
+  ],
+  "recordId": "2026-12-08-pm",
+  "scheduledFor": "2026-12-08T21:00:00+09:00",
+  "schemaVersion": 1,
+  "stories": [
+    {
+      "category": "정치",
+      "emphasis": [
+        "발의하기로"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "014192992b5e7004b60866010926cf7dbf1049716f873dafa92a36964ab73e9d",
+      "followUp": {
+        "delta": "더불어민주당이 9일 오전 조희대 대법원장 탄핵소추안을 발의하기로 했습니다.",
+        "editionId": "2026-12-07-am",
+        "storyId": "seoul-court-judges-meet"
+      },
+      "id": "cho-impeachment-filing-20261208",
+      "keyFacts": {
+        "detail": "같은 날 오후 본회의 보고가 예정돼 있으며 표결은 10~12일 사이 열릴 수 있습니다.",
+        "result": "더불어민주당이 9일 오전 조희대 대법원장 탄핵소추안을 발의하기로 했습니다."
+      },
+      "publishedAt": "2026-12-08T16:42:04+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img6.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120813270001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-08T16:42:04+09:00",
+          "title": "與, 曺탄핵안 내일 발의…헌정사 초유 대법원장 탄핵심판 초읽기(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261208123251001",
+          "verifiedAt": "2026-12-08T21:00:24.700592+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261208123251001",
+      "score": 95.5,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 100,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "같은 날 오후 본회의 보고가 예정돼 있으며 표결은 10~12일 사이 열릴 수 있습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img6.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120813270001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-08T16:42:04+09:00",
+          "title": "與, 曺탄핵안 내일 발의…헌정사 초유 대법원장 탄핵심판 초읽기(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261208123251001",
+          "verifiedAt": "2026-12-08T21:00:24.700592+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "더불어민주당이 9일 오전 조희대 대법원장 탄핵소추안을 발의하기로 했습니다.",
+        "같은 날 오후 본회의 보고가 예정돼 있으며 표결은 10~12일 사이 열릴 수 있습니다."
+      ],
+      "timeline": {
+        "change": "더불어민주당이 9일 오전 조희대 대법원장 탄핵소추안을 발의하기로 했습니다.",
+        "eventDate": "2026-12-08",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "cho-hee-dae-impeachment-2026",
+        "issueTitle": "조희대 대법원장 탄핵 추진",
+        "stage": "보도"
+      },
+      "title": "민주당, 9일 조희대 대법원장 탄핵안 발의 결정",
+      "topicKey": "cho-hee-dae-impeachment",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "더불어민주당이 9일 오전 조희대 대법원장 탄핵소추안을 발의하기로 했습니다.",
+      "whyItMatters": "같은 날 오후 본회의 보고가 예정돼 있으며 표결은 10~12일 사이 열릴 수 있습니다."
+    },
+    {
+      "category": "사회",
+      "emphasis": [
+        "개인회원 약 570만 명"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "d1489880af945643f4f1a6b42865b197b9a913cdf50d6a1291785fe473829c91",
+      "id": "payco-data-breach-20261208",
+      "keyFacts": {
+        "detail": "이름과 전화번호, 계좌번호, 일부 주민등록번호가 포함됐습니다. 회사는 현재까지 비밀번호와 카드 정보 유출은 확인되지 않았다고 설명했습니다.",
+        "result": "NHN페이코는 5일 발생한 침해 사고로 개인회원 약 570만 명과 가맹점회원 약 36만 명의 정보가 유출됐다고 밝혔습니다."
+      },
+      "publishedAt": "2026-12-08T13:50:09+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img6.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120814310001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-08T13:50:09+09:00",
+          "title": "NHN페이코 계좌·주민번호 등 개인회원 570만명 정보 유출 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261208106300017",
+          "verifiedAt": "2026-12-08T21:00:24.903529+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261208106300017",
+      "score": 95.15,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 99,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "이름과 전화번호, 계좌번호, 일부 주민등록번호가 포함됐습니다. 회사는 현재까지 비밀번호와 카드 정보 유출은 확인되지 않았다고 설명했습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img6.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120814310001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-08T13:50:09+09:00",
+          "title": "NHN페이코 계좌·주민번호 등 개인회원 570만명 정보 유출 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261208106300017",
+          "verifiedAt": "2026-12-08T21:00:24.903529+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "NHN페이코는 5일 발생한 침해 사고로 개인회원 약 570만 명과 가맹점회원 약 36만 명의 정보가 유출됐다고 밝혔습니다.",
+        "이름과 전화번호, 계좌번호, 일부 주민등록번호가 포함됐습니다. 회사는 현재까지 비밀번호와 카드 정보 유출은 확인되지 않았다고 설명했습니다."
+      ],
+      "timeline": {
+        "change": "NHN페이코는 5일 발생한 침해 사고로 개인회원 약 570만 명과 가맹점회원 약 36만 명의 정보가 유출됐다고 밝혔습니다.",
+        "eventDate": "2026-12-05",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "payco-data-breach-20261208",
+        "issueTitle": "페이코, 개인회원 약 570만 명 개인정보 유출 확인",
+        "stage": "보도"
+      },
+      "title": "페이코, 개인회원 약 570만 명 개인정보 유출 확인",
+      "topicKey": "payco-data-breach-20261208",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "NHN페이코는 5일 발생한 침해 사고로 개인회원 약 570만 명과 가맹점회원 약 36만 명의 정보가 유출됐다고 밝혔습니다.",
+      "whyItMatters": "이름과 전화번호, 계좌번호, 일부 주민등록번호가 포함됐습니다. 회사는 현재까지 비밀번호와 카드 정보 유출은 확인되지 않았다고 설명했습니다."
+    },
+    {
+      "category": "사회",
+      "emphasis": [
+        "만 13세 미만"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "66a3759d20fe7fa2b968641302c17fc54e2d91a588fbe684fbfdb99bf0201924",
+      "id": "juvenile-age-reform-20261208",
+      "keyFacts": {
+        "detail": "개정안이 통과되면 만 13세는 형사처벌 대상이 될 수 있습니다.",
+        "result": "법무부는 8일 국무회의에서 촉법소년 기준을 현행 만 14세 미만에서 만 13세 미만으로 낮추는 법 개정을 추진한다고 밝혔습니다."
+      },
+      "publishedAt": "2026-12-08T12:56:03+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img8.yna.co.kr/photo/cms/2025/06/02/37/PCM20250602000037990_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-08T12:56:03+09:00",
+          "title": "'형사처벌 대신 보호처분' 촉법소년 한 살 줄인다…약 70년만 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261208097700004",
+          "verifiedAt": "2026-12-08T21:00:24.865709+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261208097700004",
+      "score": 94.8,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 98,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "개정안이 통과되면 만 13세는 형사처벌 대상이 될 수 있습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img8.yna.co.kr/photo/cms/2025/06/02/37/PCM20250602000037990_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-08T12:56:03+09:00",
+          "title": "'형사처벌 대신 보호처분' 촉법소년 한 살 줄인다…약 70년만 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261208097700004",
+          "verifiedAt": "2026-12-08T21:00:24.865709+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "법무부는 8일 국무회의에서 촉법소년 기준을 현행 만 14세 미만에서 만 13세 미만으로 낮추는 법 개정을 추진한다고 밝혔습니다.",
+        "개정안이 통과되면 만 13세는 형사처벌 대상이 될 수 있습니다."
+      ],
+      "timeline": {
+        "change": "법무부는 8일 국무회의에서 촉법소년 기준을 현행 만 14세 미만에서 만 13세 미만으로 낮추는 법 개정을 추진한다고 밝혔습니다.",
+        "eventDate": "2026-12-08",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "juvenile-age-reform-20261208",
+        "issueTitle": "정부, 촉법소년 기준 만 13세 미만으로 낮추는 법 개정 추진",
+        "stage": "보도"
+      },
+      "title": "정부, 촉법소년 기준 만 13세 미만으로 낮추는 법 개정 추진",
+      "topicKey": "juvenile-age-reform-20261208",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "법무부는 8일 국무회의에서 촉법소년 기준을 현행 만 14세 미만에서 만 13세 미만으로 낮추는 법 개정을 추진한다고 밝혔습니다.",
+      "whyItMatters": "개정안이 통과되면 만 13세는 형사처벌 대상이 될 수 있습니다."
+    },
+    {
+      "category": "노동",
+      "emphasis": [
+        "10일 오전 총파업"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "8c934a6449ef972a53f6651b9263af5f2c4eb38589df58e85fee79cc8eb94c01",
+      "id": "rail-strike-talks-20261208",
+      "keyFacts": {
+        "detail": "노조는 9일 오후 9시까지 진전이 없으면 10일 오전 총파업에 들어갈 방침입니다.",
+        "result": "철도 노사가 8일 4차 본교섭을 중단했습니다. 노조는 안전 인력 충원과 승진제도에서 이견이 남았다고 밝혔습니다."
+      },
+      "publishedAt": "2026-12-08T17:06:57+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img0.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120809990001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-08T17:06:57+09:00",
+          "title": "철도노사, 본교섭 중단…노조 \"9일 오후 9시까지 진전 없으면 총파업\"(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261208148351063",
+          "verifiedAt": "2026-12-08T21:00:24.904823+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261208148351063",
+      "score": 94.45,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 97,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "노조는 9일 오후 9시까지 진전이 없으면 10일 오전 총파업에 들어갈 방침입니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img0.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120809990001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-08T17:06:57+09:00",
+          "title": "철도노사, 본교섭 중단…노조 \"9일 오후 9시까지 진전 없으면 총파업\"(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261208148351063",
+          "verifiedAt": "2026-12-08T21:00:24.904823+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "철도 노사가 8일 4차 본교섭을 중단했습니다. 노조는 안전 인력 충원과 승진제도에서 이견이 남았다고 밝혔습니다.",
+        "노조는 9일 오후 9시까지 진전이 없으면 10일 오전 총파업에 들어갈 방침입니다."
+      ],
+      "timeline": {
+        "change": "철도 노사가 8일 4차 본교섭을 중단했습니다. 노조는 안전 인력 충원과 승진제도에서 이견이 남았다고 밝혔습니다.",
+        "eventDate": "2026-12-08",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "rail-strike-talks-20261208",
+        "issueTitle": "철도 노사 교섭 중단…노조, 10일 파업 예고 유지",
+        "stage": "보도"
+      },
+      "title": "철도 노사 교섭 중단…노조, 10일 파업 예고 유지",
+      "topicKey": "rail-strike-talks-20261208",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "철도 노사가 8일 4차 본교섭을 중단했습니다. 노조는 안전 인력 충원과 승진제도에서 이견이 남았다고 밝혔습니다.",
+      "whyItMatters": "노조는 9일 오후 9시까지 진전이 없으면 10일 오전 총파업에 들어갈 방침입니다."
+    },
+    {
+      "category": "금융",
+      "emphasis": [
+        "5,328.41"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "05aa9cf6688660fc185046de96d7d9b99be02e3a327496bdeeabbd3e0f80cf06",
+      "id": "kospi-rebound-20261208",
+      "keyFacts": {
+        "detail": "장 초반 2%대 하락했지만 기관과 기타법인 매수세에 반등했습니다. 코스닥도 3.15% 올랐습니다.",
+        "result": "8일 코스피는 전 거래일보다 2.00% 오른 5,328.41에 마감했습니다."
+      },
+      "publishedAt": "2026-12-08T16:12:11+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img3.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120816470001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-08T16:12:11+09:00",
+          "title": "코스피, 기관 순매수·SK하닉 자사주 매입에 2% 올라 5,328 마감(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261208136551008",
+          "verifiedAt": "2026-12-08T21:00:24.900907+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261208136551008",
+      "score": 94.1,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 96,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "장 초반 2%대 하락했지만 기관과 기타법인 매수세에 반등했습니다. 코스닥도 3.15% 올랐습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img3.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120816470001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-08T16:12:11+09:00",
+          "title": "코스피, 기관 순매수·SK하닉 자사주 매입에 2% 올라 5,328 마감(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261208136551008",
+          "verifiedAt": "2026-12-08T21:00:24.900907+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "8일 코스피는 전 거래일보다 2.00% 오른 5,328.41에 마감했습니다.",
+        "장 초반 2%대 하락했지만 기관과 기타법인 매수세에 반등했습니다. 코스닥도 3.15% 올랐습니다."
+      ],
+      "timeline": {
+        "change": "8일 코스피는 전 거래일보다 2.00% 오른 5,328.41에 마감했습니다.",
+        "eventDate": "2026-12-08",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "kospi-rebound-20261208",
+        "issueTitle": "코스피, 장중 반등해 5,328.41 마감",
+        "stage": "보도"
+      },
+      "title": "코스피, 장중 반등해 5,328.41 마감",
+      "topicKey": "kospi-rebound-20261208",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "8일 코스피는 전 거래일보다 2.00% 오른 5,328.41에 마감했습니다.",
+      "whyItMatters": "장 초반 2%대 하락했지만 기관과 기타법인 매수세에 반등했습니다. 코스닥도 3.15% 올랐습니다."
+    },
+    {
+      "category": "경제",
+      "emphasis": [
+        "76억 달러"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "546feb548a48eb692b06297609ad51299e763175eaf97d985d749f9209a599b1",
+      "id": "us-investment-transfer-20261208",
+      "keyFacts": {
+        "detail": "확정되면 지난 9월 보낸 24억 달러를 합쳐 누적 송금액은 100억 달러가 됩니다.",
+        "result": "정부는 대미 전략투자 1호인 텍사스 가스발전소 건설에 76억 달러를 연내 추가 송금하는 방안을 검토하고 있습니다."
+      },
+      "publishedAt": "2026-12-08T16:00:00+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img2.yna.co.kr/photo/cms/2026/10/12/21/PCM20261012000021990_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-08T16:00:00+09:00",
+          "title": "정부, 대미투자 1호에 76억달러 추가 송금 검토…총 100억달러 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261208140600002",
+          "verifiedAt": "2026-12-08T21:00:24.965731+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261208140600002",
+      "score": 93.75,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 95,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "확정되면 지난 9월 보낸 24억 달러를 합쳐 누적 송금액은 100억 달러가 됩니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img2.yna.co.kr/photo/cms/2026/10/12/21/PCM20261012000021990_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-08T16:00:00+09:00",
+          "title": "정부, 대미투자 1호에 76억달러 추가 송금 검토…총 100억달러 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261208140600002",
+          "verifiedAt": "2026-12-08T21:00:24.965731+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "정부는 대미 전략투자 1호인 텍사스 가스발전소 건설에 76억 달러를 연내 추가 송금하는 방안을 검토하고 있습니다.",
+        "확정되면 지난 9월 보낸 24억 달러를 합쳐 누적 송금액은 100억 달러가 됩니다."
+      ],
+      "timeline": {
+        "change": "정부는 대미 전략투자 1호인 텍사스 가스발전소 건설에 76억 달러를 연내 추가 송금하는 방안을 검토하고 있습니다.",
+        "eventDate": "2026-12-08",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "us-investment-transfer-20261208",
+        "issueTitle": "정부, 미국 발전소 사업에 76억 달러 추가 송금 검토",
+        "stage": "보도"
+      },
+      "title": "정부, 미국 발전소 사업에 76억 달러 추가 송금 검토",
+      "topicKey": "us-investment-transfer-20261208",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "정부는 대미 전략투자 1호인 텍사스 가스발전소 건설에 76억 달러를 연내 추가 송금하는 방안을 검토하고 있습니다.",
+      "whyItMatters": "확정되면 지난 9월 보낸 24억 달러를 합쳐 누적 송금액은 100억 달러가 됩니다."
+    },
+    {
+      "category": "교통",
+      "emphasis": [
+        "3천 km"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "85adaf27f97d81b8a88b93141f3834a5ef71683ce164b9e27ec80637d00d2852",
+      "id": "regional-rail-plan-20261208",
+      "keyFacts": {
+        "detail": "권역별 1시간 교통생활권을 추진하고, 광역교통계획 대상에 전주권을 추가한다는 내용입니다.",
+        "result": "국토교통부 대도시권광역교통위원회가 광역철도를 2040년까지 3천 km로 늘리는 계획안을 공개했습니다."
+      },
+      "publishedAt": "2026-12-08T15:13:24+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img5.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120813550001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-08T15:13:24+09:00",
+          "title": "2040년 광역철도 3천㎞로 늘린다…초광역권 내 1시간 생활권 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261208131100003",
+          "verifiedAt": "2026-12-08T21:00:24.904700+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261208131100003",
+      "score": 93.4,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 94,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "권역별 1시간 교통생활권을 추진하고, 광역교통계획 대상에 전주권을 추가한다는 내용입니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img5.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120813550001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-08T15:13:24+09:00",
+          "title": "2040년 광역철도 3천㎞로 늘린다…초광역권 내 1시간 생활권 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261208131100003",
+          "verifiedAt": "2026-12-08T21:00:24.904700+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "국토교통부 대도시권광역교통위원회가 광역철도를 2040년까지 3천 km로 늘리는 계획안을 공개했습니다.",
+        "권역별 1시간 교통생활권을 추진하고, 광역교통계획 대상에 전주권을 추가한다는 내용입니다."
+      ],
+      "timeline": {
+        "change": "국토교통부 대도시권광역교통위원회가 광역철도를 2040년까지 3천 km로 늘리는 계획안을 공개했습니다.",
+        "eventDate": "2026-12-08",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "regional-rail-plan-20261208",
+        "issueTitle": "정부, 2040년 광역철도 3천 km 확대 계획안 공개",
+        "stage": "보도"
+      },
+      "title": "정부, 2040년 광역철도 3천 km 확대 계획안 공개",
+      "topicKey": "regional-rail-plan-20261208",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "국토교통부 대도시권광역교통위원회가 광역철도를 2040년까지 3천 km로 늘리는 계획안을 공개했습니다.",
+      "whyItMatters": "권역별 1시간 교통생활권을 추진하고, 광역교통계획 대상에 전주권을 추가한다는 내용입니다."
+    },
+    {
+      "category": "사회",
+      "emphasis": [
+        "5년간 응시 자격을 정지"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "a8f0d39f5ae76faf32b8eca0ae887eabda6bb3e51c512cf8a6ec37103335ca43",
+      "id": "tax-exam-disqualification-20261208",
+      "keyFacts": {
+        "detail": "나머지 합격자 721명은 확정됐고 추가 합격자는 없습니다.",
+        "result": "국세청은 AI를 이용해 부정행위를 한 제63회 세무사 시험 수석 합격자의 합격을 취소하고 5년간 응시 자격을 정지했습니다."
+      },
+      "publishedAt": "2026-12-08T16:52:20+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/12/03/PYH2026120303180001301_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-08T16:52:20+09:00",
+          "title": "AI 부정행위 세무사 수석 합격 취소…추가 합격자 없어(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261208152552002",
+          "verifiedAt": "2026-12-08T21:00:24.804249+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261208152552002",
+      "score": 93.05,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 93,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "나머지 합격자 721명은 확정됐고 추가 합격자는 없습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/12/03/PYH2026120303180001301_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-08T16:52:20+09:00",
+          "title": "AI 부정행위 세무사 수석 합격 취소…추가 합격자 없어(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261208152552002",
+          "verifiedAt": "2026-12-08T21:00:24.804249+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "국세청은 AI를 이용해 부정행위를 한 제63회 세무사 시험 수석 합격자의 합격을 취소하고 5년간 응시 자격을 정지했습니다.",
+        "나머지 합격자 721명은 확정됐고 추가 합격자는 없습니다."
+      ],
+      "timeline": {
+        "change": "국세청은 AI를 이용해 부정행위를 한 제63회 세무사 시험 수석 합격자의 합격을 취소하고 5년간 응시 자격을 정지했습니다.",
+        "eventDate": "2026-12-08",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "tax-exam-disqualification-20261208",
+        "issueTitle": "국세청, AI 부정행위 세무사 시험 수석 합격 취소",
+        "stage": "보도"
+      },
+      "title": "국세청, AI 부정행위 세무사 시험 수석 합격 취소",
+      "topicKey": "tax-exam-disqualification-20261208",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "국세청은 AI를 이용해 부정행위를 한 제63회 세무사 시험 수석 합격자의 합격을 취소하고 5년간 응시 자격을 정지했습니다.",
+      "whyItMatters": "나머지 합격자 721명은 확정됐고 추가 합격자는 없습니다."
+    }
+  ],
+  "timezone": "Asia/Seoul"
+}
