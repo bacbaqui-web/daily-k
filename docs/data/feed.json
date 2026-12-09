@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-09",
-  "collectedAt": "2026-12-09T06:48:04.433769+00:00",
+  "collectedAt": "2026-12-09T06:49:43.441988+00:00",
   "windowEnd": "2026-12-09T15:48:03.993952+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -6604,7 +6604,7 @@
     }
   ],
   "partialCommentPosts": 2,
-  "candidateCount": 0,
+  "candidateCount": 22,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
@@ -6631,6 +6631,51 @@
   },
   "mode": "snapshot",
   "comicPosts": [
+    {
+      "id": "aagag-1675904-0",
+      "url": "https://aagag.com/issue/?idx=1675904",
+      "source": "애객",
+      "title": "부랄친구가 사실 여자였던 클리셰.manhwa",
+      "publishedAt": "2026-12-09T15:44:23+09:00",
+      "content": [
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/L9qbI.webp",
+          "alt": ""
+        }
+      ],
+      "images": [
+        "https://i.aagag.com/o/L9qbI.webp"
+      ],
+      "videos": [],
+      "excerpt": "",
+      "reportedCommentCount": 1,
+      "commentsPartial": false,
+      "kCount": 2,
+      "commentCount": 1,
+      "laughingComments": 1,
+      "score": 2,
+      "kPerComment": 2.0,
+      "portalLinks": [],
+      "comments": [
+        {
+          "id": "9086339",
+          "text": "카에데 창ㅋㅋ"
+        }
+      ],
+      "commentsFetchedAt": "2026-12-09T15:49:32.285316+09:00",
+      "sourceTitles": [
+        "남자인줄 알았던 친구가 사실 여자였던 클리셰.jpg",
+        "부랄친구가 사실 여자였던 클리셰",
+        "부랄친구가 사실 여자였던 클리셰.manhwa",
+        "부랄친구가 사실 여자였던 클리셰.manhwa"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 4,
+      "sourceTitlesFetchedAt": "2026-12-09T06:49:43.370970+00:00",
+      "collectedAt": "2026-12-09T15:49:43.370988+09:00",
+      "firstPublishedAt": "2026-12-09T06:49:43.480723+00:00"
+    },
     {
       "id": "aagag-1675851-0",
       "url": "https://aagag.com/issue/?idx=1675851",
