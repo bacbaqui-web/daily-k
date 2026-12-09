@@ -1,0 +1,564 @@
+{
+  "command": "publish-news",
+  "payload": {
+    "brief": {
+      "cutoffAt": "2026-12-09T21:00:00+09:00",
+      "date": "2026-12-09",
+      "edition": "pm",
+      "events": [],
+      "generatedAt": "2026-12-09T21:06:01.990580+09:00",
+      "generationMode": "codex-cli",
+      "id": "2026-12-09-pm",
+      "intro": "12월 9일 저녁 주요 뉴스입니다.",
+      "keywords": [
+        "대법원장 탄핵안",
+        "데이터센터 냉각",
+        "임신중지 의약품",
+        "제2우주센터"
+      ],
+      "overview": [
+        "조희대 대법원장 탄핵소추안이 국회 본회의에 보고됐습니다. 삼성전자는 미국 데이터센터 냉각업체를 19조 원에 인수하기로 했습니다.",
+        "식약처는 먹는 임신중지 의약품을 국내 처음 허가했습니다. 우주항공청은 고흥 봉래면을 제2우주센터 건립지로 정했습니다."
+      ],
+      "schemaVersion": 1,
+      "stories": [
+        {
+          "category": "정치",
+          "emphasis": [
+            "국회 본회의에 보고"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "의원 180명이 공동 발의한 조희대 대법원장 탄핵소추안이 9일 국회 본회의에 보고됐습니다.",
+            "editionId": "2026-12-08-pm",
+            "storyId": "cho-impeachment-filing-20261208"
+          },
+          "id": "cho-impeachment-plenary-20261209",
+          "keyFacts": {
+            "detail": "국민의힘이 본회의 안건에 필리버스터를 하기로 하면서 여야가 합의한 민생법안 처리는 무산됐습니다.",
+            "result": "의원 180명이 공동 발의한 조희대 대법원장 탄핵소추안이 9일 국회 본회의에 보고됐습니다."
+          },
+          "publishedAt": "2026-12-09T16:22:46+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2026/12/09/PYH2026120918160001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-09T16:22:46+09:00",
+              "title": "曺탄핵안 발의 후 본회의 보고…사상 초유 대법원장 탄핵 목전(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261209081851001",
+              "verifiedAt": "2026-12-09T21:06:01.866763+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261209081851001",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 100,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "국민의힘이 본회의 안건에 필리버스터를 하기로 하면서 여야가 합의한 민생법안 처리는 무산됐습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2026/12/09/PYH2026120918160001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-09T16:22:46+09:00",
+              "title": "曺탄핵안 발의 후 본회의 보고…사상 초유 대법원장 탄핵 목전(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261209081851001",
+              "verifiedAt": "2026-12-09T21:06:01.866763+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "의원 180명이 공동 발의한 조희대 대법원장 탄핵소추안이 9일 국회 본회의에 보고됐습니다.",
+            "국민의힘이 본회의 안건에 필리버스터를 하기로 하면서 여야가 합의한 민생법안 처리는 무산됐습니다."
+          ],
+          "timeline": {
+            "change": "의원 180명이 공동 발의한 조희대 대법원장 탄핵소추안이 9일 국회 본회의에 보고됐습니다.",
+            "eventDate": "2026-12-09",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "cho-hee-dae-impeachment-2026",
+            "issueTitle": "조희대 대법원장 탄핵 추진",
+            "stage": "보도"
+          },
+          "title": "조희대 대법원장 탄핵소추안, 국회 본회의 보고",
+          "topicKey": "cho-hee-dae-impeachment",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "의원 180명이 공동 발의한 조희대 대법원장 탄핵소추안이 9일 국회 본회의에 보고됐습니다.",
+          "whyItMatters": "국민의힘이 본회의 안건에 필리버스터를 하기로 하면서 여야가 합의한 민생법안 처리는 무산됐습니다."
+        },
+        {
+          "category": "산업",
+          "emphasis": [
+            "19조 원"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "samsung-modexus-acquisition-20261209",
+          "keyFacts": {
+            "detail": "삼성전자 역대 최대 규모의 인수로, 북미 데이터센터 고객과 냉각 기술을 확보하는 거래입니다.",
+            "result": "삼성전자가 미국 냉각·공조 설비업체 모덱서스 솔루션스를 19조 원에 인수한다고 밝혔습니다."
+          },
+          "publishedAt": "2026-12-09T08:29:46+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2026/10/29/PYH2026102911180006100_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-09T08:29:46+09:00",
+              "title": "삼성전자, 미 모덱서스 19조원에 인수…AI 냉각시장서 승부수(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261209022751003",
+              "verifiedAt": "2026-12-09T21:06:01.951681+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261209022751003",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 99,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "삼성전자 역대 최대 규모의 인수로, 북미 데이터센터 고객과 냉각 기술을 확보하는 거래입니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2026/10/29/PYH2026102911180006100_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-09T08:29:46+09:00",
+              "title": "삼성전자, 미 모덱서스 19조원에 인수…AI 냉각시장서 승부수(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261209022751003",
+              "verifiedAt": "2026-12-09T21:06:01.951681+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "삼성전자가 미국 냉각·공조 설비업체 모덱서스 솔루션스를 19조 원에 인수한다고 밝혔습니다.",
+            "삼성전자 역대 최대 규모의 인수로, 북미 데이터센터 고객과 냉각 기술을 확보하는 거래입니다."
+          ],
+          "timeline": {
+            "change": "삼성전자가 미국 냉각·공조 설비업체 모덱서스 솔루션스를 19조 원에 인수한다고 밝혔습니다.",
+            "eventDate": "2026-12-09",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "samsung-modexus-acquisition-20261209",
+            "issueTitle": "삼성전자, 미국 데이터센터 냉각업체 19조 원에 인수",
+            "stage": "보도"
+          },
+          "title": "삼성전자, 미국 데이터센터 냉각업체 19조 원에 인수",
+          "topicKey": "samsung-modexus-acquisition-20261209",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "삼성전자가 미국 냉각·공조 설비업체 모덱서스 솔루션스를 19조 원에 인수한다고 밝혔습니다.",
+          "whyItMatters": "삼성전자 역대 최대 규모의 인수로, 북미 데이터센터 고객과 냉각 기술을 확보하는 거래입니다."
+        },
+        {
+          "category": "보건",
+          "emphasis": [
+            "품목 허가"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "mfds-mifegymiso-approval-20261209",
+          "keyFacts": {
+            "detail": "식약처는 임신 9주까지의 안전성과 유효성 자료를 검토해 허가했다고 밝혔습니다.",
+            "result": "식품의약품안전처가 9일 먹는 임신중지 의약품 미프지미소정의 품목 허가를 발표했습니다."
+          },
+          "publishedAt": "2026-12-09T11:49:52+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/photo/yna/YH/2026/12/09/PYH2026120907220001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-09T11:49:52+09:00",
+              "title": "낙태죄 헌법불합치 7년만에 먹는 임신중지약 국내 첫 허가(종합2보) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261209055052017",
+              "verifiedAt": "2026-12-09T21:06:01.988765+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261209055052017",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 98,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "식약처는 임신 9주까지의 안전성과 유효성 자료를 검토해 허가했다고 밝혔습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/photo/yna/YH/2026/12/09/PYH2026120907220001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-09T11:49:52+09:00",
+              "title": "낙태죄 헌법불합치 7년만에 먹는 임신중지약 국내 첫 허가(종합2보) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261209055052017",
+              "verifiedAt": "2026-12-09T21:06:01.988765+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "식품의약품안전처가 9일 먹는 임신중지 의약품 미프지미소정의 품목 허가를 발표했습니다.",
+            "식약처는 임신 9주까지의 안전성과 유효성 자료를 검토해 허가했다고 밝혔습니다."
+          ],
+          "timeline": {
+            "change": "식품의약품안전처가 9일 먹는 임신중지 의약품 미프지미소정의 품목 허가를 발표했습니다.",
+            "eventDate": "2026-12-09",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "mfds-mifegymiso-approval-20261209",
+            "issueTitle": "식약처, 먹는 임신중지 의약품 국내 첫 허가",
+            "stage": "보도"
+          },
+          "title": "식약처, 먹는 임신중지 의약품 국내 첫 허가",
+          "topicKey": "mfds-mifegymiso-approval-20261209",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "식품의약품안전처가 9일 먹는 임신중지 의약품 미프지미소정의 품목 허가를 발표했습니다.",
+          "whyItMatters": "식약처는 임신 9주까지의 안전성과 유효성 자료를 검토해 허가했다고 밝혔습니다."
+        },
+        {
+          "category": "과학기술",
+          "emphasis": [
+            "고흥 봉래면 일원"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "goheung-second-space-center-20261209",
+          "keyFacts": {
+            "detail": "국비 약 1조 원을 들여 재사용 발사체 전용 발사장과 착륙장 등을 마련할 계획입니다.",
+            "result": "우주항공청은 9일 국가우주위원회에서 고흥 봉래면 일원을 제2우주센터 건립지로 확정했다고 밝혔습니다."
+          },
+          "publishedAt": "2026-12-09T17:26:14+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/yna/YH/2026/10/07/PYH2026100725520001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-09T17:26:14+09:00",
+              "title": "'국비 1조원' 제2우주센터 건립지로 전남광주 고흥 확정 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261209146851017",
+              "verifiedAt": "2026-12-09T21:06:01.693473+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261209146851017",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 97,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "국비 약 1조 원을 들여 재사용 발사체 전용 발사장과 착륙장 등을 마련할 계획입니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/yna/YH/2026/10/07/PYH2026100725520001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-09T17:26:14+09:00",
+              "title": "'국비 1조원' 제2우주센터 건립지로 전남광주 고흥 확정 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261209146851017",
+              "verifiedAt": "2026-12-09T21:06:01.693473+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "우주항공청은 9일 국가우주위원회에서 고흥 봉래면 일원을 제2우주센터 건립지로 확정했다고 밝혔습니다.",
+            "국비 약 1조 원을 들여 재사용 발사체 전용 발사장과 착륙장 등을 마련할 계획입니다."
+          ],
+          "timeline": {
+            "change": "우주항공청은 9일 국가우주위원회에서 고흥 봉래면 일원을 제2우주센터 건립지로 확정했다고 밝혔습니다.",
+            "eventDate": "2026-12-09",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "goheung-second-space-center-20261209",
+            "issueTitle": "제2우주센터 건립지 고흥 봉래면으로 확정",
+            "stage": "보도"
+          },
+          "title": "제2우주센터 건립지 고흥 봉래면으로 확정",
+          "topicKey": "goheung-second-space-center-20261209",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "우주항공청은 9일 국가우주위원회에서 고흥 봉래면 일원을 제2우주센터 건립지로 확정했다고 밝혔습니다.",
+          "whyItMatters": "국비 약 1조 원을 들여 재사용 발사체 전용 발사장과 착륙장 등을 마련할 계획입니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "1.1%"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "korea-real-gdp-q3-preliminary-20261209",
+          "keyFacts": {
+            "detail": "10월 속보치보다 0.1%포인트 높습니다. 설비투자는 4.6% 늘었고 민간소비는 0.2% 줄었습니다.",
+            "result": "한국은행은 올해 3분기 실질 국내총생산이 전 분기보다 1.1% 늘었다고 발표했습니다."
+          },
+          "publishedAt": "2026-12-09T09:56:13+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/photo/yna/YH/2025/05/28/PYH2025052808520006500_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-09T09:56:13+09:00",
+              "title": "3분기 명목GDP 성장률 47년만 최고…\"올해 1인당 4만5천달러\"(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261209019551002",
+              "verifiedAt": "2026-12-09T21:06:01.848760+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261209019551002",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 96,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "10월 속보치보다 0.1%포인트 높습니다. 설비투자는 4.6% 늘었고 민간소비는 0.2% 줄었습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/photo/yna/YH/2025/05/28/PYH2025052808520006500_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-09T09:56:13+09:00",
+              "title": "3분기 명목GDP 성장률 47년만 최고…\"올해 1인당 4만5천달러\"(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261209019551002",
+              "verifiedAt": "2026-12-09T21:06:01.848760+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "한국은행은 올해 3분기 실질 국내총생산이 전 분기보다 1.1% 늘었다고 발표했습니다.",
+            "10월 속보치보다 0.1%포인트 높습니다. 설비투자는 4.6% 늘었고 민간소비는 0.2% 줄었습니다."
+          ],
+          "timeline": {
+            "change": "한국은행은 올해 3분기 실질 국내총생산이 전 분기보다 1.1% 늘었다고 발표했습니다.",
+            "eventDate": "2026-12-09",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "korea-real-gdp-q3-preliminary-20261209",
+            "issueTitle": "3분기 실질 GDP 1.1% 성장…민간소비는 감소",
+            "stage": "보도"
+          },
+          "title": "3분기 실질 GDP 1.1% 성장…민간소비는 감소",
+          "topicKey": "korea-real-gdp-q3-preliminary-20261209",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "한국은행은 올해 3분기 실질 국내총생산이 전 분기보다 1.1% 늘었다고 발표했습니다.",
+          "whyItMatters": "10월 속보치보다 0.1%포인트 높습니다. 설비투자는 4.6% 늘었고 민간소비는 0.2% 줄었습니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "1억 명을 넘었다"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "korea-border-crossings-milestone-20261209",
+          "keyFacts": {
+            "detail": "정부 수립 이후 출입국 통계에서 연간 1억 명을 넘은 것은 처음입니다.",
+            "result": "법무부는 9일 올해 출입국자 수가 1억 명을 넘었다고 밝혔습니다."
+          },
+          "publishedAt": "2026-12-09T14:26:30+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img7.yna.co.kr/photo/yna/YH/2026/05/01/PYH2026050104130001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-09T14:26:30+09:00",
+              "title": "올해 대한민국 출입국자 1억명 돌파…정부수립 이래 최초 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261209113300004",
+              "verifiedAt": "2026-12-09T21:06:01.784333+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261209113300004",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 95,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "정부 수립 이후 출입국 통계에서 연간 1억 명을 넘은 것은 처음입니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img7.yna.co.kr/photo/yna/YH/2026/05/01/PYH2026050104130001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-09T14:26:30+09:00",
+              "title": "올해 대한민국 출입국자 1억명 돌파…정부수립 이래 최초 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261209113300004",
+              "verifiedAt": "2026-12-09T21:06:01.784333+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "법무부는 9일 올해 출입국자 수가 1억 명을 넘었다고 밝혔습니다.",
+            "정부 수립 이후 출입국 통계에서 연간 1억 명을 넘은 것은 처음입니다."
+          ],
+          "timeline": {
+            "change": "법무부는 9일 올해 출입국자 수가 1억 명을 넘었다고 밝혔습니다.",
+            "eventDate": "2026-12-09",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "korea-border-crossings-milestone-20261209",
+            "issueTitle": "올해 출입국자 수 처음 1억 명 돌파",
+            "stage": "보도"
+          },
+          "title": "올해 출입국자 수 처음 1억 명 돌파",
+          "topicKey": "korea-border-crossings-milestone-20261209",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "법무부는 9일 올해 출입국자 수가 1억 명을 넘었다고 밝혔습니다.",
+          "whyItMatters": "정부 수립 이후 출입국 통계에서 연간 1억 명을 넘은 것은 처음입니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "3.0%"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "sp-korea-growth-outlook-20261209",
+          "keyFacts": {
+            "detail": "수출 증가세가 둔화하고 반도체 호황이 내수로 이어지는 속도가 더딜 수 있다고 봤습니다. 한국은행 전망치는 4.1%입니다.",
+            "result": "스탠더드앤드푸어스는 9일 내년 한국 성장률을 3.0%로 전망했습니다."
+          },
+          "publishedAt": "2026-12-09T13:50:46+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/yna/YH/2025/08/24/PYH2025082405650006100_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-09T13:50:46+09:00",
+              "title": "S&P \"한국 내년 성장률 3.0%…한은과 수출·내수 회복세 시각차\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261209096200008",
+              "verifiedAt": "2026-12-09T21:06:01.833411+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261209096200008",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 94,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "수출 증가세가 둔화하고 반도체 호황이 내수로 이어지는 속도가 더딜 수 있다고 봤습니다. 한국은행 전망치는 4.1%입니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/yna/YH/2025/08/24/PYH2025082405650006100_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-09T13:50:46+09:00",
+              "title": "S&P \"한국 내년 성장률 3.0%…한은과 수출·내수 회복세 시각차\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261209096200008",
+              "verifiedAt": "2026-12-09T21:06:01.833411+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "스탠더드앤드푸어스는 9일 내년 한국 성장률을 3.0%로 전망했습니다.",
+            "수출 증가세가 둔화하고 반도체 호황이 내수로 이어지는 속도가 더딜 수 있다고 봤습니다. 한국은행 전망치는 4.1%입니다."
+          ],
+          "timeline": {
+            "change": "스탠더드앤드푸어스는 9일 내년 한국 성장률을 3.0%로 전망했습니다.",
+            "eventDate": "2026-12-09",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "sp-korea-growth-outlook-20261209",
+            "issueTitle": "S&P, 내년 한국 성장률 3.0% 전망",
+            "stage": "보도"
+          },
+          "title": "S&P, 내년 한국 성장률 3.0% 전망",
+          "topicKey": "sp-korea-growth-outlook-20261209",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "스탠더드앤드푸어스는 9일 내년 한국 성장률을 3.0%로 전망했습니다.",
+          "whyItMatters": "수출 증가세가 둔화하고 반도체 호황이 내수로 이어지는 속도가 더딜 수 있다고 봤습니다. 한국은행 전망치는 4.1%입니다."
+        },
+        {
+          "category": "금융",
+          "emphasis": [
+            "5,260.88"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "kospi-fomc-eve-decline-20261209",
+          "keyFacts": {
+            "detail": "미국 기준금리 결정을 앞둔 가운데 외국인과 기관이 순매도했습니다.",
+            "result": "코스피가 9일 전 거래일보다 1.27% 내린 5,260.88에 마감했습니다."
+          },
+          "publishedAt": "2026-12-09T16:15:26+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/yna/YH/2026/12/09/PYH2026120918010001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-09T16:15:26+09:00",
+              "title": "코스피, '슈퍼 목요일' 앞두고 1%대 하락 5,260…코스닥 약보합(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261209134351008",
+              "verifiedAt": "2026-12-09T21:06:01.954505+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261209134351008",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 93,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "미국 기준금리 결정을 앞둔 가운데 외국인과 기관이 순매도했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/yna/YH/2026/12/09/PYH2026120918010001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-09T16:15:26+09:00",
+              "title": "코스피, '슈퍼 목요일' 앞두고 1%대 하락 5,260…코스닥 약보합(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261209134351008",
+              "verifiedAt": "2026-12-09T21:06:01.954505+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "코스피가 9일 전 거래일보다 1.27% 내린 5,260.88에 마감했습니다.",
+            "미국 기준금리 결정을 앞둔 가운데 외국인과 기관이 순매도했습니다."
+          ],
+          "timeline": {
+            "change": "코스피가 9일 전 거래일보다 1.27% 내린 5,260.88에 마감했습니다.",
+            "eventDate": "2026-12-09",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "kospi-fomc-eve-decline-20261209",
+            "issueTitle": "코스피 1.27% 하락해 5,260.88 마감",
+            "stage": "보도"
+          },
+          "title": "코스피 1.27% 하락해 5,260.88 마감",
+          "topicKey": "kospi-fomc-eve-decline-20261209",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "코스피가 9일 전 거래일보다 1.27% 내린 5,260.88에 마감했습니다.",
+          "whyItMatters": "미국 기준금리 결정을 앞둔 가운데 외국인과 기관이 순매도했습니다."
+        }
+      ],
+      "timezone": "Asia/Seoul"
+    },
+    "operationId": "publish-news-2026-12-09-pm",
+    "schemaVersion": 1
+  },
+  "recordedAt": "2026-12-09T21:06:02.582500+09:00",
+  "result": {
+    "id": "2026-12-09-pm",
+    "operationId": "publish-news-2026-12-09-pm",
+    "recordedAt": "2026-12-09T21:06:02.582500+09:00",
+    "sha256": "ada70454ce062b0e37d06368abda1e0568f30323db5fb4e89a45efba389fbff6",
+    "windowId": "2026-12-09-pm"
+  }
+}
