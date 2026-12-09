@@ -1,0 +1,564 @@
+{
+  "command": "publish-news",
+  "payload": {
+    "brief": {
+      "cutoffAt": "2026-12-09T09:00:00+09:00",
+      "date": "2026-12-09",
+      "edition": "am",
+      "events": [],
+      "generatedAt": "2026-12-09T09:01:17.579865+09:00",
+      "generationMode": "codex-cli",
+      "id": "2026-12-09-am",
+      "intro": "12월 9일 아침 주요 뉴스입니다.",
+      "keywords": [
+        "독일 주정부",
+        "미국 예산",
+        "뉴욕증시",
+        "강원 대설"
+      ],
+      "overview": [
+        "독일대안당이 작센안할트 주총리를 배출했습니다. 미국 하원은 연방정부 업무 정지를 막기 위한 임시예산안을 마련했습니다.",
+        "미국 증시는 금리 결정을 앞두고 반등했고, 국내에서는 강원 북부 산지에 많은 눈이 예보됐습니다."
+      ],
+      "schemaVersion": 1,
+      "stories": [
+        {
+          "category": "국제",
+          "emphasis": [
+            "44표"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "afd-state-government-20261209",
+          "keyFacts": {
+            "detail": "지크문트는 2차 투표에서 재적 83명 중 44표를 얻었습니다. 극우 정당이 독일 주정부를 이끄는 것은 2차 세계대전 이후 처음입니다.",
+            "result": "독일 작센안할트 주의회가 8일 울리히 지크문트 독일대안당 원내대표를 주총리로 선출했습니다."
+          },
+          "publishedAt": "2026-12-09T01:08:47+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/photo/etc/epa/2026/12/08/PEP20261208153101009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-09T01:08:47+09:00",
+              "title": "독일 '극우 방화벽' 붕괴…AfD, 나치 이후 첫 주정부 집권(종합2보) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261208186452082",
+              "verifiedAt": "2026-12-09T09:01:17.548734+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261208186452082",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 100,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "지크문트는 2차 투표에서 재적 83명 중 44표를 얻었습니다. 극우 정당이 독일 주정부를 이끄는 것은 2차 세계대전 이후 처음입니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/photo/etc/epa/2026/12/08/PEP20261208153101009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-09T01:08:47+09:00",
+              "title": "독일 '극우 방화벽' 붕괴…AfD, 나치 이후 첫 주정부 집권(종합2보) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261208186452082",
+              "verifiedAt": "2026-12-09T09:01:17.548734+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "독일 작센안할트 주의회가 8일 울리히 지크문트 독일대안당 원내대표를 주총리로 선출했습니다.",
+            "지크문트는 2차 투표에서 재적 83명 중 44표를 얻었습니다. 극우 정당이 독일 주정부를 이끄는 것은 2차 세계대전 이후 처음입니다."
+          ],
+          "timeline": {
+            "change": "독일 작센안할트 주의회가 8일 울리히 지크문트 독일대안당 원내대표를 주총리로 선출했습니다.",
+            "eventDate": "2026-12-08",
+            "eventEndDate": null,
+            "eventTimezone": "Europe/Berlin",
+            "issueId": "afd-state-government-20261209",
+            "issueTitle": "독일 AfD, 작센안할트 주총리 배출",
+            "stage": "보도"
+          },
+          "title": "독일 AfD, 작센안할트 주총리 배출",
+          "topicKey": "afd-state-government-20261209",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "독일 작센안할트 주의회가 8일 울리히 지크문트 독일대안당 원내대표를 주총리로 선출했습니다.",
+          "whyItMatters": "지크문트는 2차 투표에서 재적 83명 중 44표를 얻었습니다. 극우 정당이 독일 주정부를 이끄는 것은 2차 세계대전 이후 처음입니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "내년 3월 19일까지"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "미국 하원이 대부분의 연방기관 예산을 내년 3월 19일까지 현 수준으로 유지하는 임시예산안을 마련했습니다.",
+            "editionId": "2026-12-08-am",
+            "storyId": "us-funding-deadline-20261208"
+          },
+          "id": "us-house-funding-bill-20261209",
+          "keyFacts": {
+            "detail": "마이크 존슨 하원의장은 현지시간 9일 표결할 예정이라고 밝혔습니다. 현행 예산 시한은 11일입니다.",
+            "result": "미국 하원이 대부분의 연방기관 예산을 내년 3월 19일까지 현 수준으로 유지하는 임시예산안을 마련했습니다."
+          },
+          "publishedAt": "2026-12-09T04:39:48+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/etc/gt/2026/02/24/PGT20260224003601009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-09T04:39:48+09:00",
+              "title": "美하원, 셧다운 방지용 임시예산안 마련…\"내년 3월까지 연장\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261209005500071",
+              "verifiedAt": "2026-12-09T09:01:17.518818+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261209005500071",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 99,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "마이크 존슨 하원의장은 현지시간 9일 표결할 예정이라고 밝혔습니다. 현행 예산 시한은 11일입니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/etc/gt/2026/02/24/PGT20260224003601009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-09T04:39:48+09:00",
+              "title": "美하원, 셧다운 방지용 임시예산안 마련…\"내년 3월까지 연장\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261209005500071",
+              "verifiedAt": "2026-12-09T09:01:17.518818+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "미국 하원이 대부분의 연방기관 예산을 내년 3월 19일까지 현 수준으로 유지하는 임시예산안을 마련했습니다.",
+            "마이크 존슨 하원의장은 현지시간 9일 표결할 예정이라고 밝혔습니다. 현행 예산 시한은 11일입니다."
+          ],
+          "timeline": {
+            "change": "미국 하원이 대부분의 연방기관 예산을 내년 3월 19일까지 현 수준으로 유지하는 임시예산안을 마련했습니다.",
+            "eventDate": "2026-12-08",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "us-funding-deadline-20261208",
+            "issueTitle": "미 연방정부 예산 시한 11일…의회 협상 계속",
+            "stage": "보도"
+          },
+          "title": "미 하원, 셧다운 막을 임시예산안 마련",
+          "topicKey": "us-funding-deadline-20261208",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "미국 하원이 대부분의 연방기관 예산을 내년 3월 19일까지 현 수준으로 유지하는 임시예산안을 마련했습니다.",
+          "whyItMatters": "마이크 존슨 하원의장은 현지시간 9일 표결할 예정이라고 밝혔습니다. 현행 예산 시한은 11일입니다."
+        },
+        {
+          "category": "외교",
+          "emphasis": [
+            "한미 안보 현안"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "wi-washington-talks-20261209",
+          "keyFacts": {
+            "detail": "한반도 정세에 대한 양국의 평가도 공유할 예정입니다.",
+            "result": "위성락 국가안보실장이 현지시간 8일 워싱턴에 도착해 핵추진잠수함과 전시작전통제권 전환 등 한미 안보 현안을 논의할 계획이라고 밝혔습니다."
+          },
+          "publishedAt": "2026-12-09T01:39:28+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/etc/inner/KR/2026/12/09/AKR20261209001451071_03_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-09T01:39:28+09:00",
+              "title": "방미 위성락 \"핵잠·핵연료 추동력 만들 것…한반도 상황 공유\"(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261209001451071",
+              "verifiedAt": "2026-12-09T09:01:17.501234+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261209001451071",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 98,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "한반도 정세에 대한 양국의 평가도 공유할 예정입니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/etc/inner/KR/2026/12/09/AKR20261209001451071_03_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-09T01:39:28+09:00",
+              "title": "방미 위성락 \"핵잠·핵연료 추동력 만들 것…한반도 상황 공유\"(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261209001451071",
+              "verifiedAt": "2026-12-09T09:01:17.501234+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "위성락 국가안보실장이 현지시간 8일 워싱턴에 도착해 핵추진잠수함과 전시작전통제권 전환 등 한미 안보 현안을 논의할 계획이라고 밝혔습니다.",
+            "한반도 정세에 대한 양국의 평가도 공유할 예정입니다."
+          ],
+          "timeline": {
+            "change": "위성락 국가안보실장이 현지시간 8일 워싱턴에 도착해 핵추진잠수함과 전시작전통제권 전환 등 한미 안보 현안을 논의할 계획이라고 밝혔습니다.",
+            "eventDate": "2026-12-08",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "wi-washington-talks-20261209",
+            "issueTitle": "위성락 안보실장 방미…한미 안보 현안 협의",
+            "stage": "보도"
+          },
+          "title": "위성락 안보실장 방미…한미 안보 현안 협의",
+          "topicKey": "wi-washington-talks-20261209",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "위성락 국가안보실장이 현지시간 8일 워싱턴에 도착해 핵추진잠수함과 전시작전통제권 전환 등 한미 안보 현안을 논의할 계획이라고 밝혔습니다.",
+          "whyItMatters": "한반도 정세에 대한 양국의 평가도 공유할 예정입니다."
+        },
+        {
+          "category": "금융",
+          "emphasis": [
+            "0.84%"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "us-market-fomc-eve-20261209",
+          "keyFacts": {
+            "detail": "연준의 금리 결정을 앞두고 소프트웨어와 보안주에 매수세가 들어오면서 나스닥이 0.84% 올랐습니다.",
+            "result": "미국 뉴욕증시 3대 지수가 현지시간 8일 3거래일 만에 반등했습니다."
+          },
+          "publishedAt": "2026-12-09T07:22:14+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/photo/etc/af/2026/12/08/PAF20261208003801009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-09T07:22:14+09:00",
+              "title": "뉴욕증시, 보안·기술주 강세에 나스닥 0.8%↑…FOMC 대기(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261209010151072",
+              "verifiedAt": "2026-12-09T09:01:17.426672+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261209010151072",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 97,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "연준의 금리 결정을 앞두고 소프트웨어와 보안주에 매수세가 들어오면서 나스닥이 0.84% 올랐습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/photo/etc/af/2026/12/08/PAF20261208003801009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-09T07:22:14+09:00",
+              "title": "뉴욕증시, 보안·기술주 강세에 나스닥 0.8%↑…FOMC 대기(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261209010151072",
+              "verifiedAt": "2026-12-09T09:01:17.426672+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "미국 뉴욕증시 3대 지수가 현지시간 8일 3거래일 만에 반등했습니다.",
+            "연준의 금리 결정을 앞두고 소프트웨어와 보안주에 매수세가 들어오면서 나스닥이 0.84% 올랐습니다."
+          ],
+          "timeline": {
+            "change": "미국 뉴욕증시 3대 지수가 현지시간 8일 3거래일 만에 반등했습니다.",
+            "eventDate": "2026-12-08",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "us-market-fomc-eve-20261209",
+            "issueTitle": "뉴욕증시 반등…나스닥 0.84% 상승",
+            "stage": "보도"
+          },
+          "title": "뉴욕증시 반등…나스닥 0.84% 상승",
+          "topicKey": "us-market-fomc-eve-20261209",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "미국 뉴욕증시 3대 지수가 현지시간 8일 3거래일 만에 반등했습니다.",
+          "whyItMatters": "연준의 금리 결정을 앞두고 소프트웨어와 보안주에 매수세가 들어오면서 나스닥이 0.84% 올랐습니다."
+        },
+        {
+          "category": "과학기술",
+          "emphasis": [
+            "암호 해독을 시도하는 요청을 제한"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "anthropic-cryptography-policy-20261209",
+          "keyFacts": {
+            "detail": "앱에 암호화 기능을 넣거나 암호화 코드의 오류를 찾는 방어적 연구는 계속 허용한다고 설명했습니다.",
+            "result": "앤트로픽이 현지시간 8일 클로드로 암호 해독을 시도하는 요청을 제한한다고 공지했습니다."
+          },
+          "publishedAt": "2026-12-09T05:26:08+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/reuters/2026/12/05/PRU20261205048501009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-09T05:26:08+09:00",
+              "title": "비트코인 추락에…앤트로픽, 자사 AI모델 암호해독 활용금지 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261209006900091",
+              "verifiedAt": "2026-12-09T09:01:17.285507+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261209006900091",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 96,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "앱에 암호화 기능을 넣거나 암호화 코드의 오류를 찾는 방어적 연구는 계속 허용한다고 설명했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/reuters/2026/12/05/PRU20261205048501009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-09T05:26:08+09:00",
+              "title": "비트코인 추락에…앤트로픽, 자사 AI모델 암호해독 활용금지 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261209006900091",
+              "verifiedAt": "2026-12-09T09:01:17.285507+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "앤트로픽이 현지시간 8일 클로드로 암호 해독을 시도하는 요청을 제한한다고 공지했습니다.",
+            "앱에 암호화 기능을 넣거나 암호화 코드의 오류를 찾는 방어적 연구는 계속 허용한다고 설명했습니다."
+          ],
+          "timeline": {
+            "change": "앤트로픽이 현지시간 8일 클로드로 암호 해독을 시도하는 요청을 제한한다고 공지했습니다.",
+            "eventDate": "2026-12-08",
+            "eventEndDate": null,
+            "eventTimezone": "America/Los_Angeles",
+            "issueId": "anthropic-cryptography-policy-20261209",
+            "issueTitle": "앤트로픽, 클로드 이용 정책에 암호 해독 제한 추가",
+            "stage": "보도"
+          },
+          "title": "앤트로픽, 클로드 이용 정책에 암호 해독 제한 추가",
+          "topicKey": "anthropic-cryptography-policy-20261209",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "앤트로픽이 현지시간 8일 클로드로 암호 해독을 시도하는 요청을 제한한다고 공지했습니다.",
+          "whyItMatters": "앱에 암호화 기능을 넣거나 암호화 코드의 오류를 찾는 방어적 연구는 계속 허용한다고 설명했습니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "70cm 이상"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "gangwon-heavy-snow-outlook-20261209",
+          "keyFacts": {
+            "detail": "강원과 경북 동해안 일부 지역에는 같은 기간 100mm 이상 비가 내릴 수 있습니다.",
+            "result": "9일부터 11일까지 강원 북부 산지에 30~50cm, 많은 곳에는 70cm 이상 눈이 쌓일 것으로 예보됐습니다."
+          },
+          "publishedAt": "2026-12-09T05:59:54+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120803230001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-09T05:59:54+09:00",
+              "title": "전국 흐리고 비·눈…강원 산지 사흘간 최고 70㎝ 넘는 폭설 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261209006800034",
+              "verifiedAt": "2026-12-09T09:01:17.505843+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261209006800034",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 95,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "강원과 경북 동해안 일부 지역에는 같은 기간 100mm 이상 비가 내릴 수 있습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120803230001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-09T05:59:54+09:00",
+              "title": "전국 흐리고 비·눈…강원 산지 사흘간 최고 70㎝ 넘는 폭설 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261209006800034",
+              "verifiedAt": "2026-12-09T09:01:17.505843+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "9일부터 11일까지 강원 북부 산지에 30~50cm, 많은 곳에는 70cm 이상 눈이 쌓일 것으로 예보됐습니다.",
+            "강원과 경북 동해안 일부 지역에는 같은 기간 100mm 이상 비가 내릴 수 있습니다."
+          ],
+          "timeline": {
+            "change": "9일부터 11일까지 강원 북부 산지에 30~50cm, 많은 곳에는 70cm 이상 눈이 쌓일 것으로 예보됐습니다.",
+            "eventDate": "2026-12-09",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "gangwon-heavy-snow-outlook-20261209",
+            "issueTitle": "강원 북부 산지, 11일까지 많은 곳 70cm 이상 눈 예보",
+            "stage": "보도"
+          },
+          "title": "강원 북부 산지, 11일까지 많은 곳 70cm 이상 눈 예보",
+          "topicKey": "gangwon-heavy-snow-outlook-20261209",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "9일부터 11일까지 강원 북부 산지에 30~50cm, 많은 곳에는 70cm 이상 눈이 쌓일 것으로 예보됐습니다.",
+          "whyItMatters": "강원과 경북 동해안 일부 지역에는 같은 기간 100mm 이상 비가 내릴 수 있습니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "1만 4천 원 안팎"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "winter-fruit-wholesale-outlook-20261209",
+          "keyFacts": {
+            "detail": "지난해 같은 달에는 1만 6,500원이었습니다. 올해 생산량 증가와 이달 출하량 확대 전망이 반영됐습니다.",
+            "result": "한국농촌경제연구원은 이달 노지감귤 도매가격을 5kg당 1만 4천 원 안팎으로 예상했습니다."
+          },
+          "publishedAt": "2026-12-09T06:00:02+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113012240006100_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-09T06:00:02+09:00",
+              "title": "올겨울 과일 가격 부담 낮아질 듯…잦은 비·일조량 부족은 변수 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261208154500030",
+              "verifiedAt": "2026-12-09T09:01:17.502984+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261208154500030",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 94,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "지난해 같은 달에는 1만 6,500원이었습니다. 올해 생산량 증가와 이달 출하량 확대 전망이 반영됐습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113012240006100_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-09T06:00:02+09:00",
+              "title": "올겨울 과일 가격 부담 낮아질 듯…잦은 비·일조량 부족은 변수 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261208154500030",
+              "verifiedAt": "2026-12-09T09:01:17.502984+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "한국농촌경제연구원은 이달 노지감귤 도매가격을 5kg당 1만 4천 원 안팎으로 예상했습니다.",
+            "지난해 같은 달에는 1만 6,500원이었습니다. 올해 생산량 증가와 이달 출하량 확대 전망이 반영됐습니다."
+          ],
+          "timeline": {
+            "change": "한국농촌경제연구원은 이달 노지감귤 도매가격을 5kg당 1만 4천 원 안팎으로 예상했습니다.",
+            "eventDate": "2026-12-09",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "winter-fruit-wholesale-outlook-20261209",
+            "issueTitle": "감귤·딸기·사과, 이달 가격 작년보다 낮을 전망",
+            "stage": "보도"
+          },
+          "title": "감귤·딸기·사과, 이달 가격 작년보다 낮을 전망",
+          "topicKey": "winter-fruit-wholesale-outlook-20261209",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "한국농촌경제연구원은 이달 노지감귤 도매가격을 5kg당 1만 4천 원 안팎으로 예상했습니다.",
+          "whyItMatters": "지난해 같은 달에는 1만 6,500원이었습니다. 올해 생산량 증가와 이달 출하량 확대 전망이 반영됐습니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "응시자의 방과 신체 일부까지 촬영"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "online-hiring-exam-privacy-20261209",
+          "keyFacts": {
+            "detail": "응시자들은 감독 과정이 불편해도 채용 시험을 포기하기 어려워 응했다고 연합뉴스에 전했습니다.",
+            "result": "AI 부정행위가 잇따르면서 일부 온라인 채용시험에서 응시자의 방과 신체 일부까지 촬영하는 사례가 확인됐습니다."
+          },
+          "publishedAt": "2026-12-09T07:00:02+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img7.yna.co.kr/etc/inner/KR/2026/12/08/AKR20261208176700004_03_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-09T07:00:02+09:00",
+              "title": "AI커닝 잡는다고 귓속까지 촬영…취준생들 \"불쾌해도 '을'이라\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261208176700004",
+              "verifiedAt": "2026-12-09T09:01:17.579086+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261208176700004",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 93,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "응시자들은 감독 과정이 불편해도 채용 시험을 포기하기 어려워 응했다고 연합뉴스에 전했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img7.yna.co.kr/etc/inner/KR/2026/12/08/AKR20261208176700004_03_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-09T07:00:02+09:00",
+              "title": "AI커닝 잡는다고 귓속까지 촬영…취준생들 \"불쾌해도 '을'이라\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261208176700004",
+              "verifiedAt": "2026-12-09T09:01:17.579086+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "AI 부정행위가 잇따르면서 일부 온라인 채용시험에서 응시자의 방과 신체 일부까지 촬영하는 사례가 확인됐습니다.",
+            "응시자들은 감독 과정이 불편해도 채용 시험을 포기하기 어려워 응했다고 연합뉴스에 전했습니다."
+          ],
+          "timeline": {
+            "change": "AI 부정행위가 잇따르면서 일부 온라인 채용시험에서 응시자의 방과 신체 일부까지 촬영하는 사례가 확인됐습니다.",
+            "eventDate": "2026-12-09",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "online-hiring-exam-privacy-20261209",
+            "issueTitle": "온라인 채용시험 감독 강화에 응시자 사생활 우려",
+            "stage": "보도"
+          },
+          "title": "온라인 채용시험 감독 강화에 응시자 사생활 우려",
+          "topicKey": "online-hiring-exam-privacy-20261209",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "AI 부정행위가 잇따르면서 일부 온라인 채용시험에서 응시자의 방과 신체 일부까지 촬영하는 사례가 확인됐습니다.",
+          "whyItMatters": "응시자들은 감독 과정이 불편해도 채용 시험을 포기하기 어려워 응했다고 연합뉴스에 전했습니다."
+        }
+      ],
+      "timezone": "Asia/Seoul"
+    },
+    "operationId": "publish-news-2026-12-09-am",
+    "schemaVersion": 1
+  },
+  "recordedAt": "2026-12-09T09:01:17.811204+09:00",
+  "result": {
+    "id": "2026-12-09-am",
+    "operationId": "publish-news-2026-12-09-am",
+    "recordedAt": "2026-12-09T09:01:17.811204+09:00",
+    "sha256": "e0f64f91f24b87dc7457d710c57ab1aabd6d96c6f445765dc6f73c1ce2d6a3ba",
+    "windowId": "2026-12-09-am"
+  }
+}
