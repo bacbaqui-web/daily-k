@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-10",
-  "collectedAt": "2026-12-09T23:44:48.233757+00:00",
+  "collectedAt": "2026-12-09T23:46:48.951892+00:00",
   "windowEnd": "2026-12-10T08:44:47.738382+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -8391,6 +8391,69 @@
       "firstPublishedAt": "2026-12-09T12:31:28.523807+00:00"
     },
     {
+      "id": "aagag-1676062-0",
+      "url": "https://aagag.com/issue/?idx=1676062",
+      "source": "애객",
+      "title": "ㅇㅎ) 분홍 카리나",
+      "publishedAt": "2026-12-10T08:36:14+09:00",
+      "content": [
+        {
+          "type": "video",
+          "src": "https://i.aagag.com/L9ukR.mp4",
+          "poster": ""
+        },
+        {
+          "type": "video",
+          "src": "https://i.aagag.com/L9ukn.mp4",
+          "poster": ""
+        }
+      ],
+      "images": [],
+      "videos": [
+        {
+          "src": "https://i.aagag.com/L9ukR.mp4",
+          "poster": "",
+          "type": "video/mp4"
+        },
+        {
+          "src": "https://i.aagag.com/L9ukn.mp4",
+          "poster": "",
+          "type": "video/mp4"
+        }
+      ],
+      "excerpt": "",
+      "reportedCommentCount": 2,
+      "commentsPartial": false,
+      "kCount": 0,
+      "commentCount": 2,
+      "laughingComments": 0,
+      "score": 0,
+      "kPerComment": 0.0,
+      "portalLinks": [],
+      "comments": [
+        {
+          "id": "9088686",
+          "text": "역시 카카카카"
+        },
+        {
+          "id": "9088709",
+          "text": "어흐어흐어흐"
+        }
+      ],
+      "commentsFetchedAt": "2026-12-10T08:46:34.881766+09:00",
+      "sourceTitles": [
+        "ㅇㅎ) 분홍 카리나",
+        "ㅇㅎ) 분홍 카리나",
+        "에스파 카리나",
+        "에스파 카리나"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 4,
+      "sourceTitlesFetchedAt": "2026-12-09T23:46:48.874686+00:00",
+      "collectedAt": "2026-12-10T08:46:48.874705+09:00",
+      "firstPublishedAt": "2026-12-09T23:46:49.001336+00:00"
+    },
+    {
       "id": "aagag-1676023-0",
       "url": "https://aagag.com/issue/?idx=1676023",
       "source": "애객",
@@ -8678,7 +8741,7 @@
     }
   ],
   "partialCommentPosts": 4,
-  "candidateCount": 0,
+  "candidateCount": 22,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
