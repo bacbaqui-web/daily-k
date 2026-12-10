@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-10",
-  "collectedAt": "2026-12-10T18:57:43.350679+09:00",
-  "windowEnd": "2026-12-10T18:52:55.817721+09:00",
+  "collectedAt": "2026-12-10T10:08:11.380688+00:00",
+  "windowEnd": "2026-12-10T19:08:11.019956+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -9873,56 +9873,12 @@
       "sourceTitlesFetchedAt": "2026-12-09T11:09:53.290496+00:00",
       "collectedAt": "2026-12-09T20:09:53.290515+09:00",
       "firstPublishedAt": "2026-12-09T11:09:53.447139+00:00"
-    },
-    {
-      "id": "aagag-1675961-0",
-      "url": "https://aagag.com/issue/?idx=1675961",
-      "source": "애객",
-      "title": "이탈리아 미인대회 결과 발표 순간",
-      "publishedAt": "2026-12-09T18:58:42+09:00",
-      "content": [
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/L9qTs.mp4",
-          "poster": ""
-        }
-      ],
-      "images": [],
-      "videos": [
-        {
-          "src": "https://i.aagag.com/L9qTs.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        }
-      ],
-      "excerpt": "",
-      "reportedCommentCount": 0,
-      "commentsPartial": false,
-      "kCount": 0,
-      "commentCount": 0,
-      "laughingComments": 0,
-      "score": 0,
-      "kPerComment": 0.0,
-      "portalLinks": [],
-      "comments": [],
-      "commentsFetchedAt": "2026-12-09T19:00:03.738289+09:00",
-      "sourceTitles": [
-        "이탈리아 미인대회",
-        "ㅇㅎ) 옳게 된 이탈리아 미인대회 결선..mp4",
-        "약후 ))  이탈리아 미인대회  우승자 발표 순간",
-        "이탈리아 미인대회 결과 발표 순간"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 4,
-      "sourceTitlesFetchedAt": "2026-12-09T10:00:08.825114+00:00",
-      "collectedAt": "2026-12-09T19:00:08.825134+09:00",
-      "firstPublishedAt": "2026-12-09T10:00:09.109247+00:00"
     }
   ],
   "partialCommentPosts": 4,
-  "candidateCount": 351,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
