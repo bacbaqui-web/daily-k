@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-10",
-  "collectedAt": "2026-12-10T03:47:06.807617+00:00",
+  "collectedAt": "2026-12-10T03:48:46.922377+00:00",
   "windowEnd": "2026-12-10T12:47:06.375322+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -5619,6 +5619,70 @@
       "firstPublishedAt": "2026-12-09T05:11:58.413005+00:00"
     },
     {
+      "id": "aagag-1676122-0",
+      "url": "https://aagag.com/issue/?idx=1676122",
+      "source": "애객",
+      "title": "혼자 360캠 이해 못해서 공포감 심어준 손석구.mp4",
+      "publishedAt": "2026-12-10T12:42:03+09:00",
+      "content": [
+        {
+          "type": "video",
+          "src": "https://i.aagag.com/L9xVc.mp4",
+          "poster": ""
+        },
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/LA0Kc.webp",
+          "alt": ""
+        }
+      ],
+      "images": [
+        "https://i.aagag.com/o/LA0Kc.webp"
+      ],
+      "videos": [
+        {
+          "src": "https://i.aagag.com/L9xVc.mp4",
+          "poster": "",
+          "type": "video/mp4"
+        }
+      ],
+      "excerpt": "",
+      "reportedCommentCount": 3,
+      "commentsPartial": false,
+      "kCount": 19,
+      "commentCount": 3,
+      "laughingComments": 2,
+      "score": 19,
+      "kPerComment": 6.333333333333333,
+      "portalLinks": [],
+      "comments": [
+        {
+          "id": "9089844",
+          "text": "첨엔 뭔가 했는데 어느 각도에서 봐도 얼굴이 보이네욬ㅋㅋㅋㅋ"
+        },
+        {
+          "id": "9089850",
+          "text": "ㅋㅋㅋㅋㅋㅋㅋ 너가 왜 돌아 ㅋㅋㅋㅋㅋㅋㅋㅋ"
+        },
+        {
+          "id": "9089865",
+          "text": ""
+        }
+      ],
+      "commentsFetchedAt": "2026-12-10T12:48:35.879019+09:00",
+      "sourceTitles": [
+        "버려도 되돌아오는 손석구",
+        "360도 캠 어떻게 찍는지 몰랐던 손석구.gif",
+        "혼자 360캠 이해 못해서 공포감 심어준 손석구.mp4",
+        "혼자 360캠 이해 못해서 공포감 심어준 손석구.mp4"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 4,
+      "sourceTitlesFetchedAt": "2026-12-10T03:48:46.844715+00:00",
+      "collectedAt": "2026-12-10T12:48:46.844733+09:00",
+      "firstPublishedAt": "2026-12-10T03:48:47.118544+00:00"
+    },
+    {
       "id": "aagag-1676007-0",
       "url": "https://aagag.com/issue/?idx=1676007",
       "source": "애객",
@@ -10357,7 +10421,7 @@
     }
   ],
   "partialCommentPosts": 5,
-  "candidateCount": 0,
+  "candidateCount": 22,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
