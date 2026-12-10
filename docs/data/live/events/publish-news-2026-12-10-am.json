@@ -1,0 +1,574 @@
+{
+  "command": "publish-news",
+  "payload": {
+    "brief": {
+      "cutoffAt": "2026-12-10T09:00:00+09:00",
+      "date": "2026-12-10",
+      "edition": "am",
+      "events": [],
+      "generatedAt": "2026-12-10T09:04:42.809510+09:00",
+      "generationMode": "codex-cli",
+      "id": "2026-12-10-am",
+      "intro": "12월 10일 아침 주요 뉴스입니다.",
+      "keywords": [
+        "연준",
+        "철도 파업 유보",
+        "탄핵안 표결",
+        "이스라엘 내각"
+      ],
+      "overview": [
+        "미국 연준이 기준금리를 올렸습니다. 철도 노사는 주요 쟁점에 합의해 10일 총파업을 유보했습니다.",
+        "민주당은 조희대 대법원장 탄핵안 표결을 위해 본회의를 요청했습니다. 이스라엘 의회는 새 내각 인준 표결 시간을 발표했습니다."
+      ],
+      "schemaVersion": 1,
+      "stories": [
+        {
+          "category": "경제",
+          "emphasis": [
+            "4.00~4.25%"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "fed-dec-rate-20261210",
+          "keyFacts": {
+            "detail": "위원 12명이 모두 인상에 찬성했습니다. 연준은 내년에도 두 차례 추가 인상 가능성을 시사했습니다.",
+            "result": "미국 연방준비제도가 현지시간 9일 기준금리를 4.00~4.25%로 올렸습니다."
+          },
+          "publishedAt": "2026-12-10T06:07:35+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img7.yna.co.kr/photo/etc/epa/2026/12/10/PEP20261210095501009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-10T06:07:35+09:00",
+              "title": "연준, 금리 올려 '물가전쟁' 고삐…내년 2차례 더 시사(종합2보) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261210008751072",
+              "verifiedAt": "2026-12-10T09:04:42.778354+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261210008751072",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 100,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "위원 12명이 모두 인상에 찬성했습니다. 연준은 내년에도 두 차례 추가 인상 가능성을 시사했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img7.yna.co.kr/photo/etc/epa/2026/12/10/PEP20261210095501009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-10T06:07:35+09:00",
+              "title": "연준, 금리 올려 '물가전쟁' 고삐…내년 2차례 더 시사(종합2보) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261210008751072",
+              "verifiedAt": "2026-12-10T09:04:42.778354+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "미국 연방준비제도가 현지시간 9일 기준금리를 4.00~4.25%로 올렸습니다.",
+            "위원 12명이 모두 인상에 찬성했습니다. 연준은 내년에도 두 차례 추가 인상 가능성을 시사했습니다."
+          ],
+          "timeline": {
+            "change": "미국 연방준비제도가 현지시간 9일 기준금리를 4.00~4.25%로 올렸습니다.",
+            "eventDate": "2026-12-09",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "fed-dec-rate-20261210",
+            "issueTitle": "미 연준, 기준금리 0.25%포인트 인상",
+            "stage": "보도"
+          },
+          "title": "미 연준, 기준금리 0.25%포인트 인상",
+          "topicKey": "fed-dec-rate-20261210",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "미국 연방준비제도가 현지시간 9일 기준금리를 4.00~4.25%로 올렸습니다.",
+          "whyItMatters": "위원 12명이 모두 인상에 찬성했습니다. 연준은 내년에도 두 차례 추가 인상 가능성을 시사했습니다."
+        },
+        {
+          "category": "노동",
+          "emphasis": [
+            "총파업이 유보"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "철도 노사가 9일 오후 11시 55분께 안전 인력 충원과 승진제도 개선 등 주요 쟁점에 합의했습니다.",
+            "editionId": "2026-12-08-pm",
+            "storyId": "rail-strike-talks-20261208"
+          },
+          "id": "rail-strike-suspended-20261210",
+          "keyFacts": {
+            "detail": "10일 오전 9시로 예고했던 총파업이 유보돼 열차는 정상 운행합니다.",
+            "result": "철도 노사가 9일 오후 11시 55분께 안전 인력 충원과 승진제도 개선 등 주요 쟁점에 합의했습니다."
+          },
+          "publishedAt": "2026-12-10T00:54:17+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/cms/2026/12/09/33/PCM20261209000033990_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-10T00:54:17+09:00",
+              "title": "철도 노사, 총파업 9시간 전 극적 쟁점합의…오늘 열차 정상운행(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261210000251063",
+              "verifiedAt": "2026-12-10T09:04:42.465949+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261210000251063",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 99,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "10일 오전 9시로 예고했던 총파업이 유보돼 열차는 정상 운행합니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/cms/2026/12/09/33/PCM20261209000033990_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-10T00:54:17+09:00",
+              "title": "철도 노사, 총파업 9시간 전 극적 쟁점합의…오늘 열차 정상운행(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261210000251063",
+              "verifiedAt": "2026-12-10T09:04:42.465949+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "철도 노사가 9일 오후 11시 55분께 안전 인력 충원과 승진제도 개선 등 주요 쟁점에 합의했습니다.",
+            "10일 오전 9시로 예고했던 총파업이 유보돼 열차는 정상 운행합니다."
+          ],
+          "timeline": {
+            "change": "철도 노사가 9일 오후 11시 55분께 안전 인력 충원과 승진제도 개선 등 주요 쟁점에 합의했습니다.",
+            "eventDate": "2026-12-09",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "rail-strike-talks-20261208",
+            "issueTitle": "철도 노사 교섭 중단…노조, 10일 파업 예고 유지",
+            "stage": "보도"
+          },
+          "title": "철도 노사 잠정 합의…총파업 유보",
+          "topicKey": "rail-strike-talks-20261208",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "철도 노사가 9일 오후 11시 55분께 안전 인력 충원과 승진제도 개선 등 주요 쟁점에 합의했습니다.",
+          "whyItMatters": "10일 오전 9시로 예고했던 총파업이 유보돼 열차는 정상 운행합니다."
+        },
+        {
+          "category": "정치",
+          "emphasis": [
+            "10일 본회의 소집을 요청"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "더불어민주당이 조정식 국회의장에게 10일 본회의 소집을 요청했습니다.",
+            "editionId": "2026-12-09-pm",
+            "storyId": "cho-impeachment-plenary-20261209"
+          },
+          "id": "cho-impeachment-vote-request-20261210",
+          "keyFacts": {
+            "detail": "전날 본회의에 보고된 탄핵안은 10일 오후 3시 6분부터 표결할 수 있습니다.",
+            "result": "더불어민주당이 조정식 국회의장에게 10일 본회의 소집을 요청했습니다."
+          },
+          "publishedAt": "2026-12-10T05:00:01+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/yna/YH/2026/12/09/PYH2026120918020001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-10T05:00:01+09:00",
+              "title": "與, 오늘 曺탄핵안 표결 추진…헌정사 첫 탄핵안 가결 초읽기 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261209180500001",
+              "verifiedAt": "2026-12-10T09:04:42.665769+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261209180500001",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 98,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "전날 본회의에 보고된 탄핵안은 10일 오후 3시 6분부터 표결할 수 있습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/yna/YH/2026/12/09/PYH2026120918020001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-10T05:00:01+09:00",
+              "title": "與, 오늘 曺탄핵안 표결 추진…헌정사 첫 탄핵안 가결 초읽기 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261209180500001",
+              "verifiedAt": "2026-12-10T09:04:42.665769+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "더불어민주당이 조정식 국회의장에게 10일 본회의 소집을 요청했습니다.",
+            "전날 본회의에 보고된 탄핵안은 10일 오후 3시 6분부터 표결할 수 있습니다."
+          ],
+          "timeline": {
+            "change": "더불어민주당이 조정식 국회의장에게 10일 본회의 소집을 요청했습니다.",
+            "eventDate": "2026-12-09",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "cho-hee-dae-impeachment-2026",
+            "issueTitle": "조희대 대법원장 탄핵 추진",
+            "stage": "보도"
+          },
+          "title": "민주당, 조희대 탄핵안 표결 위한 본회의 요청",
+          "topicKey": "cho-hee-dae-impeachment",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "더불어민주당이 조정식 국회의장에게 10일 본회의 소집을 요청했습니다.",
+          "whyItMatters": "전날 본회의에 보고된 탄핵안은 10일 오후 3시 6분부터 표결할 수 있습니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "오후 10시 30분"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "이스라엘 의회가 한국시간 10일 오후 10시 30분에 아이젠코트 내각 인준 여부를 표결한다고 발표했습니다.",
+            "editionId": "2026-12-07-am",
+            "storyId": "israel-eisenkot-coalition"
+          },
+          "id": "israel-eisenkot-confidence-vote-20261210",
+          "keyFacts": {
+            "detail": "신임을 얻으면 아이젠코트와 장관들은 취임 선서를 하고 임기를 시작합니다.",
+            "result": "이스라엘 의회가 한국시간 10일 오후 10시 30분에 아이젠코트 내각 인준 여부를 표결한다고 발표했습니다."
+          },
+          "publishedAt": "2026-12-10T01:53:14+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/photo/reuters/2026/12/09/PRU20261209201201009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-10T01:53:14+09:00",
+              "title": "네타냐후 실각 초읽기…이스라엘, 내일 아이젠코트 내각 표결(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261209166251079",
+              "verifiedAt": "2026-12-10T09:04:42.806086+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261209166251079",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 97,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "신임을 얻으면 아이젠코트와 장관들은 취임 선서를 하고 임기를 시작합니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/photo/reuters/2026/12/09/PRU20261209201201009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-10T01:53:14+09:00",
+              "title": "네타냐후 실각 초읽기…이스라엘, 내일 아이젠코트 내각 표결(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261209166251079",
+              "verifiedAt": "2026-12-10T09:04:42.806086+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "이스라엘 의회가 한국시간 10일 오후 10시 30분에 아이젠코트 내각 인준 여부를 표결한다고 발표했습니다.",
+            "신임을 얻으면 아이젠코트와 장관들은 취임 선서를 하고 임기를 시작합니다."
+          ],
+          "timeline": {
+            "change": "이스라엘 의회가 한국시간 10일 오후 10시 30분에 아이젠코트 내각 인준 여부를 표결한다고 발표했습니다.",
+            "eventDate": "2026-12-09",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Jerusalem",
+            "issueId": "israel-eisenkot-coalition",
+            "issueTitle": "아이젠코트, 이스라엘 소수정부 구성 통보",
+            "stage": "보도"
+          },
+          "title": "이스라엘 의회, 아이젠코트 내각 인준 표결 예고",
+          "topicKey": "israel-eisenkot-coalition",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "이스라엘 의회가 한국시간 10일 오후 10시 30분에 아이젠코트 내각 인준 여부를 표결한다고 발표했습니다.",
+          "whyItMatters": "신임을 얻으면 아이젠코트와 장관들은 취임 선서를 하고 임기를 시작합니다."
+        },
+        {
+          "category": "교육",
+          "emphasis": [
+            "11일 배부"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "csat-score-release-20261210",
+          "keyFacts": {
+            "detail": "표준점수와 백분위, 등급이 담긴 개인 성적표는 11일 배부됩니다.",
+            "result": "한국교육과정평가원이 10일 오후 2027학년도 수능 채점 결과를 공개합니다."
+          },
+          "publishedAt": "2026-12-10T04:59:00+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/yna/YH/2026/11/20/PYH2026112003200005301_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-10T04:59:00+09:00",
+              "title": "오늘 수능 채점 결과 발표…N수생 급증 속 정시 경쟁 본격화 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261209142700530",
+              "verifiedAt": "2026-12-10T09:04:42.666157+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261209142700530",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 96,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "표준점수와 백분위, 등급이 담긴 개인 성적표는 11일 배부됩니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/yna/YH/2026/11/20/PYH2026112003200005301_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-10T04:59:00+09:00",
+              "title": "오늘 수능 채점 결과 발표…N수생 급증 속 정시 경쟁 본격화 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261209142700530",
+              "verifiedAt": "2026-12-10T09:04:42.666157+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "한국교육과정평가원이 10일 오후 2027학년도 수능 채점 결과를 공개합니다.",
+            "표준점수와 백분위, 등급이 담긴 개인 성적표는 11일 배부됩니다."
+          ],
+          "timeline": {
+            "change": "한국교육과정평가원이 10일 오후 2027학년도 수능 채점 결과를 공개합니다.",
+            "eventDate": "2026-12-10",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "csat-score-release-20261210",
+            "issueTitle": "2027학년도 수능 채점 결과 오늘 발표",
+            "stage": "보도"
+          },
+          "title": "2027학년도 수능 채점 결과 오늘 발표",
+          "topicKey": "csat-score-release-20261210",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "한국교육과정평가원이 10일 오후 2027학년도 수능 채점 결과를 공개합니다.",
+          "whyItMatters": "표준점수와 백분위, 등급이 담긴 개인 성적표는 11일 배부됩니다."
+        },
+        {
+          "category": "보건",
+          "emphasis": [
+            "1,489종"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "rare-disease-aid-expansion-20261210",
+          "keyFacts": {
+            "detail": "부양의무자의 소득·재산 기준도 단계적으로 완화해 2029년 폐지할 계획입니다.",
+            "result": "질병관리청은 내년 1월부터 의료비 지원 대상 희귀질환을 1,413종에서 1,489종으로 늘립니다."
+          },
+          "publishedAt": "2026-12-10T06:00:11+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/photo/cms/2023/08/30/71/PCM20230830000071990_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-10T06:00:11+09:00",
+              "title": "희귀질환 의료비지원 76종 추가…부양의무자 기준 2029년까지 폐지 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261209147700530",
+              "verifiedAt": "2026-12-10T09:04:42.567013+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261209147700530",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 95,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "부양의무자의 소득·재산 기준도 단계적으로 완화해 2029년 폐지할 계획입니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/photo/cms/2023/08/30/71/PCM20230830000071990_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-10T06:00:11+09:00",
+              "title": "희귀질환 의료비지원 76종 추가…부양의무자 기준 2029년까지 폐지 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261209147700530",
+              "verifiedAt": "2026-12-10T09:04:42.567013+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "질병관리청은 내년 1월부터 의료비 지원 대상 희귀질환을 1,413종에서 1,489종으로 늘립니다.",
+            "부양의무자의 소득·재산 기준도 단계적으로 완화해 2029년 폐지할 계획입니다."
+          ],
+          "timeline": {
+            "change": "질병관리청은 내년 1월부터 의료비 지원 대상 희귀질환을 1,413종에서 1,489종으로 늘립니다.",
+            "eventDate": "2026-12-10",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "rare-disease-aid-expansion-20261210",
+            "issueTitle": "희귀질환 의료비 지원 76종 확대",
+            "stage": "보도"
+          },
+          "title": "희귀질환 의료비 지원 76종 확대",
+          "topicKey": "rare-disease-aid-expansion-20261210",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "질병관리청은 내년 1월부터 의료비 지원 대상 희귀질환을 1,413종에서 1,489종으로 늘립니다.",
+          "whyItMatters": "부양의무자의 소득·재산 기준도 단계적으로 완화해 2029년 폐지할 계획입니다."
+        },
+        {
+          "category": "정치",
+          "emphasis": [
+            "인사청문회를 엽니다"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "cabinet-hearings-20261210",
+          "keyFacts": {
+            "detail": "행정안전위원회와 외교통일위원회가 각각 후보자를 검증합니다.",
+            "result": "국회가 10일 한준호 행정안전부 장관 후보자와 임웅순 외교부 장관 후보자의 인사청문회를 엽니다."
+          },
+          "publishedAt": "2026-12-10T05:00:02+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120810300001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-10T05:00:02+09:00",
+              "title": "여야, 오늘 '한준호 난타전' 예고…임웅순 청문회도 주목 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261209157900001",
+              "verifiedAt": "2026-12-10T09:04:42.666544+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261209157900001",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 94,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "행정안전위원회와 외교통일위원회가 각각 후보자를 검증합니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120810300001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-10T05:00:02+09:00",
+              "title": "여야, 오늘 '한준호 난타전' 예고…임웅순 청문회도 주목 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261209157900001",
+              "verifiedAt": "2026-12-10T09:04:42.666544+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "국회가 10일 한준호 행정안전부 장관 후보자와 임웅순 외교부 장관 후보자의 인사청문회를 엽니다.",
+            "행정안전위원회와 외교통일위원회가 각각 후보자를 검증합니다."
+          ],
+          "timeline": {
+            "change": "국회가 10일 한준호 행정안전부 장관 후보자와 임웅순 외교부 장관 후보자의 인사청문회를 엽니다.",
+            "eventDate": "2026-12-10",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "cabinet-hearings-20261210",
+            "issueTitle": "국회, 한준호·임웅순 장관 후보자 청문회",
+            "stage": "보도"
+          },
+          "title": "국회, 한준호·임웅순 장관 후보자 청문회",
+          "topicKey": "cabinet-hearings-20261210",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "국회가 10일 한준호 행정안전부 장관 후보자와 임웅순 외교부 장관 후보자의 인사청문회를 엽니다.",
+          "whyItMatters": "행정안전위원회와 외교통일위원회가 각각 후보자를 검증합니다."
+        },
+        {
+          "category": "외교",
+          "emphasis": [
+            "동맹국과 협의"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "us-response-north-korea-launch-20261210",
+          "keyFacts": {
+            "detail": "미군은 이번 발사가 미국과 동맹에 즉각적인 위협은 아니라고 평가했습니다.",
+            "result": "미군 태평양사령부가 현지시간 9일 북한의 미사일 발사를 확인하고 동맹국과 협의하고 있다고 밝혔습니다."
+          },
+          "publishedAt": "2026-12-10T03:58:41+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/yna/YH/2026/11/04/PYH2026110409040001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-10T03:58:41+09:00",
+              "title": "美태평양사령부 \"北미사일 발사 인지…동맹과 긴밀 협의\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261210005600071",
+              "verifiedAt": "2026-12-10T09:04:41.270377+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261210005600071",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 93,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "미군은 이번 발사가 미국과 동맹에 즉각적인 위협은 아니라고 평가했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/yna/YH/2026/11/04/PYH2026110409040001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-10T03:58:41+09:00",
+              "title": "美태평양사령부 \"北미사일 발사 인지…동맹과 긴밀 협의\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261210005600071",
+              "verifiedAt": "2026-12-10T09:04:41.270377+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "미군 태평양사령부가 현지시간 9일 북한의 미사일 발사를 확인하고 동맹국과 협의하고 있다고 밝혔습니다.",
+            "미군은 이번 발사가 미국과 동맹에 즉각적인 위협은 아니라고 평가했습니다."
+          ],
+          "timeline": {
+            "change": "미군 태평양사령부가 현지시간 9일 북한의 미사일 발사를 확인하고 동맹국과 협의하고 있다고 밝혔습니다.",
+            "eventDate": "2026-12-09",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "us-response-north-korea-launch-20261210",
+            "issueTitle": "북한 미사일 발사에 미군 “동맹과 협의 중”",
+            "stage": "보도"
+          },
+          "title": "북한 미사일 발사에 미군 “동맹과 협의 중”",
+          "topicKey": "us-response-north-korea-launch-20261210",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "미군 태평양사령부가 현지시간 9일 북한의 미사일 발사를 확인하고 동맹국과 협의하고 있다고 밝혔습니다.",
+          "whyItMatters": "미군은 이번 발사가 미국과 동맹에 즉각적인 위협은 아니라고 평가했습니다."
+        }
+      ],
+      "timezone": "Asia/Seoul"
+    },
+    "operationId": "publish-news-2026-12-10-am",
+    "schemaVersion": 1
+  },
+  "recordedAt": "2026-12-10T09:04:45.774768+09:00",
+  "result": {
+    "id": "2026-12-10-am",
+    "operationId": "publish-news-2026-12-10-am",
+    "recordedAt": "2026-12-10T09:04:45.774768+09:00",
+    "sha256": "154358eed59f63b5e0646e0efdd8960e112d66672f2477933ba91c5317687034",
+    "windowId": "2026-12-10-am"
+  }
+}

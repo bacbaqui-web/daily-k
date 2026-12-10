@@ -45,10 +45,63 @@
       "supersededBy": [],
       "title": "아이젠코트, 이스라엘 소수정부 구성 통보",
       "uncertainty": "후속 발표를 확인할 필요가 있습니다."
+    },
+    {
+      "briefingPath": "2026-12-10/am.json",
+      "category": "국제",
+      "change": "이스라엘 의회가 한국시간 10일 오후 10시 30분에 아이젠코트 내각 인준 여부를 표결한다고 발표했습니다.",
+      "correctionOf": null,
+      "coveredAt": "2026-12-10T09:04:42.809510+09:00",
+      "coveredOn": "2026-12-10",
+      "edition": "am",
+      "editionDate": "2026-12-10",
+      "editionId": "2026-12-10-am",
+      "eventAt": null,
+      "eventDate": "2026-12-09",
+      "eventEndDate": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "eventTimezone": "Asia/Jerusalem",
+      "followUp": {
+        "delta": "이스라엘 의회가 한국시간 10일 오후 10시 30분에 아이젠코트 내각 인준 여부를 표결한다고 발표했습니다.",
+        "editionId": "2026-12-07-am",
+        "storyId": "israel-eisenkot-coalition"
+      },
+      "id": "2026-12-10-am/israel-eisenkot-confidence-vote-20261210",
+      "keyFacts": {
+        "detail": "신임을 얻으면 아이젠코트와 장관들은 취임 선서를 하고 임기를 시작합니다.",
+        "result": "이스라엘 의회가 한국시간 10일 오후 10시 30분에 아이젠코트 내각 인준 여부를 표결한다고 발표했습니다."
+      },
+      "previous": {
+        "editionId": "2026-12-07-am",
+        "storyId": "israel-eisenkot-coalition"
+      },
+      "publishedAt": "2026-12-10T01:53:14+09:00",
+      "sources": [
+        {
+          "imageUrl": "https://img4.yna.co.kr/photo/reuters/2026/12/09/PRU20261209201201009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-10T01:53:14+09:00",
+          "title": "네타냐후 실각 초읽기…이스라엘, 내일 아이젠코트 내각 표결(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261209166251079",
+          "verifiedAt": "2026-12-10T09:04:42.806086+09:00"
+        }
+      ],
+      "stage": "보도",
+      "status": "보도",
+      "storyId": "israel-eisenkot-confidence-vote-20261210",
+      "summary": [
+        "이스라엘 의회가 한국시간 10일 오후 10시 30분에 아이젠코트 내각 인준 여부를 표결한다고 발표했습니다.",
+        "신임을 얻으면 아이젠코트와 장관들은 취임 선서를 하고 임기를 시작합니다."
+      ],
+      "supersededBy": [],
+      "title": "이스라엘 의회, 아이젠코트 내각 인준 표결 예고",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다."
     }
   ],
   "id": "israel-eisenkot-coalition",
   "schemaVersion": 1,
   "title": "아이젠코트, 이스라엘 소수정부 구성 통보",
-  "updatedAt": "2026-12-09T21:06:01.990580+09:00"
+  "updatedAt": "2026-12-10T09:04:42.809510+09:00"
 }
