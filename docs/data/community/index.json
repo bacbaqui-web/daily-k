@@ -1,8 +1,14 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Seoul",
-  "updatedAt": "2026-12-10T02:55:47.466482+00:00",
+  "updatedAt": "2026-12-10T03:06:18.863618+00:00",
   "editions": [
+    {
+      "id": "2026-12-10-pm",
+      "date": "2026-12-10",
+      "edition": "pm",
+      "path": "2026-12-10/pm.json"
+    },
     {
       "id": "2026-12-10-am",
       "date": "2026-12-10",
