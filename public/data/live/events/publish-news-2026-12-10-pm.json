@@ -1,0 +1,569 @@
+{
+  "command": "publish-news",
+  "payload": {
+    "brief": {
+      "cutoffAt": "2026-12-10T21:00:00+09:00",
+      "date": "2026-12-10",
+      "edition": "pm",
+      "events": [],
+      "generatedAt": "2026-12-10T21:07:17.642557+09:00",
+      "generationMode": "codex-cli",
+      "id": "2026-12-10-pm",
+      "intro": "12월 10일 저녁 주요 뉴스입니다.",
+      "keywords": [
+        "대법원장 탄핵안",
+        "롯데온",
+        "장래인구추계",
+        "주택담보대출"
+      ],
+      "overview": [
+        "국회가 조희대 대법원장 탄핵소추안을 가결했습니다. 롯데온은 개인회원 약 714만 명의 정보가 유출됐다고 밝혔습니다.",
+        "국가데이터처는 한국 인구 정점을 2030년으로 전망했고, 금융당국은 고위험 주택담보대출 자본규제 강화 방안을 발표했습니다."
+      ],
+      "schemaVersion": 1,
+      "stories": [
+        {
+          "category": "정치",
+          "emphasis": [
+            "찬성 169표"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "국회가 10일 조희대 대법원장 탄핵소추안을 재석 180명 중 찬성 169표로 가결했습니다.",
+            "editionId": "2026-12-10-am",
+            "storyId": "cho-impeachment-vote-request-20261210"
+          },
+          "id": "cho-impeachment-passed-20261210",
+          "keyFacts": {
+            "detail": "반대와 무효가 각각 4표, 기권이 3표였습니다. 이제 헌법재판소가 탄핵 여부를 심리합니다.",
+            "result": "국회가 10일 조희대 대법원장 탄핵소추안을 재석 180명 중 찬성 169표로 가결했습니다."
+          },
+          "publishedAt": "2026-12-10T18:14:10+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://image.ajunews.com/content/image/2026/12/10/20261210181339376069.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "아주경제",
+              "publishedAt": "2026-12-10T18:14:10+09:00",
+              "title": "[포토] 조희대 탄핵 표결결과 180명 중 찬성 169표 반대 4표·기권 3표·무효 4표 | 아주경제",
+              "url": "https://www.ajunews.com/view/20261210181323277",
+              "verifiedAt": "2026-12-10T21:07:17.641654+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.ajunews.com/view/20261210181323277",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 100,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "반대와 무효가 각각 4표, 기권이 3표였습니다. 이제 헌법재판소가 탄핵 여부를 심리합니다.",
+          "sources": [
+            {
+              "imageUrl": "https://image.ajunews.com/content/image/2026/12/10/20261210181339376069.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "아주경제",
+              "publishedAt": "2026-12-10T18:14:10+09:00",
+              "title": "[포토] 조희대 탄핵 표결결과 180명 중 찬성 169표 반대 4표·기권 3표·무효 4표 | 아주경제",
+              "url": "https://www.ajunews.com/view/20261210181323277",
+              "verifiedAt": "2026-12-10T21:07:17.641654+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "국회가 10일 조희대 대법원장 탄핵소추안을 재석 180명 중 찬성 169표로 가결했습니다.",
+            "반대와 무효가 각각 4표, 기권이 3표였습니다. 이제 헌법재판소가 탄핵 여부를 심리합니다."
+          ],
+          "timeline": {
+            "change": "국회가 10일 조희대 대법원장 탄핵소추안을 재석 180명 중 찬성 169표로 가결했습니다.",
+            "eventDate": "2026-12-10",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "cho-hee-dae-impeachment-2026",
+            "issueTitle": "조희대 대법원장 탄핵 추진",
+            "stage": "보도"
+          },
+          "title": "국회, 조희대 대법원장 탄핵소추안 가결",
+          "topicKey": "cho-hee-dae-impeachment",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "국회가 10일 조희대 대법원장 탄핵소추안을 재석 180명 중 찬성 169표로 가결했습니다.",
+          "whyItMatters": "반대와 무효가 각각 4표, 기권이 3표였습니다. 이제 헌법재판소가 탄핵 여부를 심리합니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "약 714만 명"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "lotteon-member-breach-20261210",
+          "keyFacts": {
+            "detail": "약 336만 명은 연계정보만, 약 378만 명은 다른 회원정보도 함께 유출됐다고 회사는 설명했습니다.",
+            "result": "롯데온은 5일 발생한 침해 사고로 개인회원 약 714만 명의 정보가 유출됐다고 10일 밝혔습니다."
+          },
+          "publishedAt": "2026-12-10T15:24:17+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/cms/2022/01/13/45/PCM20220113000045003_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-10T15:24:17+09:00",
+              "title": "롯데온, 회원 714만명 개인정보 유출…홈페이지·문자로 공지(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261210140051030",
+              "verifiedAt": "2026-12-10T21:07:17.239943+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261210140051030",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 99,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "약 336만 명은 연계정보만, 약 378만 명은 다른 회원정보도 함께 유출됐다고 회사는 설명했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/cms/2022/01/13/45/PCM20220113000045003_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-10T15:24:17+09:00",
+              "title": "롯데온, 회원 714만명 개인정보 유출…홈페이지·문자로 공지(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261210140051030",
+              "verifiedAt": "2026-12-10T21:07:17.239943+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "롯데온은 5일 발생한 침해 사고로 개인회원 약 714만 명의 정보가 유출됐다고 10일 밝혔습니다.",
+            "약 336만 명은 연계정보만, 약 378만 명은 다른 회원정보도 함께 유출됐다고 회사는 설명했습니다."
+          ],
+          "timeline": {
+            "change": "롯데온은 5일 발생한 침해 사고로 개인회원 약 714만 명의 정보가 유출됐다고 10일 밝혔습니다.",
+            "eventDate": "2026-12-10",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "lotteon-member-breach-20261210",
+            "issueTitle": "롯데온, 개인회원 약 714만 명 정보 유출 확인",
+            "stage": "보도"
+          },
+          "title": "롯데온, 개인회원 약 714만 명 정보 유출 확인",
+          "topicKey": "lotteon-member-breach-20261210",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "롯데온은 5일 발생한 침해 사고로 개인회원 약 714만 명의 정보가 유출됐다고 10일 밝혔습니다.",
+          "whyItMatters": "약 336만 명은 연계정보만, 약 378만 명은 다른 회원정보도 함께 유출됐다고 회사는 설명했습니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "2030년 5,194만 명"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "korea-population-projection-20261210",
+          "keyFacts": {
+            "detail": "혼인·출생과 외국인 유입이 늘어 정점 전망이 10년 늦춰졌지만, 2075년에는 3,691만 명으로 줄어들 것으로 봤습니다.",
+            "result": "국가데이터처는 한국 총인구가 2030년 5,194만 명으로 정점을 찍을 것으로 전망했습니다."
+          },
+          "publishedAt": "2026-12-10T12:00:05+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/yna/YH/2025/11/26/PYH2025112613810001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-10T12:00:05+09:00",
+              "title": "한국 인구 정점 2030년으로 10년 늦춰져…2075년 3천691만명 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261210094600002",
+              "verifiedAt": "2026-12-10T21:07:17.280286+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261210094600002",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 98,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "혼인·출생과 외국인 유입이 늘어 정점 전망이 10년 늦춰졌지만, 2075년에는 3,691만 명으로 줄어들 것으로 봤습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/yna/YH/2025/11/26/PYH2025112613810001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-10T12:00:05+09:00",
+              "title": "한국 인구 정점 2030년으로 10년 늦춰져…2075년 3천691만명 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261210094600002",
+              "verifiedAt": "2026-12-10T21:07:17.280286+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "국가데이터처는 한국 총인구가 2030년 5,194만 명으로 정점을 찍을 것으로 전망했습니다.",
+            "혼인·출생과 외국인 유입이 늘어 정점 전망이 10년 늦춰졌지만, 2075년에는 3,691만 명으로 줄어들 것으로 봤습니다."
+          ],
+          "timeline": {
+            "change": "국가데이터처는 한국 총인구가 2030년 5,194만 명으로 정점을 찍을 것으로 전망했습니다.",
+            "eventDate": "2026-12-10",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "korea-population-projection-20261210",
+            "issueTitle": "한국 인구 정점 2030년으로 늦춰져…2075년 3,691만 명 전망",
+            "stage": "보도"
+          },
+          "title": "한국 인구 정점 2030년으로 늦춰져…2075년 3,691만 명 전망",
+          "topicKey": "korea-population-projection-20261210",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "국가데이터처는 한국 총인구가 2030년 5,194만 명으로 정점을 찍을 것으로 전망했습니다.",
+          "whyItMatters": "혼인·출생과 외국인 유입이 늘어 정점 전망이 10년 늦춰졌지만, 2075년에는 3,691만 명으로 줄어들 것으로 봤습니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "최대 4배"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "high-risk-mortgage-capital-20261210",
+          "keyFacts": {
+            "detail": "은행이 고위험 대출에 더 많은 자본을 확보하도록 해 해당 대출의 취급을 줄이려는 조치입니다.",
+            "result": "금융위원회가 고가주택·고액대출·다주택자의 일부 주택담보대출에 적용하는 위험가중치를 최대 4배로 높이는 방안을 발표했습니다."
+          },
+          "publishedAt": "2026-12-10T12:00:01+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img7.yna.co.kr/photo/yna/YH/2025/02/18/PYH2025021811930001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-10T12:00:01+09:00",
+              "title": "고가주택·고액 주담대 문턱 높인다…위험가중치 최대 4배 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261210099100002",
+              "verifiedAt": "2026-12-10T21:07:17.204801+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261210099100002",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 97,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "은행이 고위험 대출에 더 많은 자본을 확보하도록 해 해당 대출의 취급을 줄이려는 조치입니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img7.yna.co.kr/photo/yna/YH/2025/02/18/PYH2025021811930001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-10T12:00:01+09:00",
+              "title": "고가주택·고액 주담대 문턱 높인다…위험가중치 최대 4배 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261210099100002",
+              "verifiedAt": "2026-12-10T21:07:17.204801+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "금융위원회가 고가주택·고액대출·다주택자의 일부 주택담보대출에 적용하는 위험가중치를 최대 4배로 높이는 방안을 발표했습니다.",
+            "은행이 고위험 대출에 더 많은 자본을 확보하도록 해 해당 대출의 취급을 줄이려는 조치입니다."
+          ],
+          "timeline": {
+            "change": "금융위원회가 고가주택·고액대출·다주택자의 일부 주택담보대출에 적용하는 위험가중치를 최대 4배로 높이는 방안을 발표했습니다.",
+            "eventDate": "2026-12-10",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "high-risk-mortgage-capital-20261210",
+            "issueTitle": "금융당국, 고위험 주택담보대출 은행 자본규제 강화",
+            "stage": "보도"
+          },
+          "title": "금융당국, 고위험 주택담보대출 은행 자본규제 강화",
+          "topicKey": "high-risk-mortgage-capital-20261210",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "금융위원회가 고가주택·고액대출·다주택자의 일부 주택담보대출에 적용하는 위험가중치를 최대 4배로 높이는 방안을 발표했습니다.",
+          "whyItMatters": "은행이 고위험 대출에 더 많은 자본을 확보하도록 해 해당 대출의 취급을 줄이려는 조치입니다."
+        },
+        {
+          "category": "외교",
+          "emphasis": [
+            "G20 정상회의에 참석"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "president-g20-trip-20261210",
+          "keyFacts": {
+            "detail": "이 대통령은 14일부터 이틀간 G20 정상회의에 참석하고, 트럼프 대통령이 주최하는 만찬에도 참석할 예정입니다.",
+            "result": "청와대는 이재명 대통령이 13일부터 미국 마이애미와 페루를 방문한다고 밝혔습니다."
+          },
+          "publishedAt": "2026-12-10T16:12:31+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111922230001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-10T16:12:31+09:00",
+              "title": "李대통령, 美 G20참석차 13∼19일 순방길…트럼프 주최 만찬참석(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261210144651001",
+              "verifiedAt": "2026-12-10T21:07:17.249592+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261210144651001",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 96,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "이 대통령은 14일부터 이틀간 G20 정상회의에 참석하고, 트럼프 대통령이 주최하는 만찬에도 참석할 예정입니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/11/19/PYH2026111922230001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-10T16:12:31+09:00",
+              "title": "李대통령, 美 G20참석차 13∼19일 순방길…트럼프 주최 만찬참석(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261210144651001",
+              "verifiedAt": "2026-12-10T21:07:17.249592+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "청와대는 이재명 대통령이 13일부터 미국 마이애미와 페루를 방문한다고 밝혔습니다.",
+            "이 대통령은 14일부터 이틀간 G20 정상회의에 참석하고, 트럼프 대통령이 주최하는 만찬에도 참석할 예정입니다."
+          ],
+          "timeline": {
+            "change": "청와대는 이재명 대통령이 13일부터 미국 마이애미와 페루를 방문한다고 밝혔습니다.",
+            "eventDate": "2026-12-10",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "president-g20-trip-20261210",
+            "issueTitle": "이 대통령, 13~19일 순방…미국 G20 참석 후 페루 방문",
+            "stage": "보도"
+          },
+          "title": "이 대통령, 13~19일 순방…미국 G20 참석 후 페루 방문",
+          "topicKey": "president-g20-trip-20261210",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "청와대는 이재명 대통령이 13일부터 미국 마이애미와 페루를 방문한다고 밝혔습니다.",
+          "whyItMatters": "이 대통령은 14일부터 이틀간 G20 정상회의에 참석하고, 트럼프 대통령이 주최하는 만찬에도 참석할 예정입니다."
+        },
+        {
+          "category": "교육",
+          "emphasis": [
+            "모두 4명"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "한국교육과정평가원이 10일 2027학년도 수능 채점 결과를 공개했습니다.",
+            "editionId": "2026-12-10-am",
+            "storyId": "csat-score-release-20261210"
+          },
+          "id": "csat-score-results-20261210",
+          "keyFacts": {
+            "detail": "만점자는 재학생과 졸업생 각각 2명으로 모두 4명입니다. 개인 성적표는 11일 배부됩니다.",
+            "result": "한국교육과정평가원이 10일 2027학년도 수능 채점 결과를 공개했습니다."
+          },
+          "publishedAt": "2026-12-10T15:11:04+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121014820001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-10T15:11:04+09:00",
+              "title": "수능 만점 재학생·졸업생 각각 2명…'부정행위' 채점제외 475명(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261210126951530",
+              "verifiedAt": "2026-12-10T21:07:16.997664+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261210126951530",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 95,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "만점자는 재학생과 졸업생 각각 2명으로 모두 4명입니다. 개인 성적표는 11일 배부됩니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121014820001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-10T15:11:04+09:00",
+              "title": "수능 만점 재학생·졸업생 각각 2명…'부정행위' 채점제외 475명(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261210126951530",
+              "verifiedAt": "2026-12-10T21:07:16.997664+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "한국교육과정평가원이 10일 2027학년도 수능 채점 결과를 공개했습니다.",
+            "만점자는 재학생과 졸업생 각각 2명으로 모두 4명입니다. 개인 성적표는 11일 배부됩니다."
+          ],
+          "timeline": {
+            "change": "한국교육과정평가원이 10일 2027학년도 수능 채점 결과를 공개했습니다.",
+            "eventDate": "2026-12-10",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "csat-score-release-20261210",
+            "issueTitle": "2027학년도 수능 채점 결과 오늘 발표",
+            "stage": "보도"
+          },
+          "title": "수능 채점 결과 공개…만점 4명",
+          "topicKey": "csat-score-release-20261210",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "한국교육과정평가원이 10일 2027학년도 수능 채점 결과를 공개했습니다.",
+          "whyItMatters": "만점자는 재학생과 졸업생 각각 2명으로 모두 4명입니다. 개인 성적표는 11일 배부됩니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "구속기소"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "election-official-indicted-20261210",
+          "keyFacts": {
+            "detail": "특검은 해당 직원이 6·3 지방선거 개표 오류를 확인하고도 상황표를 위조해 이를 숨긴 것으로 보고 있습니다.",
+            "result": "선관위 특검팀은 경기 광주시선관위 직원 1명을 공문서 위조·행사 등 혐의로 구속기소 했다고 밝혔습니다."
+          },
+          "publishedAt": "2026-12-10T16:45:54+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120812100001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-10T16:45:54+09:00",
+              "title": "선관위특검, '개표상황표 위조' 경기 광주선관위 직원 구속기소 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261210165900004",
+              "verifiedAt": "2026-12-10T21:07:17.240036+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261210165900004",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 94,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "특검은 해당 직원이 6·3 지방선거 개표 오류를 확인하고도 상황표를 위조해 이를 숨긴 것으로 보고 있습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120812100001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-10T16:45:54+09:00",
+              "title": "선관위특검, '개표상황표 위조' 경기 광주선관위 직원 구속기소 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261210165900004",
+              "verifiedAt": "2026-12-10T21:07:17.240036+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "선관위 특검팀은 경기 광주시선관위 직원 1명을 공문서 위조·행사 등 혐의로 구속기소 했다고 밝혔습니다.",
+            "특검은 해당 직원이 6·3 지방선거 개표 오류를 확인하고도 상황표를 위조해 이를 숨긴 것으로 보고 있습니다."
+          ],
+          "timeline": {
+            "change": "선관위 특검팀은 경기 광주시선관위 직원 1명을 공문서 위조·행사 등 혐의로 구속기소 했다고 밝혔습니다.",
+            "eventDate": "2026-12-10",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "election-official-indicted-20261210",
+            "issueTitle": "특검, 개표상황표 위조 혐의로 선관위 직원 구속기소",
+            "stage": "보도"
+          },
+          "title": "특검, 개표상황표 위조 혐의로 선관위 직원 구속기소",
+          "topicKey": "election-official-indicted-20261210",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "선관위 특검팀은 경기 광주시선관위 직원 1명을 공문서 위조·행사 등 혐의로 구속기소 했다고 밝혔습니다.",
+          "whyItMatters": "특검은 해당 직원이 6·3 지방선거 개표 오류를 확인하고도 상황표를 위조해 이를 숨긴 것으로 보고 있습니다."
+        },
+        {
+          "category": "교육",
+          "emphasis": [
+            "향후 10년"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "national-education-plan-20261210",
+          "keyFacts": {
+            "detail": "위원회는 15~16일 회의에서 시안 확정을 논의할 예정입니다.",
+            "result": "국가교육위원회가 대입제도 개편 등 향후 10년의 교육 정책 방향을 담은 계획을 28일 발표할 것으로 보입니다."
+          },
+          "publishedAt": "2026-12-10T16:46:30+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/photo/yna/YH/2026/11/20/PYH2026112010210001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-10T16:46:30+09:00",
+              "title": "'중장기 국가교육발전 계획' 28일 나올듯…대입제도 개편 주목(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261210101651530",
+              "verifiedAt": "2026-12-10T21:07:17.175754+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261210101651530",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 93,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "위원회는 15~16일 회의에서 시안 확정을 논의할 예정입니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/photo/yna/YH/2026/11/20/PYH2026112010210001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-10T16:46:30+09:00",
+              "title": "'중장기 국가교육발전 계획' 28일 나올듯…대입제도 개편 주목(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261210101651530",
+              "verifiedAt": "2026-12-10T21:07:17.175754+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "국가교육위원회가 대입제도 개편 등 향후 10년의 교육 정책 방향을 담은 계획을 28일 발표할 것으로 보입니다.",
+            "위원회는 15~16일 회의에서 시안 확정을 논의할 예정입니다."
+          ],
+          "timeline": {
+            "change": "국가교육위원회가 대입제도 개편 등 향후 10년의 교육 정책 방향을 담은 계획을 28일 발표할 것으로 보입니다.",
+            "eventDate": "2026-12-10",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "national-education-plan-20261210",
+            "issueTitle": "국가교육위, 중장기 교육계획 28일 발표 전망",
+            "stage": "보도"
+          },
+          "title": "국가교육위, 중장기 교육계획 28일 발표 전망",
+          "topicKey": "national-education-plan-20261210",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "국가교육위원회가 대입제도 개편 등 향후 10년의 교육 정책 방향을 담은 계획을 28일 발표할 것으로 보입니다.",
+          "whyItMatters": "위원회는 15~16일 회의에서 시안 확정을 논의할 예정입니다."
+        }
+      ],
+      "timezone": "Asia/Seoul"
+    },
+    "operationId": "publish-news-2026-12-10-pm",
+    "schemaVersion": 1
+  },
+  "recordedAt": "2026-12-10T21:07:17.880563+09:00",
+  "result": {
+    "id": "2026-12-10-pm",
+    "operationId": "publish-news-2026-12-10-pm",
+    "recordedAt": "2026-12-10T21:07:17.880563+09:00",
+    "sha256": "2e5ab416491ee459d82a81c75eb9b9168794ec5ea359666557398ddf16d4ec5b",
+    "windowId": "2026-12-10-pm"
+  }
+}

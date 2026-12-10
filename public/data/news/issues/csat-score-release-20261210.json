@@ -45,10 +45,63 @@
       "supersededBy": [],
       "title": "2027학년도 수능 채점 결과 오늘 발표",
       "uncertainty": "후속 발표를 확인할 필요가 있습니다."
+    },
+    {
+      "briefingPath": "2026-12-10/pm.json",
+      "category": "교육",
+      "change": "한국교육과정평가원이 10일 2027학년도 수능 채점 결과를 공개했습니다.",
+      "correctionOf": null,
+      "coveredAt": "2026-12-10T21:07:17.642557+09:00",
+      "coveredOn": "2026-12-10",
+      "edition": "pm",
+      "editionDate": "2026-12-10",
+      "editionId": "2026-12-10-pm",
+      "eventAt": null,
+      "eventDate": "2026-12-10",
+      "eventEndDate": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "eventTimezone": "Asia/Seoul",
+      "followUp": {
+        "delta": "한국교육과정평가원이 10일 2027학년도 수능 채점 결과를 공개했습니다.",
+        "editionId": "2026-12-10-am",
+        "storyId": "csat-score-release-20261210"
+      },
+      "id": "2026-12-10-pm/csat-score-results-20261210",
+      "keyFacts": {
+        "detail": "만점자는 재학생과 졸업생 각각 2명으로 모두 4명입니다. 개인 성적표는 11일 배부됩니다.",
+        "result": "한국교육과정평가원이 10일 2027학년도 수능 채점 결과를 공개했습니다."
+      },
+      "previous": {
+        "editionId": "2026-12-10-am",
+        "storyId": "csat-score-release-20261210"
+      },
+      "publishedAt": "2026-12-10T15:11:04+09:00",
+      "sources": [
+        {
+          "imageUrl": "https://img0.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121014820001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-10T15:11:04+09:00",
+          "title": "수능 만점 재학생·졸업생 각각 2명…'부정행위' 채점제외 475명(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261210126951530",
+          "verifiedAt": "2026-12-10T21:07:16.997664+09:00"
+        }
+      ],
+      "stage": "보도",
+      "status": "보도",
+      "storyId": "csat-score-results-20261210",
+      "summary": [
+        "한국교육과정평가원이 10일 2027학년도 수능 채점 결과를 공개했습니다.",
+        "만점자는 재학생과 졸업생 각각 2명으로 모두 4명입니다. 개인 성적표는 11일 배부됩니다."
+      ],
+      "supersededBy": [],
+      "title": "수능 채점 결과 공개…만점 4명",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다."
     }
   ],
   "id": "csat-score-release-20261210",
   "schemaVersion": 1,
   "title": "2027학년도 수능 채점 결과 오늘 발표",
-  "updatedAt": "2026-12-10T09:04:42.809510+09:00"
+  "updatedAt": "2026-12-10T21:07:17.642557+09:00"
 }

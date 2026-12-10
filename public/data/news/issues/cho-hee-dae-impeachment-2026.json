@@ -695,10 +695,63 @@
       "supersededBy": [],
       "title": "민주당, 조희대 탄핵안 표결 위한 본회의 요청",
       "uncertainty": "후속 발표를 확인할 필요가 있습니다."
+    },
+    {
+      "briefingPath": "2026-12-10/pm.json",
+      "category": "정치",
+      "change": "국회가 10일 조희대 대법원장 탄핵소추안을 재석 180명 중 찬성 169표로 가결했습니다.",
+      "correctionOf": null,
+      "coveredAt": "2026-12-10T21:07:17.642557+09:00",
+      "coveredOn": "2026-12-10",
+      "edition": "pm",
+      "editionDate": "2026-12-10",
+      "editionId": "2026-12-10-pm",
+      "eventAt": null,
+      "eventDate": "2026-12-10",
+      "eventEndDate": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "eventTimezone": "Asia/Seoul",
+      "followUp": {
+        "delta": "국회가 10일 조희대 대법원장 탄핵소추안을 재석 180명 중 찬성 169표로 가결했습니다.",
+        "editionId": "2026-12-10-am",
+        "storyId": "cho-impeachment-vote-request-20261210"
+      },
+      "id": "2026-12-10-pm/cho-impeachment-passed-20261210",
+      "keyFacts": {
+        "detail": "반대와 무효가 각각 4표, 기권이 3표였습니다. 이제 헌법재판소가 탄핵 여부를 심리합니다.",
+        "result": "국회가 10일 조희대 대법원장 탄핵소추안을 재석 180명 중 찬성 169표로 가결했습니다."
+      },
+      "previous": {
+        "editionId": "2026-12-10-am",
+        "storyId": "cho-impeachment-vote-request-20261210"
+      },
+      "publishedAt": "2026-12-10T18:14:10+09:00",
+      "sources": [
+        {
+          "imageUrl": "https://image.ajunews.com/content/image/2026/12/10/20261210181339376069.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "아주경제",
+          "publishedAt": "2026-12-10T18:14:10+09:00",
+          "title": "[포토] 조희대 탄핵 표결결과 180명 중 찬성 169표 반대 4표·기권 3표·무효 4표 | 아주경제",
+          "url": "https://www.ajunews.com/view/20261210181323277",
+          "verifiedAt": "2026-12-10T21:07:17.641654+09:00"
+        }
+      ],
+      "stage": "보도",
+      "status": "보도",
+      "storyId": "cho-impeachment-passed-20261210",
+      "summary": [
+        "국회가 10일 조희대 대법원장 탄핵소추안을 재석 180명 중 찬성 169표로 가결했습니다.",
+        "반대와 무효가 각각 4표, 기권이 3표였습니다. 이제 헌법재판소가 탄핵 여부를 심리합니다."
+      ],
+      "supersededBy": [],
+      "title": "국회, 조희대 대법원장 탄핵소추안 가결",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다."
     }
   ],
   "id": "cho-hee-dae-impeachment-2026",
   "schemaVersion": 1,
   "title": "조희대 대법원장 탄핵 추진",
-  "updatedAt": "2026-12-10T09:04:42.809510+09:00"
+  "updatedAt": "2026-12-10T21:07:17.642557+09:00"
 }
