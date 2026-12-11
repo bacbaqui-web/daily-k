@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-11",
+  "itemCount": 12,
+  "capturedAt": "2026-12-11T09:00:02.836987+09:00",
+  "recommendations": [
+    {
+      "repo": "photoprism/photoprism",
+      "title": "사진 모아 검색하기",
+      "reason": "누적 별 4만 개 이상. 쌓인 사진과 영상을 한곳에 모아 검색하기 좋아요.",
+      "imageUrl": "https://avatars.githubusercontent.com/u/32436079?v=4"
+    },
+    {
+      "repo": "piskelapp/piskel",
+      "title": "브라우저에서 도트 그림 그리기",
+      "reason": "누적 별 1만 개 이상. 간단한 도트 캐릭터를 그리고 움직임을 미리 볼 수 있어요.",
+      "imageUrl": "https://avatars.githubusercontent.com/u/28667131?v=4"
+    },
+    {
+      "repo": "kando-menu/kando",
+      "title": "자주 쓰는 기능을 원형 메뉴로",
+      "reason": "마우스 가까이에 자주 쓰는 앱과 작업을 모아 빠르게 부를 수 있어요.",
+      "imageUrl": "https://avatars.githubusercontent.com/u/130886533?v=4"
+    }
+  ],
+  "publishedAt": "2026-12-11T09:01:00.160361+09:00",
+  "rankingUrl": "https://github.com/trending?since=daily",
+  "intro": "12월 11일 GitHub 공식 일간 순위에 표시된 전체 12개입니다.",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "langbot-app/LangBot",
+      "title": "메신저에 AI 챗봇 붙이기",
+      "summary": "AI 모델을 메신저와 연결해 대화에 답하는 챗봇을 만드는 도구입니다.",
+      "explanation": [
+        "AI 모델을 메신저와 연결해 대화에 답하는 챗봇을 만드는 도구입니다."
+      ],
+      "useCase": "AI 모델을 메신저와 연결해 대화에 답하는 챗봇을 만드는 도구입니다.",
+      "requirements": "사용할 메신저와 AI 모델 연결 설정이 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/langbot-app/LangBot/master/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/langbot-app/LangBot",
+      "starsToday": 832,
+      "starsTotal": 21719,
+      "forks": 2035,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-11/1.png",
+        "alt": "langbot-app/LangBot 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://repository-images.githubusercontent.com/575321313/8c2a7b9d-70ef-456f-b3fc-83f4c3875653"
+      }
+    },
+    {
+      "rank": 2,
+      "repo": "magnitudedev/magnitude",
+      "title": "일반 PC에서 큰 AI 돌리기",
+      "summary": "그래픽 장치와 메모리, SSD에 모델을 나눠 넣어 내 컴퓨터에서 실행합니다.",
+      "explanation": [
+        "그래픽 장치와 메모리, SSD에 모델을 나눠 넣어 내 컴퓨터에서 실행합니다."
+      ],
+      "useCase": "그래픽 장치와 메모리, SSD에 모델을 나눠 넣어 내 컴퓨터에서 실행합니다.",
+      "requirements": "지원 기기와 모델마다 속도가 다릅니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/magnitudedev/magnitude/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/magnitudedev/magnitude",
+      "starsToday": 1741,
+      "starsTotal": 16428,
+      "forks": 1379,
+      "language": "Rust",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-11/2.png",
+        "alt": "magnitudedev/magnitude 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://opengraph.githubassets.com/9bf0d17b83fa41a101468ba5693010f28a52e30612b30d3fabf7e190d182a064/magnitudedev/magnitude"
+      }
+    },
+    {
+      "rank": 3,
+      "repo": "mksglu/context-mode",
+      "title": "코딩 AI에 필요한 출력만 전달하기",
+      "summary": "긴 명령 출력이나 로그에서 필요한 부분을 찾아 AI가 한 번에 읽는 양을 줄입니다.",
+      "explanation": [
+        "긴 명령 출력이나 로그에서 필요한 부분을 찾아 AI가 한 번에 읽는 양을 줄입니다."
+      ],
+      "useCase": "긴 명령 출력이나 로그에서 필요한 부분을 찾아 AI가 한 번에 읽는 양을 줄입니다.",
+      "requirements": "지원 코딩 도구에 연결해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/mksglu/context-mode/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/mksglu/context-mode",
+      "starsToday": 438,
+      "starsTotal": 35843,
+      "forks": 2451,
+      "language": "JavaScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-11/3.png",
+        "alt": "mksglu/context-mode 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://opengraph.githubassets.com/314874590ae10860b30c93ae43492452a4075a81b20c55044bf32ce91b1c3ee0/mksglu/context-mode"
+      }
+    },
+    {
+      "rank": 4,
+      "repo": "forcedotcom/sf-skills",
+      "title": "Salesforce 개발에 AI 지침 더하기",
+      "summary": "Salesforce 앱을 개발할 때 코딩 AI가 참고할 작업 지침과 확장 기능을 모았습니다.",
+      "explanation": [
+        "Salesforce 앱을 개발할 때 코딩 AI가 참고할 작업 지침과 확장 기능을 모았습니다."
+      ],
+      "useCase": "Salesforce 앱을 개발할 때 코딩 AI가 참고할 작업 지침과 확장 기능을 모았습니다.",
+      "requirements": "Salesforce 개발 환경과 지원되는 코딩 AI가 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/forcedotcom/sf-skills/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "starsToday": 6,
+      "starsTotal": 1339,
+      "forks": 454,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-11/4.png",
+        "alt": "forcedotcom/sf-skills 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://opengraph.githubassets.com/9fca6f1fa6a598964b0748be113e221db0ccb1017e7e2b7da86b440387b676d0/forcedotcom/sf-skills"
+      }
+    },
+    {
+      "rank": 5,
+      "repo": "NousResearch/hermes-agent",
+      "title": "지난 작업을 기억하는 AI 비서",
+      "summary": "이전 작업에서 얻은 정보를 저장하고 다음 대화에서 참고할 수 있는 AI 비서입니다.",
+      "explanation": [
+        "이전 작업에서 얻은 정보를 저장하고 다음 대화에서 참고할 수 있는 AI 비서입니다."
+      ],
+      "useCase": "이전 작업에서 얻은 정보를 저장하고 다음 대화에서 참고할 수 있는 AI 비서입니다.",
+      "requirements": "설치 후 사용할 AI 모델을 연결해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "starsToday": 384,
+      "starsTotal": 270204,
+      "forks": 61719,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-11/5.png",
+        "alt": "NousResearch/hermes-agent 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://opengraph.githubassets.com/4799dd976114ea6f8d14bed330139591fe59699167fab04b2c95f66dfab2487d/NousResearch/hermes-agent"
+      }
+    },
+    {
+      "rank": 6,
+      "repo": "hindsightai/hindsight",
+      "title": "AI에 지난 작업 기억시키기",
+      "summary": "AI가 이전 대화와 작업에서 얻은 정보를 저장하고 다음 요청에 참고하게 돕습니다.",
+      "explanation": [
+        "AI가 이전 대화와 작업에서 얻은 정보를 저장하고 다음 요청에 참고하게 돕습니다."
+      ],
+      "useCase": "AI가 이전 대화와 작업에서 얻은 정보를 저장하고 다음 요청에 참고하게 돕습니다.",
+      "requirements": "기존 AI 앱에 저장과 검색 기능을 연결해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/hindsightai/hindsight/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/hindsightai/hindsight",
+      "starsToday": 2235,
+      "starsTotal": 69638,
+      "forks": 8440,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-11/6.png",
+        "alt": "hindsightai/hindsight 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://opengraph.githubassets.com/97ccf23644af2bb90b81ebe892631605dee461463059bf0442a09ba0674d2525/hindsightai/hindsight"
+      }
+    },
+    {
+      "rank": 7,
+      "repo": "XiaomingX/ai-money-maker-handbook",
+      "title": "부업 사례 모아 보기",
+      "summary": "부업과 수익화 아이디어의 사례를 모은 중국어 자료입니다.",
+      "explanation": [
+        "부업과 수익화 아이디어의 사례를 모은 중국어 자료입니다."
+      ],
+      "useCase": "부업과 수익화 아이디어의 사례를 모은 중국어 자료입니다.",
+      "requirements": "사례의 수익은 독립적으로 검증하지 않았습니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/XiaomingX/ai-money-maker-handbook/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "starsToday": 1184,
+      "starsTotal": 10949,
+      "forks": 1004,
+      "language": "CSS",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-11/7.png",
+        "alt": "XiaomingX/ai-money-maker-handbook 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://opengraph.githubassets.com/f1b87a29fa1e827f5d4234b4b7178e0f70eb4597437830571967b5fa5f72985c/XiaomingX/ai-money-maker-handbook"
+      }
+    },
+    {
+      "rank": 8,
+      "repo": "zed-industries/gpui",
+      "title": "Rust로 데스크톱 화면 만들기",
+      "summary": "Zed 편집기를 만든 팀이 공개한 화면 개발 도구입니다. 그래픽 장치로 화면을 그립니다.",
+      "explanation": [
+        "Zed 편집기를 만든 팀이 공개한 화면 개발 도구입니다. 그래픽 장치로 화면을 그립니다."
+      ],
+      "useCase": "Zed 편집기를 만든 팀이 공개한 화면 개발 도구입니다. 그래픽 장치로 화면을 그립니다.",
+      "requirements": "Rust 개발 환경이 필요하며 아직 1.0 이전입니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/zed-industries/gpui/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/zed-industries/gpui",
+      "starsToday": 948,
+      "starsTotal": 4507,
+      "forks": 145,
+      "language": "Rust",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-11/8.png",
+        "alt": "zed-industries/gpui 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://opengraph.githubassets.com/777cceb8ee1ae9c29f4c283860972831b44b652b2cb88ea74f0070369dace95a/zed-industries/gpui"
+      }
+    },
+    {
+      "rank": 9,
+      "repo": "koala73/worldmonitor",
+      "title": "세계 소식을 지도에서 보기",
+      "summary": "여러 출처의 뉴스와 세계 동향을 한 화면의 지도와 목록으로 모아 보여줍니다.",
+      "explanation": [
+        "여러 출처의 뉴스와 세계 동향을 한 화면의 지도와 목록으로 모아 보여줍니다."
+      ],
+      "useCase": "여러 출처의 뉴스와 세계 동향을 한 화면의 지도와 목록으로 모아 보여줍니다.",
+      "requirements": "데이터 출처별로 갱신 시점과 범위가 다를 수 있습니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/koala73/worldmonitor/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/koala73/worldmonitor",
+      "starsToday": 239,
+      "starsTotal": 92263,
+      "forks": 14473,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-11/9.png",
+        "alt": "koala73/worldmonitor 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://repository-images.githubusercontent.com/1130564872/59ff0927-deb4-4941-8cbc-b68cbe060417"
+      }
+    },
+    {
+      "rank": 10,
+      "repo": "MiniMax-AI/minimax-code",
+      "title": "터미널에서 AI에 코딩 맡기기",
+      "summary": "프로젝트의 코드를 읽고 수정안을 만들도록 AI에게 요청할 수 있는 명령줄 도구입니다.",
+      "explanation": [
+        "프로젝트의 코드를 읽고 수정안을 만들도록 AI에게 요청할 수 있는 명령줄 도구입니다."
+      ],
+      "useCase": "프로젝트의 코드를 읽고 수정안을 만들도록 AI에게 요청할 수 있는 명령줄 도구입니다.",
+      "requirements": "사용할 모델의 연결과 인증 설정이 필요할 수 있습니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/MiniMax-AI/minimax-code/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "starsToday": 201,
+      "starsTotal": 2980,
+      "forks": 390,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-11/10.png",
+        "alt": "MiniMax-AI/minimax-code 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://opengraph.githubassets.com/dde257921d382438c01dea2621b25593a21c85fad829fa738f323b237bf9c378/MiniMax-AI/minimax-code"
+      }
+    },
+    {
+      "rank": 11,
+      "repo": "elastic/elasticsearch",
+      "title": "많은 데이터에서 빠르게 검색하기",
+      "summary": "문서와 로그를 검색할 수 있게 정리하고 필요한 내용이나 수치를 빠르게 찾도록 돕습니다.",
+      "explanation": [
+        "문서와 로그를 검색할 수 있게 정리하고 필요한 내용이나 수치를 빠르게 찾도록 돕습니다."
+      ],
+      "useCase": "문서와 로그를 검색할 수 있게 정리하고 필요한 내용이나 수치를 빠르게 찾도록 돕습니다.",
+      "requirements": "검색 서버를 운영하거나 관리형 서비스를 이용합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/elastic/elasticsearch/main/README.asciidoc"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/elastic/elasticsearch",
+      "starsToday": 238,
+      "starsTotal": 79424,
+      "forks": 26220,
+      "language": "Java",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-11/11.png",
+        "alt": "elastic/elasticsearch 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://opengraph.githubassets.com/431479a59143c1f1f6f9a9051842d6625718a344037f89d5578658c56271d00f/elastic/elasticsearch"
+      }
+    },
+    {
+      "rank": 12,
+      "repo": "PurpleDoubleD/locally-uncensored",
+      "title": "내 컴퓨터에서 AI와 대화하기",
+      "summary": "로컬 AI 모델로 대화하고 이미지 작업을 할 수 있는 데스크톱 앱입니다.",
+      "explanation": [
+        "로컬 AI 모델로 대화하고 이미지 작업을 할 수 있는 데스크톱 앱입니다."
+      ],
+      "useCase": "로컬 AI 모델로 대화하고 이미지 작업을 할 수 있는 데스크톱 앱입니다.",
+      "requirements": "하려는 작업에 맞는 모델과 충분한 메모리가 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/PurpleDoubleD/locally-uncensored/master/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "starsToday": 1102,
+      "starsTotal": 7355,
+      "forks": 1046,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-11/12.png",
+        "alt": "PurpleDoubleD/locally-uncensored 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://repository-images.githubusercontent.com/1191052193/1485cb5b-17b3-4cb9-8ad8-6591a5ce5227"
+      }
+    }
+  ]
+}
