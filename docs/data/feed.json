@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-11",
-  "collectedAt": "2026-12-11T14:38:05.875441+00:00",
+  "collectedAt": "2026-12-11T14:39:03.064715+00:00",
   "windowEnd": "2026-12-11T23:38:05.589016+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -8245,7 +8245,7 @@
     }
   ],
   "partialCommentPosts": 5,
-  "candidateCount": 0,
+  "candidateCount": 22,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
@@ -8272,6 +8272,67 @@
   },
   "mode": "snapshot",
   "comicPosts": [
+    {
+      "id": "aagag-1676455-0",
+      "url": "https://aagag.com/issue/?idx=1676455",
+      "source": "애객",
+      "title": "와이프의 바키 피규어 리뷰.manhwa",
+      "publishedAt": "2026-12-11T23:31:52+09:00",
+      "content": [
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/LAEpT.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/LAEpY.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/LAEpa.webp",
+          "alt": ""
+        },
+        {
+          "type": "text",
+          "text": "못난 남편을 용서해다오.."
+        }
+      ],
+      "images": [
+        "https://i.aagag.com/o/LAEpT.webp",
+        "https://i.aagag.com/o/LAEpY.webp",
+        "https://i.aagag.com/o/LAEpa.webp"
+      ],
+      "videos": [],
+      "excerpt": "못난 남편을 용서해다오..",
+      "reportedCommentCount": 1,
+      "commentsPartial": false,
+      "kCount": 1,
+      "commentCount": 1,
+      "laughingComments": 1,
+      "score": 1,
+      "kPerComment": 1.0,
+      "portalLinks": [],
+      "comments": [
+        {
+          "id": "9096721",
+          "text": "아무리봐도 저 망가의 주인공들은 로이더가 맞다 ㅋ"
+        }
+      ],
+      "commentsFetchedAt": "2026-12-11T23:38:55.135998+09:00",
+      "sourceTitles": [
+        "와이프의 바키 피규어 리뷰.manhwa",
+        "와이프의 바키 피규어 리뷰.manhwa",
+        "와이프의 바키 피규어 리뷰.Manhwa",
+        "와이프의 바키 피규어 리뷰.manhwa"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 4,
+      "sourceTitlesFetchedAt": "2026-12-11T14:39:02.966448+00:00",
+      "collectedAt": "2026-12-11T23:39:02.966468+09:00",
+      "firstPublishedAt": "2026-12-11T14:39:03.328263+00:00"
+    },
     {
       "id": "aagag-1676441-0",
       "url": "https://aagag.com/issue/?idx=1676441",
