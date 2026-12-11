@@ -1,0 +1,593 @@
+{
+  "activatedAt": "2026-10-09T12:20:40.979182+09:00",
+  "channel": "news",
+  "checks": [],
+  "empty": false,
+  "finalizedAt": "2026-12-11T21:00:28.501330+09:00",
+  "id": "2026-12-11-pm",
+  "items": [],
+  "news": {
+    "brief": {
+      "cutoffAt": "2026-12-11T21:00:00+09:00",
+      "date": "2026-12-11",
+      "edition": "pm",
+      "events": [],
+      "generatedAt": "2026-12-11T21:00:28.310341+09:00",
+      "generationMode": "codex-cli",
+      "id": "2026-12-11-pm",
+      "intro": "12월 11일 저녁 주요 뉴스입니다.",
+      "keywords": [
+        "코스피 급락",
+        "탄핵심판",
+        "반도체 수출",
+        "특별공급"
+      ],
+      "overview": [
+        "코스피가 5.36% 급락했습니다. 헌법재판소는 조희대 대법원장 탄핵심판의 주심 배당을 마쳤습니다.",
+        "12월 초 열흘간 수출은 377억 달러로 역대 최대를 기록했습니다. 정부는 추가 출산 가구의 특별공급 기회를 늘리는 방안을 논의했습니다."
+      ],
+      "schemaVersion": 1,
+      "stories": [
+        {
+          "category": "금융",
+          "emphasis": [
+            "5.36%"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "243ee197ee950a71a3b92d4b93526562734a13096b3cad85f35cb907673b6605",
+          "id": "kospi-selloff-20261211",
+          "keyFacts": {
+            "detail": "AI 인프라 자금 조달 우려가 커지면서 장중 낙폭이 확대됐고, 거래소는 매도 사이드카를 발동했습니다.",
+            "result": "11일 코스피가 전 거래일보다 5.36% 내린 5,064.32에 마감했습니다."
+          },
+          "publishedAt": "2026-12-11T15:59:03+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/12/11/PYH2026121114190001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-11T15:59:03+09:00",
+              "title": "'검은 금요일'…코스피, AI 자금 조달 우려에 5.36% 급락 5,064(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261211125051008",
+              "verifiedAt": "2026-12-11T21:00:28.169047+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261211125051008",
+          "score": 95.5,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 100,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "AI 인프라 자금 조달 우려가 커지면서 장중 낙폭이 확대됐고, 거래소는 매도 사이드카를 발동했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/12/11/PYH2026121114190001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-11T15:59:03+09:00",
+              "title": "'검은 금요일'…코스피, AI 자금 조달 우려에 5.36% 급락 5,064(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261211125051008",
+              "verifiedAt": "2026-12-11T21:00:28.169047+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "11일 코스피가 전 거래일보다 5.36% 내린 5,064.32에 마감했습니다.",
+            "AI 인프라 자금 조달 우려가 커지면서 장중 낙폭이 확대됐고, 거래소는 매도 사이드카를 발동했습니다."
+          ],
+          "timeline": {
+            "change": "11일 코스피가 전 거래일보다 5.36% 내린 5,064.32에 마감했습니다.",
+            "eventDate": "2026-12-11",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "kospi-selloff-20261211",
+            "issueTitle": "코스피 5.36% 급락…5,064.32 마감",
+            "stage": "보도"
+          },
+          "title": "코스피 5.36% 급락…5,064.32 마감",
+          "topicKey": "kospi-selloff-20261211",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "11일 코스피가 전 거래일보다 5.36% 내린 5,064.32에 마감했습니다.",
+          "whyItMatters": "AI 인프라 자금 조달 우려가 커지면서 장중 낙폭이 확대됐고, 거래소는 매도 사이드카를 발동했습니다."
+        },
+        {
+          "category": "사법",
+          "emphasis": [
+            "14일 재판관회의"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "7ad575decbce03057824dda0a75b7fbe59b455d970aa033576ae34e93378b1e7",
+          "followUp": {
+            "delta": "헌법재판소가 11일 오전 조희대 대법원장 탄핵심판 사건의 주심을 무작위 전자배당으로 지정했습니다.",
+            "editionId": "2026-12-11-am",
+            "storyId": "cho-court-assignment-20261211"
+          },
+          "id": "cho-assignment-confirmed-20261211",
+          "keyFacts": {
+            "detail": "주심은 공개하지 않았습니다. 14일 재판관회의에서 전담연구팀 구성과 심판 절차를 논의합니다.",
+            "result": "헌법재판소가 11일 오전 조희대 대법원장 탄핵심판 사건의 주심을 무작위 전자배당으로 지정했습니다."
+          },
+          "publishedAt": "2026-12-11T16:01:50+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2026/12/11/PYH2026121103560001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-11T16:01:50+09:00",
+              "title": "헌재, 曺탄핵심판 주심 배당…14일 첫 재판관회의서 전담팀 논의 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261211128900004",
+              "verifiedAt": "2026-12-11T21:00:28.309443+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261211128900004",
+          "score": 95.15,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 99,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "주심은 공개하지 않았습니다. 14일 재판관회의에서 전담연구팀 구성과 심판 절차를 논의합니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2026/12/11/PYH2026121103560001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-11T16:01:50+09:00",
+              "title": "헌재, 曺탄핵심판 주심 배당…14일 첫 재판관회의서 전담팀 논의 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261211128900004",
+              "verifiedAt": "2026-12-11T21:00:28.309443+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "헌법재판소가 11일 오전 조희대 대법원장 탄핵심판 사건의 주심을 무작위 전자배당으로 지정했습니다.",
+            "주심은 공개하지 않았습니다. 14일 재판관회의에서 전담연구팀 구성과 심판 절차를 논의합니다."
+          ],
+          "timeline": {
+            "change": "헌법재판소가 11일 오전 조희대 대법원장 탄핵심판 사건의 주심을 무작위 전자배당으로 지정했습니다.",
+            "eventDate": "2026-12-11",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "cho-hee-dae-impeachment-2026",
+            "issueTitle": "조희대 대법원장 탄핵 추진",
+            "stage": "보도"
+          },
+          "title": "헌재, 조희대 탄핵심판 주심 배당 완료",
+          "topicKey": "cho-hee-dae-impeachment",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "헌법재판소가 11일 오전 조희대 대법원장 탄핵심판 사건의 주심을 무작위 전자배당으로 지정했습니다.",
+          "whyItMatters": "주심은 공개하지 않았습니다. 14일 재판관회의에서 전담연구팀 구성과 심판 절차를 논의합니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "377억 달러"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "c2449a9179470a3396554edccecfc4c9fa6f5d421bf061986130b2296e921ec4",
+          "id": "december-early-exports-20261211",
+          "keyFacts": {
+            "detail": "월별 1~10일 수출액으로는 역대 최대입니다. 반도체가 전체 수출의 48%를 넘었습니다.",
+            "result": "관세청 잠정 집계에서 12월 1~10일 수출액은 377억 달러로 지난해 같은 기간보다 83.4% 늘었습니다."
+          },
+          "publishedAt": "2026-12-11T10:03:44+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/yna/YH/2026/11/26/PYH2026112614110006100_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-11T10:03:44+09:00",
+              "title": "12월 초 수출 377억달러 '역대 최대'…반도체 244% 급증(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261211047051002",
+              "verifiedAt": "2026-12-11T21:00:28.240070+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261211047051002",
+          "score": 91.8,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 98,
+            "interest": 85,
+            "recency": 85,
+            "reliability": 95
+          },
+          "scoreReason": "월별 1~10일 수출액으로는 역대 최대입니다. 반도체가 전체 수출의 48%를 넘었습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/yna/YH/2026/11/26/PYH2026112614110006100_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-11T10:03:44+09:00",
+              "title": "12월 초 수출 377억달러 '역대 최대'…반도체 244% 급증(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261211047051002",
+              "verifiedAt": "2026-12-11T21:00:28.240070+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "관세청 잠정 집계에서 12월 1~10일 수출액은 377억 달러로 지난해 같은 기간보다 83.4% 늘었습니다.",
+            "월별 1~10일 수출액으로는 역대 최대입니다. 반도체가 전체 수출의 48%를 넘었습니다."
+          ],
+          "timeline": {
+            "change": "관세청 잠정 집계에서 12월 1~10일 수출액은 377억 달러로 지난해 같은 기간보다 83.4% 늘었습니다.",
+            "eventDate": "2026-12-11",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "december-early-exports-20261211",
+            "issueTitle": "12월 초 열흘 수출 377억 달러…역대 최대",
+            "stage": "보도"
+          },
+          "title": "12월 초 열흘 수출 377억 달러…역대 최대",
+          "topicKey": "december-early-exports-20261211",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "관세청 잠정 집계에서 12월 1~10일 수출액은 377억 달러로 지난해 같은 기간보다 83.4% 늘었습니다.",
+          "whyItMatters": "월별 1~10일 수출액으로는 역대 최대입니다. 반도체가 전체 수출의 48%를 넘었습니다."
+        },
+        {
+          "category": "주거",
+          "emphasis": [
+            "특별공급에 다시 신청"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "f0128fb54cd09b5d6251e902eb608e2d8cb53231bb460f6227d82138866cd893",
+          "id": "newborn-housing-allocation-20261211",
+          "keyFacts": {
+            "detail": "결혼 전에 각자 기준에 맞는 소형 주택을 한 채씩 보유한 부부를 청약에서 무주택 세대로 보는 방안도 포함됐습니다.",
+            "result": "정부가 신생아 특별공급 등에 당첨된 가구도 자녀를 더 낳으면 특별공급에 다시 신청할 수 있게 하는 방안을 논의했습니다."
+          },
+          "publishedAt": "2026-12-11T16:36:41+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img7.yna.co.kr/photo/yna/YH/2026/12/11/PYH2026121113420001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-11T16:36:41+09:00",
+              "title": "'신생아 특별공급 당첨' 부부도 출산시 한번 더 특공 신청 가능 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261211136700001",
+              "verifiedAt": "2026-12-11T21:00:28.167719+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261211136700001",
+          "score": 94.45,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 97,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "결혼 전에 각자 기준에 맞는 소형 주택을 한 채씩 보유한 부부를 청약에서 무주택 세대로 보는 방안도 포함됐습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img7.yna.co.kr/photo/yna/YH/2026/12/11/PYH2026121113420001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-11T16:36:41+09:00",
+              "title": "'신생아 특별공급 당첨' 부부도 출산시 한번 더 특공 신청 가능 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261211136700001",
+              "verifiedAt": "2026-12-11T21:00:28.167719+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "정부가 신생아 특별공급 등에 당첨된 가구도 자녀를 더 낳으면 특별공급에 다시 신청할 수 있게 하는 방안을 논의했습니다.",
+            "결혼 전에 각자 기준에 맞는 소형 주택을 한 채씩 보유한 부부를 청약에서 무주택 세대로 보는 방안도 포함됐습니다."
+          ],
+          "timeline": {
+            "change": "정부가 신생아 특별공급 등에 당첨된 가구도 자녀를 더 낳으면 특별공급에 다시 신청할 수 있게 하는 방안을 논의했습니다.",
+            "eventDate": "2026-12-11",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "newborn-housing-allocation-20261211",
+            "issueTitle": "정부, 추가 출산 가구에 특별공급 재신청 기회 추진",
+            "stage": "보도"
+          },
+          "title": "정부, 추가 출산 가구에 특별공급 재신청 기회 추진",
+          "topicKey": "newborn-housing-allocation-20261211",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "정부가 신생아 특별공급 등에 당첨된 가구도 자녀를 더 낳으면 특별공급에 다시 신청할 수 있게 하는 방안을 논의했습니다.",
+          "whyItMatters": "결혼 전에 각자 기준에 맞는 소형 주택을 한 채씩 보유한 부부를 청약에서 무주택 세대로 보는 방안도 포함됐습니다."
+        },
+        {
+          "category": "정치",
+          "emphasis": [
+            "5%포인트"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "394cf8399a4612f8278ccb2ec5316e18b72ee34a19b5d34b9e427c9874dbeb2a",
+          "id": "gallup-december-approval-20261211",
+          "keyFacts": {
+            "detail": "전주보다 5%포인트 낮아 한국갤럽 조사 기준 취임 후 최저치를 기록했습니다.",
+            "result": "한국갤럽이 8~10일 전국 성인 1,003명을 조사한 결과, 이재명 대통령 직무 수행 긍정평가는 35%였습니다."
+          },
+          "publishedAt": "2026-12-11T11:15:33+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121017000001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-11T11:15:33+09:00",
+              "title": "李대통령 지지율, 5%p 하락해 35%로 최저치…與도 34%로 최저[갤럽](종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261211059451001",
+              "verifiedAt": "2026-12-11T21:00:28.245358+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261211059451001",
+          "score": 91.1,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 96,
+            "interest": 85,
+            "recency": 85,
+            "reliability": 95
+          },
+          "scoreReason": "전주보다 5%포인트 낮아 한국갤럽 조사 기준 취임 후 최저치를 기록했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121017000001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-11T11:15:33+09:00",
+              "title": "李대통령 지지율, 5%p 하락해 35%로 최저치…與도 34%로 최저[갤럽](종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261211059451001",
+              "verifiedAt": "2026-12-11T21:00:28.245358+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "한국갤럽이 8~10일 전국 성인 1,003명을 조사한 결과, 이재명 대통령 직무 수행 긍정평가는 35%였습니다.",
+            "전주보다 5%포인트 낮아 한국갤럽 조사 기준 취임 후 최저치를 기록했습니다."
+          ],
+          "timeline": {
+            "change": "한국갤럽이 8~10일 전국 성인 1,003명을 조사한 결과, 이재명 대통령 직무 수행 긍정평가는 35%였습니다.",
+            "eventDate": "2026-12-11",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "gallup-december-approval-20261211",
+            "issueTitle": "한국갤럽 조사, 이 대통령 직무 긍정평가 35%",
+            "stage": "보도"
+          },
+          "title": "한국갤럽 조사, 이 대통령 직무 긍정평가 35%",
+          "topicKey": "gallup-december-approval-20261211",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "한국갤럽이 8~10일 전국 성인 1,003명을 조사한 결과, 이재명 대통령 직무 수행 긍정평가는 35%였습니다.",
+          "whyItMatters": "전주보다 5%포인트 낮아 한국갤럽 조사 기준 취임 후 최저치를 기록했습니다."
+        },
+        {
+          "category": "사법",
+          "emphasis": [
+            "징역 4년과 3년"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "27c8db61525be80b4a5c2dd4f80593ae73afc54b40bb33ae87e253e20d587ee2",
+          "id": "daejangdong-journalists-verdict-20261211",
+          "keyFacts": {
+            "detail": "재판부는 금품을 건넨 혐의로 함께 기소된 김만배 씨에게 징역 3년을 선고했습니다.",
+            "result": "서울중앙지법이 대장동 관련 보도 청탁의 대가로 금품을 받은 혐의로 기소된 전직 언론인 두 명에게 각각 징역 4년과 3년을 선고하고 법정구속했습니다."
+          },
+          "publishedAt": "2026-12-11T12:44:04+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img7.yna.co.kr/photo/yna/YH/2026/12/09/PYH2026120912630001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-11T12:44:04+09:00",
+              "title": "'김만배와 돈거래' 前언론인들 1심서 징역3~4년…법정구속 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261211088000004",
+              "verifiedAt": "2026-12-11T21:00:28.281318+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261211088000004",
+          "score": 93.75,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 95,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "재판부는 금품을 건넨 혐의로 함께 기소된 김만배 씨에게 징역 3년을 선고했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img7.yna.co.kr/photo/yna/YH/2026/12/09/PYH2026120912630001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-11T12:44:04+09:00",
+              "title": "'김만배와 돈거래' 前언론인들 1심서 징역3~4년…법정구속 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261211088000004",
+              "verifiedAt": "2026-12-11T21:00:28.281318+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "서울중앙지법이 대장동 관련 보도 청탁의 대가로 금품을 받은 혐의로 기소된 전직 언론인 두 명에게 각각 징역 4년과 3년을 선고하고 법정구속했습니다.",
+            "재판부는 금품을 건넨 혐의로 함께 기소된 김만배 씨에게 징역 3년을 선고했습니다."
+          ],
+          "timeline": {
+            "change": "서울중앙지법이 대장동 관련 보도 청탁의 대가로 금품을 받은 혐의로 기소된 전직 언론인 두 명에게 각각 징역 4년과 3년을 선고하고 법정구속했습니다.",
+            "eventDate": "2026-12-11",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "daejangdong-journalists-verdict-20261211",
+            "issueTitle": "김만배와 금품 거래 혐의 전직 언론인 2명 1심 실형",
+            "stage": "보도"
+          },
+          "title": "김만배와 금품 거래 혐의 전직 언론인 2명 1심 실형",
+          "topicKey": "daejangdong-journalists-verdict-20261211",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "서울중앙지법이 대장동 관련 보도 청탁의 대가로 금품을 받은 혐의로 기소된 전직 언론인 두 명에게 각각 징역 4년과 3년을 선고하고 법정구속했습니다.",
+          "whyItMatters": "재판부는 금품을 건넨 혐의로 함께 기소된 김만배 씨에게 징역 3년을 선고했습니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "3명이 숨지거나 다쳤습니다"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "a44f6154ca4e523ccef5f306ec222537dcab45720f08038bfd6749fd62ec8db7",
+          "id": "yaksu-crossing-crash-20261211",
+          "keyFacts": {
+            "detail": "차량은 이후 도로에서 승용차와 화물차에도 잇따라 부딪혔습니다.",
+            "result": "11일 오후 서울 약수역 사거리에서 승용차가 보행자들을 잇달아 치어 3명이 숨지거나 다쳤습니다."
+          },
+          "publishedAt": "2026-12-11T16:51:43+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/etc/inner/KR/2026/12/11/AKR20261211135651004_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-11T16:51:43+09:00",
+              "title": "약수역 사거리서 60대 몰던 승용차 인도로 돌진…3명 사상(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261211135651004",
+              "verifiedAt": "2026-12-11T21:00:28.083924+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261211135651004",
+          "score": 93.4,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 94,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "차량은 이후 도로에서 승용차와 화물차에도 잇따라 부딪혔습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/etc/inner/KR/2026/12/11/AKR20261211135651004_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-11T16:51:43+09:00",
+              "title": "약수역 사거리서 60대 몰던 승용차 인도로 돌진…3명 사상(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261211135651004",
+              "verifiedAt": "2026-12-11T21:00:28.083924+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "11일 오후 서울 약수역 사거리에서 승용차가 보행자들을 잇달아 치어 3명이 숨지거나 다쳤습니다.",
+            "차량은 이후 도로에서 승용차와 화물차에도 잇따라 부딪혔습니다."
+          ],
+          "timeline": {
+            "change": "11일 오후 서울 약수역 사거리에서 승용차가 보행자들을 잇달아 치어 3명이 숨지거나 다쳤습니다.",
+            "eventDate": "2026-12-11",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "yaksu-crossing-crash-20261211",
+            "issueTitle": "서울 약수역 사거리 차량 돌진…3명 사상",
+            "stage": "보도"
+          },
+          "title": "서울 약수역 사거리 차량 돌진…3명 사상",
+          "topicKey": "yaksu-crossing-crash-20261211",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "11일 오후 서울 약수역 사거리에서 승용차가 보행자들을 잇달아 치어 3명이 숨지거나 다쳤습니다.",
+          "whyItMatters": "차량은 이후 도로에서 승용차와 화물차에도 잇따라 부딪혔습니다."
+        },
+        {
+          "category": "스포츠",
+          "emphasis": [
+            "공식전 57연승"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "ed8dc255a1c1d56e9a08d1e92378b1fbf89e2d97954d468c35bb3d430c035cae",
+          "id": "an-world-tour-finals-20261211",
+          "keyFacts": {
+            "detail": "조별리그 2승 1패를 기록했지만 준결승 진출에 실패했고 공식전 57연승도 끝났습니다.",
+            "result": "안세영이 11일 중국 항저우에서 열린 배드민턴 월드투어 파이널스 조별리그 마지막 경기에서 왕즈이에게 0대 2로 졌습니다."
+          },
+          "publishedAt": "2026-12-11T16:07:03+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/12/11/PYH2026121112730001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-11T16:07:03+09:00",
+              "title": "안세영, '왕중왕전'서 왕즈이에 0-2 충격패…조별리그 탈락(종합2보) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261211091652007",
+              "verifiedAt": "2026-12-11T21:00:28.168964+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261211091652007",
+          "score": 93.05,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 93,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "조별리그 2승 1패를 기록했지만 준결승 진출에 실패했고 공식전 57연승도 끝났습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/12/11/PYH2026121112730001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-11T16:07:03+09:00",
+              "title": "안세영, '왕중왕전'서 왕즈이에 0-2 충격패…조별리그 탈락(종합2보) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261211091652007",
+              "verifiedAt": "2026-12-11T21:00:28.168964+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "안세영이 11일 중국 항저우에서 열린 배드민턴 월드투어 파이널스 조별리그 마지막 경기에서 왕즈이에게 0대 2로 졌습니다.",
+            "조별리그 2승 1패를 기록했지만 준결승 진출에 실패했고 공식전 57연승도 끝났습니다."
+          ],
+          "timeline": {
+            "change": "안세영이 11일 중국 항저우에서 열린 배드민턴 월드투어 파이널스 조별리그 마지막 경기에서 왕즈이에게 0대 2로 졌습니다.",
+            "eventDate": "2026-12-11",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Shanghai",
+            "issueId": "an-world-tour-finals-20261211",
+            "issueTitle": "안세영, 월드투어 파이널스 조별리그 탈락",
+            "stage": "보도"
+          },
+          "title": "안세영, 월드투어 파이널스 조별리그 탈락",
+          "topicKey": "an-world-tour-finals-20261211",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "안세영이 11일 중국 항저우에서 열린 배드민턴 월드투어 파이널스 조별리그 마지막 경기에서 왕즈이에게 0대 2로 졌습니다.",
+          "whyItMatters": "조별리그 2승 1패를 기록했지만 준결승 진출에 실패했고 공식전 57연승도 끝났습니다."
+        }
+      ],
+      "timezone": "Asia/Seoul"
+    },
+    "recordedAt": "2026-12-11T21:00:28.501330+09:00",
+    "revision": 1
+  },
+  "newsInputSha256": "f70775ac77cde7f97a14e59daad265e4a6b6dffed3ccf3e53dfcdaeb68df971f",
+  "opensAt": "2026-12-11T09:00:00+09:00",
+  "publicationMode": "single-run",
+  "scheduledFor": "2026-12-11T21:00:00+09:00",
+  "schemaVersion": 1,
+  "status": "finalized",
+  "timezone": "Asia/Seoul"
+}
