@@ -98,10 +98,63 @@
       "supersededBy": [],
       "title": "이스라엘 의회, 아이젠코트 내각 인준 표결 예고",
       "uncertainty": "후속 발표를 확인할 필요가 있습니다."
+    },
+    {
+      "briefingPath": "2026-12-11/am.json",
+      "category": "국제",
+      "change": "이스라엘 의회가 현지시간 10일 가디 아이젠코트가 이끄는 새 정부 구성안을 찬성 58표, 반대 50표로 가결했습니다.",
+      "correctionOf": null,
+      "coveredAt": "2026-12-11T09:00:29.418050+09:00",
+      "coveredOn": "2026-12-11",
+      "edition": "am",
+      "editionDate": "2026-12-11",
+      "editionId": "2026-12-11-am",
+      "eventAt": null,
+      "eventDate": "2026-12-10",
+      "eventEndDate": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "eventTimezone": "Asia/Jerusalem",
+      "followUp": {
+        "delta": "이스라엘 의회가 현지시간 10일 가디 아이젠코트가 이끄는 새 정부 구성안을 찬성 58표, 반대 50표로 가결했습니다.",
+        "editionId": "2026-12-10-am",
+        "storyId": "israel-eisenkot-confidence-vote-20261210"
+      },
+      "id": "2026-12-11-am/eisenkot-government-20261211",
+      "keyFacts": {
+        "detail": "아이젠코트 내각이 공식 출범하면서 베냐민 네타냐후는 총리직에서 물러나 야당 지도자가 됐습니다.",
+        "result": "이스라엘 의회가 현지시간 10일 가디 아이젠코트가 이끄는 새 정부 구성안을 찬성 58표, 반대 50표로 가결했습니다."
+      },
+      "previous": {
+        "editionId": "2026-12-10-am",
+        "storyId": "israel-eisenkot-confidence-vote-20261210"
+      },
+      "publishedAt": "2026-12-11T06:00:17+09:00",
+      "sources": [
+        {
+          "imageUrl": "https://img5.yna.co.kr/photo/reuters/2026/12/11/PRU20261211086801009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-11T06:00:17+09:00",
+          "title": "이스라엘 참모총장 출신 아이젠코트, 정권교체…네타냐후 실각(종합2보) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261211007351079",
+          "verifiedAt": "2026-12-11T09:00:29.382022+09:00"
+        }
+      ],
+      "stage": "보도",
+      "status": "보도",
+      "storyId": "eisenkot-government-20261211",
+      "summary": [
+        "이스라엘 의회가 현지시간 10일 가디 아이젠코트가 이끄는 새 정부 구성안을 찬성 58표, 반대 50표로 가결했습니다.",
+        "아이젠코트 내각이 공식 출범하면서 베냐민 네타냐후는 총리직에서 물러나 야당 지도자가 됐습니다."
+      ],
+      "supersededBy": [],
+      "title": "이스라엘 새 연정 출범…네타냐후 총리직 물러나",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다."
     }
   ],
   "id": "israel-eisenkot-coalition",
   "schemaVersion": 1,
   "title": "아이젠코트, 이스라엘 소수정부 구성 통보",
-  "updatedAt": "2026-12-10T21:07:17.642557+09:00"
+  "updatedAt": "2026-12-11T09:00:29.418050+09:00"
 }

@@ -1,0 +1,574 @@
+{
+  "command": "publish-news",
+  "payload": {
+    "brief": {
+      "cutoffAt": "2026-12-11T09:00:00+09:00",
+      "date": "2026-12-11",
+      "edition": "am",
+      "events": [],
+      "generatedAt": "2026-12-11T09:00:29.418050+09:00",
+      "generationMode": "codex-cli",
+      "id": "2026-12-11-am",
+      "intro": "12월 11일 아침 주요 뉴스입니다.",
+      "keywords": [
+        "이스라엘 새 내각",
+        "탄핵심판",
+        "뉴욕증시",
+        "한미 협의"
+      ],
+      "overview": [
+        "이스라엘 의회가 아이젠코트 내각을 인준했습니다. 헌법재판소는 조희대 대법원장 탄핵심판의 주심을 지정할 예정입니다.",
+        "미국 증시는 추가 금리 인상과 AI 투자 우려에 급락했습니다. 한미는 안보 현안 협의를 재개하기로 했습니다."
+      ],
+      "schemaVersion": 1,
+      "stories": [
+        {
+          "category": "국제",
+          "emphasis": [
+            "찬성 58표"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "이스라엘 의회가 현지시간 10일 가디 아이젠코트가 이끄는 새 정부 구성안을 찬성 58표, 반대 50표로 가결했습니다.",
+            "editionId": "2026-12-10-am",
+            "storyId": "israel-eisenkot-confidence-vote-20261210"
+          },
+          "id": "eisenkot-government-20261211",
+          "keyFacts": {
+            "detail": "아이젠코트 내각이 공식 출범하면서 베냐민 네타냐후는 총리직에서 물러나 야당 지도자가 됐습니다.",
+            "result": "이스라엘 의회가 현지시간 10일 가디 아이젠코트가 이끄는 새 정부 구성안을 찬성 58표, 반대 50표로 가결했습니다."
+          },
+          "publishedAt": "2026-12-11T06:00:17+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/reuters/2026/12/11/PRU20261211086801009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-11T06:00:17+09:00",
+              "title": "이스라엘 참모총장 출신 아이젠코트, 정권교체…네타냐후 실각(종합2보) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261211007351079",
+              "verifiedAt": "2026-12-11T09:00:29.382022+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261211007351079",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 100,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "아이젠코트 내각이 공식 출범하면서 베냐민 네타냐후는 총리직에서 물러나 야당 지도자가 됐습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/reuters/2026/12/11/PRU20261211086801009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-11T06:00:17+09:00",
+              "title": "이스라엘 참모총장 출신 아이젠코트, 정권교체…네타냐후 실각(종합2보) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261211007351079",
+              "verifiedAt": "2026-12-11T09:00:29.382022+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "이스라엘 의회가 현지시간 10일 가디 아이젠코트가 이끄는 새 정부 구성안을 찬성 58표, 반대 50표로 가결했습니다.",
+            "아이젠코트 내각이 공식 출범하면서 베냐민 네타냐후는 총리직에서 물러나 야당 지도자가 됐습니다."
+          ],
+          "timeline": {
+            "change": "이스라엘 의회가 현지시간 10일 가디 아이젠코트가 이끄는 새 정부 구성안을 찬성 58표, 반대 50표로 가결했습니다.",
+            "eventDate": "2026-12-10",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Jerusalem",
+            "issueId": "israel-eisenkot-coalition",
+            "issueTitle": "아이젠코트, 이스라엘 소수정부 구성 통보",
+            "stage": "보도"
+          },
+          "title": "이스라엘 새 연정 출범…네타냐후 총리직 물러나",
+          "topicKey": "israel-eisenkot-coalition",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "이스라엘 의회가 현지시간 10일 가디 아이젠코트가 이끄는 새 정부 구성안을 찬성 58표, 반대 50표로 가결했습니다.",
+          "whyItMatters": "아이젠코트 내각이 공식 출범하면서 베냐민 네타냐후는 총리직에서 물러나 야당 지도자가 됐습니다."
+        },
+        {
+          "category": "사법",
+          "emphasis": [
+            "주심을 지정"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "헌법재판소가 11일 오전 조희대 대법원장 탄핵심판 사건의 주심을 지정할 예정입니다.",
+            "editionId": "2026-12-10-pm",
+            "storyId": "cho-impeachment-passed-20261210"
+          },
+          "id": "cho-court-assignment-20261211",
+          "keyFacts": {
+            "detail": "전날 국회가 탄핵소추안을 가결한 데 이어 헌재 심리 절차가 시작됩니다.",
+            "result": "헌법재판소가 11일 오전 조희대 대법원장 탄핵심판 사건의 주심을 지정할 예정입니다."
+          },
+          "publishedAt": "2026-12-11T04:50:01+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121023750001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-11T04:50:01+09:00",
+              "title": "초유의 대법원장 탄핵심판 본격화…오늘 주심 배당 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261210200800004",
+              "verifiedAt": "2026-12-11T09:00:29.386223+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261210200800004",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 99,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "전날 국회가 탄핵소추안을 가결한 데 이어 헌재 심리 절차가 시작됩니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121023750001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-11T04:50:01+09:00",
+              "title": "초유의 대법원장 탄핵심판 본격화…오늘 주심 배당 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261210200800004",
+              "verifiedAt": "2026-12-11T09:00:29.386223+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "헌법재판소가 11일 오전 조희대 대법원장 탄핵심판 사건의 주심을 지정할 예정입니다.",
+            "전날 국회가 탄핵소추안을 가결한 데 이어 헌재 심리 절차가 시작됩니다."
+          ],
+          "timeline": {
+            "change": "헌법재판소가 11일 오전 조희대 대법원장 탄핵심판 사건의 주심을 지정할 예정입니다.",
+            "eventDate": "2026-12-11",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "cho-hee-dae-impeachment-2026",
+            "issueTitle": "조희대 대법원장 탄핵 추진",
+            "stage": "보도"
+          },
+          "title": "헌재, 조희대 대법원장 탄핵심판 주심 지정 예정",
+          "topicKey": "cho-hee-dae-impeachment",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "헌법재판소가 11일 오전 조희대 대법원장 탄핵심판 사건의 주심을 지정할 예정입니다.",
+          "whyItMatters": "전날 국회가 탄핵소추안을 가결한 데 이어 헌재 심리 절차가 시작됩니다."
+        },
+        {
+          "category": "금융",
+          "emphasis": [
+            "3.13%"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "wall-street-selloff-20261211",
+          "keyFacts": {
+            "detail": "연준의 추가 금리 인상 우려와 AI 투자 불안이 겹쳤습니다.",
+            "result": "미국 뉴욕증시에서 현지시간 10일 다우지수가 3.13%, S&P 500이 2.91%, 나스닥이 3.03% 하락했습니다."
+          },
+          "publishedAt": "2026-12-11T06:16:11+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/photo/reuters/2026/12/10/PRU20261210204301009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-11T06:16:11+09:00",
+              "title": "뉴욕증시, 추가 긴축·AI 투자 불안에 일제히 급락…다우 3.1%↓ | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261211009251072",
+              "verifiedAt": "2026-12-11T09:00:29.416853+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261211009251072",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 98,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "연준의 추가 금리 인상 우려와 AI 투자 불안이 겹쳤습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/photo/reuters/2026/12/10/PRU20261210204301009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-11T06:16:11+09:00",
+              "title": "뉴욕증시, 추가 긴축·AI 투자 불안에 일제히 급락…다우 3.1%↓ | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261211009251072",
+              "verifiedAt": "2026-12-11T09:00:29.416853+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "미국 뉴욕증시에서 현지시간 10일 다우지수가 3.13%, S&P 500이 2.91%, 나스닥이 3.03% 하락했습니다.",
+            "연준의 추가 금리 인상 우려와 AI 투자 불안이 겹쳤습니다."
+          ],
+          "timeline": {
+            "change": "미국 뉴욕증시에서 현지시간 10일 다우지수가 3.13%, S&P 500이 2.91%, 나스닥이 3.03% 하락했습니다.",
+            "eventDate": "2026-12-10",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "wall-street-selloff-20261211",
+            "issueTitle": "뉴욕증시 급락…다우 3.13% 하락",
+            "stage": "보도"
+          },
+          "title": "뉴욕증시 급락…다우 3.13% 하락",
+          "topicKey": "wall-street-selloff-20261211",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "미국 뉴욕증시에서 현지시간 10일 다우지수가 3.13%, S&P 500이 2.91%, 나스닥이 3.03% 하락했습니다.",
+          "whyItMatters": "연준의 추가 금리 인상 우려와 AI 투자 불안이 겹쳤습니다."
+        },
+        {
+          "category": "외교",
+          "emphasis": [
+            "협의를 신속히 재개"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "위성락 국가안보실장은 현지시간 10일 한미가 핵추진잠수함과 핵연료 관련 안보 협의를 신속히 재개하기로 했다고 밝혔습니다.",
+            "editionId": "2026-12-09-am",
+            "storyId": "wi-washington-talks-20261209"
+          },
+          "id": "us-korea-talks-resume-20261211",
+          "keyFacts": {
+            "detail": "위 실장은 다음 협의를 미국에서 진행하겠다는 뜻을 밝혔습니다.",
+            "result": "위성락 국가안보실장은 현지시간 10일 한미가 핵추진잠수함과 핵연료 관련 안보 협의를 신속히 재개하기로 했다고 밝혔습니다."
+          },
+          "publishedAt": "2026-12-11T06:06:46+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/etc/inner/KR/2026/12/11/AKR20261211005352071_03_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-11T06:06:46+09:00",
+              "title": "위성락 \"美와 핵잠·핵연료농축 협의 신속 재개키로 합의\"(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261211005352071",
+              "verifiedAt": "2026-12-11T09:00:29.007329+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261211005352071",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 97,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "위 실장은 다음 협의를 미국에서 진행하겠다는 뜻을 밝혔습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/etc/inner/KR/2026/12/11/AKR20261211005352071_03_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-11T06:06:46+09:00",
+              "title": "위성락 \"美와 핵잠·핵연료농축 협의 신속 재개키로 합의\"(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261211005352071",
+              "verifiedAt": "2026-12-11T09:00:29.007329+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "위성락 국가안보실장은 현지시간 10일 한미가 핵추진잠수함과 핵연료 관련 안보 협의를 신속히 재개하기로 했다고 밝혔습니다.",
+            "위 실장은 다음 협의를 미국에서 진행하겠다는 뜻을 밝혔습니다."
+          ],
+          "timeline": {
+            "change": "위성락 국가안보실장은 현지시간 10일 한미가 핵추진잠수함과 핵연료 관련 안보 협의를 신속히 재개하기로 했다고 밝혔습니다.",
+            "eventDate": "2026-12-10",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "wi-washington-talks-20261209",
+            "issueTitle": "위성락 안보실장 방미…한미 안보 현안 협의",
+            "stage": "보도"
+          },
+          "title": "한미, 핵추진잠수함 등 안보 협의 재개 합의",
+          "topicKey": "wi-washington-talks-20261209",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "위성락 국가안보실장은 현지시간 10일 한미가 핵추진잠수함과 핵연료 관련 안보 협의를 신속히 재개하기로 했다고 밝혔습니다.",
+          "whyItMatters": "위 실장은 다음 협의를 미국에서 진행하겠다는 뜻을 밝혔습니다."
+        },
+        {
+          "category": "정치",
+          "emphasis": [
+            "11일 새벽까지"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "han-hearing-ended-20261211",
+          "keyFacts": {
+            "detail": "국민의힘은 자진 사퇴를 요구했고, 한 후보자는 국민 신뢰를 얻지 못한 점을 사과했습니다.",
+            "result": "국회 행정안전위원회의 한준호 행정안전부 장관 후보자 청문회가 11일 새벽까지 이어졌습니다."
+          },
+          "publishedAt": "2026-12-11T02:06:58+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121008520001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-11T02:06:58+09:00",
+              "title": "野, 한준호에 마지막까지 사퇴 촉구…韓 \"신뢰 쌓겠다\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261211003300530",
+              "verifiedAt": "2026-12-11T09:00:29.416477+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261211003300530",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 96,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "국민의힘은 자진 사퇴를 요구했고, 한 후보자는 국민 신뢰를 얻지 못한 점을 사과했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121008520001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-11T02:06:58+09:00",
+              "title": "野, 한준호에 마지막까지 사퇴 촉구…韓 \"신뢰 쌓겠다\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261211003300530",
+              "verifiedAt": "2026-12-11T09:00:29.416477+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "국회 행정안전위원회의 한준호 행정안전부 장관 후보자 청문회가 11일 새벽까지 이어졌습니다.",
+            "국민의힘은 자진 사퇴를 요구했고, 한 후보자는 국민 신뢰를 얻지 못한 점을 사과했습니다."
+          ],
+          "timeline": {
+            "change": "국회 행정안전위원회의 한준호 행정안전부 장관 후보자 청문회가 11일 새벽까지 이어졌습니다.",
+            "eventDate": "2026-12-11",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "han-hearing-ended-20261211",
+            "issueTitle": "한준호 청문회 새벽까지…야당 사퇴 요구",
+            "stage": "보도"
+          },
+          "title": "한준호 청문회 새벽까지…야당 사퇴 요구",
+          "topicKey": "han-hearing-ended-20261211",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "국회 행정안전위원회의 한준호 행정안전부 장관 후보자 청문회가 11일 새벽까지 이어졌습니다.",
+          "whyItMatters": "국민의힘은 자진 사퇴를 요구했고, 한 후보자는 국민 신뢰를 얻지 못한 점을 사과했습니다."
+        },
+        {
+          "category": "산업",
+          "emphasis": [
+            "세 번째로 출석"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "nvidia-house-intelligence-20261211",
+          "keyFacts": {
+            "detail": "황 최고경영자는 안보상 판단에 잘못이 있었다고 밝히고 수출통제 협조 강화를 약속했습니다.",
+            "result": "젠슨 황 엔비디아 최고경영자가 현지시간 10일 미국 의회에 이달 들어 세 번째로 출석했습니다."
+          },
+          "publishedAt": "2026-12-11T05:20:02+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/photo/reuters/2026/12/11/PRU20261211091101009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-11T05:20:02+09:00",
+              "title": "열흘새 세번 의회 불려나온 젠슨 황…\"불륜은 안보상 판단착오\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261211006600071",
+              "verifiedAt": "2026-12-11T09:00:29.369562+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261211006600071",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 95,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "황 최고경영자는 안보상 판단에 잘못이 있었다고 밝히고 수출통제 협조 강화를 약속했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/photo/reuters/2026/12/11/PRU20261211091101009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-11T05:20:02+09:00",
+              "title": "열흘새 세번 의회 불려나온 젠슨 황…\"불륜은 안보상 판단착오\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261211006600071",
+              "verifiedAt": "2026-12-11T09:00:29.369562+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "젠슨 황 엔비디아 최고경영자가 현지시간 10일 미국 의회에 이달 들어 세 번째로 출석했습니다.",
+            "황 최고경영자는 안보상 판단에 잘못이 있었다고 밝히고 수출통제 협조 강화를 약속했습니다."
+          ],
+          "timeline": {
+            "change": "젠슨 황 엔비디아 최고경영자가 현지시간 10일 미국 의회에 이달 들어 세 번째로 출석했습니다.",
+            "eventDate": "2026-12-10",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "nvidia-house-intelligence-20261211",
+            "issueTitle": "젠슨 황, 미 의회 이달 세 번째 출석",
+            "stage": "보도"
+          },
+          "title": "젠슨 황, 미 의회 이달 세 번째 출석",
+          "topicKey": "nvidia-house-intelligence-20261211",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "젠슨 황 엔비디아 최고경영자가 현지시간 10일 미국 의회에 이달 들어 세 번째로 출석했습니다.",
+          "whyItMatters": "황 최고경영자는 안보상 판단에 잘못이 있었다고 밝히고 수출통제 협조 강화를 약속했습니다."
+        },
+        {
+          "category": "정치",
+          "emphasis": [
+            "인사청문회를 엽니다"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "kang-confirmation-hearings-20261211",
+          "keyFacts": {
+            "detail": "정보위원회와 문화체육관광위원회가 각각 후보자를 검증합니다.",
+            "result": "국회가 11일 강금실 국가정보원장 후보자와 강유정 문화체육관광부 장관 후보자의 인사청문회를 엽니다."
+          },
+          "publishedAt": "2026-12-11T05:00:00+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/yna/YH/2026/11/26/PYH2026112604520001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-11T05:00:00+09:00",
+              "title": "강금실 국정원장 후보자 오늘 인사청문회…문체 강유정도 검증 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261210134400001",
+              "verifiedAt": "2026-12-11T09:00:29.309685+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261210134400001",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 94,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "정보위원회와 문화체육관광위원회가 각각 후보자를 검증합니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/yna/YH/2026/11/26/PYH2026112604520001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-11T05:00:00+09:00",
+              "title": "강금실 국정원장 후보자 오늘 인사청문회…문체 강유정도 검증 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261210134400001",
+              "verifiedAt": "2026-12-11T09:00:29.309685+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "국회가 11일 강금실 국가정보원장 후보자와 강유정 문화체육관광부 장관 후보자의 인사청문회를 엽니다.",
+            "정보위원회와 문화체육관광위원회가 각각 후보자를 검증합니다."
+          ],
+          "timeline": {
+            "change": "국회가 11일 강금실 국가정보원장 후보자와 강유정 문화체육관광부 장관 후보자의 인사청문회를 엽니다.",
+            "eventDate": "2026-12-11",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "kang-confirmation-hearings-20261211",
+            "issueTitle": "국회, 강금실·강유정 후보자 청문회",
+            "stage": "보도"
+          },
+          "title": "국회, 강금실·강유정 후보자 청문회",
+          "topicKey": "kang-confirmation-hearings-20261211",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "국회가 11일 강금실 국가정보원장 후보자와 강유정 문화체육관광부 장관 후보자의 인사청문회를 엽니다.",
+          "whyItMatters": "정보위원회와 문화체육관광위원회가 각각 후보자를 검증합니다."
+        },
+        {
+          "category": "외교",
+          "emphasis": [
+            "19곳의 특정 차량"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "us-base-vehicle-bill-20261211",
+          "keyFacts": {
+            "detail": "법안이 통과되면 주한미군 기지도 적용 대상에 포함될 것으로 보입니다.",
+            "result": "미 국방수권법안에 중국과 연계된 자동차 제조업체 19곳의 특정 차량이 미군 시설에 드나드는 것을 막는 조항이 담겼습니다."
+          },
+          "publishedAt": "2026-12-11T06:34:19+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/photo/yna/YH/2026/08/17/PYH2026081704040006100_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-11T06:34:19+09:00",
+              "title": "美의회, 韓 등 전세계 미군기지서 중국車 출입금지 추진 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261211008800071",
+              "verifiedAt": "2026-12-11T09:00:29.417243+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261211008800071",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 93,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "법안이 통과되면 주한미군 기지도 적용 대상에 포함될 것으로 보입니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/photo/yna/YH/2026/08/17/PYH2026081704040006100_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-11T06:34:19+09:00",
+              "title": "美의회, 韓 등 전세계 미군기지서 중국車 출입금지 추진 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261211008800071",
+              "verifiedAt": "2026-12-11T09:00:29.417243+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "미 국방수권법안에 중국과 연계된 자동차 제조업체 19곳의 특정 차량이 미군 시설에 드나드는 것을 막는 조항이 담겼습니다.",
+            "법안이 통과되면 주한미군 기지도 적용 대상에 포함될 것으로 보입니다."
+          ],
+          "timeline": {
+            "change": "미 국방수권법안에 중국과 연계된 자동차 제조업체 19곳의 특정 차량이 미군 시설에 드나드는 것을 막는 조항이 담겼습니다.",
+            "eventDate": "2026-12-10",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "us-base-vehicle-bill-20261211",
+            "issueTitle": "미 의회, 중국 연계 차량의 미군기지 출입 제한 추진",
+            "stage": "보도"
+          },
+          "title": "미 의회, 중국 연계 차량의 미군기지 출입 제한 추진",
+          "topicKey": "us-base-vehicle-bill-20261211",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "미 국방수권법안에 중국과 연계된 자동차 제조업체 19곳의 특정 차량이 미군 시설에 드나드는 것을 막는 조항이 담겼습니다.",
+          "whyItMatters": "법안이 통과되면 주한미군 기지도 적용 대상에 포함될 것으로 보입니다."
+        }
+      ],
+      "timezone": "Asia/Seoul"
+    },
+    "operationId": "publish-news-2026-12-11-am",
+    "schemaVersion": 1
+  },
+  "recordedAt": "2026-12-11T09:00:29.682398+09:00",
+  "result": {
+    "id": "2026-12-11-am",
+    "operationId": "publish-news-2026-12-11-am",
+    "recordedAt": "2026-12-11T09:00:29.682398+09:00",
+    "sha256": "ea98fef93871b1edcd989cdc488318d1c60ca711c91f3dfc4f8c83f40edd8d61",
+    "windowId": "2026-12-11-am"
+  }
+}

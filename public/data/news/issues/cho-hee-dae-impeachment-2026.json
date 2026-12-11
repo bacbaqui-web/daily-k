@@ -748,10 +748,63 @@
       "supersededBy": [],
       "title": "국회, 조희대 대법원장 탄핵소추안 가결",
       "uncertainty": "후속 발표를 확인할 필요가 있습니다."
+    },
+    {
+      "briefingPath": "2026-12-11/am.json",
+      "category": "사법",
+      "change": "헌법재판소가 11일 오전 조희대 대법원장 탄핵심판 사건의 주심을 지정할 예정입니다.",
+      "correctionOf": null,
+      "coveredAt": "2026-12-11T09:00:29.418050+09:00",
+      "coveredOn": "2026-12-11",
+      "edition": "am",
+      "editionDate": "2026-12-11",
+      "editionId": "2026-12-11-am",
+      "eventAt": null,
+      "eventDate": "2026-12-11",
+      "eventEndDate": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "eventTimezone": "Asia/Seoul",
+      "followUp": {
+        "delta": "헌법재판소가 11일 오전 조희대 대법원장 탄핵심판 사건의 주심을 지정할 예정입니다.",
+        "editionId": "2026-12-10-pm",
+        "storyId": "cho-impeachment-passed-20261210"
+      },
+      "id": "2026-12-11-am/cho-court-assignment-20261211",
+      "keyFacts": {
+        "detail": "전날 국회가 탄핵소추안을 가결한 데 이어 헌재 심리 절차가 시작됩니다.",
+        "result": "헌법재판소가 11일 오전 조희대 대법원장 탄핵심판 사건의 주심을 지정할 예정입니다."
+      },
+      "previous": {
+        "editionId": "2026-12-10-pm",
+        "storyId": "cho-impeachment-passed-20261210"
+      },
+      "publishedAt": "2026-12-11T04:50:01+09:00",
+      "sources": [
+        {
+          "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121023750001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-11T04:50:01+09:00",
+          "title": "초유의 대법원장 탄핵심판 본격화…오늘 주심 배당 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261210200800004",
+          "verifiedAt": "2026-12-11T09:00:29.386223+09:00"
+        }
+      ],
+      "stage": "보도",
+      "status": "보도",
+      "storyId": "cho-court-assignment-20261211",
+      "summary": [
+        "헌법재판소가 11일 오전 조희대 대법원장 탄핵심판 사건의 주심을 지정할 예정입니다.",
+        "전날 국회가 탄핵소추안을 가결한 데 이어 헌재 심리 절차가 시작됩니다."
+      ],
+      "supersededBy": [],
+      "title": "헌재, 조희대 대법원장 탄핵심판 주심 지정 예정",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다."
     }
   ],
   "id": "cho-hee-dae-impeachment-2026",
   "schemaVersion": 1,
   "title": "조희대 대법원장 탄핵 추진",
-  "updatedAt": "2026-12-10T21:07:17.642557+09:00"
+  "updatedAt": "2026-12-11T09:00:29.418050+09:00"
 }
