@@ -1,0 +1,466 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-12",
+  "itemCount": 15,
+  "capturedAt": "2026-12-12T09:05:14.037146+09:00",
+  "recommendations": [
+    {
+      "repo": "typst/typst",
+      "title": "글을 PDF 문서로 조판하기",
+      "reason": "누적 별 5만 개 이상. 수식이나 참고문헌이 있는 문서를 텍스트로 작성해 PDF로 만들 수 있어요.",
+      "imageUrl": "https://avatars.githubusercontent.com/u/67595261?v=4"
+    },
+    {
+      "repo": "keepassxreboot/keepassxc",
+      "title": "암호를 파일에 잠가 보관하기",
+      "reason": "누적 별 3만 개 이상. 로그인 암호를 암호화된 파일로 내 컴퓨터에서 관리할 수 있어요.",
+      "imageUrl": "https://avatars.githubusercontent.com/u/22534815?v=4"
+    },
+    {
+      "repo": "batocera-linux/batocera.linux",
+      "title": "남는 PC로 레트로 게임기 만들기",
+      "reason": "USB에서 부팅해 가지고 있는 레트로 게임을 한곳에서 실행할 수 있어요.",
+      "imageUrl": "https://avatars.githubusercontent.com/u/25185936?v=4"
+    }
+  ],
+  "publishedAt": "2026-12-12T09:06:03.958761+09:00",
+  "rankingUrl": "https://github.com/trending?since=daily",
+  "intro": "12월 12일 GitHub 공식 일간 순위 전체 15개입니다.",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "mksglu/context-mode",
+      "title": "코딩 AI에 필요한 출력만 전달하기",
+      "summary": "긴 명령 출력이나 로그에서 필요한 부분을 찾아 AI가 한 번에 읽는 양을 줄입니다.",
+      "explanation": [
+        "긴 명령 출력이나 로그에서 필요한 부분을 찾아 AI가 한 번에 읽는 양을 줄입니다."
+      ],
+      "useCase": "긴 명령 출력이나 로그에서 필요한 부분을 찾아 AI가 한 번에 읽는 양을 줄입니다.",
+      "requirements": "지원 코딩 도구에 연결해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/mksglu/context-mode/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/mksglu/context-mode",
+      "starsToday": 468,
+      "starsTotal": 36780,
+      "forks": 2491,
+      "language": "JavaScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-12/1.png",
+        "alt": "mksglu/context-mode 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://opengraph.githubassets.com/9cdea22d950ff8ce1756411f53b2df68b62c3f368463adf800b902c77a012853/mksglu/context-mode"
+      }
+    },
+    {
+      "rank": 2,
+      "repo": "cloudflare/security-audit-skill",
+      "title": "코드 보안 검토 돕기",
+      "summary": "공개 소스의 보안 문제 후보를 코드 검토로 찾아 정리하는 지침입니다.",
+      "explanation": [
+        "공개 소스의 보안 문제 후보를 코드 검토로 찾아 정리하는 지침입니다."
+      ],
+      "useCase": "공개 소스의 보안 문제 후보를 코드 검토로 찾아 정리하는 지침입니다.",
+      "requirements": "발견 후보는 사람이 검토해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/cloudflare/security-audit-skill/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "starsToday": 462,
+      "starsTotal": 85185,
+      "forks": 5877,
+      "language": "JavaScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-12/2.png",
+        "alt": "cloudflare/security-audit-skill 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://opengraph.githubassets.com/2d67e8784ea8cde0e35df9171d660fa9aa4658d9b787754e64233a104f3ca15e/cloudflare/security-audit-skill"
+      }
+    },
+    {
+      "rank": 3,
+      "repo": "langbot-app/LangBot",
+      "title": "메신저에 AI 챗봇 붙이기",
+      "summary": "AI 모델을 메신저와 연결해 대화에 답하는 챗봇을 만드는 도구입니다.",
+      "explanation": [
+        "AI 모델을 메신저와 연결해 대화에 답하는 챗봇을 만드는 도구입니다."
+      ],
+      "useCase": "AI 모델을 메신저와 연결해 대화에 답하는 챗봇을 만드는 도구입니다.",
+      "requirements": "사용할 메신저와 AI 모델 연결 설정이 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/langbot-app/LangBot/master/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/langbot-app/LangBot",
+      "starsToday": 1556,
+      "starsTotal": 23020,
+      "forks": 2219,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-12/3.png",
+        "alt": "langbot-app/LangBot 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://repository-images.githubusercontent.com/575321313/8c2a7b9d-70ef-456f-b3fc-83f4c3875653"
+      }
+    },
+    {
+      "rank": 4,
+      "repo": "koala73/worldmonitor",
+      "title": "세계 소식을 지도에서 보기",
+      "summary": "여러 출처의 뉴스와 세계 동향을 한 화면의 지도와 목록으로 모아 보여줍니다.",
+      "explanation": [
+        "여러 출처의 뉴스와 세계 동향을 한 화면의 지도와 목록으로 모아 보여줍니다."
+      ],
+      "useCase": "여러 출처의 뉴스와 세계 동향을 한 화면의 지도와 목록으로 모아 보여줍니다.",
+      "requirements": "데이터 출처별로 갱신 시점과 범위가 다를 수 있습니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/koala73/worldmonitor/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/koala73/worldmonitor",
+      "starsToday": 675,
+      "starsTotal": 92917,
+      "forks": 14596,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-12/4.png",
+        "alt": "koala73/worldmonitor 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://repository-images.githubusercontent.com/1130564872/59ff0927-deb4-4941-8cbc-b68cbe060417"
+      }
+    },
+    {
+      "rank": 5,
+      "repo": "KKKKhazix/khazix-skills",
+      "title": "AI 작업 지침 모아 쓰기",
+      "summary": "여러 작업에 쓸 수 있는 AI 지침을 모아 놓은 저장소입니다.",
+      "explanation": [
+        "여러 작업에 쓸 수 있는 AI 지침을 모아 놓은 저장소입니다."
+      ],
+      "useCase": "여러 작업에 쓸 수 있는 AI 지침을 모아 놓은 저장소입니다.",
+      "requirements": "사용하는 AI 도구에서 지침을 불러올 수 있어야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/KKKKhazix/khazix-skills/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "starsToday": 178,
+      "starsTotal": 23450,
+      "forks": 2477,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-12/5.png",
+        "alt": "KKKKhazix/khazix-skills 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://opengraph.githubassets.com/3cf332ef3545f32651aa9331f960c99fec36a87c7d4fac9177c063193a5ab84c/KKKKhazix/khazix-skills"
+      }
+    },
+    {
+      "rank": 6,
+      "repo": "hindsightai/hindsight",
+      "title": "AI에 지난 작업 기억시키기",
+      "summary": "AI가 이전 대화와 작업에서 얻은 정보를 저장하고 다음 요청에 참고하게 돕습니다.",
+      "explanation": [
+        "AI가 이전 대화와 작업에서 얻은 정보를 저장하고 다음 요청에 참고하게 돕습니다."
+      ],
+      "useCase": "AI가 이전 대화와 작업에서 얻은 정보를 저장하고 다음 요청에 참고하게 돕습니다.",
+      "requirements": "기존 AI 앱에 저장과 검색 기능을 연결해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/hindsightai/hindsight/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/hindsightai/hindsight",
+      "starsToday": 1279,
+      "starsTotal": 70796,
+      "forks": 8711,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-12/6.png",
+        "alt": "hindsightai/hindsight 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://opengraph.githubassets.com/6f747f28c0d6ceac1a77643edba38d3451da18b6fd8afbd99cbcb9dc83c9e12e/hindsightai/hindsight"
+      }
+    },
+    {
+      "rank": 7,
+      "repo": "forcedotcom/sf-skills",
+      "title": "Salesforce 개발에 AI 지침 더하기",
+      "summary": "Salesforce 앱을 개발할 때 코딩 AI가 참고할 작업 지침과 확장 기능을 모았습니다.",
+      "explanation": [
+        "Salesforce 앱을 개발할 때 코딩 AI가 참고할 작업 지침과 확장 기능을 모았습니다."
+      ],
+      "useCase": "Salesforce 앱을 개발할 때 코딩 AI가 참고할 작업 지침과 확장 기능을 모았습니다.",
+      "requirements": "Salesforce 개발 환경과 지원되는 코딩 AI가 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/forcedotcom/sf-skills/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "starsToday": 213,
+      "starsTotal": 1507,
+      "forks": 546,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-12/7.png",
+        "alt": "forcedotcom/sf-skills 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://opengraph.githubassets.com/0d7ae38aca75809ec5c9cdd00a1e82823e2f1ca726f4b4c091109bc4d191bc74/forcedotcom/sf-skills"
+      }
+    },
+    {
+      "rank": 8,
+      "repo": "MiniMax-AI/minimax-code",
+      "title": "터미널에서 AI에 코딩 맡기기",
+      "summary": "프로젝트의 코드를 읽고 수정안을 만들도록 AI에게 요청할 수 있는 명령줄 도구입니다.",
+      "explanation": [
+        "프로젝트의 코드를 읽고 수정안을 만들도록 AI에게 요청할 수 있는 명령줄 도구입니다."
+      ],
+      "useCase": "프로젝트의 코드를 읽고 수정안을 만들도록 AI에게 요청할 수 있는 명령줄 도구입니다.",
+      "requirements": "사용할 모델의 연결과 인증 설정이 필요할 수 있습니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/MiniMax-AI/minimax-code/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "starsToday": 413,
+      "starsTotal": 3322,
+      "forks": 495,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-12/8.png",
+        "alt": "MiniMax-AI/minimax-code 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://opengraph.githubassets.com/e61a3de8bb173e5060e04b83be4f91d6868b9cb743f6b2c27481780312e041ee/MiniMax-AI/minimax-code"
+      }
+    },
+    {
+      "rank": 9,
+      "repo": "MervinPraison/PraisonAI",
+      "title": "AI 여러 역할 연결하기",
+      "summary": "자료 조사와 글쓰기처럼 역할을 나눈 AI를 연결해 여러 단계의 작업을 구성합니다.",
+      "explanation": [
+        "자료 조사와 글쓰기처럼 역할을 나눈 AI를 연결해 여러 단계의 작업을 구성합니다."
+      ],
+      "useCase": "자료 조사와 글쓰기처럼 역할을 나눈 AI를 연결해 여러 단계의 작업을 구성합니다.",
+      "requirements": "Python 환경과 사용할 모델이 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/MervinPraison/PraisonAI/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "starsToday": 24,
+      "starsTotal": 10040,
+      "forks": 1749,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-12/9.png",
+        "alt": "MervinPraison/PraisonAI 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://opengraph.githubassets.com/83da50f18729522c0bb9d49b48605a6b6f538b3e128d7ddb12323141b9a26104/MervinPraison/PraisonAI"
+      }
+    },
+    {
+      "rank": 10,
+      "repo": "DietrichGebert/ponytail",
+      "title": "코딩 AI가 코드를 간결하게 쓰게 하기",
+      "summary": "코딩 AI가 기존 기능을 재사용하고 필요한 만큼만 코드를 쓰도록 안내하는 지침입니다.",
+      "explanation": [
+        "코딩 AI가 기존 기능을 재사용하고 필요한 만큼만 코드를 쓰도록 안내하는 지침입니다."
+      ],
+      "useCase": "코딩 AI가 기존 기능을 재사용하고 필요한 만큼만 코드를 쓰도록 안내하는 지침입니다.",
+      "requirements": "지원하는 코딩 AI에 추가해서 씁니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/DietrichGebert/ponytail/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "starsToday": 643,
+      "starsTotal": 209378,
+      "forks": 12211,
+      "language": "JavaScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-12/10.png",
+        "alt": "DietrichGebert/ponytail 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://repository-images.githubusercontent.com/1266797999/b20d9cb8-11f0-4db8-965a-7e22ab2b6bb6"
+      }
+    },
+    {
+      "rank": 11,
+      "repo": "weave-os/router",
+      "title": "요청마다 AI 모델 고르기",
+      "summary": "앱에서 들어오는 요청을 받아 사용할 AI 모델을 대신 골라 전달합니다.",
+      "explanation": [
+        "앱에서 들어오는 요청을 받아 사용할 AI 모델을 대신 골라 전달합니다."
+      ],
+      "useCase": "앱에서 들어오는 요청을 받아 사용할 AI 모델을 대신 골라 전달합니다.",
+      "requirements": "앱과 모델 제공처를 연결해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/weave-os/router/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/weave-os/router",
+      "starsToday": 33,
+      "starsTotal": 6017,
+      "forks": 305,
+      "language": "Go",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-12/11.png",
+        "alt": "weave-os/router 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://opengraph.githubassets.com/655c17f60743922d54fde3c1049b2c3ba80924537b49cb60cbb43ffa74a3735e/weave-os/router"
+      }
+    },
+    {
+      "rank": 12,
+      "repo": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "title": "게임 캐릭터 세팅 미리 짜기",
+      "summary": "패스 오브 엑자일 2에서 장비와 스킬을 조합하고 캐릭터 수치가 어떻게 달라지는지 비교합니다.",
+      "explanation": [
+        "패스 오브 엑자일 2에서 장비와 스킬을 조합하고 캐릭터 수치가 어떻게 달라지는지 비교합니다."
+      ],
+      "useCase": "패스 오브 엑자일 2에서 장비와 스킬을 조합하고 캐릭터 수치가 어떻게 달라지는지 비교합니다.",
+      "requirements": "패스 오브 엑자일 2용입니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/master/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "starsToday": 17,
+      "starsTotal": 2093,
+      "forks": 615,
+      "language": "Lua",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-12/12.png",
+        "alt": "PathOfBuildingCommunity/PathOfBuilding-PoE2 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://opengraph.githubassets.com/8dec8bf61c632e844b6dde400f23c83c91e6262e37e737b2a0b6473d348d757c/PathOfBuildingCommunity/PathOfBuilding-PoE2"
+      }
+    },
+    {
+      "rank": 13,
+      "repo": "XiaomingX/ai-money-maker-handbook",
+      "title": "부업 사례 모아 보기",
+      "summary": "부업과 수익화 아이디어의 사례를 모은 중국어 자료입니다.",
+      "explanation": [
+        "부업과 수익화 아이디어의 사례를 모은 중국어 자료입니다."
+      ],
+      "useCase": "부업과 수익화 아이디어의 사례를 모은 중국어 자료입니다.",
+      "requirements": "사례의 수익은 독립적으로 검증하지 않았습니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/XiaomingX/ai-money-maker-handbook/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "starsToday": 1312,
+      "starsTotal": 12103,
+      "forks": 1136,
+      "language": "CSS",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-12/13.png",
+        "alt": "XiaomingX/ai-money-maker-handbook 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://opengraph.githubassets.com/b8117c98f3b2beb541a51a77977f434b9bc219a15862efac4bbc5ddbeda3ca9c/XiaomingX/ai-money-maker-handbook"
+      }
+    },
+    {
+      "rank": 14,
+      "repo": "zed-industries/gpui",
+      "title": "Rust로 데스크톱 화면 만들기",
+      "summary": "Zed 편집기를 만든 팀이 공개한 화면 개발 도구입니다. 그래픽 장치로 화면을 그립니다.",
+      "explanation": [
+        "Zed 편집기를 만든 팀이 공개한 화면 개발 도구입니다. 그래픽 장치로 화면을 그립니다."
+      ],
+      "useCase": "Zed 편집기를 만든 팀이 공개한 화면 개발 도구입니다. 그래픽 장치로 화면을 그립니다.",
+      "requirements": "Rust 개발 환경이 필요하며 아직 1.0 이전입니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/zed-industries/gpui/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/zed-industries/gpui",
+      "starsToday": 1080,
+      "starsTotal": 5387,
+      "forks": 255,
+      "language": "Rust",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-12/14.png",
+        "alt": "zed-industries/gpui 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://opengraph.githubassets.com/65d86f992b85636405179d800cc0b11239874bf9831f39ba2908ee62035ea907/zed-industries/gpui"
+      }
+    },
+    {
+      "rank": 15,
+      "repo": "xtool-org/xtool",
+      "title": "명령줄에서 애플 앱 빌드하기",
+      "summary": "애플 앱을 만들 때 필요한 빌드 작업 일부를 명령줄에서 할 수 있는 도구입니다.",
+      "explanation": [
+        "애플 앱을 만들 때 필요한 빌드 작업 일부를 명령줄에서 할 수 있는 도구입니다."
+      ],
+      "useCase": "애플 앱을 만들 때 필요한 빌드 작업 일부를 명령줄에서 할 수 있는 도구입니다.",
+      "requirements": "만들려는 앱과 운영체제에 맞는 개발 도구가 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/xtool-org/xtool/main/README.md"
+        }
+      ],
+      "emphasis": [],
+      "url": "https://github.com/xtool-org/xtool",
+      "starsToday": 530,
+      "starsTotal": 17462,
+      "forks": 1186,
+      "language": "Swift",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-12/15.png",
+        "alt": "xtool-org/xtool 소개 이미지",
+        "caption": "GitHub 저장소 소개",
+        "sourceUrl": "https://opengraph.githubassets.com/76bbba1c3f54141af30196c3c4f5e4fa0cf36f18d143442aa7ccdbf020a36306/xtool-org/xtool"
+      }
+    }
+  ]
+}
