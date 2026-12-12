@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-13",
-  "collectedAt": "2026-12-12T20:29:06.160111+00:00",
+  "collectedAt": "2026-12-12T20:31:22.572866+00:00",
   "windowEnd": "2026-12-13T05:29:05.797533+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -5962,6 +5962,49 @@
       "firstPublishedAt": "2026-12-12T04:22:00.985446+00:00"
     },
     {
+      "id": "aagag-1676728-0",
+      "url": "https://aagag.com/issue/?idx=1676728",
+      "source": "애객",
+      "title": "나이키 카리나",
+      "publishedAt": "2026-12-13T05:26:25+09:00",
+      "content": [
+        {
+          "type": "video",
+          "src": "https://i.aagag.com/L9neg.mp4",
+          "poster": ""
+        }
+      ],
+      "images": [],
+      "videos": [
+        {
+          "src": "https://i.aagag.com/L9neg.mp4",
+          "poster": "",
+          "type": "video/mp4"
+        }
+      ],
+      "excerpt": "",
+      "reportedCommentCount": 0,
+      "commentsPartial": false,
+      "kCount": 0,
+      "commentCount": 0,
+      "laughingComments": 0,
+      "score": 0,
+      "kPerComment": 0.0,
+      "portalLinks": [],
+      "comments": [],
+      "commentsFetchedAt": "2026-12-13T05:31:10.860842+09:00",
+      "sourceTitles": [
+        "나이키 카리나",
+        "ㅇㅎ) 안경 카리나",
+        "카리나"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 3,
+      "sourceTitlesFetchedAt": "2026-12-12T20:31:22.485063+00:00",
+      "collectedAt": "2026-12-13T05:31:22.485081+09:00",
+      "firstPublishedAt": "2026-12-12T20:31:22.745040+00:00"
+    },
+    {
       "id": "aagag-1676722-0",
       "url": "https://aagag.com/issue/?idx=1676722",
       "source": "애객",
@@ -6179,7 +6222,7 @@
     }
   ],
   "partialCommentPosts": 1,
-  "candidateCount": 0,
+  "candidateCount": 22,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
