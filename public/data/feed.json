@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-12",
-  "collectedAt": "2026-12-12T08:05:45.357165+00:00",
+  "collectedAt": "2026-12-12T08:07:37.378772+00:00",
   "windowEnd": "2026-12-12T17:05:45.028171+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -7184,6 +7184,61 @@
       "firstPublishedAt": "2026-12-11T10:26:13.435545+00:00"
     },
     {
+      "id": "aagag-1676618-0",
+      "url": "https://aagag.com/issue/?idx=1676618",
+      "source": "애객",
+      "title": "ㅇㅎ?) 백수의 하루 시작",
+      "publishedAt": "2026-12-12T16:58:41+09:00",
+      "content": [
+        {
+          "type": "video",
+          "src": "https://i.aagag.com/KpbHC.mp4",
+          "poster": ""
+        }
+      ],
+      "images": [],
+      "videos": [
+        {
+          "src": "https://i.aagag.com/KpbHC.mp4",
+          "poster": "",
+          "type": "video/mp4"
+        }
+      ],
+      "excerpt": "",
+      "reportedCommentCount": 2,
+      "commentsPartial": false,
+      "kCount": 0,
+      "commentCount": 2,
+      "laughingComments": 0,
+      "score": 0,
+      "kPerComment": 0.0,
+      "portalLinks": [],
+      "comments": [
+        {
+          "id": "9099160",
+          "text": "어흐 저정도면 금수저인데"
+        },
+        {
+          "id": "9099171",
+          "text": "너무 일찍 왔네요 누구시죠?"
+        }
+      ],
+      "commentsFetchedAt": "2026-12-12T17:07:28.661307+09:00",
+      "sourceTitles": [
+        "(ㅇㅎ?) 백수의 하루 시작",
+        "어느 백수녀의 하루 시작",
+        "ㅇㅎ?) 백수의 하루 시작",
+        "ㅇㅎ?) 백수의 하루 시작",
+        "ㅇㅎ?) 백수의 하루 시작",
+        "ㅇㅎ?) 백수의 하루 시작"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 6,
+      "sourceTitlesFetchedAt": "2026-12-12T08:07:37.242614+00:00",
+      "collectedAt": "2026-12-12T17:07:37.242632+09:00",
+      "firstPublishedAt": "2026-12-12T08:07:37.623002+00:00"
+    },
+    {
       "id": "aagag-1676583-0",
       "url": "https://aagag.com/issue/?idx=1676583",
       "source": "애객",
@@ -7406,7 +7461,7 @@
     }
   ],
   "partialCommentPosts": 2,
-  "candidateCount": 0,
+  "candidateCount": 22,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
