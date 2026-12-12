@@ -45,10 +45,63 @@
       "supersededBy": [],
       "title": "뉴욕증시 급락…다우 3.13% 하락",
       "uncertainty": "후속 발표를 확인할 필요가 있습니다."
+    },
+    {
+      "briefingPath": "2026-12-12/am.json",
+      "category": "금융",
+      "change": "11일 뉴욕증시에서 나스닥은 1.09%, S&P 500은 0.28% 올랐고 다우는 0.31% 내렸습니다.",
+      "correctionOf": null,
+      "coveredAt": "2026-12-12T09:04:05.069499+09:00",
+      "coveredOn": "2026-12-12",
+      "edition": "am",
+      "editionDate": "2026-12-12",
+      "editionId": "2026-12-12-am",
+      "eventAt": null,
+      "eventDate": "2026-12-11",
+      "eventEndDate": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "eventTimezone": "America/New_York",
+      "followUp": {
+        "delta": "11일 뉴욕증시에서 나스닥은 1.09%, S&P 500은 0.28% 올랐고 다우는 0.31% 내렸습니다.",
+        "editionId": "2026-12-11-am",
+        "storyId": "wall-street-selloff-20261211"
+      },
+      "id": "2026-12-12-am/us-markets-fri-rebound-20261212",
+      "keyFacts": {
+        "detail": "전날 급락 이후 반도체 등 기술주에 저가 매수세가 유입됐습니다.",
+        "result": "11일 뉴욕증시에서 나스닥은 1.09%, S&P 500은 0.28% 올랐고 다우는 0.31% 내렸습니다."
+      },
+      "previous": {
+        "editionId": "2026-12-11-am",
+        "storyId": "wall-street-selloff-20261211"
+      },
+      "publishedAt": "2026-12-12T06:56:49+09:00",
+      "sources": [
+        {
+          "imageUrl": "https://img3.yna.co.kr/photo/reuters/2026/12/12/PRU20261212016701009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-12T06:56:49+09:00",
+          "title": "뉴욕증시, 유가급락 속 기술주 반발매수 유입…나스닥 1.1%↑(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261212009951072",
+          "verifiedAt": "2026-12-12T09:04:04.477331+09:00"
+        }
+      ],
+      "stage": "보도",
+      "status": "보도",
+      "storyId": "us-markets-fri-rebound-20261212",
+      "summary": [
+        "11일 뉴욕증시에서 나스닥은 1.09%, S&P 500은 0.28% 올랐고 다우는 0.31% 내렸습니다.",
+        "전날 급락 이후 반도체 등 기술주에 저가 매수세가 유입됐습니다."
+      ],
+      "supersededBy": [],
+      "title": "뉴욕증시 혼조…나스닥 1.09% 반등",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다."
     }
   ],
   "id": "wall-street-selloff-20261211",
   "schemaVersion": 1,
   "title": "뉴욕증시 급락…다우 3.13% 하락",
-  "updatedAt": "2026-12-11T21:00:28.310341+09:00"
+  "updatedAt": "2026-12-12T09:04:05.069499+09:00"
 }

@@ -98,10 +98,63 @@
       "supersededBy": [],
       "title": "미 하원, 셧다운 막을 임시예산안 마련",
       "uncertainty": "후속 발표를 확인할 필요가 있습니다."
+    },
+    {
+      "briefingPath": "2026-12-12/am.json",
+      "category": "국제",
+      "change": "미국 상원이 하원을 통과한 임시예산안의 토론종결 절차 표결을 찬성 85표, 반대 14표로 가결했습니다.",
+      "correctionOf": null,
+      "coveredAt": "2026-12-12T09:04:05.069499+09:00",
+      "coveredOn": "2026-12-12",
+      "edition": "am",
+      "editionDate": "2026-12-12",
+      "editionId": "2026-12-12-am",
+      "eventAt": null,
+      "eventDate": "2026-12-11",
+      "eventEndDate": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "eventTimezone": "America/New_York",
+      "followUp": {
+        "delta": "미국 상원이 하원을 통과한 임시예산안의 토론종결 절차 표결을 찬성 85표, 반대 14표로 가결했습니다.",
+        "editionId": "2026-12-09-am",
+        "storyId": "us-house-funding-bill-20261209"
+      },
+      "id": "2026-12-12-am/us-senate-funding-delay-20261212",
+      "keyFacts": {
+        "detail": "서머타임 상시화 법안 표결을 요구한 의원이 심의 시간 단축에 반대해 최종 처리가 지연됐습니다.",
+        "result": "미국 상원이 하원을 통과한 임시예산안의 토론종결 절차 표결을 찬성 85표, 반대 14표로 가결했습니다."
+      },
+      "previous": {
+        "editionId": "2026-12-09-am",
+        "storyId": "us-house-funding-bill-20261209"
+      },
+      "publishedAt": "2026-12-12T08:06:44+09:00",
+      "sources": [
+        {
+          "imageUrl": "https://img0.yna.co.kr/etc/inner/KR/2026/12/12/AKR20261212016700071_01_i_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-12T08:06:44+09:00",
+          "title": "美셧다운 막을 임시예산안 표결지연…서머타임법 변수 돌출 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261212016700071",
+          "verifiedAt": "2026-12-12T09:04:04.379396+09:00"
+        }
+      ],
+      "stage": "보도",
+      "status": "보도",
+      "storyId": "us-senate-funding-delay-20261212",
+      "summary": [
+        "미국 상원이 하원을 통과한 임시예산안의 토론종결 절차 표결을 찬성 85표, 반대 14표로 가결했습니다.",
+        "서머타임 상시화 법안 표결을 요구한 의원이 심의 시간 단축에 반대해 최종 처리가 지연됐습니다."
+      ],
+      "supersededBy": [],
+      "title": "미 상원, 셧다운 방지 임시예산안 최종 표결 지연",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다."
     }
   ],
   "id": "us-funding-deadline-20261208",
   "schemaVersion": 1,
   "title": "미 연방정부 예산 시한 11일…의회 협상 계속",
-  "updatedAt": "2026-12-11T21:00:28.310341+09:00"
+  "updatedAt": "2026-12-12T09:04:05.069499+09:00"
 }

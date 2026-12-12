@@ -1,0 +1,569 @@
+{
+  "command": "publish-news",
+  "payload": {
+    "brief": {
+      "cutoffAt": "2026-12-12T09:00:00+09:00",
+      "date": "2026-12-12",
+      "edition": "am",
+      "events": [],
+      "generatedAt": "2026-12-12T09:04:05.069499+09:00",
+      "generationMode": "codex-cli",
+      "id": "2026-12-12-am",
+      "intro": "12월 12일 아침 주요 뉴스입니다.",
+      "keywords": [
+        "우크라이나 휴전",
+        "미국 임시예산안",
+        "뉴욕증시",
+        "사이버보안"
+      ],
+      "overview": [
+        "우크라이나가 미국의 연말 휴전 제안을 지지했습니다. 미 상원에서는 셧다운 방지 임시예산안 최종 표결이 지연됐습니다.",
+        "뉴욕증시는 전날 급락 뒤 혼조세로 마감했습니다. 미국 정부는 연방과 주정부에 사이버보안 점검을 지시했습니다."
+      ],
+      "schemaVersion": 1,
+      "stories": [
+        {
+          "category": "국제",
+          "emphasis": [
+            "성탄절과 새해 휴전"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "ukraine-holiday-truce-20261212",
+          "keyFacts": {
+            "detail": "젤렌스키 대통령은 도널드 트럼프 대통령과 통화한 뒤 휴전이 지속적인 평화를 논의할 기회가 될 수 있다고 설명했습니다.",
+            "result": "볼로디미르 젤렌스키 우크라이나 대통령이 11일 미국이 제안한 성탄절과 새해 휴전을 지지한다고 밝혔습니다."
+          },
+          "publishedAt": "2026-12-12T08:01:52+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/photo/etc/af/2026/12/08/PAF20261208131001009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-12T08:01:52+09:00",
+              "title": "젤렌스키도 성탄·새해 휴전 동의…\"지속적인 평화 협상 기회\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261212016000009",
+              "verifiedAt": "2026-12-12T09:04:04.680642+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261212016000009",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 100,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "젤렌스키 대통령은 도널드 트럼프 대통령과 통화한 뒤 휴전이 지속적인 평화를 논의할 기회가 될 수 있다고 설명했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/photo/etc/af/2026/12/08/PAF20261208131001009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-12T08:01:52+09:00",
+              "title": "젤렌스키도 성탄·새해 휴전 동의…\"지속적인 평화 협상 기회\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261212016000009",
+              "verifiedAt": "2026-12-12T09:04:04.680642+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "볼로디미르 젤렌스키 우크라이나 대통령이 11일 미국이 제안한 성탄절과 새해 휴전을 지지한다고 밝혔습니다.",
+            "젤렌스키 대통령은 도널드 트럼프 대통령과 통화한 뒤 휴전이 지속적인 평화를 논의할 기회가 될 수 있다고 설명했습니다."
+          ],
+          "timeline": {
+            "change": "볼로디미르 젤렌스키 우크라이나 대통령이 11일 미국이 제안한 성탄절과 새해 휴전을 지지한다고 밝혔습니다.",
+            "eventDate": "2026-12-11",
+            "eventEndDate": null,
+            "eventTimezone": "Europe/Kyiv",
+            "issueId": "ukraine-holiday-truce-20261212",
+            "issueTitle": "젤렌스키, 미국 제안 성탄·새해 휴전 지지",
+            "stage": "보도"
+          },
+          "title": "젤렌스키, 미국 제안 성탄·새해 휴전 지지",
+          "topicKey": "ukraine-holiday-truce-20261212",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "볼로디미르 젤렌스키 우크라이나 대통령이 11일 미국이 제안한 성탄절과 새해 휴전을 지지한다고 밝혔습니다.",
+          "whyItMatters": "젤렌스키 대통령은 도널드 트럼프 대통령과 통화한 뒤 휴전이 지속적인 평화를 논의할 기회가 될 수 있다고 설명했습니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "찬성 85표"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "미국 상원이 하원을 통과한 임시예산안의 토론종결 절차 표결을 찬성 85표, 반대 14표로 가결했습니다.",
+            "editionId": "2026-12-09-am",
+            "storyId": "us-house-funding-bill-20261209"
+          },
+          "id": "us-senate-funding-delay-20261212",
+          "keyFacts": {
+            "detail": "서머타임 상시화 법안 표결을 요구한 의원이 심의 시간 단축에 반대해 최종 처리가 지연됐습니다.",
+            "result": "미국 상원이 하원을 통과한 임시예산안의 토론종결 절차 표결을 찬성 85표, 반대 14표로 가결했습니다."
+          },
+          "publishedAt": "2026-12-12T08:06:44+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/etc/inner/KR/2026/12/12/AKR20261212016700071_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-12T08:06:44+09:00",
+              "title": "美셧다운 막을 임시예산안 표결지연…서머타임법 변수 돌출 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261212016700071",
+              "verifiedAt": "2026-12-12T09:04:04.379396+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261212016700071",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 99,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "서머타임 상시화 법안 표결을 요구한 의원이 심의 시간 단축에 반대해 최종 처리가 지연됐습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/etc/inner/KR/2026/12/12/AKR20261212016700071_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-12T08:06:44+09:00",
+              "title": "美셧다운 막을 임시예산안 표결지연…서머타임법 변수 돌출 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261212016700071",
+              "verifiedAt": "2026-12-12T09:04:04.379396+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "미국 상원이 하원을 통과한 임시예산안의 토론종결 절차 표결을 찬성 85표, 반대 14표로 가결했습니다.",
+            "서머타임 상시화 법안 표결을 요구한 의원이 심의 시간 단축에 반대해 최종 처리가 지연됐습니다."
+          ],
+          "timeline": {
+            "change": "미국 상원이 하원을 통과한 임시예산안의 토론종결 절차 표결을 찬성 85표, 반대 14표로 가결했습니다.",
+            "eventDate": "2026-12-11",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "us-funding-deadline-20261208",
+            "issueTitle": "미 연방정부 예산 시한 11일…의회 협상 계속",
+            "stage": "보도"
+          },
+          "title": "미 상원, 셧다운 방지 임시예산안 최종 표결 지연",
+          "topicKey": "us-funding-deadline-20261208",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "미국 상원이 하원을 통과한 임시예산안의 토론종결 절차 표결을 찬성 85표, 반대 14표로 가결했습니다.",
+          "whyItMatters": "서머타임 상시화 법안 표결을 요구한 의원이 심의 시간 단축에 반대해 최종 처리가 지연됐습니다."
+        },
+        {
+          "category": "금융",
+          "emphasis": [
+            "1.09%"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "11일 뉴욕증시에서 나스닥은 1.09%, S&P 500은 0.28% 올랐고 다우는 0.31% 내렸습니다.",
+            "editionId": "2026-12-11-am",
+            "storyId": "wall-street-selloff-20261211"
+          },
+          "id": "us-markets-fri-rebound-20261212",
+          "keyFacts": {
+            "detail": "전날 급락 이후 반도체 등 기술주에 저가 매수세가 유입됐습니다.",
+            "result": "11일 뉴욕증시에서 나스닥은 1.09%, S&P 500은 0.28% 올랐고 다우는 0.31% 내렸습니다."
+          },
+          "publishedAt": "2026-12-12T06:56:49+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/photo/reuters/2026/12/12/PRU20261212016701009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-12T06:56:49+09:00",
+              "title": "뉴욕증시, 유가급락 속 기술주 반발매수 유입…나스닥 1.1%↑(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261212009951072",
+              "verifiedAt": "2026-12-12T09:04:04.477331+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261212009951072",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 98,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "전날 급락 이후 반도체 등 기술주에 저가 매수세가 유입됐습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/photo/reuters/2026/12/12/PRU20261212016701009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-12T06:56:49+09:00",
+              "title": "뉴욕증시, 유가급락 속 기술주 반발매수 유입…나스닥 1.1%↑(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261212009951072",
+              "verifiedAt": "2026-12-12T09:04:04.477331+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "11일 뉴욕증시에서 나스닥은 1.09%, S&P 500은 0.28% 올랐고 다우는 0.31% 내렸습니다.",
+            "전날 급락 이후 반도체 등 기술주에 저가 매수세가 유입됐습니다."
+          ],
+          "timeline": {
+            "change": "11일 뉴욕증시에서 나스닥은 1.09%, S&P 500은 0.28% 올랐고 다우는 0.31% 내렸습니다.",
+            "eventDate": "2026-12-11",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "wall-street-selloff-20261211",
+            "issueTitle": "뉴욕증시 급락…다우 3.13% 하락",
+            "stage": "보도"
+          },
+          "title": "뉴욕증시 혼조…나스닥 1.09% 반등",
+          "topicKey": "wall-street-selloff-20261211",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "11일 뉴욕증시에서 나스닥은 1.09%, S&P 500은 0.28% 올랐고 다우는 0.31% 내렸습니다.",
+          "whyItMatters": "전날 급락 이후 반도체 등 기술주에 저가 매수세가 유입됐습니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "사이버보안 실태 점검"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "us-public-cyber-readiness-20261212",
+          "keyFacts": {
+            "detail": "AP에 따르면 비군사 연방기관에는 노후 시스템 개선을, 연방 보조금을 받는 주정부에는 기본 보안수칙 준수를 주문했습니다.",
+            "result": "트럼프 대통령이 11일 연방기관과 주정부에 사이버보안 실태 점검과 보완을 지시했습니다."
+          },
+          "publishedAt": "2026-12-12T07:57:46+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/reuters/2026/12/11/PRU20261211322901009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-12T07:57:46+09:00",
+              "title": "美 AI해킹 비상…트럼프, 연방·주정부에 사이버보안 점검 지시 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261212015900071",
+              "verifiedAt": "2026-12-12T09:04:04.865705+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261212015900071",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 97,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "AP에 따르면 비군사 연방기관에는 노후 시스템 개선을, 연방 보조금을 받는 주정부에는 기본 보안수칙 준수를 주문했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/reuters/2026/12/11/PRU20261211322901009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-12T07:57:46+09:00",
+              "title": "美 AI해킹 비상…트럼프, 연방·주정부에 사이버보안 점검 지시 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261212015900071",
+              "verifiedAt": "2026-12-12T09:04:04.865705+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "트럼프 대통령이 11일 연방기관과 주정부에 사이버보안 실태 점검과 보완을 지시했습니다.",
+            "AP에 따르면 비군사 연방기관에는 노후 시스템 개선을, 연방 보조금을 받는 주정부에는 기본 보안수칙 준수를 주문했습니다."
+          ],
+          "timeline": {
+            "change": "트럼프 대통령이 11일 연방기관과 주정부에 사이버보안 실태 점검과 보완을 지시했습니다.",
+            "eventDate": "2026-12-11",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "us-public-cyber-readiness-20261212",
+            "issueTitle": "미 대통령, 연방·주정부에 사이버보안 점검 지시",
+            "stage": "보도"
+          },
+          "title": "미 대통령, 연방·주정부에 사이버보안 점검 지시",
+          "topicKey": "us-public-cyber-readiness-20261212",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "트럼프 대통령이 11일 연방기관과 주정부에 사이버보안 실태 점검과 보완을 지시했습니다.",
+          "whyItMatters": "AP에 따르면 비군사 연방기관에는 노후 시스템 개선을, 연방 보조금을 받는 주정부에는 기본 보안수칙 준수를 주문했습니다."
+        },
+        {
+          "category": "금융",
+          "emphasis": [
+            "9일째"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "principal-retirement-access-20261212",
+          "keyFacts": {
+            "detail": "CNN에 따르면 일부 고객은 401(k) 계좌 잔액 확인이나 자금 인출에 어려움을 겪었습니다.",
+            "result": "미국 프린시펄 파이낸셜이 의심스러운 전산 활동을 감지한 뒤 고객용 시스템을 중단해 접속 차질이 9일째 이어졌습니다."
+          },
+          "publishedAt": "2026-12-12T07:17:55+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/etc/inner/KR/2026/12/12/AKR20261212012500072_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-12T07:17:55+09:00",
+              "title": "美 대형 퇴직연금 업체 사이버 사고…9일째 고객 계좌 접속 차질 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261212012500072",
+              "verifiedAt": "2026-12-12T09:04:04.575780+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261212012500072",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 96,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "CNN에 따르면 일부 고객은 401(k) 계좌 잔액 확인이나 자금 인출에 어려움을 겪었습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/etc/inner/KR/2026/12/12/AKR20261212012500072_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-12T07:17:55+09:00",
+              "title": "美 대형 퇴직연금 업체 사이버 사고…9일째 고객 계좌 접속 차질 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261212012500072",
+              "verifiedAt": "2026-12-12T09:04:04.575780+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "미국 프린시펄 파이낸셜이 의심스러운 전산 활동을 감지한 뒤 고객용 시스템을 중단해 접속 차질이 9일째 이어졌습니다.",
+            "CNN에 따르면 일부 고객은 401(k) 계좌 잔액 확인이나 자금 인출에 어려움을 겪었습니다."
+          ],
+          "timeline": {
+            "change": "미국 프린시펄 파이낸셜이 의심스러운 전산 활동을 감지한 뒤 고객용 시스템을 중단해 접속 차질이 9일째 이어졌습니다.",
+            "eventDate": "2026-12-11",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "principal-retirement-access-20261212",
+            "issueTitle": "미 퇴직연금 업체 전산 중단…고객 접속 차질 9일째",
+            "stage": "보도"
+          },
+          "title": "미 퇴직연금 업체 전산 중단…고객 접속 차질 9일째",
+          "topicKey": "principal-retirement-access-20261212",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "미국 프린시펄 파이낸셜이 의심스러운 전산 활동을 감지한 뒤 고객용 시스템을 중단해 접속 차질이 9일째 이어졌습니다.",
+          "whyItMatters": "CNN에 따르면 일부 고객은 401(k) 계좌 잔액 확인이나 자금 인출에 어려움을 겪었습니다."
+        },
+        {
+          "category": "북한",
+          "emphasis": [
+            "첫 공개 일정"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "north-korea-local-facilities-20261212",
+          "keyFacts": {
+            "detail": "중국 국빈 방문 이후 첫 공개 일정으로, 김 위원장은 지방 시설의 추가 준공 계획도 밝혔습니다.",
+            "result": "북한 조선중앙통신은 김정은 국무위원장이 11일 강남군 경공업공장과 종합봉사소 준공식에 참석했다고 보도했습니다."
+          },
+          "publishedAt": "2026-12-12T07:50:07+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img7.yna.co.kr/photo/yna/YH/2025/12/30/PYH2025123000750004200_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-12T07:50:07+09:00",
+              "title": "김정은, 올해 첫 지방공장 준공식…\"지역경제 자립발전 추동\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261212013400504",
+              "verifiedAt": "2026-12-12T09:04:04.283849+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261212013400504",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 95,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "중국 국빈 방문 이후 첫 공개 일정으로, 김 위원장은 지방 시설의 추가 준공 계획도 밝혔습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img7.yna.co.kr/photo/yna/YH/2025/12/30/PYH2025123000750004200_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-12T07:50:07+09:00",
+              "title": "김정은, 올해 첫 지방공장 준공식…\"지역경제 자립발전 추동\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261212013400504",
+              "verifiedAt": "2026-12-12T09:04:04.283849+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "북한 조선중앙통신은 김정은 국무위원장이 11일 강남군 경공업공장과 종합봉사소 준공식에 참석했다고 보도했습니다.",
+            "중국 국빈 방문 이후 첫 공개 일정으로, 김 위원장은 지방 시설의 추가 준공 계획도 밝혔습니다."
+          ],
+          "timeline": {
+            "change": "북한 조선중앙통신은 김정은 국무위원장이 11일 강남군 경공업공장과 종합봉사소 준공식에 참석했다고 보도했습니다.",
+            "eventDate": "2026-12-11",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Pyongyang",
+            "issueId": "north-korea-local-facilities-20261212",
+            "issueTitle": "김정은, 방중 후 첫 공개 일정으로 지방공장 준공식 참석",
+            "stage": "보도"
+          },
+          "title": "김정은, 방중 후 첫 공개 일정으로 지방공장 준공식 참석",
+          "topicKey": "north-korea-local-facilities-20261212",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "북한 조선중앙통신은 김정은 국무위원장이 11일 강남군 경공업공장과 종합봉사소 준공식에 참석했다고 보도했습니다.",
+          "whyItMatters": "중국 국빈 방문 이후 첫 공개 일정으로, 김 위원장은 지방 시설의 추가 준공 계획도 밝혔습니다."
+        },
+        {
+          "category": "산업",
+          "emphasis": [
+            "23억 2,400만 달러"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "anthropic-brown-stock-donation-20261212",
+          "keyFacts": {
+            "detail": "발표 전날 종가를 기준으로 약 23억 2,400만 달러 규모입니다.",
+            "result": "앤트로픽 공동창업자 톰 브라운과 배우자가 2022~2026년 태어난 미국 아동 약 2천만 명에게 보유 주식을 기부한다고 밝혔습니다."
+          },
+          "publishedAt": "2026-12-12T06:28:53+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/ap/2026/09/30/PAP20260930103901009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-12T06:28:53+09:00",
+              "title": "앤트로픽 공동창업자, 美아동 2천만명에 3조원어치 주식기부 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261212010700091",
+              "verifiedAt": "2026-12-12T09:04:04.999606+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261212010700091",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 94,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "발표 전날 종가를 기준으로 약 23억 2,400만 달러 규모입니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/ap/2026/09/30/PAP20260930103901009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-12T06:28:53+09:00",
+              "title": "앤트로픽 공동창업자, 美아동 2천만명에 3조원어치 주식기부 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261212010700091",
+              "verifiedAt": "2026-12-12T09:04:04.999606+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "앤트로픽 공동창업자 톰 브라운과 배우자가 2022~2026년 태어난 미국 아동 약 2천만 명에게 보유 주식을 기부한다고 밝혔습니다.",
+            "발표 전날 종가를 기준으로 약 23억 2,400만 달러 규모입니다."
+          ],
+          "timeline": {
+            "change": "앤트로픽 공동창업자 톰 브라운과 배우자가 2022~2026년 태어난 미국 아동 약 2천만 명에게 보유 주식을 기부한다고 밝혔습니다.",
+            "eventDate": "2026-12-11",
+            "eventEndDate": null,
+            "eventTimezone": "America/Los_Angeles",
+            "issueId": "anthropic-brown-stock-donation-20261212",
+            "issueTitle": "앤트로픽 공동창업자 부부, 미국 아동에 주식 기부 발표",
+            "stage": "보도"
+          },
+          "title": "앤트로픽 공동창업자 부부, 미국 아동에 주식 기부 발표",
+          "topicKey": "anthropic-brown-stock-donation-20261212",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "앤트로픽 공동창업자 톰 브라운과 배우자가 2022~2026년 태어난 미국 아동 약 2천만 명에게 보유 주식을 기부한다고 밝혔습니다.",
+          "whyItMatters": "발표 전날 종가를 기준으로 약 23억 2,400만 달러 규모입니다."
+        },
+        {
+          "category": "문화",
+          "emphasis": [
+            "아동·청소년 마음건강"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "unicef-txt-address-20261212",
+          "keyFacts": {
+            "detail": "유니세프의 아동·청소년 마음건강 글로벌 파트너로 참석해 아이들의 목소리를 들어 달라고 요청했습니다.",
+            "result": "투모로우바이투게더가 11일 뉴욕 유엔본부에서 열린 유니세프 창립 80주년 행사에서 아동·청소년 마음건강을 주제로 연설했습니다."
+          },
+          "publishedAt": "2026-12-12T03:30:24+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/etc/inner/KR/2026/12/12/AKR20261212005000072_05_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-12T03:30:24+09:00",
+              "title": "유엔연단 오른 TXT, 세계지도자들에 \"아이들 목소리 들어달라\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261212005000072",
+              "verifiedAt": "2026-12-12T09:04:04.173921+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261212005000072",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 93,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "유니세프의 아동·청소년 마음건강 글로벌 파트너로 참석해 아이들의 목소리를 들어 달라고 요청했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/etc/inner/KR/2026/12/12/AKR20261212005000072_05_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-12T03:30:24+09:00",
+              "title": "유엔연단 오른 TXT, 세계지도자들에 \"아이들 목소리 들어달라\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261212005000072",
+              "verifiedAt": "2026-12-12T09:04:04.173921+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "투모로우바이투게더가 11일 뉴욕 유엔본부에서 열린 유니세프 창립 80주년 행사에서 아동·청소년 마음건강을 주제로 연설했습니다.",
+            "유니세프의 아동·청소년 마음건강 글로벌 파트너로 참석해 아이들의 목소리를 들어 달라고 요청했습니다."
+          ],
+          "timeline": {
+            "change": "투모로우바이투게더가 11일 뉴욕 유엔본부에서 열린 유니세프 창립 80주년 행사에서 아동·청소년 마음건강을 주제로 연설했습니다.",
+            "eventDate": "2026-12-11",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "unicef-txt-address-20261212",
+            "issueTitle": "TXT, 유니세프 80주년 행사서 청소년 마음건강 연설",
+            "stage": "보도"
+          },
+          "title": "TXT, 유니세프 80주년 행사서 청소년 마음건강 연설",
+          "topicKey": "unicef-txt-address-20261212",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "투모로우바이투게더가 11일 뉴욕 유엔본부에서 열린 유니세프 창립 80주년 행사에서 아동·청소년 마음건강을 주제로 연설했습니다.",
+          "whyItMatters": "유니세프의 아동·청소년 마음건강 글로벌 파트너로 참석해 아이들의 목소리를 들어 달라고 요청했습니다."
+        }
+      ],
+      "timezone": "Asia/Seoul"
+    },
+    "operationId": "publish-news-2026-12-12-am",
+    "schemaVersion": 1
+  },
+  "recordedAt": "2026-12-12T09:04:06.077569+09:00",
+  "result": {
+    "id": "2026-12-12-am",
+    "operationId": "publish-news-2026-12-12-am",
+    "recordedAt": "2026-12-12T09:04:06.077569+09:00",
+    "sha256": "91d54e0193eff1fd10f67cce270bda9834f96d58b1eb62b722f9c2e30ebbbe00",
+    "windowId": "2026-12-12-am"
+  }
+}
