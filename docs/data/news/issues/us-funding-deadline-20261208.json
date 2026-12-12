@@ -151,10 +151,63 @@
       "supersededBy": [],
       "title": "미 상원, 셧다운 방지 임시예산안 최종 표결 지연",
       "uncertainty": "후속 발표를 확인할 필요가 있습니다."
+    },
+    {
+      "briefingPath": "2026-12-12/pm.json",
+      "category": "국제",
+      "change": "미 상원이 현지시간 11일 임시예산안을 찬성 82표, 반대 14표로 통과시켰습니다.",
+      "correctionOf": null,
+      "coveredAt": "2026-12-12T21:00:29.979654+09:00",
+      "coveredOn": "2026-12-12",
+      "edition": "pm",
+      "editionDate": "2026-12-12",
+      "editionId": "2026-12-12-pm",
+      "eventAt": null,
+      "eventDate": "2026-12-11",
+      "eventEndDate": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "eventTimezone": "America/New_York",
+      "followUp": {
+        "delta": "미 상원이 현지시간 11일 임시예산안을 찬성 82표, 반대 14표로 통과시켰습니다.",
+        "editionId": "2026-12-12-am",
+        "storyId": "us-senate-funding-delay-20261212"
+      },
+      "id": "2026-12-12-pm/us-senate-funding-passage-20261212",
+      "keyFacts": {
+        "detail": "대부분의 연방기관 예산을 내년 3월 19일까지 현 수준으로 유지하는 내용입니다.",
+        "result": "미 상원이 현지시간 11일 임시예산안을 찬성 82표, 반대 14표로 통과시켰습니다."
+      },
+      "previous": {
+        "editionId": "2026-12-12-am",
+        "storyId": "us-senate-funding-delay-20261212"
+      },
+      "publishedAt": "2026-12-12T13:03:23+09:00",
+      "sources": [
+        {
+          "imageUrl": "https://img2.yna.co.kr/photo/ap/2026/12/12/PAP20261212070501009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-12T13:03:23+09:00",
+          "title": "美 정부 셧다운 위기 모면…임시 예산안 막판 통과(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261212028351009",
+          "verifiedAt": "2026-12-12T21:00:29.970796+09:00"
+        }
+      ],
+      "stage": "보도",
+      "status": "보도",
+      "storyId": "us-senate-funding-passage-20261212",
+      "summary": [
+        "미 상원이 현지시간 11일 임시예산안을 찬성 82표, 반대 14표로 통과시켰습니다.",
+        "대부분의 연방기관 예산을 내년 3월 19일까지 현 수준으로 유지하는 내용입니다."
+      ],
+      "supersededBy": [],
+      "title": "미 상원, 셧다운 방지 임시예산안 가결",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다."
     }
   ],
   "id": "us-funding-deadline-20261208",
   "schemaVersion": 1,
   "title": "미 연방정부 예산 시한 11일…의회 협상 계속",
-  "updatedAt": "2026-12-12T09:04:05.069499+09:00"
+  "updatedAt": "2026-12-12T21:00:29.979654+09:00"
 }

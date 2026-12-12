@@ -1,0 +1,578 @@
+{
+  "command": "publish-news",
+  "payload": {
+    "brief": {
+      "cutoffAt": "2026-12-12T21:00:00+09:00",
+      "date": "2026-12-12",
+      "edition": "pm",
+      "events": [],
+      "generatedAt": "2026-12-12T21:00:29.979654+09:00",
+      "generationMode": "codex-cli",
+      "id": "2026-12-12-pm",
+      "intro": "12월 12일 저녁 주요 뉴스입니다.",
+      "keywords": [
+        "미국 임시예산안",
+        "성탄 휴전",
+        "풀무원"
+      ],
+      "overview": [
+        "미 상원이 셧다운 방지 임시예산안을 통과시켰습니다. 러시아와 우크라이나는 성탄 휴전 기간을 서로 다르게 발표했습니다.",
+        "풀무원은 쇼핑몰 고객 약 57만 명의 개인정보가 유출됐다고 밝혔습니다."
+      ],
+      "schemaVersion": 1,
+      "stories": [
+        {
+          "category": "국제",
+          "emphasis": [
+            "찬성 82표"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "미 상원이 현지시간 11일 임시예산안을 찬성 82표, 반대 14표로 통과시켰습니다.",
+            "editionId": "2026-12-12-am",
+            "storyId": "us-senate-funding-delay-20261212"
+          },
+          "id": "us-senate-funding-passage-20261212",
+          "keyFacts": {
+            "detail": "대부분의 연방기관 예산을 내년 3월 19일까지 현 수준으로 유지하는 내용입니다.",
+            "result": "미 상원이 현지시간 11일 임시예산안을 찬성 82표, 반대 14표로 통과시켰습니다."
+          },
+          "publishedAt": "2026-12-12T13:03:23+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/ap/2026/12/12/PAP20261212070501009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-12T13:03:23+09:00",
+              "title": "美 정부 셧다운 위기 모면…임시 예산안 막판 통과(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261212028351009",
+              "verifiedAt": "2026-12-12T21:00:29.970796+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261212028351009",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 100,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "대부분의 연방기관 예산을 내년 3월 19일까지 현 수준으로 유지하는 내용입니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/ap/2026/12/12/PAP20261212070501009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-12T13:03:23+09:00",
+              "title": "美 정부 셧다운 위기 모면…임시 예산안 막판 통과(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261212028351009",
+              "verifiedAt": "2026-12-12T21:00:29.970796+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "미 상원이 현지시간 11일 임시예산안을 찬성 82표, 반대 14표로 통과시켰습니다.",
+            "대부분의 연방기관 예산을 내년 3월 19일까지 현 수준으로 유지하는 내용입니다."
+          ],
+          "timeline": {
+            "change": "미 상원이 현지시간 11일 임시예산안을 찬성 82표, 반대 14표로 통과시켰습니다.",
+            "eventDate": "2026-12-11",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "us-funding-deadline-20261208",
+            "issueTitle": "미 연방정부 예산 시한 11일…의회 협상 계속",
+            "stage": "보도"
+          },
+          "title": "미 상원, 셧다운 방지 임시예산안 가결",
+          "topicKey": "us-funding-deadline-20261208",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "미 상원이 현지시간 11일 임시예산안을 찬성 82표, 반대 14표로 통과시켰습니다.",
+          "whyItMatters": "대부분의 연방기관 예산을 내년 3월 19일까지 현 수준으로 유지하는 내용입니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "양측 발표가 엇갈렸습니다"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "우크라이나는 성탄 휴전 기간을 12월 24~26일이라고 밝혔습니다.",
+            "editionId": "2026-12-12-am",
+            "storyId": "ukraine-holiday-truce-20261212"
+          },
+          "id": "ukraine-truce-dates-20261212",
+          "keyFacts": {
+            "detail": "러시아는 12월 31일부터 1월 2일까지와 1월 6일부터 9일까지라고 설명해 양측 발표가 엇갈렸습니다.",
+            "result": "우크라이나는 성탄 휴전 기간을 12월 24~26일이라고 밝혔습니다."
+          },
+          "publishedAt": "2026-12-12T18:19:07+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/cms/2025/08/07/34/PCM20250807000034990_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-12T18:19:07+09:00",
+              "title": "러·우크라, 서로 다른 성탄일에 휴전 주장…분쟁 불씨 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261212043000109",
+              "verifiedAt": "2026-12-12T21:00:29.941316+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261212043000109",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 99,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "러시아는 12월 31일부터 1월 2일까지와 1월 6일부터 9일까지라고 설명해 양측 발표가 엇갈렸습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/cms/2025/08/07/34/PCM20250807000034990_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-12T18:19:07+09:00",
+              "title": "러·우크라, 서로 다른 성탄일에 휴전 주장…분쟁 불씨 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261212043000109",
+              "verifiedAt": "2026-12-12T21:00:29.941316+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "우크라이나는 성탄 휴전 기간을 12월 24~26일이라고 밝혔습니다.",
+            "러시아는 12월 31일부터 1월 2일까지와 1월 6일부터 9일까지라고 설명해 양측 발표가 엇갈렸습니다."
+          ],
+          "timeline": {
+            "change": "우크라이나는 성탄 휴전 기간을 12월 24~26일이라고 밝혔습니다.",
+            "eventDate": "2026-12-12",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "ukraine-holiday-truce-20261212",
+            "issueTitle": "젤렌스키, 미국 제안 성탄·새해 휴전 지지",
+            "stage": "보도"
+          },
+          "title": "러시아·우크라이나, 성탄 휴전 기간 놓고 발표 엇갈려",
+          "topicKey": "ukraine-holiday-truce-20261212",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "우크라이나는 성탄 휴전 기간을 12월 24~26일이라고 밝혔습니다.",
+          "whyItMatters": "러시아는 12월 31일부터 1월 2일까지와 1월 6일부터 9일까지라고 설명해 양측 발표가 엇갈렸습니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "약 57만 명"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "pulmuone-data-breach-20261212",
+          "keyFacts": {
+            "detail": "회사는 홈페이지와 문자로 고객에게 알렸습니다. 일부 배송지의 공동현관 비밀번호도 유출 정보에 포함됐습니다.",
+            "result": "풀무원은 공식 쇼핑몰 고객 약 57만 명의 개인정보가 유출됐다고 12일 밝혔습니다."
+          },
+          "publishedAt": "2026-12-12T14:55:10+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/etc/inner/KR/2026/12/12/AKR20261212033451030_04_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-12T14:55:10+09:00",
+              "title": "풀무원 고객 57만명 개인정보 유출…공동현관 비밀번호까지 털려(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261212033451030",
+              "verifiedAt": "2026-12-12T21:00:29.978789+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261212033451030",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 98,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "회사는 홈페이지와 문자로 고객에게 알렸습니다. 일부 배송지의 공동현관 비밀번호도 유출 정보에 포함됐습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/etc/inner/KR/2026/12/12/AKR20261212033451030_04_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-12T14:55:10+09:00",
+              "title": "풀무원 고객 57만명 개인정보 유출…공동현관 비밀번호까지 털려(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261212033451030",
+              "verifiedAt": "2026-12-12T21:00:29.978789+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "풀무원은 공식 쇼핑몰 고객 약 57만 명의 개인정보가 유출됐다고 12일 밝혔습니다.",
+            "회사는 홈페이지와 문자로 고객에게 알렸습니다. 일부 배송지의 공동현관 비밀번호도 유출 정보에 포함됐습니다."
+          ],
+          "timeline": {
+            "change": "풀무원은 공식 쇼핑몰 고객 약 57만 명의 개인정보가 유출됐다고 12일 밝혔습니다.",
+            "eventDate": "2026-12-12",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "pulmuone-data-breach-20261212",
+            "issueTitle": "풀무원 쇼핑몰 고객 약 57만 명 개인정보 유출",
+            "stage": "보도"
+          },
+          "title": "풀무원 쇼핑몰 고객 약 57만 명 개인정보 유출",
+          "topicKey": "pulmuone-data-breach-20261212",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "풀무원은 공식 쇼핑몰 고객 약 57만 명의 개인정보가 유출됐다고 12일 밝혔습니다.",
+          "whyItMatters": "회사는 홈페이지와 문자로 고객에게 알렸습니다. 일부 배송지의 공동현관 비밀번호도 유출 정보에 포함됐습니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "700여 명"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "serbia-factory-explosion-20261212",
+          "keyFacts": {
+            "detail": "현지 당국은 700여 명이 다쳤고 소방관을 포함한 사망자도 발생했다고 밝혔습니다. 정확한 사망자 수는 공개하지 않았습니다.",
+            "result": "세르비아 바리치의 한 공장에서 12일 대규모 폭발이 발생했습니다."
+          },
+          "publishedAt": "2026-12-12T20:01:27+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/reuters/2026/12/12/PRU20261212147601009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-12T20:01:27+09:00",
+              "title": "세르비아 폭발물 공장서 대규모 폭발로 700여명 사상(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261212038951009",
+              "verifiedAt": "2026-12-12T21:00:29.721272+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261212038951009",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 97,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "현지 당국은 700여 명이 다쳤고 소방관을 포함한 사망자도 발생했다고 밝혔습니다. 정확한 사망자 수는 공개하지 않았습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/reuters/2026/12/12/PRU20261212147601009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-12T20:01:27+09:00",
+              "title": "세르비아 폭발물 공장서 대규모 폭발로 700여명 사상(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261212038951009",
+              "verifiedAt": "2026-12-12T21:00:29.721272+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "세르비아 바리치의 한 공장에서 12일 대규모 폭발이 발생했습니다.",
+            "현지 당국은 700여 명이 다쳤고 소방관을 포함한 사망자도 발생했다고 밝혔습니다. 정확한 사망자 수는 공개하지 않았습니다."
+          ],
+          "timeline": {
+            "change": "세르비아 바리치의 한 공장에서 12일 대규모 폭발이 발생했습니다.",
+            "eventDate": "2026-12-12",
+            "eventEndDate": null,
+            "eventTimezone": "Europe/Belgrade",
+            "issueId": "serbia-factory-explosion-20261212",
+            "issueTitle": "세르비아 공장 폭발로 700여 명 부상",
+            "stage": "보도"
+          },
+          "title": "세르비아 공장 폭발로 700여 명 부상",
+          "topicKey": "serbia-factory-explosion-20261212",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "세르비아 바리치의 한 공장에서 12일 대규모 폭발이 발생했습니다.",
+          "whyItMatters": "현지 당국은 700여 명이 다쳤고 소방관을 포함한 사망자도 발생했다고 밝혔습니다. 정확한 사망자 수는 공개하지 않았습니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "66조 3천억 엔"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "japan-defense-budget-20261212",
+          "keyFacts": {
+            "detail": "2022년 안보 문서에 담긴 5년간 방위비 목표는 43조 엔이었습니다.",
+            "result": "일본 정부가 2027년도부터 5년간 방위비 지출을 66조 3천억 엔으로 정할 방침입니다."
+          },
+          "publishedAt": "2026-12-12T16:31:22+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/etc/af/2026/11/19/PAF20261119134701009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-12T16:31:22+09:00",
+              "title": "日, 2027년부터 5년간 방위비 66.3조엔…법인세 증세 검토(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261212027151073",
+              "verifiedAt": "2026-12-12T21:00:29.938528+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261212027151073",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 96,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "2022년 안보 문서에 담긴 5년간 방위비 목표는 43조 엔이었습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/etc/af/2026/11/19/PAF20261119134701009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-12T16:31:22+09:00",
+              "title": "日, 2027년부터 5년간 방위비 66.3조엔…법인세 증세 검토(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261212027151073",
+              "verifiedAt": "2026-12-12T21:00:29.938528+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "일본 정부가 2027년도부터 5년간 방위비 지출을 66조 3천억 엔으로 정할 방침입니다.",
+            "2022년 안보 문서에 담긴 5년간 방위비 목표는 43조 엔이었습니다."
+          ],
+          "timeline": {
+            "change": "일본 정부가 2027년도부터 5년간 방위비 지출을 66조 3천억 엔으로 정할 방침입니다.",
+            "eventDate": "2026-12-12",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "japan-defense-budget-20261212",
+            "issueTitle": "일본, 2027년도부터 5년간 방위비 66조 3천억 엔 방침",
+            "stage": "보도"
+          },
+          "title": "일본, 2027년도부터 5년간 방위비 66조 3천억 엔 방침",
+          "topicKey": "japan-defense-budget-20261212",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "일본 정부가 2027년도부터 5년간 방위비 지출을 66조 3천억 엔으로 정할 방침입니다.",
+          "whyItMatters": "2022년 안보 문서에 담긴 5년간 방위비 목표는 43조 엔이었습니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "국가안보 조사에 착수"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "us-battery-import-probe-20261212",
+          "keyFacts": {
+            "detail": "외국 공급망의 역할을 살피는 조사로, 결과에 따라 추가 관세의 근거가 될 수 있습니다.",
+            "result": "미국 상무부가 수입 배터리와 에너지 저장장치에 대한 국가안보 조사에 착수했다고 밝혔습니다."
+          },
+          "publishedAt": "2026-12-12T11:09:05+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/photo/etc/xi/2026/10/20/PXI20261020000101009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-12T11:09:05+09:00",
+              "title": "美, 수입배터리 등 국가안보 조사 착수…對중국 추가관세 포석 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261212027400009",
+              "verifiedAt": "2026-12-12T21:00:29.909381+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261212027400009",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 95,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "외국 공급망의 역할을 살피는 조사로, 결과에 따라 추가 관세의 근거가 될 수 있습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/photo/etc/xi/2026/10/20/PXI20261020000101009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-12T11:09:05+09:00",
+              "title": "美, 수입배터리 등 국가안보 조사 착수…對중국 추가관세 포석 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261212027400009",
+              "verifiedAt": "2026-12-12T21:00:29.909381+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "미국 상무부가 수입 배터리와 에너지 저장장치에 대한 국가안보 조사에 착수했다고 밝혔습니다.",
+            "외국 공급망의 역할을 살피는 조사로, 결과에 따라 추가 관세의 근거가 될 수 있습니다."
+          ],
+          "timeline": {
+            "change": "미국 상무부가 수입 배터리와 에너지 저장장치에 대한 국가안보 조사에 착수했다고 밝혔습니다.",
+            "eventDate": "2026-12-11",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "us-battery-import-probe-20261212",
+            "issueTitle": "미 상무부, 수입 배터리 국가안보 조사 착수",
+            "stage": "보도"
+          },
+          "title": "미 상무부, 수입 배터리 국가안보 조사 착수",
+          "topicKey": "us-battery-import-probe-20261212",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "미국 상무부가 수입 배터리와 에너지 저장장치에 대한 국가안보 조사에 착수했다고 밝혔습니다.",
+          "whyItMatters": "외국 공급망의 역할을 살피는 조사로, 결과에 따라 추가 관세의 근거가 될 수 있습니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "구속영장을 신청"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "서울 중부경찰서는 약수역 사거리에서 보행자를 친 60대 운전자에 대해 12일 구속영장을 신청했습니다.",
+            "editionId": "2026-12-11-pm",
+            "storyId": "yaksu-crossing-crash-20261211"
+          },
+          "id": "yaksu-crash-warrant-20261212",
+          "keyFacts": {
+            "detail": "전날 사고로 보행자 2명이 숨졌고 1명이 다쳤습니다.",
+            "result": "서울 중부경찰서는 약수역 사거리에서 보행자를 친 60대 운전자에 대해 12일 구속영장을 신청했습니다."
+          },
+          "publishedAt": "2026-12-12T17:48:48+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/cms/2025/07/25/57/PCM20250725000057990_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-12T17:48:48+09:00",
+              "title": "'약수역사거리 2명 사망' 사고 낸 60대 남성에 구속영장 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261212042000004",
+              "verifiedAt": "2026-12-12T21:00:29.865878+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261212042000004",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 94,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "전날 사고로 보행자 2명이 숨졌고 1명이 다쳤습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/cms/2025/07/25/57/PCM20250725000057990_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-12T17:48:48+09:00",
+              "title": "'약수역사거리 2명 사망' 사고 낸 60대 남성에 구속영장 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261212042000004",
+              "verifiedAt": "2026-12-12T21:00:29.865878+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "서울 중부경찰서는 약수역 사거리에서 보행자를 친 60대 운전자에 대해 12일 구속영장을 신청했습니다.",
+            "전날 사고로 보행자 2명이 숨졌고 1명이 다쳤습니다."
+          ],
+          "timeline": {
+            "change": "서울 중부경찰서는 약수역 사거리에서 보행자를 친 60대 운전자에 대해 12일 구속영장을 신청했습니다.",
+            "eventDate": "2026-12-12",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "yaksu-crossing-crash-20261211",
+            "issueTitle": "서울 약수역 사거리 차량 돌진…3명 사상",
+            "stage": "보도"
+          },
+          "title": "경찰, 약수역 돌진 사고 운전자 구속영장 신청",
+          "topicKey": "yaksu-crossing-crash-20261211",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "서울 중부경찰서는 약수역 사거리에서 보행자를 친 60대 운전자에 대해 12일 구속영장을 신청했습니다.",
+          "whyItMatters": "전날 사고로 보행자 2명이 숨졌고 1명이 다쳤습니다."
+        },
+        {
+          "category": "사법",
+          "emphasis": [
+            "피의자 신분"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "내란 특수본이 YTN 민영화 과정에 정부가 부당하게 개입했다는 의혹과 관련해 강경성 전 산업부 2차관을 조사했습니다.",
+            "editionId": "2026-12-06-pm",
+            "storyId": "ytn-privatization-chu-questioned-20261206"
+          },
+          "id": "ytn-privatization-questioning-20261212",
+          "keyFacts": {
+            "detail": "경찰에 따르면 특수본은 11일 강 전 차관을 직권남용 등 혐의의 피의자 신분으로 불러 조사했습니다.",
+            "result": "내란 특수본이 YTN 민영화 과정에 정부가 부당하게 개입했다는 의혹과 관련해 강경성 전 산업부 2차관을 조사했습니다."
+          },
+          "publishedAt": "2026-12-12T12:53:50+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/photo/yna/YH/2026/10/12/PYH2026101206490001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-12T12:53:50+09:00",
+              "title": "내란특수본, 'YTN 민영화 부당개입 의혹' 강경성 전 차관 조사 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261212031300004",
+              "verifiedAt": "2026-12-12T21:00:29.938447+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261212031300004",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 93,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "경찰에 따르면 특수본은 11일 강 전 차관을 직권남용 등 혐의의 피의자 신분으로 불러 조사했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/photo/yna/YH/2026/10/12/PYH2026101206490001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-12T12:53:50+09:00",
+              "title": "내란특수본, 'YTN 민영화 부당개입 의혹' 강경성 전 차관 조사 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261212031300004",
+              "verifiedAt": "2026-12-12T21:00:29.938447+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "내란 특수본이 YTN 민영화 과정에 정부가 부당하게 개입했다는 의혹과 관련해 강경성 전 산업부 2차관을 조사했습니다.",
+            "경찰에 따르면 특수본은 11일 강 전 차관을 직권남용 등 혐의의 피의자 신분으로 불러 조사했습니다."
+          ],
+          "timeline": {
+            "change": "내란 특수본이 YTN 민영화 과정에 정부가 부당하게 개입했다는 의혹과 관련해 강경성 전 산업부 2차관을 조사했습니다.",
+            "eventDate": "2026-12-11",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "ytn-privatization-chu-questioned-20261206",
+            "issueTitle": "특수본, YTN 민영화 의혹 관련 추경호 대구시장 조사",
+            "stage": "보도"
+          },
+          "title": "특수본, YTN 민영화 의혹 강경성 전 차관 조사",
+          "topicKey": "ytn-privatization-chu-questioned-20261206",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "내란 특수본이 YTN 민영화 과정에 정부가 부당하게 개입했다는 의혹과 관련해 강경성 전 산업부 2차관을 조사했습니다.",
+          "whyItMatters": "경찰에 따르면 특수본은 11일 강 전 차관을 직권남용 등 혐의의 피의자 신분으로 불러 조사했습니다."
+        }
+      ],
+      "timezone": "Asia/Seoul"
+    },
+    "operationId": "publish-news-2026-12-12-pm",
+    "schemaVersion": 1
+  },
+  "recordedAt": "2026-12-12T21:01:08.192367+09:00",
+  "result": {
+    "id": "2026-12-12-pm",
+    "operationId": "publish-news-2026-12-12-pm",
+    "recordedAt": "2026-12-12T21:01:08.192367+09:00",
+    "sha256": "504ec7bbf90ef380dc1653d8ea6e05e13917ac7c59b92801dc42a429251fa8b9",
+    "windowId": "2026-12-12-pm"
+  }
+}
