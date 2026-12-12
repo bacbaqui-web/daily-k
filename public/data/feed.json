@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-12",
-  "collectedAt": "2026-12-12T04:19:10.212283+00:00",
+  "collectedAt": "2026-12-12T04:21:26.212777+00:00",
   "windowEnd": "2026-12-12T13:19:09.883984+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -8714,7 +8714,7 @@
     }
   ],
   "partialCommentPosts": 5,
-  "candidateCount": 0,
+  "candidateCount": 22,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
@@ -8741,6 +8741,63 @@
   },
   "mode": "snapshot",
   "comicPosts": [
+    {
+      "id": "aagag-1676584-0",
+      "url": "https://aagag.com/issue/?idx=1676584",
+      "source": "애객",
+      "title": "AI 업계에서 속도 조절이 불가능한 이유.manhwa",
+      "publishedAt": "2026-12-12T13:14:38+09:00",
+      "content": [
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/LALwl.webp",
+          "alt": ""
+        }
+      ],
+      "images": [
+        "https://i.aagag.com/o/LALwl.webp"
+      ],
+      "videos": [],
+      "excerpt": "",
+      "reportedCommentCount": 4,
+      "commentsPartial": false,
+      "kCount": 9,
+      "commentCount": 4,
+      "laughingComments": 1,
+      "score": 9,
+      "kPerComment": 2.25,
+      "portalLinks": [],
+      "comments": [
+        {
+          "id": "9098391",
+          "text": "ㅋㅋㅋㅋㅋㅋ 조별과제가 실패하는 이유 ㅋㅋㅋ"
+        },
+        {
+          "id": "9098392",
+          "text": "조금 더 해도될거같은데??? 페이블 정도 수준이 소넷정도 가격에만 공급되면 좋겠음"
+        },
+        {
+          "id": "9098395",
+          "text": "서로 총 겨누고 '너부터 내려라' 시전중"
+        },
+        {
+          "id": "9098403",
+          "text": "속도 조절한게 이 정도 아닐까?"
+        }
+      ],
+      "commentsFetchedAt": "2026-12-12T13:21:13.783729+09:00",
+      "sourceTitles": [
+        "AI 업계에서 속도 조절이 불가능한 이유.manhwa",
+        "AI 업계에서 속도 조절이 불가능한 이유",
+        "AI 업계에서 속도 조절이 불가능한 이유.manhwa",
+        "AI 업계에서 속도 조절이 불가능한 이유.manhwa"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 4,
+      "sourceTitlesFetchedAt": "2026-12-12T04:21:26.131913+00:00",
+      "collectedAt": "2026-12-12T13:21:26.131931+09:00",
+      "firstPublishedAt": "2026-12-12T04:21:26.253232+00:00"
+    },
     {
       "id": "aagag-1676570-0",
       "url": "https://aagag.com/issue/?idx=1676570",
