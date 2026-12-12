@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-12",
-  "collectedAt": "2026-12-12T03:01:56.969691+00:00",
+  "collectedAt": "2026-12-12T03:03:20.899913+00:00",
   "windowEnd": "2026-12-12T12:01:56.845701+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -9330,7 +9330,7 @@
     }
   ],
   "partialCommentPosts": 5,
-  "candidateCount": 0,
+  "candidateCount": 22,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
@@ -9357,6 +9357,65 @@
   },
   "mode": "snapshot",
   "comicPosts": [
+    {
+      "id": "aagag-1676567-0",
+      "url": "https://aagag.com/issue/?idx=1676567",
+      "source": "애객",
+      "title": "갑자기 단칸방 빼고 버스 사서 여행을 가자는 삼남매 아빠.manhwa",
+      "publishedAt": "2026-12-12T11:54:15+09:00",
+      "content": [
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/LAL9e.webp",
+          "alt": ""
+        }
+      ],
+      "images": [
+        "https://i.aagag.com/o/LAL9e.webp"
+      ],
+      "videos": [],
+      "excerpt": "",
+      "reportedCommentCount": 4,
+      "commentsPartial": false,
+      "kCount": 0,
+      "commentCount": 4,
+      "laughingComments": 0,
+      "score": 0,
+      "kPerComment": 0.0,
+      "portalLinks": [],
+      "comments": [
+        {
+          "id": "9098138",
+          "text": "마지막 기억을 남겨주고 싶으셨구나"
+        },
+        {
+          "id": "9098144",
+          "text": "암 정복 시급!!"
+        },
+        {
+          "id": "9098145",
+          "text": "췌장암은 못산다 ㅠㅠㅠ"
+        },
+        {
+          "id": "9098147",
+          "text": "아빠도 애들 냅두고 마음이 얼마나 안타까웠을까 싶다 부모들은 다 애들때메 집에 돌아가야 한다고 하던데"
+        }
+      ],
+      "commentsFetchedAt": "2026-12-12T12:03:14.766085+09:00",
+      "sourceTitles": [
+        "갑자기 단칸방 빼고 버스 사서 여행을 가자는 삼남매 아빠.manhwa",
+        "아빠는 마을버스 운전기사 셨다.",
+        "갑자기 단칸방 빼고 버스 사서 여행을 가자는 삼남매 아빠.manhwa",
+        "아빠는 마을버스 운전기사 셨다.",
+        "아빠는 마을버스 운전기사였다",
+        "아빠는 마을버스 운전기사였다"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 6,
+      "sourceTitlesFetchedAt": "2026-12-12T03:03:20.816447+00:00",
+      "collectedAt": "2026-12-12T12:03:20.816465+09:00",
+      "firstPublishedAt": "2026-12-12T03:03:20.936242+00:00"
+    },
     {
       "id": "aagag-1676509-0",
       "url": "https://aagag.com/issue/?idx=1676509",
