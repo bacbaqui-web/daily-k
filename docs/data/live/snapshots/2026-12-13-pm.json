@@ -1,0 +1,603 @@
+{
+  "activatedAt": "2026-10-09T12:20:40.979182+09:00",
+  "channel": "news",
+  "checks": [],
+  "empty": false,
+  "finalizedAt": "2026-12-13T21:00:29.167474+09:00",
+  "id": "2026-12-13-pm",
+  "items": [],
+  "news": {
+    "brief": {
+      "cutoffAt": "2026-12-13T21:00:00+09:00",
+      "date": "2026-12-13",
+      "edition": "pm",
+      "events": [],
+      "generatedAt": "2026-12-13T21:00:28.567488+09:00",
+      "generationMode": "codex-cli",
+      "id": "2026-12-13-pm",
+      "intro": "12월 13일 저녁 주요 뉴스입니다.",
+      "keywords": [
+        "미국 하원",
+        "세르비아 공장 폭발",
+        "부동산 투기",
+        "G20"
+      ],
+      "overview": [
+        "미국 하원 마지막 결선투표 결과가 나오면서 새 의석 구도가 드러났습니다. 세르비아 공장 폭발 피해 규모는 더 커졌습니다.",
+        "이재명 대통령은 불법 부동산 투기 전담기구 설치 방침을 밝혔고, G20 참석을 위해 출국했습니다."
+      ],
+      "schemaVersion": 1,
+      "stories": [
+        {
+          "category": "국제",
+          "emphasis": [
+            "민주당 260석"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "576db608b9c3647774682c560e9e4dd5e0dd276dbcd42f00764af45867068a4c",
+          "id": "us-midterm-final-races-20261213",
+          "keyFacts": {
+            "detail": "예측대로 확정되면 내년 1월 출범하는 하원은 민주당 260석, 공화당 175석이 됩니다.",
+            "result": "CBS는 루이지애나주 연방하원 결선투표 두 곳에서 공화당 후보가 모두 승리할 것으로 예측했습니다."
+          },
+          "publishedAt": "2026-12-13T15:50:00+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/reuters/2026/12/13/PRU20261213168901009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-13T15:50:00+09:00",
+              "title": "美중간선거 마무리…하원 민주 260석 vs 공화 175석 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261213037100009",
+              "verifiedAt": "2026-12-13T21:00:28.467236+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261213037100009",
+          "score": 95.5,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 100,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "예측대로 확정되면 내년 1월 출범하는 하원은 민주당 260석, 공화당 175석이 됩니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/reuters/2026/12/13/PRU20261213168901009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-13T15:50:00+09:00",
+              "title": "美중간선거 마무리…하원 민주 260석 vs 공화 175석 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261213037100009",
+              "verifiedAt": "2026-12-13T21:00:28.467236+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "CBS는 루이지애나주 연방하원 결선투표 두 곳에서 공화당 후보가 모두 승리할 것으로 예측했습니다.",
+            "예측대로 확정되면 내년 1월 출범하는 하원은 민주당 260석, 공화당 175석이 됩니다."
+          ],
+          "timeline": {
+            "change": "CBS는 루이지애나주 연방하원 결선투표 두 곳에서 공화당 후보가 모두 승리할 것으로 예측했습니다.",
+            "eventDate": "2026-12-12",
+            "eventEndDate": null,
+            "eventTimezone": "America/Chicago",
+            "issueId": "us-midterm-final-races-20261213",
+            "issueTitle": "미 하원 민주 260석·공화 175석 전망",
+            "stage": "보도"
+          },
+          "title": "미 하원 민주 260석·공화 175석 전망",
+          "topicKey": "us-midterm-final-races-20261213",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "CBS는 루이지애나주 연방하원 결선투표 두 곳에서 공화당 후보가 모두 승리할 것으로 예측했습니다.",
+          "whyItMatters": "예측대로 확정되면 내년 1월 출범하는 하원은 민주당 260석, 공화당 175석이 됩니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "최소 11명"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "382393d03fc6af62aa725120dca7cbc25d128609f38523a9fdc07a89e9455634",
+          "followUp": {
+            "delta": "세르비아 총리 대행은 공장 폭발 이후 1,772명이 병원에서 치료받고 있다고 밝혔습니다.",
+            "editionId": "2026-12-12-pm",
+            "storyId": "serbia-factory-explosion-20261212"
+          },
+          "id": "serbia-explosion-toll-20261213",
+          "keyFacts": {
+            "detail": "사망자는 최소 11명입니다. 세르비아는 사흘간 국가 애도 기간을 정했습니다.",
+            "result": "세르비아 총리 대행은 공장 폭발 이후 1,772명이 병원에서 치료받고 있다고 밝혔습니다."
+          },
+          "publishedAt": "2026-12-13T19:05:41+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/photo/reuters/2026/12/12/PRU20261212219301009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-13T19:05:41+09:00",
+              "title": "세르비아 폭발 부상자 1천700여명으로 늘어…사흘간 국가 애도 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261213045600108",
+              "verifiedAt": "2026-12-13T21:00:28.379991+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261213045600108",
+          "score": 95.15,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 99,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "사망자는 최소 11명입니다. 세르비아는 사흘간 국가 애도 기간을 정했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/photo/reuters/2026/12/12/PRU20261212219301009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-13T19:05:41+09:00",
+              "title": "세르비아 폭발 부상자 1천700여명으로 늘어…사흘간 국가 애도 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261213045600108",
+              "verifiedAt": "2026-12-13T21:00:28.379991+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "세르비아 총리 대행은 공장 폭발 이후 1,772명이 병원에서 치료받고 있다고 밝혔습니다.",
+            "사망자는 최소 11명입니다. 세르비아는 사흘간 국가 애도 기간을 정했습니다."
+          ],
+          "timeline": {
+            "change": "세르비아 총리 대행은 공장 폭발 이후 1,772명이 병원에서 치료받고 있다고 밝혔습니다.",
+            "eventDate": "2026-12-13",
+            "eventEndDate": null,
+            "eventTimezone": "Europe/Belgrade",
+            "issueId": "serbia-factory-explosion-20261212",
+            "issueTitle": "세르비아 공장 폭발로 700여 명 부상",
+            "stage": "보도"
+          },
+          "title": "세르비아 공장 폭발, 사망 최소 11명·치료 1,772명",
+          "topicKey": "serbia-factory-explosion-20261212",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "세르비아 총리 대행은 공장 폭발 이후 1,772명이 병원에서 치료받고 있다고 밝혔습니다.",
+          "whyItMatters": "사망자는 최소 11명입니다. 세르비아는 사흘간 국가 애도 기간을 정했습니다."
+        },
+        {
+          "category": "정치",
+          "emphasis": [
+            "전담기구를 설치"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "d0faa2b3b4c98fffdeb5396aa44e8524ad982ad0cfbfe102ad6d41aab7315c1d",
+          "id": "property-speculation-task-force-20261213",
+          "keyFacts": {
+            "detail": "정식 기구를 설치하기 전에도 전담팀을 꾸려 운영하겠다고 설명했습니다.",
+            "result": "이재명 대통령은 13일 불법 부동산 투기를 조사하고 처벌할 전담기구를 설치하겠다고 밝혔습니다."
+          },
+          "publishedAt": "2026-12-13T15:09:23+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/photo/yna/YH/2026/12/09/PYH2026120918590001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-13T15:09:23+09:00",
+              "title": "李대통령 \"모든 불법투기 형사처벌 등 엄벌…전담기구 설치\"(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261213016651001",
+              "verifiedAt": "2026-12-13T21:00:28.565765+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261213016651001",
+          "score": 94.8,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 98,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "정식 기구를 설치하기 전에도 전담팀을 꾸려 운영하겠다고 설명했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/photo/yna/YH/2026/12/09/PYH2026120918590001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-13T15:09:23+09:00",
+              "title": "李대통령 \"모든 불법투기 형사처벌 등 엄벌…전담기구 설치\"(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261213016651001",
+              "verifiedAt": "2026-12-13T21:00:28.565765+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "이재명 대통령은 13일 불법 부동산 투기를 조사하고 처벌할 전담기구를 설치하겠다고 밝혔습니다.",
+            "정식 기구를 설치하기 전에도 전담팀을 꾸려 운영하겠다고 설명했습니다."
+          ],
+          "timeline": {
+            "change": "이재명 대통령은 13일 불법 부동산 투기를 조사하고 처벌할 전담기구를 설치하겠다고 밝혔습니다.",
+            "eventDate": "2026-12-13",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "property-speculation-task-force-20261213",
+            "issueTitle": "이 대통령, 불법 부동산 투기 전담기구 설치 방침",
+            "stage": "보도"
+          },
+          "title": "이 대통령, 불법 부동산 투기 전담기구 설치 방침",
+          "topicKey": "property-speculation-task-force-20261213",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "이재명 대통령은 13일 불법 부동산 투기를 조사하고 처벌할 전담기구를 설치하겠다고 밝혔습니다.",
+          "whyItMatters": "정식 기구를 설치하기 전에도 전담팀을 꾸려 운영하겠다고 설명했습니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "무역법 301조 조사 보고서"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "0e5e89259f302895fc192ea96b8d0509538bd8e59fd1b7c5f930c5b06bd3f087",
+          "id": "us-mexico-section301-20261213",
+          "keyFacts": {
+            "detail": "조사 결과는 추가 관세 등 후속 조치의 근거가 될 수 있습니다.",
+            "result": "미국 무역대표부는 무역법 301조 조사 보고서에서 멕시코의 과잉생산을 초래하는 정책이 미국 통상에 부담을 준다고 판단했습니다."
+          },
+          "publishedAt": "2026-12-13T20:11:43+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/etc/epa/2026/01/28/PEP20260128063201009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-13T20:11:43+09:00",
+              "title": "美, G20 앞두고 멕시코에 301조 카드…\"구조적 과잉생산\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261213048700009",
+              "verifiedAt": "2026-12-13T21:00:28.466389+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261213048700009",
+          "score": 94.45,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 97,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "조사 결과는 추가 관세 등 후속 조치의 근거가 될 수 있습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/etc/epa/2026/01/28/PEP20260128063201009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-13T20:11:43+09:00",
+              "title": "美, G20 앞두고 멕시코에 301조 카드…\"구조적 과잉생산\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261213048700009",
+              "verifiedAt": "2026-12-13T21:00:28.466389+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "미국 무역대표부는 무역법 301조 조사 보고서에서 멕시코의 과잉생산을 초래하는 정책이 미국 통상에 부담을 준다고 판단했습니다.",
+            "조사 결과는 추가 관세 등 후속 조치의 근거가 될 수 있습니다."
+          ],
+          "timeline": {
+            "change": "미국 무역대표부는 무역법 301조 조사 보고서에서 멕시코의 과잉생산을 초래하는 정책이 미국 통상에 부담을 준다고 판단했습니다.",
+            "eventDate": "2026-12-11",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "us-mexico-section301-20261213",
+            "issueTitle": "미 무역대표부, 멕시코 과잉생산 정책 지목",
+            "stage": "보도"
+          },
+          "title": "미 무역대표부, 멕시코 과잉생산 정책 지목",
+          "topicKey": "us-mexico-section301-20261213",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "미국 무역대표부는 무역법 301조 조사 보고서에서 멕시코의 과잉생산을 초래하는 정책이 미국 통상에 부담을 준다고 판단했습니다.",
+          "whyItMatters": "조사 결과는 추가 관세 등 후속 조치의 근거가 될 수 있습니다."
+        },
+        {
+          "category": "외교",
+          "emphasis": [
+            "서울공항에서 출국"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "51dc587e820a3a2c5778fee483985ad343bc06a02ff5821747537d7526425dd7",
+          "followUp": {
+            "delta": "이재명 대통령이 13일 마이애미 G20 정상회의 참석을 위해 서울공항에서 출국했습니다.",
+            "editionId": "2026-12-10-pm",
+            "storyId": "president-g20-trip-20261210"
+          },
+          "id": "president-g20-departed-20261213",
+          "keyFacts": {
+            "detail": "현지시간 14일부터 이틀간 정상회의에 참석하고 이후 페루를 방문할 예정입니다.",
+            "result": "이재명 대통령이 13일 마이애미 G20 정상회의 참석을 위해 서울공항에서 출국했습니다."
+          },
+          "publishedAt": "2026-12-13T16:40:00+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/yna/YH/2026/12/13/PYH2026121307970001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-13T16:40:00+09:00",
+              "title": "李대통령, G20 참석차 미국으로 출국…한미정상회담 성사 주목 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261213027800001",
+              "verifiedAt": "2026-12-13T21:00:28.366202+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261213027800001",
+          "score": 94.1,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 96,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "현지시간 14일부터 이틀간 정상회의에 참석하고 이후 페루를 방문할 예정입니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/yna/YH/2026/12/13/PYH2026121307970001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-13T16:40:00+09:00",
+              "title": "李대통령, G20 참석차 미국으로 출국…한미정상회담 성사 주목 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261213027800001",
+              "verifiedAt": "2026-12-13T21:00:28.366202+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "이재명 대통령이 13일 마이애미 G20 정상회의 참석을 위해 서울공항에서 출국했습니다.",
+            "현지시간 14일부터 이틀간 정상회의에 참석하고 이후 페루를 방문할 예정입니다."
+          ],
+          "timeline": {
+            "change": "이재명 대통령이 13일 마이애미 G20 정상회의 참석을 위해 서울공항에서 출국했습니다.",
+            "eventDate": "2026-12-13",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "president-g20-trip-20261210",
+            "issueTitle": "이 대통령, 13~19일 순방…미국 G20 참석 후 페루 방문",
+            "stage": "보도"
+          },
+          "title": "이 대통령, G20 참석차 미국·페루 순방 출발",
+          "topicKey": "president-g20-trip-20261210",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "이재명 대통령이 13일 마이애미 G20 정상회의 참석을 위해 서울공항에서 출국했습니다.",
+          "whyItMatters": "현지시간 14일부터 이틀간 정상회의에 참석하고 이후 페루를 방문할 예정입니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "구속영장을 발부"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "2479c80a5c177d6c89ee29f1f182bc2627ece810227b22b853106356c7ba56d5",
+          "followUp": {
+            "delta": "서울중앙지법이 약수역 차량 돌진으로 보행자 2명을 숨지게 한 혐의를 받는 운전자에게 구속영장을 발부했습니다.",
+            "editionId": "2026-12-12-pm",
+            "storyId": "yaksu-crash-warrant-20261212"
+          },
+          "id": "yaksu-crash-detention-20261213",
+          "keyFacts": {
+            "detail": "법원은 도주 우려를 이유로 들었습니다.",
+            "result": "서울중앙지법이 약수역 차량 돌진으로 보행자 2명을 숨지게 한 혐의를 받는 운전자에게 구속영장을 발부했습니다."
+          },
+          "publishedAt": "2026-12-13T16:29:35+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/yna/YH/2026/12/13/PYH2026121305100001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-13T16:29:35+09:00",
+              "title": "'3명 사상' 약수역 돌진 60대 운전자 구속…\"도주 우려\"(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261213031951004",
+              "verifiedAt": "2026-12-13T21:00:28.467643+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261213031951004",
+          "score": 93.75,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 95,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "법원은 도주 우려를 이유로 들었습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/yna/YH/2026/12/13/PYH2026121305100001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-13T16:29:35+09:00",
+              "title": "'3명 사상' 약수역 돌진 60대 운전자 구속…\"도주 우려\"(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261213031951004",
+              "verifiedAt": "2026-12-13T21:00:28.467643+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "서울중앙지법이 약수역 차량 돌진으로 보행자 2명을 숨지게 한 혐의를 받는 운전자에게 구속영장을 발부했습니다.",
+            "법원은 도주 우려를 이유로 들었습니다."
+          ],
+          "timeline": {
+            "change": "서울중앙지법이 약수역 차량 돌진으로 보행자 2명을 숨지게 한 혐의를 받는 운전자에게 구속영장을 발부했습니다.",
+            "eventDate": "2026-12-13",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "yaksu-crossing-crash-20261211",
+            "issueTitle": "서울 약수역 사거리 차량 돌진…3명 사상",
+            "stage": "보도"
+          },
+          "title": "약수역 차량 돌진 사고 운전자 구속",
+          "topicKey": "yaksu-crossing-crash-20261211",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "서울중앙지법이 약수역 차량 돌진으로 보행자 2명을 숨지게 한 혐의를 받는 운전자에게 구속영장을 발부했습니다.",
+          "whyItMatters": "법원은 도주 우려를 이유로 들었습니다."
+        },
+        {
+          "category": "산업",
+          "emphasis": [
+            "약 3천억 원"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "42a7c1850269c117fda4a7781d89c7a9e71cb451f4122a6bb996b67fe7e56811",
+          "id": "samsung-rebellions-review-20261213",
+          "keyFacts": {
+            "detail": "업계에서 거론되는 투자 규모는 약 3천억 원입니다.",
+            "result": "연합뉴스는 삼성전자가 미국 법인을 통해 국내 AI 반도체 설계기업 리벨리온에 투자하는 방안을 논의 중이라고 보도했습니다."
+          },
+          "publishedAt": "2026-12-13T14:19:58+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/cms/2026/07/21/14/PCM20260721000114073_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-13T14:19:58+09:00",
+              "title": "삼성전자, 국내 AI반도체 설계기업 리벨리온에 지분 투자 검토 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261213032100003",
+              "verifiedAt": "2026-12-13T21:00:28.466905+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261213032100003",
+          "score": 93.4,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 94,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "업계에서 거론되는 투자 규모는 약 3천억 원입니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/cms/2026/07/21/14/PCM20260721000114073_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-13T14:19:58+09:00",
+              "title": "삼성전자, 국내 AI반도체 설계기업 리벨리온에 지분 투자 검토 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261213032100003",
+              "verifiedAt": "2026-12-13T21:00:28.466905+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "연합뉴스는 삼성전자가 미국 법인을 통해 국내 AI 반도체 설계기업 리벨리온에 투자하는 방안을 논의 중이라고 보도했습니다.",
+            "업계에서 거론되는 투자 규모는 약 3천억 원입니다."
+          ],
+          "timeline": {
+            "change": "연합뉴스는 삼성전자가 미국 법인을 통해 국내 AI 반도체 설계기업 리벨리온에 투자하는 방안을 논의 중이라고 보도했습니다.",
+            "eventDate": "2026-12-13",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "samsung-rebellions-review-20261213",
+            "issueTitle": "삼성전자, 리벨리온 지분 투자 검토 보도",
+            "stage": "보도"
+          },
+          "title": "삼성전자, 리벨리온 지분 투자 검토 보도",
+          "topicKey": "samsung-rebellions-review-20261213",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "연합뉴스는 삼성전자가 미국 법인을 통해 국내 AI 반도체 설계기업 리벨리온에 투자하는 방안을 논의 중이라고 보도했습니다.",
+          "whyItMatters": "업계에서 거론되는 투자 규모는 약 3천억 원입니다."
+        },
+        {
+          "category": "스포츠",
+          "emphasis": [
+            "2대 0"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "baceabc87eeda8da838d5f41b3cc20daeefd1d6bd7e50eef08b732f19cadd703",
+          "id": "bwf-mens-doubles-title-20261213",
+          "keyFacts": {
+            "detail": "지난해에 이어 같은 대회 남자복식 정상에 올라 타이틀 방어에 성공했습니다.",
+            "result": "서승재·김원호가 항저우에서 열린 월드투어 파이널스 남자복식 결승에서 중국의 천보양·류이 조를 2대 0으로 이겼습니다."
+          },
+          "publishedAt": "2026-12-13T17:08:32+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/yna/YH/2026/12/13/PYH2026121308110001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-13T17:08:32+09:00",
+              "title": "'세계 최강'의 귀환…배드민턴 서승재·김원호, 왕중왕전 2연패 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261213040500007",
+              "verifiedAt": "2026-12-13T21:00:28.465913+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261213040500007",
+          "score": 93.05,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 93,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "지난해에 이어 같은 대회 남자복식 정상에 올라 타이틀 방어에 성공했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/yna/YH/2026/12/13/PYH2026121308110001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-13T17:08:32+09:00",
+              "title": "'세계 최강'의 귀환…배드민턴 서승재·김원호, 왕중왕전 2연패 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261213040500007",
+              "verifiedAt": "2026-12-13T21:00:28.465913+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "서승재·김원호가 항저우에서 열린 월드투어 파이널스 남자복식 결승에서 중국의 천보양·류이 조를 2대 0으로 이겼습니다.",
+            "지난해에 이어 같은 대회 남자복식 정상에 올라 타이틀 방어에 성공했습니다."
+          ],
+          "timeline": {
+            "change": "서승재·김원호가 항저우에서 열린 월드투어 파이널스 남자복식 결승에서 중국의 천보양·류이 조를 2대 0으로 이겼습니다.",
+            "eventDate": "2026-12-13",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Shanghai",
+            "issueId": "bwf-mens-doubles-title-20261213",
+            "issueTitle": "서승재·김원호, 배드민턴 월드투어 파이널스 2연패",
+            "stage": "보도"
+          },
+          "title": "서승재·김원호, 배드민턴 월드투어 파이널스 2연패",
+          "topicKey": "bwf-mens-doubles-title-20261213",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "서승재·김원호가 항저우에서 열린 월드투어 파이널스 남자복식 결승에서 중국의 천보양·류이 조를 2대 0으로 이겼습니다.",
+          "whyItMatters": "지난해에 이어 같은 대회 남자복식 정상에 올라 타이틀 방어에 성공했습니다."
+        }
+      ],
+      "timezone": "Asia/Seoul"
+    },
+    "recordedAt": "2026-12-13T21:00:29.167474+09:00",
+    "revision": 1
+  },
+  "newsInputSha256": "b9dcae67dff1ee18bfba6bcd75063794a52eb0a0bbd8957daa4b2162ddc73c9b",
+  "opensAt": "2026-12-13T09:00:00+09:00",
+  "publicationMode": "single-run",
+  "scheduledFor": "2026-12-13T21:00:00+09:00",
+  "schemaVersion": 1,
+  "status": "finalized",
+  "timezone": "Asia/Seoul"
+}

@@ -45,10 +45,63 @@
       "supersededBy": [],
       "title": "세르비아 공장 폭발로 700여 명 부상",
       "uncertainty": "후속 발표를 확인할 필요가 있습니다."
+    },
+    {
+      "briefingPath": "2026-12-13/pm.json",
+      "category": "국제",
+      "change": "세르비아 총리 대행은 공장 폭발 이후 1,772명이 병원에서 치료받고 있다고 밝혔습니다.",
+      "correctionOf": null,
+      "coveredAt": "2026-12-13T21:00:28.567488+09:00",
+      "coveredOn": "2026-12-13",
+      "edition": "pm",
+      "editionDate": "2026-12-13",
+      "editionId": "2026-12-13-pm",
+      "eventAt": null,
+      "eventDate": "2026-12-13",
+      "eventEndDate": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "eventTimezone": "Europe/Belgrade",
+      "followUp": {
+        "delta": "세르비아 총리 대행은 공장 폭발 이후 1,772명이 병원에서 치료받고 있다고 밝혔습니다.",
+        "editionId": "2026-12-12-pm",
+        "storyId": "serbia-factory-explosion-20261212"
+      },
+      "id": "2026-12-13-pm/serbia-explosion-toll-20261213",
+      "keyFacts": {
+        "detail": "사망자는 최소 11명입니다. 세르비아는 사흘간 국가 애도 기간을 정했습니다.",
+        "result": "세르비아 총리 대행은 공장 폭발 이후 1,772명이 병원에서 치료받고 있다고 밝혔습니다."
+      },
+      "previous": {
+        "editionId": "2026-12-12-pm",
+        "storyId": "serbia-factory-explosion-20261212"
+      },
+      "publishedAt": "2026-12-13T19:05:41+09:00",
+      "sources": [
+        {
+          "imageUrl": "https://img4.yna.co.kr/photo/reuters/2026/12/12/PRU20261212219301009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-13T19:05:41+09:00",
+          "title": "세르비아 폭발 부상자 1천700여명으로 늘어…사흘간 국가 애도 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261213045600108",
+          "verifiedAt": "2026-12-13T21:00:28.379991+09:00"
+        }
+      ],
+      "stage": "보도",
+      "status": "보도",
+      "storyId": "serbia-explosion-toll-20261213",
+      "summary": [
+        "세르비아 총리 대행은 공장 폭발 이후 1,772명이 병원에서 치료받고 있다고 밝혔습니다.",
+        "사망자는 최소 11명입니다. 세르비아는 사흘간 국가 애도 기간을 정했습니다."
+      ],
+      "supersededBy": [],
+      "title": "세르비아 공장 폭발, 사망 최소 11명·치료 1,772명",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다."
     }
   ],
   "id": "serbia-factory-explosion-20261212",
   "schemaVersion": 1,
   "title": "세르비아 공장 폭발로 700여 명 부상",
-  "updatedAt": "2026-12-13T09:01:53.809526+09:00"
+  "updatedAt": "2026-12-13T21:00:28.567488+09:00"
 }
