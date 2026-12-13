@@ -1,0 +1,596 @@
+{
+  "activatedAt": "2026-10-09T12:20:40.979182+09:00",
+  "channel": "news",
+  "checks": [],
+  "empty": false,
+  "finalizedAt": "2026-12-13T09:03:41.511158+09:00",
+  "id": "2026-12-13-am",
+  "items": [],
+  "news": {
+    "brief": {
+      "cutoffAt": "2026-12-13T09:00:00+09:00",
+      "date": "2026-12-13",
+      "edition": "am",
+      "events": [],
+      "generatedAt": "2026-12-13T09:01:53.809526+09:00",
+      "generationMode": "codex-cli",
+      "id": "2026-12-13-am",
+      "intro": "12월 13일 아침 주요 뉴스입니다.",
+      "keywords": [
+        "G20",
+        "캐나다·인도 무역",
+        "오픈AI",
+        "강원 대설"
+      ],
+      "overview": [
+        "백악관이 G20 정상회의 뒤 미중 정상의 별도 만찬 일정을 공개했습니다. 캐나다와 인도는 무역협정 협상을 마무리했습니다.",
+        "오픈AI의 기업공개 추진과 구글의 데이터 업체 계약 중단이 보도됐습니다. 강원 산지에는 15일까지 많은 눈이 예보됐습니다."
+      ],
+      "schemaVersion": 1,
+      "stories": [
+        {
+          "category": "외교",
+          "emphasis": [
+            "별도 만찬"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "58dc99bc37ce6f4eaa1ae54f6e44bec3e30af7218c21f5f29bd74668c2667b1c",
+          "id": "trump-xi-g20-dinner-20261213",
+          "keyFacts": {
+            "detail": "백악관은 지난달 선전에서 열린 APEC 오찬에 대한 답례이며 별도 발표는 예상하지 않는다고 설명했습니다.",
+            "result": "백악관이 트럼프 대통령과 시진핑 중국 국가주석이 현지시간 15일 G20 정상회의 뒤 별도 만찬을 한다고 밝혔습니다."
+          },
+          "publishedAt": "2026-12-13T03:11:31+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/reuters/2026/12/13/PRU20261213021001009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-13T03:11:31+09:00",
+              "title": "트럼프, G20서 15일 시진핑과 만찬…백악관 \"별도 발표 없다\"(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261213000551071",
+              "verifiedAt": "2026-12-13T09:01:45.685237+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261213000551071",
+          "score": 95.5,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 100,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "백악관은 지난달 선전에서 열린 APEC 오찬에 대한 답례이며 별도 발표는 예상하지 않는다고 설명했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/reuters/2026/12/13/PRU20261213021001009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-13T03:11:31+09:00",
+              "title": "트럼프, G20서 15일 시진핑과 만찬…백악관 \"별도 발표 없다\"(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261213000551071",
+              "verifiedAt": "2026-12-13T09:01:45.685237+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "백악관이 트럼프 대통령과 시진핑 중국 국가주석이 현지시간 15일 G20 정상회의 뒤 별도 만찬을 한다고 밝혔습니다.",
+            "백악관은 지난달 선전에서 열린 APEC 오찬에 대한 답례이며 별도 발표는 예상하지 않는다고 설명했습니다."
+          ],
+          "timeline": {
+            "change": "백악관이 트럼프 대통령과 시진핑 중국 국가주석이 현지시간 15일 G20 정상회의 뒤 별도 만찬을 한다고 밝혔습니다.",
+            "eventDate": "2026-12-12",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "trump-xi-g20-dinner-20261213",
+            "issueTitle": "트럼프·시진핑, G20 뒤 별도 만찬",
+            "stage": "보도"
+          },
+          "title": "트럼프·시진핑, G20 뒤 별도 만찬",
+          "topicKey": "trump-xi-g20-dinner-20261213",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "백악관이 트럼프 대통령과 시진핑 중국 국가주석이 현지시간 15일 G20 정상회의 뒤 별도 만찬을 한다고 밝혔습니다.",
+          "whyItMatters": "백악관은 지난달 선전에서 열린 APEC 오찬에 대한 답례이며 별도 발표는 예상하지 않는다고 설명했습니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "95% 이상"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "17150a1019da6bf13ec12e927d3310e1456bfa9336b30677fc24fbd92596bf89",
+          "id": "canada-india-trade-deal-20261213",
+          "keyFacts": {
+            "detail": "양국 정상은 현지시간 12일 오타와에서 협상 결과를 발표했습니다.",
+            "result": "캐나다와 인도가 양국 교역의 95% 이상에 대해 관세를 낮추거나 없애는 무역협정 협상을 마무리했습니다."
+          },
+          "publishedAt": "2026-12-13T08:40:12+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/ap/2026/12/13/PAP20261213125001009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-13T08:40:12+09:00",
+              "title": "캐나다·인도, 교역 95% 이상 관세 인하·철폐…관계복원 본격화 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261213010600072",
+              "verifiedAt": "2026-12-13T09:01:45.874548+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261213010600072",
+          "score": 95.15,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 99,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "양국 정상은 현지시간 12일 오타와에서 협상 결과를 발표했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/ap/2026/12/13/PAP20261213125001009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-13T08:40:12+09:00",
+              "title": "캐나다·인도, 교역 95% 이상 관세 인하·철폐…관계복원 본격화 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261213010600072",
+              "verifiedAt": "2026-12-13T09:01:45.874548+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "캐나다와 인도가 양국 교역의 95% 이상에 대해 관세를 낮추거나 없애는 무역협정 협상을 마무리했습니다.",
+            "양국 정상은 현지시간 12일 오타와에서 협상 결과를 발표했습니다."
+          ],
+          "timeline": {
+            "change": "캐나다와 인도가 양국 교역의 95% 이상에 대해 관세를 낮추거나 없애는 무역협정 협상을 마무리했습니다.",
+            "eventDate": "2026-12-12",
+            "eventEndDate": null,
+            "eventTimezone": "America/Toronto",
+            "issueId": "canada-india-trade-deal-20261213",
+            "issueTitle": "캐나다·인도, 교역 95% 이상 관세 인하·철폐 협상 마무리",
+            "stage": "보도"
+          },
+          "title": "캐나다·인도, 교역 95% 이상 관세 인하·철폐 협상 마무리",
+          "topicKey": "canada-india-trade-deal-20261213",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "캐나다와 인도가 양국 교역의 95% 이상에 대해 관세를 낮추거나 없애는 무역협정 협상을 마무리했습니다.",
+          "whyItMatters": "양국 정상은 현지시간 12일 오타와에서 협상 결과를 발표했습니다."
+        },
+        {
+          "category": "산업",
+          "emphasis": [
+            "내년 상반기 기업공개"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "e1ed19e02f8764db7d2ff8a6f16efd345c89cdfb976945c44d4aab145477d3df",
+          "id": "openai-ipo-report-20261213",
+          "keyFacts": {
+            "detail": "매체는 복수의 소식통을 인용해 오픈AI가 내년 초를 목표로 준비 중이라고 전했습니다.",
+            "result": "비즈니스 인사이더는 오픈AI가 내년 상반기 기업공개를 추진하겠다는 방침을 업계에 공유했다고 보도했습니다."
+          },
+          "publishedAt": "2026-12-13T08:04:37+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/photo/reuters/2026/12/12/PRU20261212180101009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-13T08:04:37+09:00",
+              "title": "오픈AI, 매출 부진 속 내년 상반기 상장 추진…관련업계에 통지 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261213009000091",
+              "verifiedAt": "2026-12-13T09:01:45.838623+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261213009000091",
+          "score": 94.8,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 98,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "매체는 복수의 소식통을 인용해 오픈AI가 내년 초를 목표로 준비 중이라고 전했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/photo/reuters/2026/12/12/PRU20261212180101009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-13T08:04:37+09:00",
+              "title": "오픈AI, 매출 부진 속 내년 상반기 상장 추진…관련업계에 통지 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261213009000091",
+              "verifiedAt": "2026-12-13T09:01:45.838623+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "비즈니스 인사이더는 오픈AI가 내년 상반기 기업공개를 추진하겠다는 방침을 업계에 공유했다고 보도했습니다.",
+            "매체는 복수의 소식통을 인용해 오픈AI가 내년 초를 목표로 준비 중이라고 전했습니다."
+          ],
+          "timeline": {
+            "change": "비즈니스 인사이더는 오픈AI가 내년 상반기 기업공개를 추진하겠다는 방침을 업계에 공유했다고 보도했습니다.",
+            "eventDate": "2026-12-12",
+            "eventEndDate": null,
+            "eventTimezone": "America/Los_Angeles",
+            "issueId": "openai-ipo-report-20261213",
+            "issueTitle": "오픈AI, 내년 상반기 상장 추진 보도",
+            "stage": "보도"
+          },
+          "title": "오픈AI, 내년 상반기 상장 추진 보도",
+          "topicKey": "openai-ipo-report-20261213",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "비즈니스 인사이더는 오픈AI가 내년 상반기 기업공개를 추진하겠다는 방침을 업계에 공유했다고 보도했습니다.",
+          "whyItMatters": "매체는 복수의 소식통을 인용해 오픈AI가 내년 초를 목표로 준비 중이라고 전했습니다."
+        },
+        {
+          "category": "과학기술",
+          "emphasis": [
+            "계약을 중단"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "0671c8a145497ba56eb8c7d156fe403c760a6fc8ed133d41fbbb5b34f3a81ab4",
+          "id": "google-mercor-contract-20261213",
+          "keyFacts": {
+            "detail": "머코어가 미국 AI 연구소의 학습 데이터를 중국 기업에 제공했다는 의혹이 제기된 뒤 나온 조치입니다.",
+            "result": "포브스는 구글이 AI 학습 데이터 수집·가공 업체 머코어와의 계약을 중단했다고 보도했습니다."
+          },
+          "publishedAt": "2026-12-13T06:16:35+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/reuters/2026/12/10/PRU20261210164801009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-13T06:16:35+09:00",
+              "title": "美데이터사 머코어, AI훈련데이터 中 판매논란…구글, 계약중단 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261213004500091",
+              "verifiedAt": "2026-12-13T09:01:45.684666+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261213004500091",
+          "score": 94.45,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 97,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "머코어가 미국 AI 연구소의 학습 데이터를 중국 기업에 제공했다는 의혹이 제기된 뒤 나온 조치입니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/reuters/2026/12/10/PRU20261210164801009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-13T06:16:35+09:00",
+              "title": "美데이터사 머코어, AI훈련데이터 中 판매논란…구글, 계약중단 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261213004500091",
+              "verifiedAt": "2026-12-13T09:01:45.684666+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "포브스는 구글이 AI 학습 데이터 수집·가공 업체 머코어와의 계약을 중단했다고 보도했습니다.",
+            "머코어가 미국 AI 연구소의 학습 데이터를 중국 기업에 제공했다는 의혹이 제기된 뒤 나온 조치입니다."
+          ],
+          "timeline": {
+            "change": "포브스는 구글이 AI 학습 데이터 수집·가공 업체 머코어와의 계약을 중단했다고 보도했습니다.",
+            "eventDate": "2026-12-12",
+            "eventEndDate": null,
+            "eventTimezone": "America/Los_Angeles",
+            "issueId": "google-mercor-contract-20261213",
+            "issueTitle": "구글, AI 데이터 업체 머코어와 계약 중단 보도",
+            "stage": "보도"
+          },
+          "title": "구글, AI 데이터 업체 머코어와 계약 중단 보도",
+          "topicKey": "google-mercor-contract-20261213",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "포브스는 구글이 AI 학습 데이터 수집·가공 업체 머코어와의 계약을 중단했다고 보도했습니다.",
+          "whyItMatters": "머코어가 미국 AI 연구소의 학습 데이터를 중국 기업에 제공했다는 의혹이 제기된 뒤 나온 조치입니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "40cm 이상"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "6b75549d031e80ccc7d0412d838f2c29ff68d4ae43f33b1f99c82bba58f4cc03",
+          "followUp": {
+            "delta": "기상청이 13~15일 강원 산지에 새로 10~30cm, 많은 곳은 40cm 이상 눈을 예보했습니다.",
+            "editionId": "2026-12-09-am",
+            "storyId": "gangwon-heavy-snow-outlook-20261209"
+          },
+          "id": "gangwon-snow-forecast-20261213",
+          "keyFacts": {
+            "detail": "15일까지 산지에는 10~30cm, 많은 곳에는 40cm 이상 눈이 쌓일 수 있습니다.",
+            "result": "기상청은 13일 늦은 오후부터 강원 산지에 비나 눈이 내릴 것으로 예보했습니다."
+          },
+          "publishedAt": "2026-12-13T06:51:14+09:00",
+          "relatedArticles": [
+            {
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-13T06:51:14+09:00",
+              "title": "강원 산지 모레까지 40㎝ 이상 폭설…\"시설물 피해 주의해야\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261213005700062",
+              "verifiedAt": "2026-12-13T09:01:53.808693+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261213005700062",
+          "score": 94.1,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 96,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "15일까지 산지에는 10~30cm, 많은 곳에는 40cm 이상 눈이 쌓일 수 있습니다.",
+          "sources": [
+            {
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-13T06:51:14+09:00",
+              "title": "강원 산지 모레까지 40㎝ 이상 폭설…\"시설물 피해 주의해야\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261213005700062",
+              "verifiedAt": "2026-12-13T09:01:53.808693+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "기상청은 13일 늦은 오후부터 강원 산지에 비나 눈이 내릴 것으로 예보했습니다.",
+            "15일까지 산지에는 10~30cm, 많은 곳에는 40cm 이상 눈이 쌓일 수 있습니다."
+          ],
+          "timeline": {
+            "change": "기상청은 13일 늦은 오후부터 강원 산지에 비나 눈이 내릴 것으로 예보했습니다.",
+            "eventDate": "2026-12-13",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "gangwon-heavy-snow-outlook-20261209",
+            "issueTitle": "강원 북부 산지, 11일까지 많은 곳 70cm 이상 눈 예보",
+            "stage": "보도"
+          },
+          "title": "강원 산지, 15일까지 많은 곳 40cm 이상 눈 예보",
+          "topicKey": "gangwon-heavy-snow-outlook-20261209",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "기상청은 13일 늦은 오후부터 강원 산지에 비나 눈이 내릴 것으로 예보했습니다.",
+          "whyItMatters": "15일까지 산지에는 10~30cm, 많은 곳에는 40cm 이상 눈이 쌓일 수 있습니다."
+        },
+        {
+          "category": "북한",
+          "emphasis": [
+            "국산화 비중"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "8547070290b9062fba49ac391b6b4eaebc29f8604751250bca34205ec9ee002c",
+          "followUp": {
+            "delta": "북한 조선중앙통신은 김정은 국무위원장이 12일 식료품 생산설비 공장을 방문했다고 13일 보도했습니다.",
+            "editionId": "2026-12-12-am",
+            "storyId": "north-korea-local-facilities-20261212"
+          },
+          "id": "north-korea-equipment-factory-20261213",
+          "keyFacts": {
+            "detail": "김 위원장은 지방 시설에 필요한 장비의 생산을 늘리고 국산화 비중을 높이라고 주문했습니다.",
+            "result": "북한 조선중앙통신은 김정은 국무위원장이 12일 식료품 생산설비 공장을 방문했다고 13일 보도했습니다."
+          },
+          "publishedAt": "2026-12-13T08:04:25+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/yna/YH/2026/12/13/PYH2026121301040004200_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-13T08:04:25+09:00",
+              "title": "김정은, 연이틀 경제행보…식료설비공장 찾아 \"국산화비중 늘려야\"(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261213006351504",
+              "verifiedAt": "2026-12-13T09:01:45.768625+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261213006351504",
+          "score": 93.75,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 95,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "김 위원장은 지방 시설에 필요한 장비의 생산을 늘리고 국산화 비중을 높이라고 주문했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/yna/YH/2026/12/13/PYH2026121301040004200_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-13T08:04:25+09:00",
+              "title": "김정은, 연이틀 경제행보…식료설비공장 찾아 \"국산화비중 늘려야\"(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261213006351504",
+              "verifiedAt": "2026-12-13T09:01:45.768625+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "북한 조선중앙통신은 김정은 국무위원장이 12일 식료품 생산설비 공장을 방문했다고 13일 보도했습니다.",
+            "김 위원장은 지방 시설에 필요한 장비의 생산을 늘리고 국산화 비중을 높이라고 주문했습니다."
+          ],
+          "timeline": {
+            "change": "북한 조선중앙통신은 김정은 국무위원장이 12일 식료품 생산설비 공장을 방문했다고 13일 보도했습니다.",
+            "eventDate": "2026-12-12",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Pyongyang",
+            "issueId": "north-korea-local-facilities-20261212",
+            "issueTitle": "김정은, 방중 후 첫 공개 일정으로 지방공장 준공식 참석",
+            "stage": "보도"
+          },
+          "title": "김정은, 식료품 설비공장 방문해 국산화 확대 주문",
+          "topicKey": "north-korea-local-facilities-20261212",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "북한 조선중앙통신은 김정은 국무위원장이 12일 식료품 생산설비 공장을 방문했다고 13일 보도했습니다.",
+          "whyItMatters": "김 위원장은 지방 시설에 필요한 장비의 생산을 늘리고 국산화 비중을 높이라고 주문했습니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "2명이 숨지고"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "21e3a0ef4fe13da2a40487b1bfd8a3256563d9eea6b9a08e102ffc3a74e7e01e",
+          "id": "gwangju-stabbing-investigation-20261213",
+          "keyFacts": {
+            "detail": "이 사건으로 2명이 숨지고 1명이 크게 다쳤습니다.",
+            "result": "광주 북부경찰서는 13일 지인들에게 흉기를 휘두른 혐의로 50대 남성을 붙잡아 조사 중입니다."
+          },
+          "publishedAt": "2026-12-13T07:38:27+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/cms/2024/06/04/86/PCM20240604000086990_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-13T07:38:27+09:00",
+              "title": "술자리서 지인에 흉기 휘두른 50대 검거…2명 사망·1명 중상 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261213007100054",
+              "verifiedAt": "2026-12-13T09:01:45.799763+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261213007100054",
+          "score": 93.4,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 94,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "이 사건으로 2명이 숨지고 1명이 크게 다쳤습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/cms/2024/06/04/86/PCM20240604000086990_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-13T07:38:27+09:00",
+              "title": "술자리서 지인에 흉기 휘두른 50대 검거…2명 사망·1명 중상 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261213007100054",
+              "verifiedAt": "2026-12-13T09:01:45.799763+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "광주 북부경찰서는 13일 지인들에게 흉기를 휘두른 혐의로 50대 남성을 붙잡아 조사 중입니다.",
+            "이 사건으로 2명이 숨지고 1명이 크게 다쳤습니다."
+          ],
+          "timeline": {
+            "change": "광주 북부경찰서는 13일 지인들에게 흉기를 휘두른 혐의로 50대 남성을 붙잡아 조사 중입니다.",
+            "eventDate": "2026-12-13",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "gwangju-stabbing-investigation-20261213",
+            "issueTitle": "광주 흉기 사건으로 2명 사망…경찰, 50대 조사",
+            "stage": "보도"
+          },
+          "title": "광주 흉기 사건으로 2명 사망…경찰, 50대 조사",
+          "topicKey": "gwangju-stabbing-investigation-20261213",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "광주 북부경찰서는 13일 지인들에게 흉기를 휘두른 혐의로 50대 남성을 붙잡아 조사 중입니다.",
+          "whyItMatters": "이 사건으로 2명이 숨지고 1명이 크게 다쳤습니다."
+        },
+        {
+          "category": "스포츠",
+          "emphasis": [
+            "2대 0 판정"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "450c136c72f195eeb828b8011c73e8e9ff84d8f001a75a81382483f700458708",
+          "id": "joshua-fury-boxing-20261213",
+          "keyFacts": {
+            "detail": "심판 3명 중 2명이 조슈아 우세, 1명이 무승부로 채점했습니다.",
+            "result": "앤서니 조슈아가 웨일스 카디프에서 열린 WBA 슈퍼 헤비급 타이틀전에서 타이슨 퓨리를 2대 0 판정으로 이겼습니다."
+          },
+          "publishedAt": "2026-12-13T08:06:35+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/ap/2026/12/12/PAP20261212106001009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-13T08:06:35+09:00",
+              "title": "복싱 헤비급 조슈아, 퓨리에게 판정승…주심마저 호통친 졸전 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261213009200007",
+              "verifiedAt": "2026-12-13T09:01:45.839473+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261213009200007",
+          "score": 93.05,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 93,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "심판 3명 중 2명이 조슈아 우세, 1명이 무승부로 채점했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/ap/2026/12/12/PAP20261212106001009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-13T08:06:35+09:00",
+              "title": "복싱 헤비급 조슈아, 퓨리에게 판정승…주심마저 호통친 졸전 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261213009200007",
+              "verifiedAt": "2026-12-13T09:01:45.839473+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "앤서니 조슈아가 웨일스 카디프에서 열린 WBA 슈퍼 헤비급 타이틀전에서 타이슨 퓨리를 2대 0 판정으로 이겼습니다.",
+            "심판 3명 중 2명이 조슈아 우세, 1명이 무승부로 채점했습니다."
+          ],
+          "timeline": {
+            "change": "앤서니 조슈아가 웨일스 카디프에서 열린 WBA 슈퍼 헤비급 타이틀전에서 타이슨 퓨리를 2대 0 판정으로 이겼습니다.",
+            "eventDate": "2026-12-12",
+            "eventEndDate": null,
+            "eventTimezone": "Europe/London",
+            "issueId": "joshua-fury-boxing-20261213",
+            "issueTitle": "앤서니 조슈아, 타이슨 퓨리에게 판정승",
+            "stage": "보도"
+          },
+          "title": "앤서니 조슈아, 타이슨 퓨리에게 판정승",
+          "topicKey": "joshua-fury-boxing-20261213",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "앤서니 조슈아가 웨일스 카디프에서 열린 WBA 슈퍼 헤비급 타이틀전에서 타이슨 퓨리를 2대 0 판정으로 이겼습니다.",
+          "whyItMatters": "심판 3명 중 2명이 조슈아 우세, 1명이 무승부로 채점했습니다."
+        }
+      ],
+      "timezone": "Asia/Seoul"
+    },
+    "recordedAt": "2026-12-13T09:03:41.511158+09:00",
+    "revision": 1
+  },
+  "newsInputSha256": "cd0be62aed87adfd021bca6c0beca4040e58a7ae4c56414a655b9495ce97c851",
+  "opensAt": "2026-12-12T21:00:00+09:00",
+  "publicationMode": "single-run",
+  "scheduledFor": "2026-12-13T09:00:00+09:00",
+  "schemaVersion": 1,
+  "status": "finalized",
+  "timezone": "Asia/Seoul"
+}
