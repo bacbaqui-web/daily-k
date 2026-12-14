@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-15",
-  "collectedAt": "2026-12-14T23:13:55.336762+00:00",
+  "collectedAt": "2026-12-14T23:17:43.985253+00:00",
   "windowEnd": "2026-12-15T08:13:54.963354+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -11680,7 +11680,7 @@
     }
   ],
   "partialCommentPosts": 4,
-  "candidateCount": 0,
+  "candidateCount": 22,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
@@ -11707,6 +11707,65 @@
   },
   "mode": "snapshot",
   "comicPosts": [
+    {
+      "id": "aagag-1677198-0",
+      "url": "https://aagag.com/issue/?idx=1677198",
+      "source": "애객",
+      "title": "누나의 부탁이 귀찮은 manhwa",
+      "publishedAt": "2026-12-15T08:06:54+09:00",
+      "content": [
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/L9Thj.webp",
+          "alt": ""
+        },
+        {
+          "type": "text",
+          "text": "순애"
+        }
+      ],
+      "images": [
+        "https://i.aagag.com/o/L9Thj.webp"
+      ],
+      "videos": [],
+      "excerpt": "순애",
+      "reportedCommentCount": 3,
+      "commentsPartial": false,
+      "kCount": 0,
+      "commentCount": 3,
+      "laughingComments": 0,
+      "score": 0,
+      "kPerComment": 0.0,
+      "portalLinks": [],
+      "comments": [
+        {
+          "id": "9109065",
+          "text": "아이 ㅆ팔"
+        },
+        {
+          "id": "9109088",
+          "text": "이 작가 가끔 옆 얼굴 그릴 때 입이 두 개가 됨"
+        },
+        {
+          "id": "9109117",
+          "text": "O-SSAK"
+        }
+      ],
+      "commentsFetchedAt": "2026-12-15T08:17:34.743015+09:00",
+      "sourceTitles": [
+        "근친이 곧 생활방식입니다.manhwa",
+        "누나의 부탁이 귀찮은 manhwa",
+        "근친이 곧 생활방식입니다.manhwa",
+        "사고방식 자체가 우리와는 다릅니다.manhwa",
+        "ㅇㅆㅇㅆ)누나의 부탁이 귀찮은 만화",
+        "ㅇㅆㅇㅆ)누나의 부탁이 귀찮은 만화"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 6,
+      "sourceTitlesFetchedAt": "2026-12-14T23:17:43.912143+00:00",
+      "collectedAt": "2026-12-15T08:17:43.912160+09:00",
+      "firstPublishedAt": "2026-12-14T23:17:44.026905+00:00"
+    },
     {
       "id": "aagag-104375-0",
       "url": "https://aagag.com/issue/?idx=104375",
