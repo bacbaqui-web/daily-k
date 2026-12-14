@@ -1,0 +1,581 @@
+{
+  "cutoffAt": "2026-12-14T21:00:00+09:00",
+  "date": "2026-12-14",
+  "edition": "pm",
+  "events": [],
+  "finalizedAt": "2026-12-14T21:05:25.116113+09:00",
+  "generatedAt": "2026-12-14T21:05:24.843473+09:00",
+  "generationMode": "codex-cli",
+  "id": "2026-12-14-pm",
+  "intro": "12월 14일 저녁 주요 뉴스입니다.",
+  "keywords": [
+    "이상민 상고심",
+    "장관 임명",
+    "메타 접속 장애",
+    "모두아이"
+  ],
+  "overview": [
+    "대법원이 이상민 전 장관의 징역 9년을 확정했습니다. 이재명 대통령은 한준호·강유정 장관을 임명했습니다.",
+    "메타 서비스 여러 곳에서 접속 장애가 발생했고, 정부와 민간이 함께 추진한 대국민 AI 서비스가 공개됐습니다."
+  ],
+  "recordId": "2026-12-14-pm",
+  "scheduledFor": "2026-12-14T21:00:00+09:00",
+  "schemaVersion": 1,
+  "stories": [
+    {
+      "category": "사법",
+      "emphasis": [
+        "징역 9년"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "82d9e4ae601cb39304a8aba4431b6aa90ace7aa5b1dccec786acd294254bc71c",
+      "followUp": {
+        "delta": "대법원이 이상민 전 행정안전부 장관에게 징역 9년을 선고한 원심을 확정했습니다.",
+        "editionId": "2026-12-14-am",
+        "storyId": "lee-sangmin-supreme-verdict-20261214"
+      },
+      "id": "lee-sangmin-final-20261214",
+      "keyFacts": {
+        "detail": "12·3 비상계엄 관련 내란 혐의 사건에서 유죄 판결이 확정된 첫 사례입니다.",
+        "result": "대법원이 이상민 전 행정안전부 장관에게 징역 9년을 선고한 원심을 확정했습니다."
+      },
+      "publishedAt": "2026-12-14T12:42:15+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/05/12/PYH2026051218190001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-14T12:42:15+09:00",
+          "title": "이상민 징역 9년 확정…12·3 계엄 741일만에 내란사건 첫 결론(종합2보) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261214062252004",
+          "verifiedAt": "2026-12-14T21:05:24.709344+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261214062252004",
+      "score": 95.5,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 100,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "12·3 비상계엄 관련 내란 혐의 사건에서 유죄 판결이 확정된 첫 사례입니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/05/12/PYH2026051218190001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-14T12:42:15+09:00",
+          "title": "이상민 징역 9년 확정…12·3 계엄 741일만에 내란사건 첫 결론(종합2보) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261214062252004",
+          "verifiedAt": "2026-12-14T21:05:24.709344+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "대법원이 이상민 전 행정안전부 장관에게 징역 9년을 선고한 원심을 확정했습니다.",
+        "12·3 비상계엄 관련 내란 혐의 사건에서 유죄 판결이 확정된 첫 사례입니다."
+      ],
+      "timeline": {
+        "change": "대법원이 이상민 전 행정안전부 장관에게 징역 9년을 선고한 원심을 확정했습니다.",
+        "eventDate": "2026-12-14",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "lee-sangmin-supreme-verdict-20261214",
+        "issueTitle": "대법원, 이상민 전 장관 내란 혐의 오늘 선고",
+        "stage": "보도"
+      },
+      "title": "이상민 전 장관 징역 9년 확정",
+      "topicKey": "lee-sangmin-supreme-verdict-20261214",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "대법원이 이상민 전 행정안전부 장관에게 징역 9년을 선고한 원심을 확정했습니다.",
+      "whyItMatters": "12·3 비상계엄 관련 내란 혐의 사건에서 유죄 판결이 확정된 첫 사례입니다."
+    },
+    {
+      "category": "정치",
+      "emphasis": [
+        "임명안을 재가"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "e04b4e7318867ec18e990cb2bc59f4f1ffba3fea652ab3c2d767204b17b89491",
+      "id": "han-kang-appointments-20261214",
+      "keyFacts": {
+        "detail": "국회 소관 상임위원회는 이날 오전 두 후보자의 인사청문경과보고서를 채택했습니다.",
+        "result": "이재명 대통령이 한준호 행정안전부 장관과 강유정 문화체육관광부 장관의 임명안을 재가했습니다."
+      },
+      "publishedAt": "2026-12-14T14:23:48+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img0.yna.co.kr/etc/inner/KR/2026/12/14/AKR20261214107300001_01_i_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-14T14:23:48+09:00",
+          "title": "[2보] 李대통령, 한준호 행안장관·강유정 문체장관 후보자 임명 재가 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261214107300001",
+          "verifiedAt": "2026-12-14T21:05:24.805198+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261214107300001",
+      "score": 95.15,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 99,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "국회 소관 상임위원회는 이날 오전 두 후보자의 인사청문경과보고서를 채택했습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img0.yna.co.kr/etc/inner/KR/2026/12/14/AKR20261214107300001_01_i_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-14T14:23:48+09:00",
+          "title": "[2보] 李대통령, 한준호 행안장관·강유정 문체장관 후보자 임명 재가 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261214107300001",
+          "verifiedAt": "2026-12-14T21:05:24.805198+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "이재명 대통령이 한준호 행정안전부 장관과 강유정 문화체육관광부 장관의 임명안을 재가했습니다.",
+        "국회 소관 상임위원회는 이날 오전 두 후보자의 인사청문경과보고서를 채택했습니다."
+      ],
+      "timeline": {
+        "change": "이재명 대통령이 한준호 행정안전부 장관과 강유정 문화체육관광부 장관의 임명안을 재가했습니다.",
+        "eventDate": "2026-12-14",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "han-kang-appointments-20261214",
+        "issueTitle": "이 대통령, 한준호 행안장관·강유정 문체장관 임명",
+        "stage": "보도"
+      },
+      "title": "이 대통령, 한준호 행안장관·강유정 문체장관 임명",
+      "topicKey": "han-kang-appointments-20261214",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "이재명 대통령이 한준호 행정안전부 장관과 강유정 문화체육관광부 장관의 임명안을 재가했습니다.",
+      "whyItMatters": "국회 소관 상임위원회는 이날 오전 두 후보자의 인사청문경과보고서를 채택했습니다."
+    },
+    {
+      "category": "과학기술",
+      "emphasis": [
+        "3만 2,900건"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "6812a04b64d13e080ff0727ca02b58bbd935f31fafa1d3761e9ca3a8a9050a23",
+      "id": "meta-platform-outage-20261214",
+      "keyFacts": {
+        "detail": "로이터는 다운디텍터를 인용해 오후 1시 36분 기준 미국에서 인스타그램 오류 신고가 3만 2,900건을 넘었다고 전했습니다.",
+        "result": "14일 오후 1시 9분께부터 인스타그램과 페이스북, 왓츠앱 등 메타 서비스의 접속과 메시지 전송에 문제가 있다는 신고가 잇따랐습니다."
+      },
+      "publishedAt": "2026-12-14T16:25:37+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img2.yna.co.kr/etc/inner/KR/2026/12/14/AKR20261214124952017_04_i_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-14T16:25:37+09:00",
+          "title": "인스타·페북·뮤즈 2~3시간 '먹통'…메타 플랫폼 오류 추정(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261214124952017",
+          "verifiedAt": "2026-12-14T21:05:24.842118+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261214124952017",
+      "score": 94.8,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 98,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "로이터는 다운디텍터를 인용해 오후 1시 36분 기준 미국에서 인스타그램 오류 신고가 3만 2,900건을 넘었다고 전했습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img2.yna.co.kr/etc/inner/KR/2026/12/14/AKR20261214124952017_04_i_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-14T16:25:37+09:00",
+          "title": "인스타·페북·뮤즈 2~3시간 '먹통'…메타 플랫폼 오류 추정(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261214124952017",
+          "verifiedAt": "2026-12-14T21:05:24.842118+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "14일 오후 1시 9분께부터 인스타그램과 페이스북, 왓츠앱 등 메타 서비스의 접속과 메시지 전송에 문제가 있다는 신고가 잇따랐습니다.",
+        "로이터는 다운디텍터를 인용해 오후 1시 36분 기준 미국에서 인스타그램 오류 신고가 3만 2,900건을 넘었다고 전했습니다."
+      ],
+      "timeline": {
+        "change": "14일 오후 1시 9분께부터 인스타그램과 페이스북, 왓츠앱 등 메타 서비스의 접속과 메시지 전송에 문제가 있다는 신고가 잇따랐습니다.",
+        "eventDate": "2026-12-14",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "meta-platform-outage-20261214",
+        "issueTitle": "인스타그램·페이스북 등 메타 서비스 접속 장애",
+        "stage": "보도"
+      },
+      "title": "인스타그램·페이스북 등 메타 서비스 접속 장애",
+      "topicKey": "meta-platform-outage-20261214",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "14일 오후 1시 9분께부터 인스타그램과 페이스북, 왓츠앱 등 메타 서비스의 접속과 메시지 전송에 문제가 있다는 신고가 잇따랐습니다.",
+      "whyItMatters": "로이터는 다운디텍터를 인용해 오후 1시 36분 기준 미국에서 인스타그램 오류 신고가 3만 2,900건을 넘었다고 전했습니다."
+    },
+    {
+      "category": "과학기술",
+      "emphasis": [
+        "15일부터"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "cdb614a1029644ebec37556f1e4b2b1ef864f6bc754a8cf735ee9e4e5679229e",
+      "id": "public-ai-service-20261214",
+      "keyFacts": {
+        "detail": "15일부터 앱뿐 아니라 전화·문자·메신저·TV 등으로 생활 정보 검색과 공공서비스 신청 등에 도움을 받을 수 있습니다.",
+        "result": "정부와 민간 기업이 함께 추진한 대국민 AI 서비스 모두아이를 14일 공개했습니다."
+      },
+      "publishedAt": "2026-12-14T15:12:49+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img2.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121415580001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-14T15:12:49+09:00",
+          "title": "모두의 AI 첫 공개…\"전국민 넘어 세계인 쓰는 플랫폼으로\"(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261214060351017",
+          "verifiedAt": "2026-12-14T21:05:24.842642+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261214060351017",
+      "score": 94.45,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 97,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "15일부터 앱뿐 아니라 전화·문자·메신저·TV 등으로 생활 정보 검색과 공공서비스 신청 등에 도움을 받을 수 있습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img2.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121415580001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-14T15:12:49+09:00",
+          "title": "모두의 AI 첫 공개…\"전국민 넘어 세계인 쓰는 플랫폼으로\"(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261214060351017",
+          "verifiedAt": "2026-12-14T21:05:24.842642+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "정부와 민간 기업이 함께 추진한 대국민 AI 서비스 모두아이를 14일 공개했습니다.",
+        "15일부터 앱뿐 아니라 전화·문자·메신저·TV 등으로 생활 정보 검색과 공공서비스 신청 등에 도움을 받을 수 있습니다."
+      ],
+      "timeline": {
+        "change": "정부와 민간 기업이 함께 추진한 대국민 AI 서비스 모두아이를 14일 공개했습니다.",
+        "eventDate": "2026-12-14",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "public-ai-service-20261214",
+        "issueTitle": "정부·민간 대국민 AI 서비스 공개…15일부터 이용",
+        "stage": "보도"
+      },
+      "title": "정부·민간 대국민 AI 서비스 공개…15일부터 이용",
+      "topicKey": "public-ai-service-20261214",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "정부와 민간 기업이 함께 추진한 대국민 AI 서비스 모두아이를 14일 공개했습니다.",
+      "whyItMatters": "15일부터 앱뿐 아니라 전화·문자·메신저·TV 등으로 생활 정보 검색과 공공서비스 신청 등에 도움을 받을 수 있습니다."
+    },
+    {
+      "category": "사회",
+      "emphasis": [
+        "97만 2천 쌍"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "ed3da93f7eed87aae49432092eeece72d3f91fd2f8bdc5af1b31993675cc9806",
+      "id": "newlyweds-statistics-20261214",
+      "keyFacts": {
+        "detail": "2016년 통계 작성 이후 첫 증가입니다. 초혼 신혼부부 가운데 절반가량은 자녀가 없었습니다.",
+        "result": "지난해 혼인 신고 후 5년 이내인 신혼부부가 97만 2천 쌍으로 늘었습니다."
+      },
+      "publishedAt": "2026-12-14T12:00:07+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img6.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121409200001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-14T12:00:07+09:00",
+          "title": "작년 신혼부부 97만쌍 '첫 반등'…절반은 자녀 없어 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261214066700002",
+          "verifiedAt": "2026-12-14T21:05:24.800801+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261214066700002",
+      "score": 94.1,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 96,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "2016년 통계 작성 이후 첫 증가입니다. 초혼 신혼부부 가운데 절반가량은 자녀가 없었습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img6.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121409200001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-14T12:00:07+09:00",
+          "title": "작년 신혼부부 97만쌍 '첫 반등'…절반은 자녀 없어 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261214066700002",
+          "verifiedAt": "2026-12-14T21:05:24.800801+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "지난해 혼인 신고 후 5년 이내인 신혼부부가 97만 2천 쌍으로 늘었습니다.",
+        "2016년 통계 작성 이후 첫 증가입니다. 초혼 신혼부부 가운데 절반가량은 자녀가 없었습니다."
+      ],
+      "timeline": {
+        "change": "지난해 혼인 신고 후 5년 이내인 신혼부부가 97만 2천 쌍으로 늘었습니다.",
+        "eventDate": "2026-12-14",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "newlyweds-statistics-20261214",
+        "issueTitle": "지난해 신혼부부 97만 2천 쌍…통계 작성 이후 첫 증가",
+        "stage": "보도"
+      },
+      "title": "지난해 신혼부부 97만 2천 쌍…통계 작성 이후 첫 증가",
+      "topicKey": "newlyweds-statistics-20261214",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "지난해 혼인 신고 후 5년 이내인 신혼부부가 97만 2천 쌍으로 늘었습니다.",
+      "whyItMatters": "2016년 통계 작성 이후 첫 증가입니다. 초혼 신혼부부 가운데 절반가량은 자녀가 없었습니다."
+    },
+    {
+      "category": "사법",
+      "emphasis": [
+        "자택 등 3곳"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "7e532dd011688a225990a01bed1e82e591a2725bd9756d43ef28b231efe27ed0",
+      "id": "election-bribery-search-20261214",
+      "keyFacts": {
+        "detail": "특검은 전직 사무총장 등이 금품을 받은 정황을 포착했다고 밝혔습니다.",
+        "result": "선관위 특검팀이 금품 수수 의혹과 관련해 14일 전 중앙선관위 사무총장의 자택 등 3곳을 압수수색했습니다."
+      },
+      "publishedAt": "2026-12-14T14:58:24+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img4.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120812080001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-14T14:58:24+09:00",
+          "title": "특검, '금품수수 의혹' 중앙선관위 前사무총장 압수수색 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261214114600004",
+          "verifiedAt": "2026-12-14T21:05:24.666622+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261214114600004",
+      "score": 93.75,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 95,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "특검은 전직 사무총장 등이 금품을 받은 정황을 포착했다고 밝혔습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img4.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120812080001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-14T14:58:24+09:00",
+          "title": "특검, '금품수수 의혹' 중앙선관위 前사무총장 압수수색 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261214114600004",
+          "verifiedAt": "2026-12-14T21:05:24.666622+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "선관위 특검팀이 금품 수수 의혹과 관련해 14일 전 중앙선관위 사무총장의 자택 등 3곳을 압수수색했습니다.",
+        "특검은 전직 사무총장 등이 금품을 받은 정황을 포착했다고 밝혔습니다."
+      ],
+      "timeline": {
+        "change": "선관위 특검팀이 금품 수수 의혹과 관련해 14일 전 중앙선관위 사무총장의 자택 등 3곳을 압수수색했습니다.",
+        "eventDate": "2026-12-14",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "election-bribery-search-20261214",
+        "issueTitle": "특검, 금품 수수 의혹 전 중앙선관위 사무총장 압수수색",
+        "stage": "보도"
+      },
+      "title": "특검, 금품 수수 의혹 전 중앙선관위 사무총장 압수수색",
+      "topicKey": "election-bribery-search-20261214",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "선관위 특검팀이 금품 수수 의혹과 관련해 14일 전 중앙선관위 사무총장의 자택 등 3곳을 압수수색했습니다.",
+      "whyItMatters": "특검은 전직 사무총장 등이 금품을 받은 정황을 포착했다고 밝혔습니다."
+    },
+    {
+      "category": "복지",
+      "emphasis": [
+        "10만 명"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "477f152be80d6b22b5ad7476e9ad1de3c9025fdce81b69260b3095c80b4c7f75",
+      "id": "youth-pension-applications-20261214",
+      "keyFacts": {
+        "detail": "내년부터 18세 청년에게 국민연금 보험료 한 달분을 지원하며, 첫해 대상은 2009년생입니다.",
+        "result": "보건복지부와 국민연금공단은 청년 생애 첫 연금보험료 지원 사전 신청자가 10만 명을 넘었다고 밝혔습니다."
+      },
+      "publishedAt": "2026-12-14T16:28:24+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img5.yna.co.kr/photo/yna/YH/2026/01/02/PYH2026010210940001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-14T16:28:24+09:00",
+          "title": "청년 생애 첫 연금 보험료 지원에 사전신청 10만명 넘어 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261214138000530",
+          "verifiedAt": "2026-12-14T21:05:24.673086+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261214138000530",
+      "score": 93.4,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 94,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "내년부터 18세 청년에게 국민연금 보험료 한 달분을 지원하며, 첫해 대상은 2009년생입니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img5.yna.co.kr/photo/yna/YH/2026/01/02/PYH2026010210940001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-14T16:28:24+09:00",
+          "title": "청년 생애 첫 연금 보험료 지원에 사전신청 10만명 넘어 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261214138000530",
+          "verifiedAt": "2026-12-14T21:05:24.673086+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "보건복지부와 국민연금공단은 청년 생애 첫 연금보험료 지원 사전 신청자가 10만 명을 넘었다고 밝혔습니다.",
+        "내년부터 18세 청년에게 국민연금 보험료 한 달분을 지원하며, 첫해 대상은 2009년생입니다."
+      ],
+      "timeline": {
+        "change": "보건복지부와 국민연금공단은 청년 생애 첫 연금보험료 지원 사전 신청자가 10만 명을 넘었다고 밝혔습니다.",
+        "eventDate": "2026-12-14",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "youth-pension-applications-20261214",
+        "issueTitle": "청년 첫 연금보험료 지원 사전 신청 10만 명 넘어",
+        "stage": "보도"
+      },
+      "title": "청년 첫 연금보험료 지원 사전 신청 10만 명 넘어",
+      "topicKey": "youth-pension-applications-20261214",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "보건복지부와 국민연금공단은 청년 생애 첫 연금보험료 지원 사전 신청자가 10만 명을 넘었다고 밝혔습니다.",
+      "whyItMatters": "내년부터 18세 청년에게 국민연금 보험료 한 달분을 지원하며, 첫해 대상은 2009년생입니다."
+    },
+    {
+      "category": "금융",
+      "emphasis": [
+        "1.32%"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "39f59483bb4bcd8cc2d9cb7c68647ed9b1db769ff920861b10c191456b2cc9c3",
+      "followUp": {
+        "delta": "코스피가 14일 전 거래일보다 1.32% 오른 5,131.24에 마감했습니다.",
+        "editionId": "2026-12-11-pm",
+        "storyId": "kospi-selloff-20261211"
+      },
+      "id": "kospi-rebound-20261214",
+      "keyFacts": {
+        "detail": "전 거래일 5%대 하락 이후 반등했고, 코스닥은 3.71% 올랐습니다.",
+        "result": "코스피가 14일 전 거래일보다 1.32% 오른 5,131.24에 마감했습니다."
+      },
+      "publishedAt": "2026-12-14T16:09:41+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121414490001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-14T16:09:41+09:00",
+          "title": "코스피, 저가매수에 급락 딛고 1.3% 반등…코스닥 3.7%↑(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261214135200008",
+          "verifiedAt": "2026-12-14T21:05:24.673727+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261214135200008",
+      "score": 93.05,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 93,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "전 거래일 5%대 하락 이후 반등했고, 코스닥은 3.71% 올랐습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121414490001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-14T16:09:41+09:00",
+          "title": "코스피, 저가매수에 급락 딛고 1.3% 반등…코스닥 3.7%↑(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261214135200008",
+          "verifiedAt": "2026-12-14T21:05:24.673727+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "코스피가 14일 전 거래일보다 1.32% 오른 5,131.24에 마감했습니다.",
+        "전 거래일 5%대 하락 이후 반등했고, 코스닥은 3.71% 올랐습니다."
+      ],
+      "timeline": {
+        "change": "코스피가 14일 전 거래일보다 1.32% 오른 5,131.24에 마감했습니다.",
+        "eventDate": "2026-12-14",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "kospi-selloff-20261211",
+        "issueTitle": "코스피 5.36% 급락…5,064.32 마감",
+        "stage": "보도"
+      },
+      "title": "코스피 1.32% 상승…5,131.24 마감",
+      "topicKey": "kospi-selloff-20261211",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "코스피가 14일 전 거래일보다 1.32% 오른 5,131.24에 마감했습니다.",
+      "whyItMatters": "전 거래일 5%대 하락 이후 반등했고, 코스닥은 3.71% 올랐습니다."
+    }
+  ],
+  "timezone": "Asia/Seoul"
+}
