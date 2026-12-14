@@ -1,0 +1,403 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-14",
+  "itemCount": 12,
+  "capturedAt": "2026-12-14T09:00:02.841165+09:00",
+  "recommendations": [
+    {
+      "repo": "Genymobile/scrcpy",
+      "title": "PC에서 안드로이드 조작하기",
+      "reason": "안드로이드 화면을 컴퓨터에 띄워 마우스와 키보드로 조작할 수 있어요. · 누적 별 157,369개",
+      "imageUrl": "https://avatars.githubusercontent.com/u/3427627?v=4"
+    },
+    {
+      "repo": "neovim/neovim",
+      "title": "내 방식으로 꾸미는 코드 편집기",
+      "reason": "터미널에서 코드를 고치고 원하는 기능을 플러그인으로 더할 수 있어요. · 누적 별 104,347개",
+      "imageUrl": "https://avatars.githubusercontent.com/u/6471485?v=4"
+    },
+    {
+      "repo": "jgraph/drawio",
+      "title": "브라우저에서 순서도 그리기",
+      "reason": "도형과 화살표를 끌어다 놓아 작업 순서나 화면 구조를 그릴 수 있어요. · 누적 별 9,873개",
+      "imageUrl": "https://avatars.githubusercontent.com/u/1769238?v=4"
+    }
+  ],
+  "publishedAt": "2026-12-14T09:01:25.875001+09:00",
+  "rankingUrl": "https://github.com/trending?since=daily",
+  "intro": "GitHub가 공개한 일간 트렌딩 전체 목록입니다.",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "mksglu/context-mode",
+      "title": "AI에 긴 작업 기록 줄여 주기",
+      "summary": "코딩 AI가 긴 로그를 한꺼번에 읽는 대신, 필요한 부분만 찾아볼 수 있게 해 줍니다.",
+      "explanation": [
+        "명령 결과를 따로 저장하고 AI가 그 안에서 검색하도록 합니다."
+      ],
+      "useCase": "실패한 테스트 로그에서 오류 주변만 찾아보게 할 수 있습니다.",
+      "requirements": "지원하는 코딩 AI에 연결해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/mksglu/context-mode/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "필요한 부분만"
+      ],
+      "url": "https://github.com/mksglu/context-mode",
+      "starsToday": 1059,
+      "starsTotal": 39028,
+      "forks": 2781,
+      "language": "JavaScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-14/01.png",
+        "alt": "mksglu/context-mode 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/mksglu/context-mode/main/docs/assets/readme/hero-light.png"
+      }
+    },
+    {
+      "rank": 2,
+      "repo": "DietrichGebert/ponytail",
+      "title": "코딩 AI에 간결한 작성 지침 주기",
+      "summary": "코딩 AI가 이미 있는 기능을 먼저 살펴보고 필요한 코드만 쓰도록 안내하는 지침입니다.",
+      "explanation": [
+        "기존 코드와 표준 기능을 활용하도록 유도하는 작업 지침입니다."
+      ],
+      "useCase": "작은 기능을 추가할 때 이미 있는 코드로 해결할 수 있는지 먼저 보게 할 수 있습니다.",
+      "requirements": "지침이나 스킬을 읽을 수 있는 코딩 AI가 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/DietrichGebert/ponytail/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "필요한 코드만 쓰도록"
+      ],
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "starsToday": 1316,
+      "starsTotal": 211913,
+      "forks": 12773,
+      "language": "JavaScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-14/02.png",
+        "alt": "DietrichGebert/ponytail 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/DietrichGebert/ponytail/main/assets/logo.png"
+      }
+    },
+    {
+      "rank": 3,
+      "repo": "cloudflare/security-audit-skill",
+      "title": "AI 코드 보안 검토 돕기",
+      "summary": "코딩 AI가 소스 코드에서 보안 문제가 의심되는 부분을 정리할 때 참고하는 지침입니다.",
+      "explanation": [
+        "판단 근거가 있는 보안 검토 기록을 작성하는 데 참고합니다."
+      ],
+      "useCase": "팀이 따로 확인할 보안 문제 후보를 정리할 때 쓸 수 있습니다.",
+      "requirements": "지침을 읽을 수 있는 코딩 AI가 필요하며 결과는 사람이 검토해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/cloudflare/security-audit-skill/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "보안 문제가 의심되는 부분"
+      ],
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "starsToday": 820,
+      "starsTotal": 87013,
+      "forks": 6379,
+      "language": "JavaScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-14/03.png",
+        "alt": "cloudflare/security-audit-skill 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://opengraph.githubassets.com/6b1533664b0b7d761f53a4f63247f71766adfd3d341f0a9b3c8c16f5d4e8cdce/cloudflare/security-audit-skill"
+      }
+    },
+    {
+      "rank": 4,
+      "repo": "twobirdsfly/Hentai-Park",
+      "title": "성인 콘텐츠 검색·정리 앱",
+      "summary": "여러 외부 사이트의 성인용 콘텐츠를 한 앱에서 검색하고 즐겨찾기로 정리할 수 있습니다.",
+      "explanation": [
+        "콘텐츠는 외부 사이트에서 제공하며 사이트에 따라 이용 조건이 다릅니다."
+      ],
+      "useCase": "즐겨찾기 목록을 관리할 때 쓸 수 있습니다.",
+      "requirements": "성인 전용입니다. 공식 문서는 안드로이드 휴대전화 버전을 일상 사용용으로 안내합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/twobirdsfly/Hentai-Park/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "검색하고 즐겨찾기로 정리"
+      ],
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "starsToday": 1646,
+      "starsTotal": 11582,
+      "forks": 1494,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-14/04.png",
+        "alt": "twobirdsfly/Hentai-Park 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://opengraph.githubassets.com/c590c368dd5dd7bfc11a0f58139e97b87154e15a1ad98c66fe10b77ffcfc9c12/twobirdsfly/Hentai-Park"
+      }
+    },
+    {
+      "rank": 5,
+      "repo": "koala73/worldmonitor",
+      "title": "세계 소식을 지도에서 보기",
+      "summary": "여러 곳에 흩어진 세계 뉴스와 동향을 지도와 목록으로 한 화면에 모아 보여 줍니다.",
+      "explanation": [
+        "지역별 소식과 관련 자료를 한 화면에서 살펴볼 수 있습니다."
+      ],
+      "useCase": "관심 지역의 최근 소식을 모아 볼 수 있습니다.",
+      "requirements": "데이터마다 제공 범위와 갱신 시점이 다릅니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/koala73/worldmonitor/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "지도와 목록"
+      ],
+      "url": "https://github.com/koala73/worldmonitor",
+      "starsToday": 604,
+      "starsTotal": 94138,
+      "forks": 14940,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-14/05.png",
+        "alt": "koala73/worldmonitor 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/koala73/worldmonitor/main/docs/images/worldmonitor-7-mar-2026.jpg"
+      }
+    },
+    {
+      "rank": 6,
+      "repo": "KeygraphHQ/shannon",
+      "title": "웹 보안 점검 결과 정리하기",
+      "summary": "웹앱과 앱이 데이터를 주고받는 통로의 보안 문제를 점검하고 확인한 결과를 보고서로 정리합니다.",
+      "explanation": [
+        "웹앱과 연결 통로의 보안 검토용 도구입니다."
+      ],
+      "useCase": "팀이 확인된 보안 문제를 검토하고 수정 여부를 정할 때 참고할 수 있습니다.",
+      "requirements": "직접 설치하는 공개판과 별도 상용판이 있습니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/KeygraphHQ/shannon/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "보고서로 정리"
+      ],
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "starsToday": 83,
+      "starsTotal": 53381,
+      "forks": 6427,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-14/06.png",
+        "alt": "KeygraphHQ/shannon 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/KeygraphHQ/shannon/main/assets/github-banner-light.png"
+      }
+    },
+    {
+      "rank": 7,
+      "repo": "AlexsJones/llmfit",
+      "title": "내 컴퓨터에 맞는 AI 찾기",
+      "summary": "컴퓨터의 메모리와 그래픽카드를 살펴보고 어떤 AI 모델을 내 컴퓨터에서 돌릴 수 있을지 알려 줍니다.",
+      "explanation": [
+        "모델마다 예상 메모리 사용량과 속도를 비교합니다."
+      ],
+      "useCase": "용량이 큰 AI 모델을 받기 전에 내 컴퓨터에서 돌릴 만한지 확인할 수 있습니다.",
+      "requirements": "맥, 윈도우, 리눅스에서 쓸 수 있으며 표시하는 속도는 추정치입니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/AlexsJones/llmfit/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "내 컴퓨터에서 돌릴 수 있을지"
+      ],
+      "url": "https://github.com/AlexsJones/llmfit",
+      "starsToday": 202,
+      "starsTotal": 40172,
+      "forks": 2754,
+      "language": "Rust",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-14/07.png",
+        "alt": "AlexsJones/llmfit 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/AlexsJones/llmfit/main/assets/cluster-plan.png"
+      }
+    },
+    {
+      "rank": 8,
+      "repo": "NousResearch/hermes-agent",
+      "title": "지난 작업을 기억하는 AI",
+      "summary": "AI가 이전 대화에서 알게 된 내용을 저장해 두고 다음 작업에서 다시 참고할 수 있습니다.",
+      "explanation": [
+        "지난 대화와 저장한 정보를 다시 찾아 활용하는 기능이 있습니다."
+      ],
+      "useCase": "자주 쓰는 작업 방식이나 형식을 다음 대화에서도 참고하게 할 수 있습니다.",
+      "requirements": "앱을 설치하고 사용할 AI 모델을 연결해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "이전 대화에서 알게 된 내용"
+      ],
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "starsToday": 576,
+      "starsTotal": 271649,
+      "forks": 62429,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-14/08.png",
+        "alt": "NousResearch/hermes-agent 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/assets/banner.png"
+      }
+    },
+    {
+      "rank": 9,
+      "repo": "shiyu-coder/Kronos",
+      "title": "금융 차트 흐름 예측하기",
+      "summary": "과거 가격과 거래량을 넣으면 이후 차트가 어떻게 움직일지 계산하는 연구용 AI 모델입니다.",
+      "explanation": [
+        "시가, 고가, 저가, 종가, 거래량이 담긴 차트 데이터를 처리합니다."
+      ],
+      "useCase": "과거 데이터로 예측값을 만든 뒤 당시 실제 차트와 비교할 수 있습니다.",
+      "requirements": "실행하려면 Python 3.10 이상이 필요합니다. 예측은 실제 결과와 다를 수 있습니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/shiyu-coder/Kronos/master/README.md"
+        }
+      ],
+      "emphasis": [
+        "과거 가격과 거래량"
+      ],
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "starsToday": 67,
+      "starsTotal": 49055,
+      "forks": 8191,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-14/09.png",
+        "alt": "shiyu-coder/Kronos 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/shiyu-coder/Kronos/master/figures/overview.png"
+      }
+    },
+    {
+      "rank": 10,
+      "repo": "MervinPraison/PraisonAI",
+      "title": "여러 AI에 일을 나눠 맡기기",
+      "summary": "자료를 찾는 AI와 글을 쓰는 AI를 연결해 앞 작업의 결과를 다음 작업에 넘길 수 있습니다.",
+      "explanation": [
+        "AI마다 역할을 지정하고 작업 순서를 만들 수 있습니다."
+      ],
+      "useCase": "한 AI가 찾은 자료로 다른 AI가 초안을 만드는 흐름을 짤 수 있습니다.",
+      "requirements": "Python 환경과 사용할 AI 모델을 준비해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/MervinPraison/PraisonAI/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "앞 작업의 결과를 다음 작업에"
+      ],
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "starsToday": 31,
+      "starsTotal": 10277,
+      "forks": 1895,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-14/10.png",
+        "alt": "MervinPraison/PraisonAI 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/MervinPraison/PraisonAI/main/.github/images/logo_light.png"
+      }
+    },
+    {
+      "rank": 11,
+      "repo": "antoniaci/blackbird",
+      "title": "공개 계정 정보 찾기",
+      "summary": "사용자 이름이나 이메일과 관련된 공개 프로필이 여러 사이트에 있는지 찾아 모아 보여 줍니다.",
+      "explanation": [
+        "여러 사이트에 흩어진 검색 결과를 한곳에 정리합니다."
+      ],
+      "useCase": "내가 예전에 쓰던 공개 계정을 찾아 정리할 때 참고할 수 있습니다.",
+      "requirements": "Python 환경이 필요합니다. 서로 다른 사람이 같은 이름을 쓸 수 있습니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/antoniaci/blackbird/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "공개 프로필"
+      ],
+      "url": "https://github.com/antoniaci/blackbird",
+      "starsToday": 67,
+      "starsTotal": 10841,
+      "forks": 1660,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-14/11.png",
+        "alt": "antoniaci/blackbird 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://opengraph.githubassets.com/85d0265cd851b42e614a435838592dd41fdcdb48c6beea6c6fc5eed00273c01a/antoniaci/blackbird"
+      }
+    },
+    {
+      "rank": 12,
+      "repo": "abhinavxd/libredesk",
+      "title": "여러 고객 문의 한곳에 모으기",
+      "summary": "이메일, 웹 채팅, 왓츠앱 문의를 한 화면에서 보고 상담원에게 나눠 줄 수 있습니다.",
+      "explanation": [
+        "문의에 담당자와 상태를 지정할 수 있습니다."
+      ],
+      "useCase": "온라인 상점에서 채널마다 들어온 문의가 처리됐는지 확인할 수 있습니다.",
+      "requirements": "직접 설치할 환경이 필요합니다. 왓츠앱은 메타의 연결 설정이 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/abhinavxd/libredesk/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "한 화면에서 보고 상담원에게"
+      ],
+      "url": "https://github.com/abhinavxd/libredesk",
+      "starsToday": 134,
+      "starsTotal": 4174,
+      "forks": 525,
+      "language": "Go",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-14/12.png",
+        "alt": "abhinavxd/libredesk 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://libredesk.io/hero-dark.png?v=1"
+      }
+    }
+  ]
+}
