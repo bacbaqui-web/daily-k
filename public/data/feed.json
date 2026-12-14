@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-14",
-  "collectedAt": "2026-12-14T01:36:00.008236+00:00",
+  "collectedAt": "2026-12-14T01:36:59.163058+00:00",
   "windowEnd": "2026-12-14T10:35:59.593539+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -8451,6 +8451,66 @@
       "firstPublishedAt": "2026-12-13T21:22:55.022715+00:00"
     },
     {
+      "id": "aagag-1676994-0",
+      "url": "https://aagag.com/issue/?idx=1676994",
+      "source": "애객",
+      "title": "오늘자 지지원 대만 팬미팅 산타걸.mp4",
+      "publishedAt": "2026-12-14T10:34:18+09:00",
+      "content": [
+        {
+          "type": "video",
+          "src": "https://i.aagag.com/LAa4D.mp4",
+          "poster": ""
+        },
+        {
+          "type": "video",
+          "src": "https://i.aagag.com/LAa4M.mp4",
+          "poster": ""
+        }
+      ],
+      "images": [],
+      "videos": [
+        {
+          "src": "https://i.aagag.com/LAa4D.mp4",
+          "poster": "",
+          "type": "video/mp4"
+        },
+        {
+          "src": "https://i.aagag.com/LAa4M.mp4",
+          "poster": "",
+          "type": "video/mp4"
+        }
+      ],
+      "excerpt": "",
+      "reportedCommentCount": 1,
+      "commentsPartial": false,
+      "kCount": 0,
+      "commentCount": 1,
+      "laughingComments": 0,
+      "score": 0,
+      "kPerComment": 0.0,
+      "portalLinks": [],
+      "comments": [
+        {
+          "id": "9105389",
+          "text": "미안하다 지원아 카리나한테는 한참 멀었구나"
+        }
+      ],
+      "commentsFetchedAt": "2026-12-14T10:36:50.566648+09:00",
+      "sourceTitles": [
+        "지지원 산타복 무대",
+        "전 레이턴시 지지원 산타복",
+        "대만 팬미팅에서 산타걸 지원",
+        "ㅇㅎ?) 오늘자 지지원 대만 팬미팅 산타걸.mp4",
+        "오늘자 지지원 대만 팬미팅 산타걸.mp4"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 5,
+      "sourceTitlesFetchedAt": "2026-12-14T01:36:59.059606+00:00",
+      "collectedAt": "2026-12-14T10:36:59.059623+09:00",
+      "firstPublishedAt": "2026-12-14T01:36:59.357735+00:00"
+    },
+    {
       "id": "aagag-1676960-0",
       "url": "https://aagag.com/issue/?idx=1676960",
       "source": "애객",
@@ -8881,7 +8941,7 @@
     }
   ],
   "partialCommentPosts": 2,
-  "candidateCount": 0,
+  "candidateCount": 22,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
