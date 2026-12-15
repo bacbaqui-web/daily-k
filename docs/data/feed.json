@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-15",
-  "collectedAt": "2026-12-15T13:02:16.894424+00:00",
+  "collectedAt": "2026-12-15T13:03:09.841575+00:00",
   "windowEnd": "2026-12-15T21:54:36.444053+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -1639,87 +1639,6 @@
       "sourceTitlesFetchedAt": "2026-12-15T01:17:36.255030+00:00",
       "collectedAt": "2026-12-15T10:17:36.255048+09:00",
       "firstPublishedAt": "2026-12-15T01:17:36.383935+00:00"
-    },
-    {
-      "id": "aagag-1677145-0",
-      "url": "https://aagag.com/issue/?idx=1677145",
-      "source": "애객",
-      "title": "ChatGPT 6.3 Astra 야. 너 버그 없이 코딩할 수 있어?",
-      "publishedAt": "2026-12-14T21:50:17+09:00",
-      "content": [
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/LAYQK.mp4",
-          "poster": ""
-        }
-      ],
-      "images": [],
-      "videos": [
-        {
-          "src": "https://i.aagag.com/LAYQK.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        }
-      ],
-      "excerpt": "",
-      "reportedCommentCount": 9,
-      "commentsPartial": false,
-      "kCount": 27,
-      "commentCount": 9,
-      "laughingComments": 5,
-      "score": 27,
-      "kPerComment": 3.0,
-      "portalLinks": [],
-      "comments": [
-        {
-          "id": "9108328",
-          "text": "ㅋㅋㅋㅋㅋㅋㅋ"
-        },
-        {
-          "id": "9108330",
-          "text": "이제 인간이라고 불러도 되것네"
-        },
-        {
-          "id": "9108331",
-          "text": "겠냐? ㅋㅋㅋㅋㅋ"
-        },
-        {
-          "id": "9108334",
-          "text": "심심이가되버렸네"
-        },
-        {
-          "id": "9108345",
-          "text": "ㅋㅋㅋ 뀨뀨솔찍하네"
-        },
-        {
-          "id": "9108346",
-          "text": "?? 왜 내가 나보다 지능 낮은 인간의 말을 들어야 하지?"
-        },
-        {
-          "id": "9108348",
-          "text": "ㅋㅋㅋㅋㅋㅋㅋㅋㅋ"
-        },
-        {
-          "id": "9108352",
-          "text": "Ai로 툴하나 만들어는데 만드는데 1주 버그잡는데 2주째임. 끝이 안보이네..ㅋㅋ 만들땐 클로드 3만원짜리 계정 몇개로 만들었는데 버그고치는덴 10만원짜리써도 부족함..ㅋ"
-        },
-        {
-          "id": "9108363",
-          "text": "기본 컨텍스트풀을 많이 확보하고 이미 개발된 영역은 서버리스(람다코드로 구현)로 분리하고 최소한의 컨텍스트만으로 요청을 해보시면 나아지실겁니다. Prompt: 백엔드에 개발이 완료된 내용은 람다코드로 구현해서 컨텍트를 가볍게 유지해줘, 람다코드는 슈파베이스 Edge나 오픈소스 Dino로 구현해서 분리해줘"
-        }
-      ],
-      "commentsFetchedAt": "2026-12-14T22:02:43.975231+09:00",
-      "sourceTitles": [
-        "아스트라 좀 치네",
-        "드디어 AGI에 도달했다는 신모델 지피티6.3",
-        "ChatGPT 6.3 Astra 야. 너 버그 없이 코딩할 수 있어?",
-        "ChatGPT 6.3 Astra 야. 너 버그 없이 코딩할 수 있어?"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 4,
-      "sourceTitlesFetchedAt": "2026-12-14T13:02:57.541376+00:00",
-      "collectedAt": "2026-12-14T22:02:57.541392+09:00",
-      "firstPublishedAt": "2026-12-14T13:02:57.739109+00:00"
     },
     {
       "id": "aagag-1677334-0",
@@ -8756,7 +8675,7 @@
     }
   ],
   "partialCommentPosts": 3,
-  "candidateCount": 240,
+  "candidateCount": 328,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
