@@ -1,0 +1,598 @@
+{
+  "activatedAt": "2026-10-09T12:20:40.979182+09:00",
+  "channel": "news",
+  "checks": [],
+  "empty": false,
+  "finalizedAt": "2026-12-15T21:00:28.891102+09:00",
+  "id": "2026-12-15-pm",
+  "items": [],
+  "news": {
+    "brief": {
+      "cutoffAt": "2026-12-15T21:00:00+09:00",
+      "date": "2026-12-15",
+      "edition": "pm",
+      "events": [],
+      "generatedAt": "2026-12-15T21:00:28.650489+09:00",
+      "generationMode": "codex-cli",
+      "id": "2026-12-15-pm",
+      "intro": "12월 15일 저녁 주요 뉴스입니다.",
+      "keywords": [
+        "코스피",
+        "박상용 검사 징계",
+        "영등포 시내버스 사고",
+        "납품대금"
+      ],
+      "overview": [
+        "코스피가 2.36% 내려 5,010.04에 마감했습니다. 법무부 검사징계위원회는 박상용 검사 면직을 의결했습니다.",
+        "서울 영등포구 시내버스 사고로 1명이 숨지고 2명이 다쳤습니다. 당정은 납품대금 지급기한 단축을 논의했습니다."
+      ],
+      "schemaVersion": 1,
+      "stories": [
+        {
+          "category": "금융",
+          "emphasis": [
+            "5,010.04"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "5d2e5d3412b35339f90c5c9c555812b1b76cc68527068b687cfddc1b128ddc32",
+          "followUp": {
+            "delta": "코스피가 15일 전 거래일보다 2.36% 내린 5,010.04에 마감했습니다.",
+            "editionId": "2026-12-14-pm",
+            "storyId": "kospi-rebound-20261214"
+          },
+          "id": "kospi-5000-20261215",
+          "keyFacts": {
+            "detail": "코스닥은 코스피와 달리 0.86% 오른 740.52로 거래를 마쳤습니다.",
+            "result": "코스피가 15일 전 거래일보다 2.36% 내린 5,010.04에 마감했습니다."
+          },
+          "publishedAt": "2026-12-15T16:06:56+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121517130001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-15T16:06:56+09:00",
+              "title": "코스피, 2.4% 내린 5,010 마감…간신히 '5천피' 사수(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261215140351008",
+              "verifiedAt": "2026-12-15T21:00:28.616562+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261215140351008",
+          "score": 95.5,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 100,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "코스닥은 코스피와 달리 0.86% 오른 740.52로 거래를 마쳤습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121517130001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-15T16:06:56+09:00",
+              "title": "코스피, 2.4% 내린 5,010 마감…간신히 '5천피' 사수(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261215140351008",
+              "verifiedAt": "2026-12-15T21:00:28.616562+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "코스피가 15일 전 거래일보다 2.36% 내린 5,010.04에 마감했습니다.",
+            "코스닥은 코스피와 달리 0.86% 오른 740.52로 거래를 마쳤습니다."
+          ],
+          "timeline": {
+            "change": "코스피가 15일 전 거래일보다 2.36% 내린 5,010.04에 마감했습니다.",
+            "eventDate": "2026-12-15",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "kospi-selloff-20261211",
+            "issueTitle": "코스피 5.36% 급락…5,064.32 마감",
+            "stage": "보도"
+          },
+          "title": "코스피 2.36% 하락…5,010.04 마감",
+          "topicKey": "kospi-selloff-20261211",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "코스피가 15일 전 거래일보다 2.36% 내린 5,010.04에 마감했습니다.",
+          "whyItMatters": "코스닥은 코스피와 달리 0.86% 오른 740.52로 거래를 마쳤습니다."
+        },
+        {
+          "category": "사법",
+          "emphasis": [
+            "면직을 의결"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "ae67e7ee73ae9aaa42c8bd980f8c847ca9f15103cf455478c1340ebdee970254",
+          "id": "park-prosecutor-dismissal-20261215",
+          "keyFacts": {
+            "detail": "박 검사는 쌍방울 대북송금 사건 수사 과정에서 자백을 회유·압박했다는 의혹으로 징계 절차에 넘겨졌습니다.",
+            "result": "법무부 검사징계위원회가 15일 박상용 검사에게 면직을 의결했다고 통보했습니다."
+          },
+          "publishedAt": "2026-12-15T17:10:57+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121014020001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-15T17:10:57+09:00",
+              "title": "법무부, '진술회유' 박상용 검사 면직…朴 \"법치·정의 짓밟아\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261215159851004",
+              "verifiedAt": "2026-12-15T21:00:28.287931+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261215159851004",
+          "score": 95.15,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 99,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "박 검사는 쌍방울 대북송금 사건 수사 과정에서 자백을 회유·압박했다는 의혹으로 징계 절차에 넘겨졌습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121014020001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-15T17:10:57+09:00",
+              "title": "법무부, '진술회유' 박상용 검사 면직…朴 \"법치·정의 짓밟아\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261215159851004",
+              "verifiedAt": "2026-12-15T21:00:28.287931+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "법무부 검사징계위원회가 15일 박상용 검사에게 면직을 의결했다고 통보했습니다.",
+            "박 검사는 쌍방울 대북송금 사건 수사 과정에서 자백을 회유·압박했다는 의혹으로 징계 절차에 넘겨졌습니다."
+          ],
+          "timeline": {
+            "change": "법무부 검사징계위원회가 15일 박상용 검사에게 면직을 의결했다고 통보했습니다.",
+            "eventDate": "2026-12-15",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "park-prosecutor-dismissal-20261215",
+            "issueTitle": "법무부 징계위원회, 박상용 검사 면직 의결",
+            "stage": "보도"
+          },
+          "title": "법무부 징계위원회, 박상용 검사 면직 의결",
+          "topicKey": "park-prosecutor-dismissal-20261215",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "법무부 검사징계위원회가 15일 박상용 검사에게 면직을 의결했다고 통보했습니다.",
+          "whyItMatters": "박 검사는 쌍방울 대북송금 사건 수사 과정에서 자백을 회유·압박했다는 의혹으로 징계 절차에 넘겨졌습니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "1명이 숨지고 2명이 다쳤습니다"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "357d9124625cc592db752edf8ef65206ed7d2505aa52473129ba5d1e4b4fe1f5",
+          "id": "yeongdeungpo-bus-crash-20261215",
+          "keyFacts": {
+            "detail": "버스 기사는 브레이크가 작동하지 않았다는 취지로 진술한 것으로 전해졌습니다.",
+            "result": "15일 오후 서울 영등포구에서 시내버스가 차량을 잇달아 들이받아 1명이 숨지고 2명이 다쳤습니다."
+          },
+          "publishedAt": "2026-12-15T15:53:44+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/etc/inner/KR/2026/12/15/AKR20261215115152004_05_i_P4.gif",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-15T15:53:44+09:00",
+              "title": "서울 시내버스 8중 추돌 1명 사망…30대 기사 \"브레이크 미작동\"(종합2보) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261215115152004",
+              "verifiedAt": "2026-12-15T21:00:28.504523+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261215115152004",
+          "score": 94.8,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 98,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "버스 기사는 브레이크가 작동하지 않았다는 취지로 진술한 것으로 전해졌습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/etc/inner/KR/2026/12/15/AKR20261215115152004_05_i_P4.gif",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-15T15:53:44+09:00",
+              "title": "서울 시내버스 8중 추돌 1명 사망…30대 기사 \"브레이크 미작동\"(종합2보) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261215115152004",
+              "verifiedAt": "2026-12-15T21:00:28.504523+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "15일 오후 서울 영등포구에서 시내버스가 차량을 잇달아 들이받아 1명이 숨지고 2명이 다쳤습니다.",
+            "버스 기사는 브레이크가 작동하지 않았다는 취지로 진술한 것으로 전해졌습니다."
+          ],
+          "timeline": {
+            "change": "15일 오후 서울 영등포구에서 시내버스가 차량을 잇달아 들이받아 1명이 숨지고 2명이 다쳤습니다.",
+            "eventDate": "2026-12-15",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "yeongdeungpo-bus-crash-20261215",
+            "issueTitle": "서울 영등포 시내버스 추돌로 1명 사망·2명 부상",
+            "stage": "보도"
+          },
+          "title": "서울 영등포 시내버스 추돌로 1명 사망·2명 부상",
+          "topicKey": "yeongdeungpo-bus-crash-20261215",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "15일 오후 서울 영등포구에서 시내버스가 차량을 잇달아 들이받아 1명이 숨지고 2명이 다쳤습니다.",
+          "whyItMatters": "버스 기사는 브레이크가 작동하지 않았다는 취지로 진술한 것으로 전해졌습니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "30일로 줄이는"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "a85a29dc5821695363970484b7edc695c0284796b59e776a0bb46ad4dc4e51ff",
+          "id": "supplier-payment-deadline-20261215",
+          "keyFacts": {
+            "detail": "당정은 15일 국회에서 관련 상생협력법 개정 방안을 논의했습니다.",
+            "result": "더불어민주당과 중소벤처기업부가 법정 납품대금 지급기한을 현행 60일에서 30일로 줄이는 데 공감대를 형성했습니다."
+          },
+          "publishedAt": "2026-12-15T15:16:25+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/photo/yna/YH/2026/10/19/PYH2026101917130005300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-15T15:16:25+09:00",
+              "title": "당정, 납품대금 지급기한 30일로 단축 가닥…全업종 일괄적용 전망(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261215058551001",
+              "verifiedAt": "2026-12-15T21:00:28.502646+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261215058551001",
+          "score": 94.45,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 97,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "당정은 15일 국회에서 관련 상생협력법 개정 방안을 논의했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/photo/yna/YH/2026/10/19/PYH2026101917130005300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-15T15:16:25+09:00",
+              "title": "당정, 납품대금 지급기한 30일로 단축 가닥…全업종 일괄적용 전망(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261215058551001",
+              "verifiedAt": "2026-12-15T21:00:28.502646+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "더불어민주당과 중소벤처기업부가 법정 납품대금 지급기한을 현행 60일에서 30일로 줄이는 데 공감대를 형성했습니다.",
+            "당정은 15일 국회에서 관련 상생협력법 개정 방안을 논의했습니다."
+          ],
+          "timeline": {
+            "change": "더불어민주당과 중소벤처기업부가 법정 납품대금 지급기한을 현행 60일에서 30일로 줄이는 데 공감대를 형성했습니다.",
+            "eventDate": "2026-12-15",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "supplier-payment-deadline-20261215",
+            "issueTitle": "당정, 납품대금 지급기한 60일에서 30일로 단축 논의",
+            "stage": "보도"
+          },
+          "title": "당정, 납품대금 지급기한 60일에서 30일로 단축 논의",
+          "topicKey": "supplier-payment-deadline-20261215",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "더불어민주당과 중소벤처기업부가 법정 납품대금 지급기한을 현행 60일에서 30일로 줄이는 데 공감대를 형성했습니다.",
+          "whyItMatters": "당정은 15일 국회에서 관련 상생협력법 개정 방안을 논의했습니다."
+        },
+        {
+          "category": "사법",
+          "emphasis": [
+            "국민참여재판으로 진행하기로 한 결정을 취소"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "f88fa6c913b67e8a9183ec834c431bed2f5dda408e54a2b9388824d9ad64f361",
+          "id": "moon-jury-trial-canceled-20261215",
+          "keyFacts": {
+            "detail": "일반 형사재판으로 진행하며, 첫 정식 공판은 이르면 내년 3월 열릴 전망입니다.",
+            "result": "서울중앙지법이 문재인 전 대통령의 뇌물수수 혐의 사건을 국민참여재판으로 진행하기로 한 결정을 취소했습니다."
+          },
+          "publishedAt": "2026-12-15T15:36:31+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/yna/YH/2026/09/18/PYH2026091816020001301_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-15T15:36:31+09:00",
+              "title": "법원, '뇌물 혐의' 문재인 국민참여재판 취소…내년 3월 첫 공판(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261215126751004",
+              "verifiedAt": "2026-12-15T21:00:28.544791+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261215126751004",
+          "score": 94.1,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 96,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "일반 형사재판으로 진행하며, 첫 정식 공판은 이르면 내년 3월 열릴 전망입니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/yna/YH/2026/09/18/PYH2026091816020001301_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-15T15:36:31+09:00",
+              "title": "법원, '뇌물 혐의' 문재인 국민참여재판 취소…내년 3월 첫 공판(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261215126751004",
+              "verifiedAt": "2026-12-15T21:00:28.544791+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "서울중앙지법이 문재인 전 대통령의 뇌물수수 혐의 사건을 국민참여재판으로 진행하기로 한 결정을 취소했습니다.",
+            "일반 형사재판으로 진행하며, 첫 정식 공판은 이르면 내년 3월 열릴 전망입니다."
+          ],
+          "timeline": {
+            "change": "서울중앙지법이 문재인 전 대통령의 뇌물수수 혐의 사건을 국민참여재판으로 진행하기로 한 결정을 취소했습니다.",
+            "eventDate": "2026-12-15",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "moon-jury-trial-canceled-20261215",
+            "issueTitle": "법원, 문재인 전 대통령 국민참여재판 결정 취소",
+            "stage": "보도"
+          },
+          "title": "법원, 문재인 전 대통령 국민참여재판 결정 취소",
+          "topicKey": "moon-jury-trial-canceled-20261215",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "서울중앙지법이 문재인 전 대통령의 뇌물수수 혐의 사건을 국민참여재판으로 진행하기로 한 결정을 취소했습니다.",
+          "whyItMatters": "일반 형사재판으로 진행하며, 첫 정식 공판은 이르면 내년 3월 열릴 전망입니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "상당 기간 2%를 웃돌"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "40d8108492232379095c81520be498a31f3355bc43695629a589950b800b237f",
+          "id": "bok-inflation-outlook-20261215",
+          "keyFacts": {
+            "detail": "내년에는 공급 측 압력이 완화돼 전체 물가 오름세가 올해보다 둔화할 것으로 봤습니다.",
+            "result": "한국은행은 중동전쟁에 따른 비용 상승과 반도체 경기 호조에 따른 수요 영향으로 물가 상승률이 상당 기간 2%를 웃돌 것으로 전망했습니다."
+          },
+          "publishedAt": "2026-12-15T14:00:08+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121513500001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-15T14:00:08+09:00",
+              "title": "한은 \"물가상승률 상당 기간 2% 웃돌것…내년 수요압력 확대\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261215069500002",
+              "verifiedAt": "2026-12-15T21:00:28.649538+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261215069500002",
+          "score": 93.75,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 95,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "내년에는 공급 측 압력이 완화돼 전체 물가 오름세가 올해보다 둔화할 것으로 봤습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121513500001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-15T14:00:08+09:00",
+              "title": "한은 \"물가상승률 상당 기간 2% 웃돌것…내년 수요압력 확대\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261215069500002",
+              "verifiedAt": "2026-12-15T21:00:28.649538+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "한국은행은 중동전쟁에 따른 비용 상승과 반도체 경기 호조에 따른 수요 영향으로 물가 상승률이 상당 기간 2%를 웃돌 것으로 전망했습니다.",
+            "내년에는 공급 측 압력이 완화돼 전체 물가 오름세가 올해보다 둔화할 것으로 봤습니다."
+          ],
+          "timeline": {
+            "change": "한국은행은 중동전쟁에 따른 비용 상승과 반도체 경기 호조에 따른 수요 영향으로 물가 상승률이 상당 기간 2%를 웃돌 것으로 전망했습니다.",
+            "eventDate": "2026-12-15",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "bok-inflation-outlook-20261215",
+            "issueTitle": "한은, 물가 상승률 상당 기간 목표 2% 웃돌 전망",
+            "stage": "보도"
+          },
+          "title": "한은, 물가 상승률 상당 기간 목표 2% 웃돌 전망",
+          "topicKey": "bok-inflation-outlook-20261215",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "한국은행은 중동전쟁에 따른 비용 상승과 반도체 경기 호조에 따른 수요 영향으로 물가 상승률이 상당 기간 2%를 웃돌 것으로 전망했습니다.",
+          "whyItMatters": "내년에는 공급 측 압력이 완화돼 전체 물가 오름세가 올해보다 둔화할 것으로 봤습니다."
+        },
+        {
+          "category": "사법",
+          "emphasis": [
+            "공동 의견을 채택"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "a6e6ba1178b820c2754f7627b516dea9de7d320e25498072c40cd4ef3a48db7c",
+          "followUp": {
+            "delta": "서울회생법원 판사들이 15일 전체판사회의에서 조희대 대법원장 탄핵소추에 유감을 표명하는 공동 의견을 채택했습니다.",
+            "editionId": "2026-12-11-pm",
+            "storyId": "cho-assignment-confirmed-20261211"
+          },
+          "id": "seoul-bankruptcy-judges-statement-20261215",
+          "keyFacts": {
+            "detail": "판사들은 재판의 진행이나 결과를 이유로 법관을 탄핵하면 재판 독립이 훼손된다는 입장을 밝혔습니다.",
+            "result": "서울회생법원 판사들이 15일 전체판사회의에서 조희대 대법원장 탄핵소추에 유감을 표명하는 공동 의견을 채택했습니다."
+          },
+          "publishedAt": "2026-12-15T16:51:12+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121024310001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-15T16:51:12+09:00",
+              "title": "서울회생법원 판사들 \"曺 탄핵소추에 깊은 유감…재판독립 중요\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261215158700004",
+              "verifiedAt": "2026-12-15T21:00:28.398468+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261215158700004",
+          "score": 93.4,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 94,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "판사들은 재판의 진행이나 결과를 이유로 법관을 탄핵하면 재판 독립이 훼손된다는 입장을 밝혔습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121024310001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-15T16:51:12+09:00",
+              "title": "서울회생법원 판사들 \"曺 탄핵소추에 깊은 유감…재판독립 중요\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261215158700004",
+              "verifiedAt": "2026-12-15T21:00:28.398468+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "서울회생법원 판사들이 15일 전체판사회의에서 조희대 대법원장 탄핵소추에 유감을 표명하는 공동 의견을 채택했습니다.",
+            "판사들은 재판의 진행이나 결과를 이유로 법관을 탄핵하면 재판 독립이 훼손된다는 입장을 밝혔습니다."
+          ],
+          "timeline": {
+            "change": "서울회생법원 판사들이 15일 전체판사회의에서 조희대 대법원장 탄핵소추에 유감을 표명하는 공동 의견을 채택했습니다.",
+            "eventDate": "2026-12-15",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "cho-hee-dae-impeachment-2026",
+            "issueTitle": "조희대 대법원장 탄핵 추진",
+            "stage": "보도"
+          },
+          "title": "서울회생법원 판사들, 대법원장 탄핵소추에 공동 의견 채택",
+          "topicKey": "cho-hee-dae-impeachment",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "서울회생법원 판사들이 15일 전체판사회의에서 조희대 대법원장 탄핵소추에 유감을 표명하는 공동 의견을 채택했습니다.",
+          "whyItMatters": "판사들은 재판의 진행이나 결과를 이유로 법관을 탄핵하면 재판 독립이 훼손된다는 입장을 밝혔습니다."
+        },
+        {
+          "category": "사법",
+          "emphasis": [
+            "24일로 정했습니다"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "f2d15c7bb19811c79569024d7715cda8e8b26facf4cd9af4b9854ec8939e5d33",
+          "id": "choi-roh-supreme-date-20261215",
+          "keyFacts": {
+            "detail": "파기환송심은 최 회장이 노 관장에게 재산분할금 9,440억 원을 지급하라고 판결했습니다.",
+            "result": "대법원이 최태원 SK그룹 회장과 노소영 아트센터 나비 관장의 재산분할 소송 선고기일을 24일로 정했습니다."
+          },
+          "publishedAt": "2026-12-15T15:30:24+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/photo/yna/YH/2026/07/24/PYH2026072410130001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-15T15:30:24+09:00",
+              "title": "'세기의 재산분할' 결론?…최태원·노소영 재상고심 24일 선고(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261215137200004",
+              "verifiedAt": "2026-12-15T21:00:28.579837+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261215137200004",
+          "score": 93.05,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 93,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "파기환송심은 최 회장이 노 관장에게 재산분할금 9,440억 원을 지급하라고 판결했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/photo/yna/YH/2026/07/24/PYH2026072410130001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-15T15:30:24+09:00",
+              "title": "'세기의 재산분할' 결론?…최태원·노소영 재상고심 24일 선고(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261215137200004",
+              "verifiedAt": "2026-12-15T21:00:28.579837+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "대법원이 최태원 SK그룹 회장과 노소영 아트센터 나비 관장의 재산분할 소송 선고기일을 24일로 정했습니다.",
+            "파기환송심은 최 회장이 노 관장에게 재산분할금 9,440억 원을 지급하라고 판결했습니다."
+          ],
+          "timeline": {
+            "change": "대법원이 최태원 SK그룹 회장과 노소영 아트센터 나비 관장의 재산분할 소송 선고기일을 24일로 정했습니다.",
+            "eventDate": "2026-12-15",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "choi-roh-supreme-date-20261215",
+            "issueTitle": "최태원·노소영 재산분할 재상고심 24일 선고",
+            "stage": "보도"
+          },
+          "title": "최태원·노소영 재산분할 재상고심 24일 선고",
+          "topicKey": "choi-roh-supreme-date-20261215",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "대법원이 최태원 SK그룹 회장과 노소영 아트센터 나비 관장의 재산분할 소송 선고기일을 24일로 정했습니다.",
+          "whyItMatters": "파기환송심은 최 회장이 노 관장에게 재산분할금 9,440억 원을 지급하라고 판결했습니다."
+        }
+      ],
+      "timezone": "Asia/Seoul"
+    },
+    "recordedAt": "2026-12-15T21:00:28.891102+09:00",
+    "revision": 1
+  },
+  "newsInputSha256": "263fa5c63b77b6ff9f6f8e4349245f8cf3fec0de93b6279d67f9fa1c0f6bb18f",
+  "opensAt": "2026-12-15T09:00:00+09:00",
+  "publicationMode": "single-run",
+  "scheduledFor": "2026-12-15T21:00:00+09:00",
+  "schemaVersion": 1,
+  "status": "finalized",
+  "timezone": "Asia/Seoul"
+}
