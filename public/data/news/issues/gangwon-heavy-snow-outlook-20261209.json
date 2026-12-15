@@ -97,10 +97,63 @@
       "supersededBy": [],
       "title": "강원 산지, 15일까지 많은 곳 40cm 이상 눈 예보",
       "uncertainty": "후속 발표를 확인할 필요가 있습니다."
+    },
+    {
+      "briefingPath": "2026-12-15/am.json",
+      "category": "사회",
+      "change": "13일부터 15일 오전 6시까지 강원 향로봉에는 눈이 76.8cm 쌓였습니다.",
+      "correctionOf": null,
+      "coveredAt": "2026-12-15T09:00:54.503819+09:00",
+      "coveredOn": "2026-12-15",
+      "edition": "am",
+      "editionDate": "2026-12-15",
+      "editionId": "2026-12-15-am",
+      "eventAt": null,
+      "eventDate": "2026-12-15",
+      "eventEndDate": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "eventTimezone": "Asia/Seoul",
+      "followUp": {
+        "delta": "13일부터 15일 오전 6시까지 강원 향로봉에는 눈이 76.8cm 쌓였습니다.",
+        "editionId": "2026-12-13-am",
+        "storyId": "gangwon-snow-forecast-20261213"
+      },
+      "id": "2026-12-15-am/gangwon-observed-snow-20261215",
+      "keyFacts": {
+        "detail": "같은 기간 설악산은 57.6cm, 고성 미시령터널은 55.1cm를 기록했습니다.",
+        "result": "13일부터 15일 오전 6시까지 강원 향로봉에는 눈이 76.8cm 쌓였습니다."
+      },
+      "previous": {
+        "editionId": "2026-12-13-am",
+        "storyId": "gangwon-snow-forecast-20261213"
+      },
+      "publishedAt": "2026-12-15T06:41:17+09:00",
+      "sources": [
+        {
+          "imageUrl": "https://img7.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121402590006200_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-15T06:41:17+09:00",
+          "title": "강원 향로봉 사흘간 76.8㎝ 적설…밤까지 10㎝ 이상 더 내려 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261215014100062",
+          "verifiedAt": "2026-12-15T09:00:53.580777+09:00"
+        }
+      ],
+      "stage": "보도",
+      "status": "보도",
+      "storyId": "gangwon-observed-snow-20261215",
+      "summary": [
+        "13일부터 15일 오전 6시까지 강원 향로봉에는 눈이 76.8cm 쌓였습니다.",
+        "같은 기간 설악산은 57.6cm, 고성 미시령터널은 55.1cm를 기록했습니다."
+      ],
+      "supersededBy": [],
+      "title": "강원 향로봉, 사흘간 눈 76.8cm 쌓여",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다."
     }
   ],
   "id": "gangwon-heavy-snow-outlook-20261209",
   "schemaVersion": 1,
   "title": "강원 북부 산지, 11일까지 많은 곳 70cm 이상 눈 예보",
-  "updatedAt": "2026-12-14T21:05:24.843473+09:00"
+  "updatedAt": "2026-12-15T09:00:54.503819+09:00"
 }

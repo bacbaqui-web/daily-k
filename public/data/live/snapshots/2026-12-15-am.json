@@ -1,0 +1,608 @@
+{
+  "activatedAt": "2026-10-09T12:20:40.979182+09:00",
+  "channel": "news",
+  "checks": [],
+  "empty": false,
+  "finalizedAt": "2026-12-15T09:00:57.471755+09:00",
+  "id": "2026-12-15-am",
+  "items": [],
+  "news": {
+    "brief": {
+      "cutoffAt": "2026-12-15T09:00:00+09:00",
+      "date": "2026-12-15",
+      "edition": "am",
+      "events": [],
+      "generatedAt": "2026-12-15T09:00:54.503819+09:00",
+      "generationMode": "codex-cli",
+      "id": "2026-12-15-am",
+      "intro": "12월 15일 아침 주요 뉴스입니다.",
+      "keywords": [
+        "G20",
+        "미국 기관 사이버 공격",
+        "수도권 전철"
+      ],
+      "overview": [
+        "마이애미 G20 첫 세션에서 이재명 대통령은 투자와 규제 혁신을 강조했습니다. 트럼프 대통령은 이란·우크라이나 전쟁 종식 의사를 밝혔습니다.",
+        "수도권 전철 1호선 의정부~창동 구간은 오전 6시부터 정상 운행했습니다."
+      ],
+      "schemaVersion": 1,
+      "stories": [
+        {
+          "category": "외교",
+          "emphasis": [
+            "미래에 투자하고 혁신"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "0389232ac7a58c60f12c6795e40cfa128f82a91e349c429255e1859690edf031",
+          "followUp": {
+            "delta": "이재명 대통령은 마이애미 G20 정상회의 첫 세션에서 구조적 저성장을 극복하려면 미래에 투자하고 혁신해야 한다고 말했습니다.",
+            "editionId": "2026-12-14-am",
+            "storyId": "trump-lee-g20-meeting-20261214"
+          },
+          "id": "lee-g20-growth-20261215",
+          "keyFacts": {
+            "detail": "규제 혁신으로 새로운 도전의 문턱을 낮추자고 제안했습니다.",
+            "result": "이재명 대통령은 마이애미 G20 정상회의 첫 세션에서 구조적 저성장을 극복하려면 미래에 투자하고 혁신해야 한다고 말했습니다."
+          },
+          "publishedAt": "2026-12-15T02:17:51+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/etc/af/2026/12/15/PAF20261215035901009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-15T02:17:51+09:00",
+              "title": "李대통령 \"3대메가 과감히 투자…규제혁신으로 도전문턱 낮춰야\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261214177700001",
+              "verifiedAt": "2026-12-15T09:00:54.465739+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261214177700001",
+          "score": 95.5,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 100,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "규제 혁신으로 새로운 도전의 문턱을 낮추자고 제안했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/etc/af/2026/12/15/PAF20261215035901009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-15T02:17:51+09:00",
+              "title": "李대통령 \"3대메가 과감히 투자…규제혁신으로 도전문턱 낮춰야\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261214177700001",
+              "verifiedAt": "2026-12-15T09:00:54.465739+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "이재명 대통령은 마이애미 G20 정상회의 첫 세션에서 구조적 저성장을 극복하려면 미래에 투자하고 혁신해야 한다고 말했습니다.",
+            "규제 혁신으로 새로운 도전의 문턱을 낮추자고 제안했습니다."
+          ],
+          "timeline": {
+            "change": "이재명 대통령은 마이애미 G20 정상회의 첫 세션에서 구조적 저성장을 극복하려면 미래에 투자하고 혁신해야 한다고 말했습니다.",
+            "eventDate": "2026-12-14",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "president-g20-trip-20261210",
+            "issueTitle": "이 대통령, 13~19일 순방…미국 G20 참석 후 페루 방문",
+            "stage": "보도"
+          },
+          "title": "이 대통령, G20서 미래산업 투자·규제 혁신 강조",
+          "topicKey": "president-g20-trip-20261210",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "이재명 대통령은 마이애미 G20 정상회의 첫 세션에서 구조적 저성장을 극복하려면 미래에 투자하고 혁신해야 한다고 말했습니다.",
+          "whyItMatters": "규제 혁신으로 새로운 도전의 문턱을 낮추자고 제안했습니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "종전 합의"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "34b6125cde4cae59a6d522ba8fd70cb528f194021aafd368de2ba1d1bc5f2497",
+          "id": "trump-g20-wars-20261215",
+          "keyFacts": {
+            "detail": "러시아와 우크라이나도 합의를 원한다고 주장했습니다.",
+            "result": "트럼프 미국 대통령은 현지시간 14일 G20 정상회의 개회사에서 이란과 종전 합의에 이르고 싶다고 말했습니다."
+          },
+          "publishedAt": "2026-12-15T03:30:58+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/etc/gt/2026/12/15/PGT20261215010001009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-15T03:30:58+09:00",
+              "title": "트럼프 \"이란·우크라戰 끝내고 싶다…中과 원유정제 합의 희망\"(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261215003551071",
+              "verifiedAt": "2026-12-15T09:00:54.440000+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261215003551071",
+          "score": 95.15,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 99,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "러시아와 우크라이나도 합의를 원한다고 주장했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/etc/gt/2026/12/15/PGT20261215010001009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-15T03:30:58+09:00",
+              "title": "트럼프 \"이란·우크라戰 끝내고 싶다…中과 원유정제 합의 희망\"(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261215003551071",
+              "verifiedAt": "2026-12-15T09:00:54.440000+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "트럼프 미국 대통령은 현지시간 14일 G20 정상회의 개회사에서 이란과 종전 합의에 이르고 싶다고 말했습니다.",
+            "러시아와 우크라이나도 합의를 원한다고 주장했습니다."
+          ],
+          "timeline": {
+            "change": "트럼프 미국 대통령은 현지시간 14일 G20 정상회의 개회사에서 이란과 종전 합의에 이르고 싶다고 말했습니다.",
+            "eventDate": "2026-12-14",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "trump-g20-wars-20261215",
+            "issueTitle": "트럼프, G20 개회사에서 이란·우크라이나 전쟁 종식 의사 밝혀",
+            "stage": "보도"
+          },
+          "title": "트럼프, G20 개회사에서 이란·우크라이나 전쟁 종식 의사 밝혀",
+          "topicKey": "trump-g20-wars-20261215",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "트럼프 미국 대통령은 현지시간 14일 G20 정상회의 개회사에서 이란과 종전 합의에 이르고 싶다고 말했습니다.",
+          "whyItMatters": "러시아와 우크라이나도 합의를 원한다고 주장했습니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "80여 곳"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "51b3f8a0925ab87f467ec684f7d36ce2c1f1a1ec2a858acffc8e973ad01d4836",
+          "followUp": {
+            "delta": "로이터는 NASA와 미국 에너지부 등 연방·주·지방정부 기관 80여 곳이 사이버 공격을 받았다고 보도했습니다.",
+            "editionId": "2026-12-12-am",
+            "storyId": "us-public-cyber-readiness-20261212"
+          },
+          "id": "us-agencies-breach-report-20261215",
+          "keyFacts": {
+            "detail": "미국 정부가 보안 점검을 지시한 데 이어 구체적인 피해 기관이 보도됐습니다.",
+            "result": "로이터는 NASA와 미국 에너지부 등 연방·주·지방정부 기관 80여 곳이 사이버 공격을 받았다고 보도했습니다."
+          },
+          "publishedAt": "2026-12-15T04:19:33+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/etc/up/2026/12/14/PUP20261214002201009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-15T04:19:33+09:00",
+              "title": "NASA·美에너지부 등 80여곳 무더기 AI해킹…\"MS 취약점 악용\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261215006100075",
+              "verifiedAt": "2026-12-15T09:00:54.402591+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261215006100075",
+          "score": 94.8,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 98,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "미국 정부가 보안 점검을 지시한 데 이어 구체적인 피해 기관이 보도됐습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/etc/up/2026/12/14/PUP20261214002201009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-15T04:19:33+09:00",
+              "title": "NASA·美에너지부 등 80여곳 무더기 AI해킹…\"MS 취약점 악용\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261215006100075",
+              "verifiedAt": "2026-12-15T09:00:54.402591+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "로이터는 NASA와 미국 에너지부 등 연방·주·지방정부 기관 80여 곳이 사이버 공격을 받았다고 보도했습니다.",
+            "미국 정부가 보안 점검을 지시한 데 이어 구체적인 피해 기관이 보도됐습니다."
+          ],
+          "timeline": {
+            "change": "로이터는 NASA와 미국 에너지부 등 연방·주·지방정부 기관 80여 곳이 사이버 공격을 받았다고 보도했습니다.",
+            "eventDate": "2026-12-14",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "us-public-cyber-readiness-20261212",
+            "issueTitle": "미 대통령, 연방·주정부에 사이버보안 점검 지시",
+            "stage": "보도"
+          },
+          "title": "로이터, NASA·미 에너지부 등 80여 기관 사이버 공격 피해 보도",
+          "topicKey": "us-public-cyber-readiness-20261212",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "로이터는 NASA와 미국 에너지부 등 연방·주·지방정부 기관 80여 곳이 사이버 공격을 받았다고 보도했습니다.",
+          "whyItMatters": "미국 정부가 보안 점검을 지시한 데 이어 구체적인 피해 기관이 보도됐습니다."
+        },
+        {
+          "category": "교통",
+          "emphasis": [
+            "오전 6시"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "a62debb42b72bba42bb62d4b1d4091f93016ffa3a00911db533b01132d814158",
+          "id": "line-one-restored-20261215",
+          "keyFacts": {
+            "detail": "전날 도봉구에서 사다리차가 철길 쪽으로 쓰러져 전기 공급에 장애가 생겼습니다.",
+            "result": "수도권 전철 1호선 의정부~창동 구간이 15일 오전 6시부터 양방향 정상 운행에 들어갔습니다."
+          },
+          "publishedAt": "2026-12-15T06:40:09+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121419150001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-15T06:40:09+09:00",
+              "title": "1호선 의정부∼창동 양방향 운행 9시간만 재개…사고수습 완료 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261215013700004",
+              "verifiedAt": "2026-12-15T09:00:54.366776+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261215013700004",
+          "score": 94.45,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 97,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "전날 도봉구에서 사다리차가 철길 쪽으로 쓰러져 전기 공급에 장애가 생겼습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121419150001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-15T06:40:09+09:00",
+              "title": "1호선 의정부∼창동 양방향 운행 9시간만 재개…사고수습 완료 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261215013700004",
+              "verifiedAt": "2026-12-15T09:00:54.366776+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "수도권 전철 1호선 의정부~창동 구간이 15일 오전 6시부터 양방향 정상 운행에 들어갔습니다.",
+            "전날 도봉구에서 사다리차가 철길 쪽으로 쓰러져 전기 공급에 장애가 생겼습니다."
+          ],
+          "timeline": {
+            "change": "수도권 전철 1호선 의정부~창동 구간이 15일 오전 6시부터 양방향 정상 운행에 들어갔습니다.",
+            "eventDate": "2026-12-15",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "line-one-restored-20261215",
+            "issueTitle": "수도권 1호선 의정부~창동 양방향 운행 정상화",
+            "stage": "보도"
+          },
+          "title": "수도권 1호선 의정부~창동 양방향 운행 정상화",
+          "topicKey": "line-one-restored-20261215",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "수도권 전철 1호선 의정부~창동 구간이 15일 오전 6시부터 양방향 정상 운행에 들어갔습니다.",
+          "whyItMatters": "전날 도봉구에서 사다리차가 철길 쪽으로 쓰러져 전기 공급에 장애가 생겼습니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "2,867건"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "40f030fbe1dd4f8b4e8c1463a4d75b1bfc16f1e12593db0f85b6f96b9d24f63b",
+          "id": "seoul-home-permit-volume-20261215",
+          "keyFacts": {
+            "detail": "서울 전역이 토지거래허가구역으로 지정된 뒤 가장 적은 수준입니다.",
+            "result": "서울시에 따르면 11월 아파트 토지거래허가 신규 신청은 2,867건으로 10월보다 26.8% 줄었습니다."
+          },
+          "publishedAt": "2026-12-15T06:00:05+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121010420001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-15T06:00:05+09:00",
+              "title": "11월 서울 아파트 거래 신청 '최저'…강북권 가격상승세 지속 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261214161300004",
+              "verifiedAt": "2026-12-15T09:00:54.366414+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261214161300004",
+          "score": 94.1,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 96,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "서울 전역이 토지거래허가구역으로 지정된 뒤 가장 적은 수준입니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121010420001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-15T06:00:05+09:00",
+              "title": "11월 서울 아파트 거래 신청 '최저'…강북권 가격상승세 지속 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261214161300004",
+              "verifiedAt": "2026-12-15T09:00:54.366414+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "서울시에 따르면 11월 아파트 토지거래허가 신규 신청은 2,867건으로 10월보다 26.8% 줄었습니다.",
+            "서울 전역이 토지거래허가구역으로 지정된 뒤 가장 적은 수준입니다."
+          ],
+          "timeline": {
+            "change": "서울시에 따르면 11월 아파트 토지거래허가 신규 신청은 2,867건으로 10월보다 26.8% 줄었습니다.",
+            "eventDate": "2026-12-15",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "seoul-home-permit-volume-20261215",
+            "issueTitle": "11월 서울 아파트 거래허가 신청 26.8% 감소",
+            "stage": "보도"
+          },
+          "title": "11월 서울 아파트 거래허가 신청 26.8% 감소",
+          "topicKey": "seoul-home-permit-volume-20261215",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "서울시에 따르면 11월 아파트 토지거래허가 신규 신청은 2,867건으로 10월보다 26.8% 줄었습니다.",
+          "whyItMatters": "서울 전역이 토지거래허가구역으로 지정된 뒤 가장 적은 수준입니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "76.8cm"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "ccb2e2e499daa36454e12e2951719efeca4f70f6849e6a6a5b85d814ed1b294a",
+          "followUp": {
+            "delta": "13일부터 15일 오전 6시까지 강원 향로봉에는 눈이 76.8cm 쌓였습니다.",
+            "editionId": "2026-12-13-am",
+            "storyId": "gangwon-snow-forecast-20261213"
+          },
+          "id": "gangwon-observed-snow-20261215",
+          "keyFacts": {
+            "detail": "같은 기간 설악산은 57.6cm, 고성 미시령터널은 55.1cm를 기록했습니다.",
+            "result": "13일부터 15일 오전 6시까지 강원 향로봉에는 눈이 76.8cm 쌓였습니다."
+          },
+          "publishedAt": "2026-12-15T06:41:17+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img7.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121402590006200_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-15T06:41:17+09:00",
+              "title": "강원 향로봉 사흘간 76.8㎝ 적설…밤까지 10㎝ 이상 더 내려 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261215014100062",
+              "verifiedAt": "2026-12-15T09:00:53.580777+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261215014100062",
+          "score": 93.75,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 95,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "같은 기간 설악산은 57.6cm, 고성 미시령터널은 55.1cm를 기록했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img7.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121402590006200_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-15T06:41:17+09:00",
+              "title": "강원 향로봉 사흘간 76.8㎝ 적설…밤까지 10㎝ 이상 더 내려 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261215014100062",
+              "verifiedAt": "2026-12-15T09:00:53.580777+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "13일부터 15일 오전 6시까지 강원 향로봉에는 눈이 76.8cm 쌓였습니다.",
+            "같은 기간 설악산은 57.6cm, 고성 미시령터널은 55.1cm를 기록했습니다."
+          ],
+          "timeline": {
+            "change": "13일부터 15일 오전 6시까지 강원 향로봉에는 눈이 76.8cm 쌓였습니다.",
+            "eventDate": "2026-12-15",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "gangwon-heavy-snow-outlook-20261209",
+            "issueTitle": "강원 북부 산지, 11일까지 많은 곳 70cm 이상 눈 예보",
+            "stage": "보도"
+          },
+          "title": "강원 향로봉, 사흘간 눈 76.8cm 쌓여",
+          "topicKey": "gangwon-heavy-snow-outlook-20261209",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "13일부터 15일 오전 6시까지 강원 향로봉에는 눈이 76.8cm 쌓였습니다.",
+          "whyItMatters": "같은 기간 설악산은 57.6cm, 고성 미시령터널은 55.1cm를 기록했습니다."
+        },
+        {
+          "category": "정치",
+          "emphasis": [
+            "공식 업무에 들어간다"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "a67b4156a88b3ca5e526ac5355780894d64f71beae8fddeb3ba527dde5641f68",
+          "fallbackNote": "오전판 기준 새로 확인한 일정 또는 후속 소식입니다.",
+          "followUp": {
+            "delta": "행정안전부는 한준호 장관이 15일 현충원 참배를 시작으로 공식 업무에 들어간다고 밝혔습니다.",
+            "editionId": "2026-12-14-pm",
+            "storyId": "han-kang-appointments-20261214"
+          },
+          "id": "han-starts-ministry-20261215",
+          "keyFacts": {
+            "detail": "한 장관은 국무회의에도 참석할 예정입니다.",
+            "result": "행정안전부는 한준호 장관이 15일 현충원 참배를 시작으로 공식 업무에 들어간다고 밝혔습니다."
+          },
+          "publishedAt": "2026-12-14T23:19:47+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120810280001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-14T23:19:47+09:00",
+              "title": "한준호, 15일 공식업무 돌입…국무회의 참석 후 현장 행보(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261214173751530",
+              "verifiedAt": "2026-12-15T09:00:54.502750+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261214173751530",
+          "score": 89.8,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 94,
+            "interest": 85,
+            "recency": 82,
+            "reliability": 95
+          },
+          "scoreReason": "한 장관은 국무회의에도 참석할 예정입니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/yna/YH/2026/12/08/PYH2026120810280001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-14T23:19:47+09:00",
+              "title": "한준호, 15일 공식업무 돌입…국무회의 참석 후 현장 행보(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261214173751530",
+              "verifiedAt": "2026-12-15T09:00:54.502750+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "행정안전부는 한준호 장관이 15일 현충원 참배를 시작으로 공식 업무에 들어간다고 밝혔습니다.",
+            "한 장관은 국무회의에도 참석할 예정입니다."
+          ],
+          "timeline": {
+            "change": "행정안전부는 한준호 장관이 15일 현충원 참배를 시작으로 공식 업무에 들어간다고 밝혔습니다.",
+            "eventDate": "2026-12-15",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "han-kang-appointments-20261214",
+            "issueTitle": "이 대통령, 한준호 행안장관·강유정 문체장관 임명",
+            "stage": "보도"
+          },
+          "title": "한준호 행안장관, 15일 공식 일정 시작",
+          "topicKey": "han-kang-appointments-20261214",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "행정안전부는 한준호 장관이 15일 현충원 참배를 시작으로 공식 업무에 들어간다고 밝혔습니다.",
+          "whyItMatters": "한 장관은 국무회의에도 참석할 예정입니다."
+        },
+        {
+          "category": "북한",
+          "emphasis": [
+            "한미 핵협의그룹"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "74aef1e276b749e83bafaccbd1baef7fe21493d8821f3a4a9e2e684806c8c0e4",
+          "id": "nk-ncg-response-20261215",
+          "keyFacts": {
+            "detail": "김 부부장은 연말 당 전원회의에서 핵태세 강화 조치를 논의할 것이라고 밝혔습니다.",
+            "result": "조선중앙통신은 김정식 노동당 중앙위원회 제1부부장이 15일 한미 핵협의그룹에서 논의한 의제에 반발하는 담화를 냈다고 보도했습니다."
+          },
+          "publishedAt": "2026-12-15T06:53:29+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113005560004200_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-15T06:53:29+09:00",
+              "title": "北, 한미NCG회의 거론…\"핵활동에 가속력 부가·필요성 부각\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261215014800504",
+              "verifiedAt": "2026-12-15T09:00:54.304882+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261215014800504",
+          "score": 93.05,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 93,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "김 부부장은 연말 당 전원회의에서 핵태세 강화 조치를 논의할 것이라고 밝혔습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2026/11/30/PYH2026113005560004200_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-15T06:53:29+09:00",
+              "title": "北, 한미NCG회의 거론…\"핵활동에 가속력 부가·필요성 부각\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261215014800504",
+              "verifiedAt": "2026-12-15T09:00:54.304882+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "조선중앙통신은 김정식 노동당 중앙위원회 제1부부장이 15일 한미 핵협의그룹에서 논의한 의제에 반발하는 담화를 냈다고 보도했습니다.",
+            "김 부부장은 연말 당 전원회의에서 핵태세 강화 조치를 논의할 것이라고 밝혔습니다."
+          ],
+          "timeline": {
+            "change": "조선중앙통신은 김정식 노동당 중앙위원회 제1부부장이 15일 한미 핵협의그룹에서 논의한 의제에 반발하는 담화를 냈다고 보도했습니다.",
+            "eventDate": "2026-12-15",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Pyongyang",
+            "issueId": "nk-ncg-response-20261215",
+            "issueTitle": "북한, 한미 핵협의그룹 회의에 반발",
+            "stage": "보도"
+          },
+          "title": "북한, 한미 핵협의그룹 회의에 반발",
+          "topicKey": "nk-ncg-response-20261215",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "조선중앙통신은 김정식 노동당 중앙위원회 제1부부장이 15일 한미 핵협의그룹에서 논의한 의제에 반발하는 담화를 냈다고 보도했습니다.",
+          "whyItMatters": "김 부부장은 연말 당 전원회의에서 핵태세 강화 조치를 논의할 것이라고 밝혔습니다."
+        }
+      ],
+      "timezone": "Asia/Seoul"
+    },
+    "recordedAt": "2026-12-15T09:00:57.471755+09:00",
+    "revision": 1
+  },
+  "newsInputSha256": "ea2e93cf27fe5641c73cf6a0cced2f8fded3170683298b8ad116dc9002ffa718",
+  "opensAt": "2026-12-14T21:00:00+09:00",
+  "publicationMode": "single-run",
+  "scheduledFor": "2026-12-15T09:00:00+09:00",
+  "schemaVersion": 1,
+  "status": "finalized",
+  "timezone": "Asia/Seoul"
+}
