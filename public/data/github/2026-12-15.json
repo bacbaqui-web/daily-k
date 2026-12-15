@@ -1,0 +1,434 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-15",
+  "itemCount": 13,
+  "capturedAt": "2026-12-15T09:00:03.730517+09:00",
+  "recommendations": [
+    {
+      "repo": "krzysztofzablocki/Inject",
+      "title": "앱을 다시 빌드하지 않고 화면 바꾸기",
+      "reason": "Swift 앱의 화면 코드를 고친 뒤 변경 내용을 실행 중인 앱에서 확인할 수 있어요. · 누적 별 3,501개",
+      "imageUrl": "https://avatars.githubusercontent.com/u/1468993?v=4"
+    },
+    {
+      "repo": "zellij-org/zellij",
+      "title": "터미널 화면 여러 칸으로 나누기",
+      "reason": "한 창을 나눠 코드 실행 결과와 로그를 함께 볼 수 있어요. · 누적 별 36,609개",
+      "imageUrl": "https://avatars.githubusercontent.com/u/73778475?v=4"
+    },
+    {
+      "repo": "Stirling-Tools/Stirling-PDF",
+      "title": "브라우저에서 PDF 합치고 나누기",
+      "reason": "여러 PDF를 한 파일로 합치거나 필요한 페이지만 따로 뽑을 수 있어요. · 누적 별 98,857개",
+      "imageUrl": "https://avatars.githubusercontent.com/u/139791695?v=4"
+    }
+  ],
+  "publishedAt": "2026-12-15T09:01:21.670447+09:00",
+  "rankingUrl": "https://github.com/trending?since=daily",
+  "intro": "GitHub가 공개한 일간 트렌딩 전체 목록입니다.",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "heygen-com/hyperframes",
+      "title": "코드와 AI로 영상 만들기",
+      "summary": "사진이나 영상에 자막과 움직임을 더해 편집하고 MP4로 내보낼 수 있습니다.",
+      "explanation": [
+        "HTML로 만든 장면도 영상으로 내보낼 수 있습니다."
+      ],
+      "useCase": "블로그 글과 사진으로 짧은 소개 영상을 만들 수 있습니다.",
+      "requirements": "공개 도구를 명령줄에서 쓰려면 Node.js 22.19 이상이 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/heygen-com/hyperframes/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "자막과 움직임을 더해"
+      ],
+      "url": "https://github.com/heygen-com/hyperframes",
+      "starsToday": 1514,
+      "starsTotal": 104099,
+      "forks": 9918,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-15/01.png",
+        "alt": "heygen-com/hyperframes 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://static.heygen.ai/hyperframes-oss/docs/images/design-templates/biennale-yellow.png"
+      }
+    },
+    {
+      "rank": 2,
+      "repo": "mksglu/context-mode",
+      "title": "AI에 긴 작업 기록 줄여 주기",
+      "summary": "코딩 AI가 긴 로그를 한꺼번에 읽는 대신, 필요한 부분만 찾아볼 수 있게 해 줍니다.",
+      "explanation": [
+        "명령 결과를 따로 저장하고 AI가 그 안에서 검색하도록 합니다."
+      ],
+      "useCase": "실패한 테스트 로그에서 오류 주변만 찾아보게 할 수 있습니다.",
+      "requirements": "지원하는 코딩 AI에 연결해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/mksglu/context-mode/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "필요한 부분만"
+      ],
+      "url": "https://github.com/mksglu/context-mode",
+      "starsToday": 1527,
+      "starsTotal": 40298,
+      "forks": 2723,
+      "language": "JavaScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-15/02.png",
+        "alt": "mksglu/context-mode 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/mksglu/context-mode/main/docs/assets/readme/hero-light.png"
+      }
+    },
+    {
+      "rank": 3,
+      "repo": "abhinavxd/libredesk",
+      "title": "여러 고객 문의 한곳에 모으기",
+      "summary": "이메일, 웹 채팅, 왓츠앱 문의를 한 화면에서 보고 상담원에게 나눠 줄 수 있습니다.",
+      "explanation": [
+        "문의에 담당자와 상태를 지정할 수 있습니다."
+      ],
+      "useCase": "온라인 상점에서 채널마다 들어온 문의가 처리됐는지 확인할 수 있습니다.",
+      "requirements": "직접 설치할 환경이 필요합니다. 왓츠앱은 메타의 연결 설정이 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/abhinavxd/libredesk/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "한 화면에서 보고 상담원에게"
+      ],
+      "url": "https://github.com/abhinavxd/libredesk",
+      "starsToday": 768,
+      "starsTotal": 4945,
+      "forks": 695,
+      "language": "Go",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-15/03.png",
+        "alt": "abhinavxd/libredesk 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://libredesk.io/hero-dark.png?v=1"
+      }
+    },
+    {
+      "rank": 4,
+      "repo": "horizon-rust/horizon",
+      "title": "마인크래프트 월드 실행하기",
+      "summary": "마인크래프트 자바 에디션의 저장 월드를 열고 친구와 멀티플레이를 할 수 있는 별도 실행 프로그램입니다.",
+      "explanation": [
+        "윈도우, 맥, 리눅스에서 쓸 수 있습니다."
+      ],
+      "useCase": "기존 월드를 불러와 플레이할 수 있습니다.",
+      "requirements": "구매한 마인크래프트 자바 에디션이 필요합니다. 공식 문서는 26.3 버전을 한 번 실행하도록 안내합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/horizon-rust/horizon/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "저장 월드를 열고"
+      ],
+      "url": "https://github.com/horizon-rust/horizon",
+      "starsToday": 85,
+      "starsTotal": 12862,
+      "forks": 2508,
+      "language": "Rust",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-15/04.png",
+        "alt": "horizon-rust/horizon 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/horizon-rust/horizon/main/docs/media/readme/hero-lookout.webp"
+      }
+    },
+    {
+      "rank": 5,
+      "repo": "openai/skills",
+      "title": "코덱스에 작업 방법 추가하기",
+      "summary": "코덱스가 특정 작업을 할 때 참고할 설명과 예제 파일을 묶어 놓은 목록입니다.",
+      "explanation": [
+        "한 가지 작업에 필요한 절차와 자료를 한 폴더에 묶습니다."
+      ],
+      "useCase": "반복하는 작업의 순서를 코덱스에 알려 줄 때 참고할 수 있습니다.",
+      "requirements": "기본 제공 항목과 따로 설치하는 항목이 있습니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/openai/skills/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "설명과 예제 파일"
+      ],
+      "url": "https://github.com/openai/skills",
+      "starsToday": 95,
+      "starsTotal": 29845,
+      "forks": 2228,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-15/05.png",
+        "alt": "openai/skills 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://opengraph.githubassets.com/68993283bdfd9c358e4c43e1090b9f247ea1f7422901ae79d1ca096bd55f1776/openai/skills"
+      }
+    },
+    {
+      "rank": 6,
+      "repo": "Alishahryar1/free-claude-code",
+      "title": "코딩 도구에 다른 AI 연결하기",
+      "summary": "Claude Code나 코덱스의 요청을 사용자가 선택한 다른 AI 모델에 전달하는 연결 도구입니다.",
+      "explanation": [
+        "연결된 코딩 도구의 요청을 설정한 모델에 보냅니다."
+      ],
+      "useCase": "내 컴퓨터에서 실행하는 모델을 지원 코딩 도구에 연결할 때 쓸 수 있습니다.",
+      "requirements": "지원하는 모델 연결 설정이 필요합니다. 비용과 무료 한도는 제공업체마다 다릅니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/Alishahryar1/free-claude-code/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "다른 AI 모델에 전달"
+      ],
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "starsToday": 496,
+      "starsTotal": 79997,
+      "forks": 12457,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-15/06.png",
+        "alt": "Alishahryar1/free-claude-code 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/Alishahryar1/free-claude-code/main/assets/pic.png"
+      }
+    },
+    {
+      "rank": 7,
+      "repo": "twobirdsfly/Hentai-Park",
+      "title": "성인 콘텐츠 검색·정리 앱",
+      "summary": "여러 외부 사이트의 성인용 콘텐츠를 한 앱에서 검색하고 즐겨찾기로 정리할 수 있습니다.",
+      "explanation": [
+        "콘텐츠는 외부 사이트에서 제공하며 사이트에 따라 이용 조건이 다릅니다."
+      ],
+      "useCase": "즐겨찾기 목록을 관리할 때 쓸 수 있습니다.",
+      "requirements": "성인 전용입니다. 공식 문서는 안드로이드 휴대전화 버전을 일상 사용용으로 안내합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/twobirdsfly/Hentai-Park/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "검색하고 즐겨찾기로 정리"
+      ],
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "starsToday": 3377,
+      "starsTotal": 14898,
+      "forks": 1810,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-15/07.png",
+        "alt": "twobirdsfly/Hentai-Park 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://opengraph.githubassets.com/3f8a1896ae481765f5239c7460e052fc6ab49373957be49085eec98003c8b3c5/twobirdsfly/Hentai-Park"
+      }
+    },
+    {
+      "rank": 8,
+      "repo": "AlexsJones/llmfit",
+      "title": "내 컴퓨터에 맞는 AI 찾기",
+      "summary": "컴퓨터의 메모리와 그래픽카드를 살펴보고 어떤 AI 모델을 내 컴퓨터에서 돌릴 수 있을지 알려 줍니다.",
+      "explanation": [
+        "모델마다 예상 메모리 사용량과 속도를 비교합니다."
+      ],
+      "useCase": "용량이 큰 AI 모델을 받기 전에 내 컴퓨터에서 돌릴 만한지 확인할 수 있습니다.",
+      "requirements": "맥, 윈도우, 리눅스에서 쓸 수 있으며 표시하는 속도는 추정치입니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/AlexsJones/llmfit/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "내 컴퓨터에서 돌릴 수 있을지"
+      ],
+      "url": "https://github.com/AlexsJones/llmfit",
+      "starsToday": 547,
+      "starsTotal": 40736,
+      "forks": 2930,
+      "language": "Rust",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-15/08.png",
+        "alt": "AlexsJones/llmfit 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/AlexsJones/llmfit/main/assets/cluster-plan-several.png"
+      }
+    },
+    {
+      "rank": 9,
+      "repo": "KeygraphHQ/shannon",
+      "title": "웹 보안 점검 결과 정리하기",
+      "summary": "웹앱과 앱이 데이터를 주고받는 통로의 보안 문제를 점검하고 확인한 결과를 보고서로 정리합니다.",
+      "explanation": [
+        "웹앱과 연결 통로의 보안 검토용 도구입니다."
+      ],
+      "useCase": "팀이 확인된 보안 문제를 검토하고 수정 여부를 정할 때 참고할 수 있습니다.",
+      "requirements": "직접 설치하는 공개판과 별도 상용판이 있습니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/KeygraphHQ/shannon/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "보고서로 정리"
+      ],
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "starsToday": 673,
+      "starsTotal": 54048,
+      "forks": 6632,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-15/09.png",
+        "alt": "KeygraphHQ/shannon 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/KeygraphHQ/shannon/main/assets/github-banner-light.png"
+      }
+    },
+    {
+      "rank": 10,
+      "repo": "NousResearch/hermes-agent",
+      "title": "지난 작업을 기억하는 AI",
+      "summary": "AI가 이전 대화에서 알게 된 내용을 저장해 두고 다음 작업에서 다시 참고할 수 있습니다.",
+      "explanation": [
+        "지난 대화와 저장한 정보를 다시 찾아 활용하는 기능이 있습니다."
+      ],
+      "useCase": "자주 쓰는 작업 방식이나 형식을 다음 대화에서도 참고하게 할 수 있습니다.",
+      "requirements": "앱을 설치하고 사용할 AI 모델을 연결해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "이전 대화에서 알게 된 내용"
+      ],
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "starsToday": 671,
+      "starsTotal": 272280,
+      "forks": 62509,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-15/10.png",
+        "alt": "NousResearch/hermes-agent 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/assets/banner.png"
+      }
+    },
+    {
+      "rank": 11,
+      "repo": "qbittorrent/qBittorrent",
+      "title": "토렌트 파일 내려받기",
+      "summary": "토렌트 파일이나 마그넷 링크를 열어 여러 사람의 컴퓨터에서 파일 조각을 받아 합칩니다.",
+      "explanation": [
+        "받는 파일 목록과 진행률을 한 화면에서 확인할 수 있습니다."
+      ],
+      "useCase": "토렌트로 배포되는 리눅스 설치 파일을 받을 때 쓸 수 있습니다.",
+      "requirements": "컴퓨터에 설치해야 하며 같은 파일을 공유하는 사람이 있어야 받을 수 있습니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/qbittorrent/qBittorrent/master/README.md"
+        }
+      ],
+      "emphasis": [
+        "파일 조각을 받아 합칩니다"
+      ],
+      "url": "https://github.com/qbittorrent/qBittorrent",
+      "starsToday": 45,
+      "starsTotal": 42594,
+      "forks": 5160,
+      "language": "C++",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-15/11.png",
+        "alt": "qbittorrent/qBittorrent 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://opengraph.githubassets.com/e3378b6251cfee3b9d0f37f44f2ffefc38227124960765f9865a0dbf73fa430d/qbittorrent/qBittorrent"
+      }
+    },
+    {
+      "rank": 12,
+      "repo": "openai/openai-cookbook",
+      "title": "OpenAI API 예제로 배우기",
+      "summary": "개발자가 앱에 OpenAI 기능을 붙일 때 참고할 예제 코드와 설명을 모아 둔 자료입니다.",
+      "explanation": [
+        "자주 쓰는 기능을 코드에서 호출하는 방법을 보여 줍니다."
+      ],
+      "useCase": "내 앱에 필요한 기능의 예제를 찾아 구현에 참고할 수 있습니다.",
+      "requirements": "예제를 실행하려면 OpenAI 계정과 API 키가 필요합니다. 대부분 Python으로 작성됐습니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/openai/openai-cookbook/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "예제 코드와 설명"
+      ],
+      "url": "https://github.com/openai/openai-cookbook",
+      "starsToday": 61,
+      "starsTotal": 78108,
+      "forks": 13251,
+      "language": "Jupyter Notebook",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-15/12.png",
+        "alt": "openai/openai-cookbook 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/openai/openai-cookbook/main/images/openai-cookbook.png"
+      }
+    },
+    {
+      "rank": 13,
+      "repo": "Genymobile/scrcpy",
+      "title": "PC에서 안드로이드 화면 조작하기",
+      "summary": "안드로이드 화면을 컴퓨터에 띄우고 마우스와 키보드로 조작할 수 있습니다.",
+      "explanation": [
+        "맥, 윈도우, 리눅스에서 USB나 네트워크로 휴대전화에 연결할 수 있습니다."
+      ],
+      "useCase": "컴퓨터 화면에서 안드로이드 앱의 동작을 확인할 수 있습니다.",
+      "requirements": "안드로이드 5.0 이상이 필요합니다. 일반 화면 공유에는 휴대전화의 USB 디버깅 설정이 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/Genymobile/scrcpy/master/README.md"
+        }
+      ],
+      "emphasis": [
+        "마우스와 키보드로 조작"
+      ],
+      "url": "https://github.com/Genymobile/scrcpy",
+      "starsToday": 174,
+      "starsTotal": 157772,
+      "forks": 14508,
+      "language": "C",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-15/13.png",
+        "alt": "Genymobile/scrcpy 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/Genymobile/scrcpy/master/assets/screenshot-debian-600.jpg"
+      }
+    }
+  ]
+}
