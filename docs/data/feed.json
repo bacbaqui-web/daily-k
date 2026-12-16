@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-16",
-  "collectedAt": "2026-12-16T09:31:13.297529+09:00",
-  "windowEnd": "2026-12-16T09:26:10.798384+09:00",
+  "collectedAt": "2026-12-16T00:41:42.895515+00:00",
+  "windowEnd": "2026-12-16T09:41:42.550594+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -5080,69 +5080,6 @@
       "firstPublishedAt": "2026-12-15T11:06:18.595446+00:00"
     },
     {
-      "id": "aagag-1677226-0",
-      "url": "https://aagag.com/issue/?idx=1677226",
-      "source": "애객",
-      "title": "지금까지 모든 대화를 기반으로 내가 했던 가장 멍청했던 질문이나 말 1개 찾아줘",
-      "publishedAt": "2026-12-15T09:26:25+09:00",
-      "content": [
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LAkXv.webp",
-          "alt": ""
-        },
-        {
-          "type": "text",
-          "text": ".............."
-        }
-      ],
-      "images": [
-        "https://i.aagag.com/o/LAkXv.webp"
-      ],
-      "videos": [],
-      "excerpt": "..............",
-      "reportedCommentCount": 4,
-      "commentsPartial": false,
-      "kCount": 12,
-      "commentCount": 4,
-      "laughingComments": 2,
-      "score": 12,
-      "kPerComment": 3.0,
-      "portalLinks": [],
-      "comments": [
-        {
-          "id": "9109459",
-          "text": "아 내 램값"
-        },
-        {
-          "id": "9109462",
-          "text": "뜌따이... 뜌땨땨"
-        },
-        {
-          "id": "9109472",
-          "text": "ㅋㅋㅋ 똑같이 물어보고 싶은데 출력값보고 내 멘탈이 못버틸거같음"
-        },
-        {
-          "id": "9109502",
-          "text": "ㅋㅋㅋㅋㅋㅋㅋㅋㅋ"
-        }
-      ],
-      "commentsFetchedAt": "2026-12-15T09:40:21.662624+09:00",
-      "sourceTitles": [
-        "\"지금까지 한 대화중 가장 멍청했던 질문이나 말 1개 골라줘\"",
-        "GPT조차 역겨워 한 질문",
-        "지금까지 모든 대화를 기반으로 내가 했던 가장 멍청했던 질문이나 말 1개 찾아줘",
-        "챗GPT조차 역겨워하는 것",
-        "챗GPT조차 역겨워하는 것",
-        "\"내가 했던 가장 멍청한 말 1개 찾아줘\""
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 6,
-      "sourceTitlesFetchedAt": "2026-12-15T00:40:36.563156+00:00",
-      "collectedAt": "2026-12-15T09:40:36.563174+09:00",
-      "firstPublishedAt": "2026-12-15T00:40:36.836752+00:00"
-    },
-    {
       "id": "aagag-1677231-0",
       "url": "https://aagag.com/issue/?idx=1677231",
       "source": "애객",
@@ -7449,9 +7386,9 @@
     }
   ],
   "partialCommentPosts": 2,
-  "candidateCount": 349,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
