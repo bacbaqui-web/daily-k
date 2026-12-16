@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-16",
-  "collectedAt": "2026-12-16T09:58:28.407456+00:00",
+  "collectedAt": "2026-12-16T09:59:25.174907+00:00",
   "windowEnd": "2026-12-16T18:58:28.080545+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -7318,7 +7318,7 @@
     }
   ],
   "partialCommentPosts": 2,
-  "candidateCount": 0,
+  "candidateCount": 22,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
@@ -7345,6 +7345,53 @@
   },
   "mode": "snapshot",
   "comicPosts": [
+    {
+      "id": "aagag-1677621-0",
+      "url": "https://aagag.com/issue/?idx=1677621",
+      "source": "애객",
+      "title": "건강한 메스가키를 낳은 만화",
+      "publishedAt": "2026-12-16T18:54:00+09:00",
+      "content": [
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/L2DHv.webp",
+          "alt": ""
+        }
+      ],
+      "images": [
+        "https://i.aagag.com/o/L2DHv.webp"
+      ],
+      "videos": [],
+      "excerpt": "",
+      "reportedCommentCount": 1,
+      "commentsPartial": false,
+      "kCount": 0,
+      "commentCount": 1,
+      "laughingComments": 0,
+      "score": 0,
+      "kPerComment": 0.0,
+      "portalLinks": [],
+      "comments": [
+        {
+          "id": "9117133",
+          "text": "의사도 허 ~ 접"
+        }
+      ],
+      "commentsFetchedAt": "2026-12-16T18:59:12.779748+09:00",
+      "sourceTitles": [
+        "건강한 메스가키를 낳은 만화",
+        "건강한 메스가키를 낳은 만화",
+        "건강한 메스가키 아이입니다",
+        "의외로 낳으면 안되는것",
+        "축하합니다 건강한 메스가키 입니다.",
+        "축하합니다. 건강한 메스가키입니다"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 6,
+      "sourceTitlesFetchedAt": "2026-12-16T09:59:25.091439+00:00",
+      "collectedAt": "2026-12-16T18:59:25.091457+09:00",
+      "firstPublishedAt": "2026-12-16T09:59:25.218141+00:00"
+    },
     {
       "id": "aagag-1621339-0",
       "url": "https://aagag.com/issue/?idx=1621339",
