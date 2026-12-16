@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-17",
-  "collectedAt": "2026-12-17T08:36:25.631364+09:00",
-  "windowEnd": "2026-12-17T08:30:52.838587+09:00",
+  "collectedAt": "2026-12-16T23:46:44.111414+00:00",
+  "windowEnd": "2026-12-17T08:46:43.874130+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -6990,56 +6990,6 @@
       "firstPublishedAt": "2026-12-16T04:02:37.583810+00:00"
     },
     {
-      "id": "aagag-1677479-0",
-      "url": "https://aagag.com/issue/?idx=1677479",
-      "source": "애객",
-      "title": "ㅇㅎ게임에 빡집중한 누나.gif",
-      "publishedAt": "2026-12-16T08:34:27+09:00",
-      "content": [
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/JczX3.mp4",
-          "poster": ""
-        }
-      ],
-      "images": [],
-      "videos": [
-        {
-          "src": "https://i.aagag.com/JczX3.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        }
-      ],
-      "excerpt": "",
-      "reportedCommentCount": 1,
-      "commentsPartial": false,
-      "kCount": 0,
-      "commentCount": 1,
-      "laughingComments": 0,
-      "score": 0,
-      "kPerComment": 0.0,
-      "portalLinks": [],
-      "comments": [
-        {
-          "id": "9113920",
-          "text": "패드가 부르르 ㄷㄷ"
-        }
-      ],
-      "commentsFetchedAt": "2026-12-16T08:36:40.651993+09:00",
-      "sourceTitles": [
-        "ㅇㅎ게임에 빡집중한 누나.gif",
-        "ㅇㅎ게임에 빡집중한 누나.gif",
-        "게임에 빡집중한 누나",
-        "게임에 집중.",
-        "."
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 5,
-      "sourceTitlesFetchedAt": "2026-12-15T23:36:54.497900+00:00",
-      "collectedAt": "2026-12-16T08:36:54.497918+09:00",
-      "firstPublishedAt": "2026-12-15T23:36:54.711877+00:00"
-    },
-    {
       "id": "aagag-1677719-0",
       "url": "https://aagag.com/issue/?idx=1677719",
       "source": "애객",
@@ -7277,9 +7227,9 @@
     }
   ],
   "partialCommentPosts": 3,
-  "candidateCount": 327,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
