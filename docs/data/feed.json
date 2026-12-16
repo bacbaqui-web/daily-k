@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-16",
-  "collectedAt": "2026-12-16T00:41:42.895515+00:00",
+  "collectedAt": "2026-12-16T00:45:11.638071+00:00",
   "windowEnd": "2026-12-16T09:41:42.550594+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -2672,6 +2672,67 @@
       "sourceTitlesFetchedAt": "2026-12-15T09:26:46.246879+00:00",
       "collectedAt": "2026-12-15T18:26:46.246928+09:00",
       "firstPublishedAt": "2026-12-15T09:26:46.500692+00:00"
+    },
+    {
+      "id": "aagag-1677493-0",
+      "url": "https://aagag.com/issue/?idx=1677493",
+      "source": "애객",
+      "title": "VR복싱에서 금지된 기술.mp4",
+      "publishedAt": "2026-12-16T09:29:36+09:00",
+      "content": [
+        {
+          "type": "video",
+          "src": "https://i.aagag.com/LApk8.mp4",
+          "poster": ""
+        }
+      ],
+      "images": [],
+      "videos": [
+        {
+          "src": "https://i.aagag.com/LApk8.mp4",
+          "poster": "",
+          "type": "video/mp4"
+        }
+      ],
+      "excerpt": "",
+      "reportedCommentCount": 4,
+      "commentsPartial": false,
+      "kCount": 20,
+      "commentCount": 4,
+      "laughingComments": 4,
+      "score": 20,
+      "kPerComment": 5.0,
+      "portalLinks": [],
+      "comments": [
+        {
+          "id": "9114238",
+          "text": "왜 따라해 ㅋㅋㅋㅋ"
+        },
+        {
+          "id": "9114249",
+          "text": "나라도 저게 되나 싶어서 해볼듯 ㅋㅋㅋ"
+        },
+        {
+          "id": "9114288",
+          "text": "상대방이 어이없어하는게 눈에 선하다 ㅋㅋㅋㅋㅋㅋㅋㅋ"
+        },
+        {
+          "id": "9114283",
+          "text": "마사지 받는거 개웃기네 ㅋㅋㅋㅋㅋ"
+        }
+      ],
+      "commentsFetchedAt": "2026-12-16T09:44:56.998626+09:00",
+      "sourceTitles": [
+        "VR복싱에서 금지된 기술ㅋㅋ.mp4",
+        "VR복싱에서 금지된 기술.mp4",
+        "VR복싱에서 금지된 기술.mp4",
+        "VR복싱 금지된 기술.mp4"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 4,
+      "sourceTitlesFetchedAt": "2026-12-16T00:45:11.524387+00:00",
+      "collectedAt": "2026-12-16T09:45:11.524405+09:00",
+      "firstPublishedAt": "2026-12-16T00:45:11.688710+00:00"
     },
     {
       "id": "aagag-920378-0",
@@ -7386,7 +7447,7 @@
     }
   ],
   "partialCommentPosts": 2,
-  "candidateCount": 0,
+  "candidateCount": 22,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
