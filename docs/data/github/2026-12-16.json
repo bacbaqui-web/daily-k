@@ -1,0 +1,372 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-16",
+  "itemCount": 11,
+  "capturedAt": "2026-12-16T09:00:02.117690+09:00",
+  "recommendations": [
+    {
+      "repo": "jesseduffield/lazygit",
+      "title": "Git 변경 내용 한 화면에서 보기",
+      "reason": "터미널에서 바뀐 파일과 커밋을 보며 저장할 변경을 고를 수 있어요. · 누적 별 84,459개",
+      "imageUrl": "https://avatars.githubusercontent.com/u/8456633?v=4"
+    },
+    {
+      "repo": "kovidgoyal/calibre",
+      "title": "전자책 모으고 형식 바꾸기",
+      "reason": "흩어진 전자책을 한곳에 모으고 읽으려는 기기에 맞게 파일 형식을 바꿀 수 있어요. · 누적 별 26,754개",
+      "imageUrl": "https://avatars.githubusercontent.com/u/1308621?v=4"
+    },
+    {
+      "repo": "cjpais/Handy",
+      "title": "말한 내용을 글로 입력하기",
+      "reason": "단축키를 누르고 말하면 마이크에 대고 말한 내용을 현재 입력창에 붙여 넣을 수 있어요. · 누적 별 42,737개",
+      "imageUrl": "https://avatars.githubusercontent.com/u/1559480?v=4"
+    }
+  ],
+  "publishedAt": "2026-12-16T09:00:49.451164+09:00",
+  "rankingUrl": "https://github.com/trending?since=daily",
+  "intro": "GitHub가 공개한 일간 트렌딩 전체 목록입니다.",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "BitterSecurity/Decepticon",
+      "title": "AI 모의 보안 점검 도구",
+      "summary": "허가된 모의 보안 점검을 자동화하는 AI 개발 도구입니다. 점검 작업을 한곳에서 살펴볼 수 있게 설계됐습니다.",
+      "explanation": [
+        "기업의 공격 대응을 살피는 모의 점검을 위한 프로젝트입니다."
+      ],
+      "useCase": "보안팀이 자체 점검 프로젝트를 검토할 때 참고할 수 있습니다.",
+      "requirements": "공식 문서에 따르면 Rust로 옮기는 중이며 데스크톱 앱은 개발 중입니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "허가된 모의 보안 점검"
+      ],
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "starsToday": 1689,
+      "starsTotal": 15977,
+      "forks": 2857,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-16/01.png",
+        "alt": "BitterSecurity/Decepticon 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/assets/logo_banner.png"
+      }
+    },
+    {
+      "rank": 2,
+      "repo": "heygen-com/hyperframes",
+      "title": "코드와 AI로 영상 만들기",
+      "summary": "사진이나 영상에 자막과 움직임을 더해 편집하고 MP4로 내보낼 수 있습니다.",
+      "explanation": [
+        "HTML로 만든 장면도 영상으로 내보낼 수 있습니다."
+      ],
+      "useCase": "블로그 글과 사진으로 짧은 소개 영상을 만들 수 있습니다.",
+      "requirements": "공개 도구를 명령줄에서 쓰려면 Node.js 22.19 이상이 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/heygen-com/hyperframes/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "자막과 움직임을 더해"
+      ],
+      "url": "https://github.com/heygen-com/hyperframes",
+      "starsToday": 3188,
+      "starsTotal": 106672,
+      "forks": 10083,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-16/02.png",
+        "alt": "heygen-com/hyperframes 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://static.heygen.ai/hyperframes-oss/docs/images/design-templates/biennale-yellow.png"
+      }
+    },
+    {
+      "rank": 3,
+      "repo": "NousResearch/hermes-agent",
+      "title": "지난 작업을 기억하는 AI",
+      "summary": "AI가 이전 대화에서 알게 된 내용을 저장해 두고 다음 작업에서 다시 참고할 수 있습니다.",
+      "explanation": [
+        "지난 대화와 저장한 정보를 다시 찾아 활용하는 기능이 있습니다."
+      ],
+      "useCase": "자주 쓰는 작업 방식이나 형식을 다음 대화에서도 참고하게 할 수 있습니다.",
+      "requirements": "앱을 설치하고 사용할 AI 모델을 연결해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "이전 대화에서 알게 된 내용"
+      ],
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "starsToday": 671,
+      "starsTotal": 273003,
+      "forks": 62560,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-16/03.png",
+        "alt": "NousResearch/hermes-agent 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/assets/banner.png"
+      }
+    },
+    {
+      "rank": 4,
+      "repo": "horizon-rust/horizon",
+      "title": "마인크래프트 월드 실행하기",
+      "summary": "마인크래프트 자바 에디션의 저장 월드를 열고 친구와 멀티플레이를 할 수 있는 별도 실행 프로그램입니다.",
+      "explanation": [
+        "윈도우, 맥, 리눅스에서 쓸 수 있습니다."
+      ],
+      "useCase": "기존 월드를 불러와 플레이할 수 있습니다.",
+      "requirements": "구매한 마인크래프트 자바 에디션이 필요합니다. 공식 문서는 26.3 버전을 한 번 실행하도록 안내합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/horizon-rust/horizon/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "저장 월드를 열고"
+      ],
+      "url": "https://github.com/horizon-rust/horizon",
+      "starsToday": 1215,
+      "starsTotal": 13952,
+      "forks": 2552,
+      "language": "Rust",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-16/04.png",
+        "alt": "horizon-rust/horizon 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/horizon-rust/horizon/main/docs/media/readme/hero-lookout.webp"
+      }
+    },
+    {
+      "rank": 5,
+      "repo": "twobirdsfly/Hentai-Park",
+      "title": "성인 콘텐츠 검색·정리 앱",
+      "summary": "여러 외부 사이트의 성인용 콘텐츠를 한 앱에서 검색하고 즐겨찾기로 정리할 수 있습니다.",
+      "explanation": [
+        "콘텐츠는 외부 사이트에서 제공하며 사이트에 따라 이용 조건이 다릅니다."
+      ],
+      "useCase": "즐겨찾기 목록을 관리할 때 쓸 수 있습니다.",
+      "requirements": "성인 전용입니다. 공식 문서는 안드로이드 휴대전화 버전을 일상 사용용으로 안내합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/twobirdsfly/Hentai-Park/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "검색하고 즐겨찾기로 정리"
+      ],
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "starsToday": 2655,
+      "starsTotal": 17269,
+      "forks": 2011,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-16/05.png",
+        "alt": "twobirdsfly/Hentai-Park 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://opengraph.githubassets.com/01f6af96014323ac782f21772105bc25e291d0c34bdb08d0c9075374b55c30e4/twobirdsfly/Hentai-Park"
+      }
+    },
+    {
+      "rank": 6,
+      "repo": "obra/superpowers",
+      "title": "코딩 AI에 작업 순서 알려주기",
+      "summary": "코딩 AI가 만들 기능을 먼저 확인하고 계획을 세운 뒤 코드를 쓰고 검토하도록 안내합니다.",
+      "explanation": [
+        "설계와 계획, 구현, 검토에 쓰는 지침을 묶어 제공합니다."
+      ],
+      "useCase": "새 기능을 부탁했을 때 코드를 쓰기 전에 작업 범위를 함께 정할 수 있습니다.",
+      "requirements": "코덱스나 Claude Code 등 지원하는 도구에 추가해서 씁니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/obra/superpowers/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "계획을 세운 뒤"
+      ],
+      "url": "https://github.com/obra/superpowers",
+      "starsToday": 589,
+      "starsTotal": 338497,
+      "forks": 30206,
+      "language": "Shell",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-16/06.png",
+        "alt": "obra/superpowers 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://opengraph.githubassets.com/e675bb2d33b4c50c270d55ec12aa4350c3823b9d92a22074da98f2cd2b539d0c/obra/superpowers"
+      }
+    },
+    {
+      "rank": 7,
+      "repo": "mksglu/context-mode",
+      "title": "AI에 긴 작업 기록 줄여 주기",
+      "summary": "코딩 AI가 긴 로그를 한꺼번에 읽는 대신, 필요한 부분만 찾아볼 수 있게 해 줍니다.",
+      "explanation": [
+        "명령 결과를 따로 저장하고 AI가 그 안에서 검색하도록 합니다."
+      ],
+      "useCase": "실패한 테스트 로그에서 오류 주변만 찾아보게 할 수 있습니다.",
+      "requirements": "지원하는 코딩 AI에 연결해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/mksglu/context-mode/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "필요한 부분만"
+      ],
+      "url": "https://github.com/mksglu/context-mode",
+      "starsToday": 970,
+      "starsTotal": 41155,
+      "forks": 2724,
+      "language": "JavaScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-16/07.png",
+        "alt": "mksglu/context-mode 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/mksglu/context-mode/main/docs/assets/readme/hero-light.png"
+      }
+    },
+    {
+      "rank": 8,
+      "repo": "shiyu-coder/Kronos",
+      "title": "금융 차트 흐름 예측하기",
+      "summary": "과거 가격과 거래량을 넣으면 이후 차트가 어떻게 움직일지 계산하는 연구용 AI 모델입니다.",
+      "explanation": [
+        "시가, 고가, 저가, 종가, 거래량이 담긴 차트 데이터를 처리합니다."
+      ],
+      "useCase": "과거 데이터로 예측값을 만든 뒤 당시 실제 차트와 비교할 수 있습니다.",
+      "requirements": "실행하려면 Python 3.10 이상이 필요합니다. 예측은 실제 결과와 다를 수 있습니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/shiyu-coder/Kronos/master/README.md"
+        }
+      ],
+      "emphasis": [
+        "과거 가격과 거래량"
+      ],
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "starsToday": 109,
+      "starsTotal": 49445,
+      "forks": 8278,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-16/08.png",
+        "alt": "shiyu-coder/Kronos 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/shiyu-coder/Kronos/master/figures/overview.png"
+      }
+    },
+    {
+      "rank": 9,
+      "repo": "mattpocock/skills",
+      "title": "코딩 AI용 작업 지침 모음",
+      "summary": "코딩 AI에 요구사항을 질문하는 법이나 테스트를 작성하는 법 등 작업별 지침을 더할 수 있습니다.",
+      "explanation": [
+        "작업에 필요한 지침을 골라 사용할 수 있습니다."
+      ],
+      "useCase": "만들 기능의 범위가 모호할 때 AI가 질문을 통해 구체화하도록 할 수 있습니다.",
+      "requirements": "사용하는 코딩 AI에 설치해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/mattpocock/skills/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "작업별 지침"
+      ],
+      "url": "https://github.com/mattpocock/skills",
+      "starsToday": 1126,
+      "starsTotal": 348252,
+      "forks": 29579,
+      "language": "Shell",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-16/09.png",
+        "alt": "mattpocock/skills 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://res.cloudinary.com/total-typescript/image/upload/v1777382277/skill-repo-light_2x.png"
+      }
+    },
+    {
+      "rank": 10,
+      "repo": "danieldaeschle/rusty-teams",
+      "title": "팀즈 채팅과 회의 열기",
+      "summary": "회사 계정으로 로그인해 Microsoft Teams의 채팅, 채널, 회의를 데스크톱 앱에서 이용할 수 있습니다.",
+      "explanation": [
+        "팀즈 웹 서비스에 연결해 메시지와 회의 정보를 보여 줍니다."
+      ],
+      "useCase": "회사 채널에 새 글이 올라왔는지 확인하거나 회의에 들어갈 때 쓸 수 있습니다.",
+      "requirements": "윈도우, 맥, 리눅스용 비공식 앱입니다. 회사 계정이 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/danieldaeschle/rusty-teams/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "채팅, 채널, 회의"
+      ],
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "starsToday": 616,
+      "starsTotal": 1847,
+      "forks": 217,
+      "language": "Rust",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-16/10.png",
+        "alt": "danieldaeschle/rusty-teams 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/danieldaeschle/rusty-teams/main/site/assets/img/promo-youtube.jpg"
+      }
+    },
+    {
+      "rank": 11,
+      "repo": "openai/plugins",
+      "title": "코덱스 플러그인 예제 모음",
+      "summary": "코덱스에서 디자인 파일을 읽거나 앱 개발을 돕는 플러그인이 어떤 파일로 구성되는지 예제로 보여 줍니다.",
+      "explanation": [
+        "플러그인의 기본 설정 파일과 작업 지침을 함께 살펴볼 수 있습니다."
+      ],
+      "useCase": "팀에서 반복하는 작업을 코덱스 플러그인으로 묶을 때 참고할 수 있습니다.",
+      "requirements": "예제마다 필요한 서비스나 연결 설정이 다릅니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/openai/plugins/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "어떤 파일로 구성되는지"
+      ],
+      "url": "https://github.com/openai/plugins",
+      "starsToday": 232,
+      "starsTotal": 9177,
+      "forks": 1193,
+      "language": "JavaScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-16/11.png",
+        "alt": "openai/plugins 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://opengraph.githubassets.com/0f4dba02d0f9f9a4cf6fd0f8b6fb5c86f89c44fc3f6b371b8b0679925c80a0f0/openai/plugins"
+      }
+    }
+  ]
+}
