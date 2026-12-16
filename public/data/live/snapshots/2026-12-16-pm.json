@@ -1,0 +1,604 @@
+{
+  "activatedAt": "2026-10-09T12:20:40.979182+09:00",
+  "channel": "news",
+  "checks": [],
+  "empty": false,
+  "finalizedAt": "2026-12-16T21:08:57.886627+09:00",
+  "id": "2026-12-16-pm",
+  "items": [],
+  "news": {
+    "brief": {
+      "cutoffAt": "2026-12-16T21:00:00+09:00",
+      "date": "2026-12-16",
+      "edition": "pm",
+      "events": [],
+      "generatedAt": "2026-12-16T21:04:27.523351+09:00",
+      "generationMode": "codex-cli",
+      "id": "2026-12-16-pm",
+      "intro": "12월 16일 저녁 주요 뉴스입니다.",
+      "keywords": [
+        "한미 정상회담",
+        "고용",
+        "석탄발전",
+        "코스피"
+      ],
+      "overview": [
+        "한미 정상회담 일정이 공개됐습니다. 11월 취업자 증가 폭은 5개월 만에 가장 작았습니다.",
+        "정부는 2040년 석탄발전 퇴출을 추진합니다. 코스피는 장 초반 하락을 딛고 상승 마감했습니다."
+      ],
+      "schemaVersion": 1,
+      "stories": [
+        {
+          "category": "외교",
+          "emphasis": [
+            "한반도와 대만 문제"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "813c95e9494fff6f859146093202f948ff084becc48d3163dc694d7634cd2d8a",
+          "followUp": {
+            "delta": "중국 외교부는 미중 정상 만찬에서 한반도와 대만 문제, 반도체 수출이 논의됐다고 밝혔습니다.",
+            "editionId": "2026-12-13-am",
+            "storyId": "trump-xi-g20-dinner-20261213"
+          },
+          "id": "us-china-g20-followup-20261216",
+          "keyFacts": {
+            "detail": "중국이 만찬의 구체적인 의제를 공개했습니다.",
+            "result": "중국 외교부는 미중 정상 만찬에서 한반도와 대만 문제, 반도체 수출이 논의됐다고 밝혔습니다."
+          },
+          "publishedAt": "2026-12-16T16:55:53+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/etc/gt/2026/12/16/PGT20261216009701009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-16T16:55:53+09:00",
+              "title": "中 \"미중 정상, 반도체 협력 합의…한반도 문제 등 논의\"(종합2보) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261216104552083",
+              "verifiedAt": "2026-12-16T21:04:27.477859+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261216104552083",
+          "score": 95.5,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 100,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "중국이 만찬의 구체적인 의제를 공개했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/etc/gt/2026/12/16/PGT20261216009701009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-16T16:55:53+09:00",
+              "title": "中 \"미중 정상, 반도체 협력 합의…한반도 문제 등 논의\"(종합2보) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261216104552083",
+              "verifiedAt": "2026-12-16T21:04:27.477859+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "중국 외교부는 미중 정상 만찬에서 한반도와 대만 문제, 반도체 수출이 논의됐다고 밝혔습니다.",
+            "중국이 만찬의 구체적인 의제를 공개했습니다."
+          ],
+          "timeline": {
+            "change": "중국 외교부는 미중 정상 만찬에서 한반도와 대만 문제, 반도체 수출이 논의됐다고 밝혔습니다.",
+            "eventDate": "2026-12-15",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "trump-xi-g20-dinner-20261213",
+            "issueTitle": "트럼프·시진핑, G20 뒤 별도 만찬",
+            "stage": "보도"
+          },
+          "title": "중국, 미중 정상 만찬서 한반도·대만·반도체 논의",
+          "topicKey": "trump-xi-g20-dinner-20261213",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "중국 외교부는 미중 정상 만찬에서 한반도와 대만 문제, 반도체 수출이 논의됐다고 밝혔습니다.",
+          "whyItMatters": "중국이 만찬의 구체적인 의제를 공개했습니다."
+        },
+        {
+          "category": "외교",
+          "emphasis": [
+            "19일 오전"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "61a5f4ac4b16290484269616faee7510f5b12eb34c400e7afe45871f9c1f2a2b",
+          "followUp": {
+            "delta": "이재명 대통령과 도널드 트럼프 미국 대통령이 한국시간 19일 오전 미국 플로리다 마러라고에서 회담합니다.",
+            "editionId": "2026-12-16-am",
+            "storyId": "lee-xi-miami-20261216"
+          },
+          "id": "lee-trump-summit-20261216",
+          "keyFacts": {
+            "detail": "한미 정상회담의 날짜와 장소가 공식 발표됐습니다.",
+            "result": "이재명 대통령과 도널드 트럼프 미국 대통령이 한국시간 19일 오전 미국 플로리다 마러라고에서 회담합니다."
+          },
+          "publishedAt": "2026-12-16T10:56:27+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/cms/2026/12/16/34/PCM20261216000034990_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-16T10:56:27+09:00",
+              "title": "李대통령, 19일 트럼프와 마러라고 정상회담…\"안보협의 가속화\"(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261216044251001",
+              "verifiedAt": "2026-12-16T21:04:27.522424+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261216044251001",
+          "score": 92.15,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 99,
+            "interest": 85,
+            "recency": 85,
+            "reliability": 95
+          },
+          "scoreReason": "한미 정상회담의 날짜와 장소가 공식 발표됐습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/cms/2026/12/16/34/PCM20261216000034990_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-16T10:56:27+09:00",
+              "title": "李대통령, 19일 트럼프와 마러라고 정상회담…\"안보협의 가속화\"(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261216044251001",
+              "verifiedAt": "2026-12-16T21:04:27.522424+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "이재명 대통령과 도널드 트럼프 미국 대통령이 한국시간 19일 오전 미국 플로리다 마러라고에서 회담합니다.",
+            "한미 정상회담의 날짜와 장소가 공식 발표됐습니다."
+          ],
+          "timeline": {
+            "change": "이재명 대통령과 도널드 트럼프 미국 대통령이 한국시간 19일 오전 미국 플로리다 마러라고에서 회담합니다.",
+            "eventDate": "2026-12-16",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "president-g20-trip-20261210",
+            "issueTitle": "이 대통령, 13~19일 순방…미국 G20 참석 후 페루 방문",
+            "stage": "보도"
+          },
+          "title": "한미 정상, 한국시간 19일 오전 마러라고서 회담",
+          "topicKey": "president-g20-trip-20261210",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "이재명 대통령과 도널드 트럼프 미국 대통령이 한국시간 19일 오전 미국 플로리다 마러라고에서 회담합니다.",
+          "whyItMatters": "한미 정상회담의 날짜와 장소가 공식 발표됐습니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "9만 4천 명"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "b679ccb1ea5ab2a9e933d77e583dfaec4178a92be605a391cb0324db8093d7c3",
+          "fallbackNote": "오전판에 포함되지 않은 당일 주요 지표입니다.",
+          "id": "korea-jobs-202611",
+          "keyFacts": {
+            "detail": "취업자 증가 폭은 5개월 만에 가장 작았습니다.",
+            "result": "11월 취업자는 2,913만 9천 명으로 1년 전보다 9만 4천 명 늘었습니다."
+          },
+          "publishedAt": "2026-12-16T08:44:50+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/yna/YH/2026/11/11/PYH2026111113540001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-16T08:44:50+09:00",
+              "title": "취업자 5개월 만에 최소폭 증가…청년 고용률 2020년 이후 최저(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261216020752002",
+              "verifiedAt": "2026-12-16T21:04:27.509125+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261216020752002",
+          "score": 84.8,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 98,
+            "interest": 85,
+            "recency": 50,
+            "reliability": 95
+          },
+          "scoreReason": "취업자 증가 폭은 5개월 만에 가장 작았습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/yna/YH/2026/11/11/PYH2026111113540001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-16T08:44:50+09:00",
+              "title": "취업자 5개월 만에 최소폭 증가…청년 고용률 2020년 이후 최저(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261216020752002",
+              "verifiedAt": "2026-12-16T21:04:27.509125+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "11월 취업자는 2,913만 9천 명으로 1년 전보다 9만 4천 명 늘었습니다.",
+            "취업자 증가 폭은 5개월 만에 가장 작았습니다."
+          ],
+          "timeline": {
+            "change": "11월 취업자는 2,913만 9천 명으로 1년 전보다 9만 4천 명 늘었습니다.",
+            "eventDate": "2026-12-16",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "korea-jobs-202611",
+            "issueTitle": "11월 취업자 9만 4천 명 증가…5개월 만에 최소",
+            "stage": "보도"
+          },
+          "title": "11월 취업자 9만 4천 명 증가…5개월 만에 최소",
+          "topicKey": "korea-jobs-202611",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "11월 취업자는 2,913만 9천 명으로 1년 전보다 9만 4천 명 늘었습니다.",
+          "whyItMatters": "취업자 증가 폭은 5개월 만에 가장 작았습니다."
+        },
+        {
+          "category": "금융",
+          "emphasis": [
+            "중앙은행의 신뢰"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "4b351045ef685cb66e5fdbf338e8cc47105d127b362e89a7b993acd1a7f37bbc",
+          "id": "bok-relocation-opposition-20261216",
+          "keyFacts": {
+            "detail": "한국은행은 긴급 임원회의를 열었습니다.",
+            "result": "한국은행 총재가 본점 이전이 중앙은행의 신뢰에 부정적이라고 밝혔습니다."
+          },
+          "publishedAt": "2026-12-16T15:48:48+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121513380001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-16T15:48:48+09:00",
+              "title": "한은 총재, 지방 이전 움직임에 반발…\"대외신인도에 부정적\"(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261216138451002",
+              "verifiedAt": "2026-12-16T21:04:27.401642+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261216138451002",
+          "score": 94.45,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 97,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "한국은행은 긴급 임원회의를 열었습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121513380001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-16T15:48:48+09:00",
+              "title": "한은 총재, 지방 이전 움직임에 반발…\"대외신인도에 부정적\"(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261216138451002",
+              "verifiedAt": "2026-12-16T21:04:27.401642+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "한국은행 총재가 본점 이전이 중앙은행의 신뢰에 부정적이라고 밝혔습니다.",
+            "한국은행은 긴급 임원회의를 열었습니다."
+          ],
+          "timeline": {
+            "change": "한국은행 총재가 본점 이전이 중앙은행의 신뢰에 부정적이라고 밝혔습니다.",
+            "eventDate": "2026-12-16",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "bok-relocation-opposition-20261216",
+            "issueTitle": "한은 총재, 본점 이전에 반대",
+            "stage": "보도"
+          },
+          "title": "한은 총재, 본점 이전에 반대",
+          "topicKey": "bok-relocation-opposition-20261216",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "한국은행 총재가 본점 이전이 중앙은행의 신뢰에 부정적이라고 밝혔습니다.",
+          "whyItMatters": "한국은행은 긴급 임원회의를 열었습니다."
+        },
+        {
+          "category": "산업",
+          "emphasis": [
+            "최대 9기"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "72bf9d70c9860c5fa4c789bff58e0cb567abcde68259fb65830262af0e791b5f",
+          "id": "coal-phaseout-reserve-20261216",
+          "keyFacts": {
+            "detail": "최대 9기를 예비설비로 남기는 방안과 4~6기의 LNG 전환을 검토합니다.",
+            "result": "정부가 2040년까지 석탄발전을 퇴출하는 방안을 추진합니다."
+          },
+          "publishedAt": "2026-12-16T14:00:01+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614720001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-16T14:00:01+09:00",
+              "title": "2040년 탈석탄에도 석탄발전 최대9기 남긴다…4∼6기는 LNG 전환 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261216095700530",
+              "verifiedAt": "2026-12-16T21:04:27.488494+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261216095700530",
+          "score": 94.1,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 96,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "최대 9기를 예비설비로 남기는 방안과 4~6기의 LNG 전환을 검토합니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121614720001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-16T14:00:01+09:00",
+              "title": "2040년 탈석탄에도 석탄발전 최대9기 남긴다…4∼6기는 LNG 전환 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261216095700530",
+              "verifiedAt": "2026-12-16T21:04:27.488494+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "정부가 2040년까지 석탄발전을 퇴출하는 방안을 추진합니다.",
+            "최대 9기를 예비설비로 남기는 방안과 4~6기의 LNG 전환을 검토합니다."
+          ],
+          "timeline": {
+            "change": "정부가 2040년까지 석탄발전을 퇴출하는 방안을 추진합니다.",
+            "eventDate": "2026-12-16",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "coal-phaseout-reserve-20261216",
+            "issueTitle": "2040년 석탄발전 퇴출 추진…최대 9기 예비설비 검토",
+            "stage": "보도"
+          },
+          "title": "2040년 석탄발전 퇴출 추진…최대 9기 예비설비 검토",
+          "topicKey": "coal-phaseout-reserve-20261216",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "정부가 2040년까지 석탄발전을 퇴출하는 방안을 추진합니다.",
+          "whyItMatters": "최대 9기를 예비설비로 남기는 방안과 4~6기의 LNG 전환을 검토합니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "1심 무죄"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "1290f1f9b702e57f2a1b2a703cb324421c984c84b713b40972e1a34696c90477",
+          "id": "coupang-cfs-severance-verdict-20261216",
+          "keyFacts": {
+            "detail": "법원은 퇴직금 미지급의 고의를 인정하기 어렵다고 판단했습니다.",
+            "result": "법원이 퇴직금 사건에서 쿠팡풀필먼트서비스 법인과 전·현직 대표에게 1심 무죄를 선고했습니다."
+          },
+          "publishedAt": "2026-12-16T14:20:13+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613710001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-16T14:20:13+09:00",
+              "title": "'퇴직금 리셋' 쿠팡CFS 전현직 대표 무죄…법원 \"고의인정 어려워\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261216117400004",
+              "verifiedAt": "2026-12-16T21:04:27.401746+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261216117400004",
+          "score": 93.75,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 95,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "법원은 퇴직금 미지급의 고의를 인정하기 어렵다고 판단했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121613710001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-16T14:20:13+09:00",
+              "title": "'퇴직금 리셋' 쿠팡CFS 전현직 대표 무죄…법원 \"고의인정 어려워\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261216117400004",
+              "verifiedAt": "2026-12-16T21:04:27.401746+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "법원이 퇴직금 사건에서 쿠팡풀필먼트서비스 법인과 전·현직 대표에게 1심 무죄를 선고했습니다.",
+            "법원은 퇴직금 미지급의 고의를 인정하기 어렵다고 판단했습니다."
+          ],
+          "timeline": {
+            "change": "법원이 퇴직금 사건에서 쿠팡풀필먼트서비스 법인과 전·현직 대표에게 1심 무죄를 선고했습니다.",
+            "eventDate": "2026-12-16",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "coupang-cfs-severance-verdict-20261216",
+            "issueTitle": "쿠팡풀필먼트 퇴직금 사건 1심 무죄",
+            "stage": "보도"
+          },
+          "title": "쿠팡풀필먼트 퇴직금 사건 1심 무죄",
+          "topicKey": "coupang-cfs-severance-verdict-20261216",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "법원이 퇴직금 사건에서 쿠팡풀필먼트서비스 법인과 전·현직 대표에게 1심 무죄를 선고했습니다.",
+          "whyItMatters": "법원은 퇴직금 미지급의 고의를 인정하기 어렵다고 판단했습니다."
+        },
+        {
+          "category": "금융",
+          "emphasis": [
+            "5,039.69"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "d863658a2c091d74260f17eacef0a3173adfd5c90c1d29d5cc3bc05cf87de608",
+          "followUp": {
+            "delta": "코스피가 2.53% 하락 출발한 뒤 반등해 0.59% 오른 5,039.69에 마감했습니다.",
+            "editionId": "2026-12-15-pm",
+            "storyId": "kospi-5000-20261215"
+          },
+          "id": "kospi-rebounds-20261216",
+          "keyFacts": {
+            "detail": "장중 하락을 되돌리며 5,000선을 지켰습니다.",
+            "result": "코스피가 2.53% 하락 출발한 뒤 반등해 0.59% 오른 5,039.69에 마감했습니다."
+          },
+          "publishedAt": "2026-12-16T16:02:00+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121617330001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-16T16:02:00+09:00",
+              "title": "코스피, 간신히 반등해 5,000선 사수…코스닥 1% 하락(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261216139551008",
+              "verifiedAt": "2026-12-16T21:04:27.486046+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261216139551008",
+          "score": 93.4,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 94,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "장중 하락을 되돌리며 5,000선을 지켰습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121617330001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-16T16:02:00+09:00",
+              "title": "코스피, 간신히 반등해 5,000선 사수…코스닥 1% 하락(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261216139551008",
+              "verifiedAt": "2026-12-16T21:04:27.486046+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "코스피가 2.53% 하락 출발한 뒤 반등해 0.59% 오른 5,039.69에 마감했습니다.",
+            "장중 하락을 되돌리며 5,000선을 지켰습니다."
+          ],
+          "timeline": {
+            "change": "코스피가 2.53% 하락 출발한 뒤 반등해 0.59% 오른 5,039.69에 마감했습니다.",
+            "eventDate": "2026-12-16",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "kospi-selloff-20261211",
+            "issueTitle": "코스피 5.36% 급락…5,064.32 마감",
+            "stage": "보도"
+          },
+          "title": "코스피, 장 초반 급락 뒤 5,039.69로 상승 마감",
+          "topicKey": "kospi-selloff-20261211",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "코스피가 2.53% 하락 출발한 뒤 반등해 0.59% 오른 5,039.69에 마감했습니다.",
+          "whyItMatters": "장중 하락을 되돌리며 5,000선을 지켰습니다."
+        },
+        {
+          "category": "문화",
+          "emphasis": [
+            "공동대표가 사임"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "a37968e320a7a13551118327849e12026e38a5b76456d0534fa70634014257c1",
+          "id": "geulhangari-editor-resigns-20261216",
+          "keyFacts": {
+            "detail": "공동대표 사임이 15일 알려졌습니다.",
+            "result": "AI 번역과 가짜 번역자 논란이 이어진 가운데 출판사 글항아리 이은혜 공동대표가 사임했습니다."
+          },
+          "publishedAt": "2026-12-16T14:00:15+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/etc/inner/KR/2026/12/16/AKR20261216112600005_02_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-16T14:00:15+09:00",
+              "title": "글항아리 이은혜 공동대표, 'AI 가짜 번역가' 논란에 사임 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261216112600005",
+              "verifiedAt": "2026-12-16T21:04:27.484856+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261216112600005",
+          "score": 93.05,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 93,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "공동대표 사임이 15일 알려졌습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/etc/inner/KR/2026/12/16/AKR20261216112600005_02_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-16T14:00:15+09:00",
+              "title": "글항아리 이은혜 공동대표, 'AI 가짜 번역가' 논란에 사임 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261216112600005",
+              "verifiedAt": "2026-12-16T21:04:27.484856+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "AI 번역과 가짜 번역자 논란이 이어진 가운데 출판사 글항아리 이은혜 공동대표가 사임했습니다.",
+            "공동대표 사임이 15일 알려졌습니다."
+          ],
+          "timeline": {
+            "change": "AI 번역과 가짜 번역자 논란이 이어진 가운데 출판사 글항아리 이은혜 공동대표가 사임했습니다.",
+            "eventDate": "2026-12-15",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "geulhangari-editor-resigns-20261216",
+            "issueTitle": "글항아리 이은혜 공동대표, 번역 논란에 사임",
+            "stage": "보도"
+          },
+          "title": "글항아리 이은혜 공동대표, 번역 논란에 사임",
+          "topicKey": "geulhangari-editor-resigns-20261216",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "AI 번역과 가짜 번역자 논란이 이어진 가운데 출판사 글항아리 이은혜 공동대표가 사임했습니다.",
+          "whyItMatters": "공동대표 사임이 15일 알려졌습니다."
+        }
+      ],
+      "timezone": "Asia/Seoul"
+    },
+    "recordedAt": "2026-12-16T21:08:57.886627+09:00",
+    "revision": 1
+  },
+  "newsInputSha256": "263e69afd8e364854ef747cfc0e3bbc7ce6921dc014bbfadad1b6e368a56bb26",
+  "opensAt": "2026-12-16T09:00:00+09:00",
+  "publicationMode": "single-run",
+  "scheduledFor": "2026-12-16T21:00:00+09:00",
+  "schemaVersion": 1,
+  "status": "finalized",
+  "timezone": "Asia/Seoul"
+}

@@ -257,10 +257,63 @@
       "supersededBy": [],
       "title": "이재명·시진핑, 마이애미 G20서 별도 회동",
       "uncertainty": "후속 발표를 확인할 필요가 있습니다."
+    },
+    {
+      "briefingPath": "2026-12-16/pm.json",
+      "category": "외교",
+      "change": "이재명 대통령과 도널드 트럼프 미국 대통령이 한국시간 19일 오전 미국 플로리다 마러라고에서 회담합니다.",
+      "correctionOf": null,
+      "coveredAt": "2026-12-16T21:04:27.523351+09:00",
+      "coveredOn": "2026-12-16",
+      "edition": "pm",
+      "editionDate": "2026-12-16",
+      "editionId": "2026-12-16-pm",
+      "eventAt": null,
+      "eventDate": "2026-12-16",
+      "eventEndDate": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "eventTimezone": "Asia/Seoul",
+      "followUp": {
+        "delta": "이재명 대통령과 도널드 트럼프 미국 대통령이 한국시간 19일 오전 미국 플로리다 마러라고에서 회담합니다.",
+        "editionId": "2026-12-16-am",
+        "storyId": "lee-xi-miami-20261216"
+      },
+      "id": "2026-12-16-pm/lee-trump-summit-20261216",
+      "keyFacts": {
+        "detail": "한미 정상회담의 날짜와 장소가 공식 발표됐습니다.",
+        "result": "이재명 대통령과 도널드 트럼프 미국 대통령이 한국시간 19일 오전 미국 플로리다 마러라고에서 회담합니다."
+      },
+      "previous": {
+        "editionId": "2026-12-16-am",
+        "storyId": "lee-xi-miami-20261216"
+      },
+      "publishedAt": "2026-12-16T10:56:27+09:00",
+      "sources": [
+        {
+          "imageUrl": "https://img2.yna.co.kr/photo/cms/2026/12/16/34/PCM20261216000034990_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-16T10:56:27+09:00",
+          "title": "李대통령, 19일 트럼프와 마러라고 정상회담…\"안보협의 가속화\"(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261216044251001",
+          "verifiedAt": "2026-12-16T21:04:27.522424+09:00"
+        }
+      ],
+      "stage": "보도",
+      "status": "보도",
+      "storyId": "lee-trump-summit-20261216",
+      "summary": [
+        "이재명 대통령과 도널드 트럼프 미국 대통령이 한국시간 19일 오전 미국 플로리다 마러라고에서 회담합니다.",
+        "한미 정상회담의 날짜와 장소가 공식 발표됐습니다."
+      ],
+      "supersededBy": [],
+      "title": "한미 정상, 한국시간 19일 오전 마러라고서 회담",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다."
     }
   ],
   "id": "president-g20-trip-20261210",
   "schemaVersion": 1,
   "title": "이 대통령, 13~19일 순방…미국 G20 참석 후 페루 방문",
-  "updatedAt": "2026-12-16T09:05:18.839094+09:00"
+  "updatedAt": "2026-12-16T21:04:27.523351+09:00"
 }
