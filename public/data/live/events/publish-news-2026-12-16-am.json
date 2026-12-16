@@ -1,0 +1,584 @@
+{
+  "command": "publish-news",
+  "payload": {
+    "brief": {
+      "cutoffAt": "2026-12-16T09:00:00+09:00",
+      "date": "2026-12-16",
+      "edition": "am",
+      "events": [],
+      "generatedAt": "2026-12-16T09:05:18.839094+09:00",
+      "generationMode": "codex-cli",
+      "id": "2026-12-16-am",
+      "intro": "12월 16일 아침 주요 뉴스입니다.",
+      "keywords": [
+        "한중 정상 회동",
+        "AI 반도체 수출",
+        "뉴욕증시",
+        "아카데미"
+      ],
+      "overview": [
+        "이재명 대통령과 시진핑 중국 국가주석이 마이애미 G20에서 별도로 만났습니다. 미 상원의원은 한국 등으로 수출된 AI 반도체의 허가 예외 내역을 요청했습니다.",
+        "미국 증시는 추가 긴축 우려 속에 하락했습니다. 이창동 감독의 가능한 사랑이 아카데미 국제장편영화상 예비후보에 올랐습니다."
+      ],
+      "schemaVersion": 1,
+      "stories": [
+        {
+          "category": "외교",
+          "emphasis": [
+            "약 16분간"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "이재명 대통령이 현지시간 15일 마이애미 G20 정상회의장에서 시진핑 중국 국가주석과 약 16분간 회동했습니다.",
+            "editionId": "2026-12-15-am",
+            "storyId": "lee-g20-growth-20261215"
+          },
+          "id": "lee-xi-miami-20261216",
+          "keyFacts": {
+            "detail": "이 대통령은 한반도 평화를 위한 중국의 건설적 노력을 요청했습니다.",
+            "result": "이재명 대통령이 현지시간 15일 마이애미 G20 정상회의장에서 시진핑 중국 국가주석과 약 16분간 회동했습니다."
+          },
+          "publishedAt": "2026-12-16T05:49:47+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/etc/inner/KR/2026/12/16/AKR20261216008700001_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-16T05:49:47+09:00",
+              "title": "李대통령, 시진핑과 회동…'한반도평화 中 건설적 노력' 당부 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261216008700001",
+              "verifiedAt": "2026-12-16T09:05:18.801055+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261216008700001",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 100,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "이 대통령은 한반도 평화를 위한 중국의 건설적 노력을 요청했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/etc/inner/KR/2026/12/16/AKR20261216008700001_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-16T05:49:47+09:00",
+              "title": "李대통령, 시진핑과 회동…'한반도평화 中 건설적 노력' 당부 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261216008700001",
+              "verifiedAt": "2026-12-16T09:05:18.801055+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "이재명 대통령이 현지시간 15일 마이애미 G20 정상회의장에서 시진핑 중국 국가주석과 약 16분간 회동했습니다.",
+            "이 대통령은 한반도 평화를 위한 중국의 건설적 노력을 요청했습니다."
+          ],
+          "timeline": {
+            "change": "이재명 대통령이 현지시간 15일 마이애미 G20 정상회의장에서 시진핑 중국 국가주석과 약 16분간 회동했습니다.",
+            "eventDate": "2026-12-15",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "president-g20-trip-20261210",
+            "issueTitle": "이 대통령, 13~19일 순방…미국 G20 참석 후 페루 방문",
+            "stage": "보도"
+          },
+          "title": "이재명·시진핑, 마이애미 G20서 별도 회동",
+          "topicKey": "president-g20-trip-20261210",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "이재명 대통령이 현지시간 15일 마이애미 G20 정상회의장에서 시진핑 중국 국가주석과 약 16분간 회동했습니다.",
+          "whyItMatters": "이 대통령은 한반도 평화를 위한 중국의 건설적 노력을 요청했습니다."
+        },
+        {
+          "category": "산업",
+          "emphasis": [
+            "허가 예외 적용 내역"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "엘리자베스 워런 미국 상원의원이 한국 등 10개국으로 수출된 첨단 AI 반도체에 대한 허가 예외 적용 내역을 상무부에 요청했습니다.",
+            "editionId": "2026-12-11-am",
+            "storyId": "nvidia-house-intelligence-20261211"
+          },
+          "id": "us-ai-chip-export-records-20261216",
+          "keyFacts": {
+            "detail": "엔비디아 반도체의 중국 유출 의혹과 관련해 14일 공개한 서한에서 자료 제출을 요구했습니다.",
+            "result": "엘리자베스 워런 미국 상원의원이 한국 등 10개국으로 수출된 첨단 AI 반도체에 대한 허가 예외 적용 내역을 상무부에 요청했습니다."
+          },
+          "publishedAt": "2026-12-16T02:47:29+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/photo/reuters/2026/12/15/PRU20261215283501009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-16T02:47:29+09:00",
+              "title": "美의회, 한국 등 10개국 AI칩 수출허가 예외 적용 내역 요구 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261216003900071",
+              "verifiedAt": "2026-12-16T09:05:18.768058+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261216003900071",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 99,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "엔비디아 반도체의 중국 유출 의혹과 관련해 14일 공개한 서한에서 자료 제출을 요구했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/photo/reuters/2026/12/15/PRU20261215283501009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-16T02:47:29+09:00",
+              "title": "美의회, 한국 등 10개국 AI칩 수출허가 예외 적용 내역 요구 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261216003900071",
+              "verifiedAt": "2026-12-16T09:05:18.768058+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "엘리자베스 워런 미국 상원의원이 한국 등 10개국으로 수출된 첨단 AI 반도체에 대한 허가 예외 적용 내역을 상무부에 요청했습니다.",
+            "엔비디아 반도체의 중국 유출 의혹과 관련해 14일 공개한 서한에서 자료 제출을 요구했습니다."
+          ],
+          "timeline": {
+            "change": "엘리자베스 워런 미국 상원의원이 한국 등 10개국으로 수출된 첨단 AI 반도체에 대한 허가 예외 적용 내역을 상무부에 요청했습니다.",
+            "eventDate": "2026-12-14",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "nvidia-house-intelligence-20261211",
+            "issueTitle": "젠슨 황, 미 의회 이달 세 번째 출석",
+            "stage": "보도"
+          },
+          "title": "미 상원의원, 한국 등 AI 반도체 수출허가 예외 자료 요구",
+          "topicKey": "nvidia-house-intelligence-20261211",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "엘리자베스 워런 미국 상원의원이 한국 등 10개국으로 수출된 첨단 AI 반도체에 대한 허가 예외 적용 내역을 상무부에 요청했습니다.",
+          "whyItMatters": "엔비디아 반도체의 중국 유출 의혹과 관련해 14일 공개한 서한에서 자료 제출을 요구했습니다."
+        },
+        {
+          "category": "금융",
+          "emphasis": [
+            "1.62%"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "뉴욕증시에서 현지시간 15일 다우가 1.62%, S&P 500이 1.30%, 나스닥이 0.87% 내렸습니다.",
+            "editionId": "2026-12-12-am",
+            "storyId": "us-markets-fri-rebound-20261212"
+          },
+          "id": "us-market-ppi-decline-20261216",
+          "keyFacts": {
+            "detail": "미국 11월 근원 생산자물가가 전월보다 0.4% 올라 시장 예상치를 웃돌았습니다.",
+            "result": "뉴욕증시에서 현지시간 15일 다우가 1.62%, S&P 500이 1.30%, 나스닥이 0.87% 내렸습니다."
+          },
+          "publishedAt": "2026-12-16T06:16:34+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/reuters/2026/12/16/PRU20261216016801009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-16T06:16:34+09:00",
+              "title": "뉴욕증시, 추가 긴축 우려에 약세…엔비디아 52주 최저 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261216011200072",
+              "verifiedAt": "2026-12-16T09:05:18.838445+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261216011200072",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 98,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "미국 11월 근원 생산자물가가 전월보다 0.4% 올라 시장 예상치를 웃돌았습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/reuters/2026/12/16/PRU20261216016801009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-16T06:16:34+09:00",
+              "title": "뉴욕증시, 추가 긴축 우려에 약세…엔비디아 52주 최저 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261216011200072",
+              "verifiedAt": "2026-12-16T09:05:18.838445+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "뉴욕증시에서 현지시간 15일 다우가 1.62%, S&P 500이 1.30%, 나스닥이 0.87% 내렸습니다.",
+            "미국 11월 근원 생산자물가가 전월보다 0.4% 올라 시장 예상치를 웃돌았습니다."
+          ],
+          "timeline": {
+            "change": "뉴욕증시에서 현지시간 15일 다우가 1.62%, S&P 500이 1.30%, 나스닥이 0.87% 내렸습니다.",
+            "eventDate": "2026-12-15",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "wall-street-selloff-20261211",
+            "issueTitle": "뉴욕증시 급락…다우 3.13% 하락",
+            "stage": "보도"
+          },
+          "title": "뉴욕증시 하락…다우 1.62% 내려",
+          "topicKey": "wall-street-selloff-20261211",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "뉴욕증시에서 현지시간 15일 다우가 1.62%, S&P 500이 1.30%, 나스닥이 0.87% 내렸습니다.",
+          "whyItMatters": "미국 11월 근원 생산자물가가 전월보다 0.4% 올라 시장 예상치를 웃돌았습니다."
+        },
+        {
+          "category": "외교",
+          "emphasis": [
+            "연간 2천만 톤"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "trump-alaska-lng-remarks-20261216",
+          "keyFacts": {
+            "detail": "트럼프 대통령은 이 사업을 통해 연간 2천만 톤 가까운 LNG를 추가로 수송할 수 있다고 주장했습니다.",
+            "result": "트럼프 미국 대통령이 G20 둘째 날 세션에서 아시아 파트너들과 알래스카 천연가스 파이프라인 건설에 협력하고 있다고 말했습니다."
+          },
+          "publishedAt": "2026-12-16T02:40:08+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/etc/inner/KR/2026/12/16/AKR20261216003600071_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-16T02:40:08+09:00",
+              "title": "트럼프, 李대통령·다카이치 면전서 '알래스카 LNG' 또 거론 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261216003600071",
+              "verifiedAt": "2026-12-16T09:05:18.670730+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261216003600071",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 97,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "트럼프 대통령은 이 사업을 통해 연간 2천만 톤 가까운 LNG를 추가로 수송할 수 있다고 주장했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/etc/inner/KR/2026/12/16/AKR20261216003600071_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-16T02:40:08+09:00",
+              "title": "트럼프, 李대통령·다카이치 면전서 '알래스카 LNG' 또 거론 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261216003600071",
+              "verifiedAt": "2026-12-16T09:05:18.670730+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "트럼프 미국 대통령이 G20 둘째 날 세션에서 아시아 파트너들과 알래스카 천연가스 파이프라인 건설에 협력하고 있다고 말했습니다.",
+            "트럼프 대통령은 이 사업을 통해 연간 2천만 톤 가까운 LNG를 추가로 수송할 수 있다고 주장했습니다."
+          ],
+          "timeline": {
+            "change": "트럼프 미국 대통령이 G20 둘째 날 세션에서 아시아 파트너들과 알래스카 천연가스 파이프라인 건설에 협력하고 있다고 말했습니다.",
+            "eventDate": "2026-12-15",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "trump-alaska-lng-remarks-20261216",
+            "issueTitle": "트럼프, G20서 알래스카 LNG 사업 재차 언급",
+            "stage": "보도"
+          },
+          "title": "트럼프, G20서 알래스카 LNG 사업 재차 언급",
+          "topicKey": "trump-alaska-lng-remarks-20261216",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "트럼프 미국 대통령이 G20 둘째 날 세션에서 아시아 파트너들과 알래스카 천연가스 파이프라인 건설에 협력하고 있다고 말했습니다.",
+          "whyItMatters": "트럼프 대통령은 이 사업을 통해 연간 2천만 톤 가까운 LNG를 추가로 수송할 수 있다고 주장했습니다."
+        },
+        {
+          "category": "과학기술",
+          "emphasis": [
+            "책임 규정에는 차이"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "연합뉴스가 모두의 AI에 참여한 SK텔레콤·KT·카카오의 약관과 개인정보 처리방침을 비교했습니다.",
+            "editionId": "2026-12-14-pm",
+            "storyId": "public-ai-service-20261214"
+          },
+          "id": "public-ai-terms-20261216",
+          "keyFacts": {
+            "detail": "세 서비스는 이용자가 입력한 콘텐츠에 대한 권리를 인정하지만, 데이터 활용 조건과 업무 대행에 따른 책임 규정에는 차이가 있었습니다.",
+            "result": "연합뉴스가 모두의 AI에 참여한 SK텔레콤·KT·카카오의 약관과 개인정보 처리방침을 비교했습니다."
+          },
+          "publishedAt": "2026-12-16T06:30:01+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121508340001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-16T06:30:01+09:00",
+              "title": "'모두의 AI'에 맡긴 내 정보·예약…권리와 책임은 어디까지? | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261215160800017",
+              "verifiedAt": "2026-12-16T09:05:18.837140+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261215160800017",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 96,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "세 서비스는 이용자가 입력한 콘텐츠에 대한 권리를 인정하지만, 데이터 활용 조건과 업무 대행에 따른 책임 규정에는 차이가 있었습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121508340001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-16T06:30:01+09:00",
+              "title": "'모두의 AI'에 맡긴 내 정보·예약…권리와 책임은 어디까지? | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261215160800017",
+              "verifiedAt": "2026-12-16T09:05:18.837140+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "연합뉴스가 모두의 AI에 참여한 SK텔레콤·KT·카카오의 약관과 개인정보 처리방침을 비교했습니다.",
+            "세 서비스는 이용자가 입력한 콘텐츠에 대한 권리를 인정하지만, 데이터 활용 조건과 업무 대행에 따른 책임 규정에는 차이가 있었습니다."
+          ],
+          "timeline": {
+            "change": "연합뉴스가 모두의 AI에 참여한 SK텔레콤·KT·카카오의 약관과 개인정보 처리방침을 비교했습니다.",
+            "eventDate": "2026-12-16",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "public-ai-service-20261214",
+            "issueTitle": "정부·민간 대국민 AI 서비스 공개…15일부터 이용",
+            "stage": "보도"
+          },
+          "title": "모두의 AI, 서비스별 데이터 활용·책임 조건 달라",
+          "topicKey": "public-ai-service-20261214",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "연합뉴스가 모두의 AI에 참여한 SK텔레콤·KT·카카오의 약관과 개인정보 처리방침을 비교했습니다.",
+          "whyItMatters": "세 서비스는 이용자가 입력한 콘텐츠에 대한 권리를 인정하지만, 데이터 활용 조건과 업무 대행에 따른 책임 규정에는 차이가 있었습니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "결의안을 합의로 채택"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "un-guterres-farewell-20261216",
+          "keyFacts": {
+            "detail": "구테흐스 총장은 고별 인사에서 지정학적 긴장과 세계의 분열에 우려를 나타냈습니다.",
+            "result": "유엔총회가 현지시간 14일 안토니우 구테흐스 사무총장의 공로에 경의를 표하는 결의안을 합의로 채택했습니다."
+          },
+          "publishedAt": "2026-12-16T05:34:42+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/etc/af/2026/12/15/PAF20261215097201009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-16T05:34:42+09:00",
+              "title": "유엔총장 \"불의·분열에 무거운 마음\" 고별사…美는 면전서 비판 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261216006200072",
+              "verifiedAt": "2026-12-16T09:05:18.739990+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261216006200072",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 95,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "구테흐스 총장은 고별 인사에서 지정학적 긴장과 세계의 분열에 우려를 나타냈습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/etc/af/2026/12/15/PAF20261215097201009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-16T05:34:42+09:00",
+              "title": "유엔총장 \"불의·분열에 무거운 마음\" 고별사…美는 면전서 비판 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261216006200072",
+              "verifiedAt": "2026-12-16T09:05:18.739990+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "유엔총회가 현지시간 14일 안토니우 구테흐스 사무총장의 공로에 경의를 표하는 결의안을 합의로 채택했습니다.",
+            "구테흐스 총장은 고별 인사에서 지정학적 긴장과 세계의 분열에 우려를 나타냈습니다."
+          ],
+          "timeline": {
+            "change": "유엔총회가 현지시간 14일 안토니우 구테흐스 사무총장의 공로에 경의를 표하는 결의안을 합의로 채택했습니다.",
+            "eventDate": "2026-12-14",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "un-guterres-farewell-20261216",
+            "issueTitle": "유엔총회, 임기 마치는 구테흐스 총장 공로 결의 채택",
+            "stage": "보도"
+          },
+          "title": "유엔총회, 임기 마치는 구테흐스 총장 공로 결의 채택",
+          "topicKey": "un-guterres-farewell-20261216",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "유엔총회가 현지시간 14일 안토니우 구테흐스 사무총장의 공로에 경의를 표하는 결의안을 합의로 채택했습니다.",
+          "whyItMatters": "구테흐스 총장은 고별 인사에서 지정학적 긴장과 세계의 분열에 우려를 나타냈습니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "1만 8,651원"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "weather-farm-fishery-impact-20261216",
+          "keyFacts": {
+            "detail": "한국농수산식품유통공사 집계에서 14일 기준 시금치 이달 평균 도매가격은 4kg당 1만 8,651원이었습니다.",
+            "result": "잦은 비와 일조량 부족으로 일부 지역에서 월동작물 파종이 늦어지고 어획량도 줄었다고 연합뉴스가 보도했습니다."
+          },
+          "publishedAt": "2026-12-16T06:00:12+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/etc/inner/KR/2026/12/15/AKR20261215140200052_05_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-16T06:00:12+09:00",
+              "title": "이상기후 덮친 농어촌…침수·병해·어획 급감에 농어민 신음 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261215140200052",
+              "verifiedAt": "2026-12-16T09:05:18.737104+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261215140200052",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 94,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "한국농수산식품유통공사 집계에서 14일 기준 시금치 이달 평균 도매가격은 4kg당 1만 8,651원이었습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/etc/inner/KR/2026/12/15/AKR20261215140200052_05_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-16T06:00:12+09:00",
+              "title": "이상기후 덮친 농어촌…침수·병해·어획 급감에 농어민 신음 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261215140200052",
+              "verifiedAt": "2026-12-16T09:05:18.737104+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "잦은 비와 일조량 부족으로 일부 지역에서 월동작물 파종이 늦어지고 어획량도 줄었다고 연합뉴스가 보도했습니다.",
+            "한국농수산식품유통공사 집계에서 14일 기준 시금치 이달 평균 도매가격은 4kg당 1만 8,651원이었습니다."
+          ],
+          "timeline": {
+            "change": "잦은 비와 일조량 부족으로 일부 지역에서 월동작물 파종이 늦어지고 어획량도 줄었다고 연합뉴스가 보도했습니다.",
+            "eventDate": "2026-12-16",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "weather-farm-fishery-impact-20261216",
+            "issueTitle": "겨울 잦은 비와 이상고온에 농어촌 생산 차질",
+            "stage": "보도"
+          },
+          "title": "겨울 잦은 비와 이상고온에 농어촌 생산 차질",
+          "topicKey": "weather-farm-fishery-impact-20261216",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "잦은 비와 일조량 부족으로 일부 지역에서 월동작물 파종이 늦어지고 어획량도 줄었다고 연합뉴스가 보도했습니다.",
+          "whyItMatters": "한국농수산식품유통공사 집계에서 14일 기준 시금치 이달 평균 도매가격은 4kg당 1만 8,651원이었습니다."
+        },
+        {
+          "category": "문화",
+          "emphasis": [
+            "예비후보 15편"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "미국 영화예술과학아카데미가 이창동 감독의 가능한 사랑을 제99회 국제장편영화상 예비후보 15편에 포함했습니다.",
+            "editionId": "2026-12-08-am",
+            "storyId": "possible-love-golden-globes-20261208"
+          },
+          "id": "possible-love-oscar-shortlist-20261216",
+          "keyFacts": {
+            "detail": "골든글로브 후보 소식에 이어 아카데미에서도 예비후보에 이름을 올렸습니다.",
+            "result": "미국 영화예술과학아카데미가 이창동 감독의 가능한 사랑을 제99회 국제장편영화상 예비후보 15편에 포함했습니다."
+          },
+          "publishedAt": "2026-12-16T05:46:21+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/yna/YH/2026/09/21/PYH2026092112780001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-16T05:46:21+09:00",
+              "title": "이창동 '가능한 사랑', 美아카데미 국제영화상 예비후보 지명(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261216005751075",
+              "verifiedAt": "2026-12-16T09:05:18.838112+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261216005751075",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 93,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "골든글로브 후보 소식에 이어 아카데미에서도 예비후보에 이름을 올렸습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/yna/YH/2026/09/21/PYH2026092112780001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-16T05:46:21+09:00",
+              "title": "이창동 '가능한 사랑', 美아카데미 국제영화상 예비후보 지명(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261216005751075",
+              "verifiedAt": "2026-12-16T09:05:18.838112+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "미국 영화예술과학아카데미가 이창동 감독의 가능한 사랑을 제99회 국제장편영화상 예비후보 15편에 포함했습니다.",
+            "골든글로브 후보 소식에 이어 아카데미에서도 예비후보에 이름을 올렸습니다."
+          ],
+          "timeline": {
+            "change": "미국 영화예술과학아카데미가 이창동 감독의 가능한 사랑을 제99회 국제장편영화상 예비후보 15편에 포함했습니다.",
+            "eventDate": "2026-12-15",
+            "eventEndDate": null,
+            "eventTimezone": "America/Los_Angeles",
+            "issueId": "possible-love-golden-globes-20261208",
+            "issueTitle": "가능한 사랑, 골든글로브 4개 부문 후보",
+            "stage": "보도"
+          },
+          "title": "이창동 가능한 사랑, 아카데미 국제영화상 예비후보",
+          "topicKey": "possible-love-golden-globes-20261208",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "미국 영화예술과학아카데미가 이창동 감독의 가능한 사랑을 제99회 국제장편영화상 예비후보 15편에 포함했습니다.",
+          "whyItMatters": "골든글로브 후보 소식에 이어 아카데미에서도 예비후보에 이름을 올렸습니다."
+        }
+      ],
+      "timezone": "Asia/Seoul"
+    },
+    "operationId": "publish-news-2026-12-16-am",
+    "schemaVersion": 1
+  },
+  "recordedAt": "2026-12-16T09:05:19.077132+09:00",
+  "result": {
+    "id": "2026-12-16-am",
+    "operationId": "publish-news-2026-12-16-am",
+    "recordedAt": "2026-12-16T09:05:19.077132+09:00",
+    "sha256": "1ce2a21076003bcfe9dd3c7dd8f3837a595949c2ed2aba41ad93afc51ae735d9",
+    "windowId": "2026-12-16-am"
+  }
+}

@@ -1,6 +1,174 @@
 {
-  "editionCount": 179,
+  "editionCount": 180,
   "issues": [
+    {
+      "categories": [
+        "경제"
+      ],
+      "eventCount": 1,
+      "firstCoveredAt": "2026-12-16T09:05:18.839094+09:00",
+      "firstCoveredDate": "2026-12-16",
+      "id": "weather-farm-fishery-impact-20261216",
+      "lastCoveredAt": "2026-12-16T09:05:18.839094+09:00",
+      "lastCoveredDate": "2026-12-16",
+      "latest": {
+        "archive": false,
+        "change": "잦은 비와 일조량 부족으로 일부 지역에서 월동작물 파종이 늦어지고 어획량도 줄었다고 연합뉴스가 보도했습니다.",
+        "editionId": "2026-12-16-am",
+        "stage": "보도",
+        "storyId": "weather-farm-fishery-impact-20261216",
+        "title": "겨울 잦은 비와 이상고온에 농어촌 생산 차질"
+      },
+      "path": "weather-farm-fishery-impact-20261216.json",
+      "title": "겨울 잦은 비와 이상고온에 농어촌 생산 차질"
+    },
+    {
+      "categories": [
+        "금융"
+      ],
+      "eventCount": 3,
+      "firstCoveredAt": "2026-12-11T09:00:29.418050+09:00",
+      "firstCoveredDate": "2026-12-11",
+      "id": "wall-street-selloff-20261211",
+      "lastCoveredAt": "2026-12-16T09:05:18.839094+09:00",
+      "lastCoveredDate": "2026-12-16",
+      "latest": {
+        "archive": false,
+        "change": "뉴욕증시에서 현지시간 15일 다우가 1.62%, S&P 500이 1.30%, 나스닥이 0.87% 내렸습니다.",
+        "editionId": "2026-12-16-am",
+        "stage": "보도",
+        "storyId": "us-market-ppi-decline-20261216",
+        "title": "뉴욕증시 하락…다우 1.62% 내려"
+      },
+      "path": "wall-street-selloff-20261211.json",
+      "title": "뉴욕증시 급락…다우 3.13% 하락"
+    },
+    {
+      "categories": [
+        "국제"
+      ],
+      "eventCount": 1,
+      "firstCoveredAt": "2026-12-16T09:05:18.839094+09:00",
+      "firstCoveredDate": "2026-12-16",
+      "id": "un-guterres-farewell-20261216",
+      "lastCoveredAt": "2026-12-16T09:05:18.839094+09:00",
+      "lastCoveredDate": "2026-12-16",
+      "latest": {
+        "archive": false,
+        "change": "유엔총회가 현지시간 14일 안토니우 구테흐스 사무총장의 공로에 경의를 표하는 결의안을 합의로 채택했습니다.",
+        "editionId": "2026-12-16-am",
+        "stage": "보도",
+        "storyId": "un-guterres-farewell-20261216",
+        "title": "유엔총회, 임기 마치는 구테흐스 총장 공로 결의 채택"
+      },
+      "path": "un-guterres-farewell-20261216.json",
+      "title": "유엔총회, 임기 마치는 구테흐스 총장 공로 결의 채택"
+    },
+    {
+      "categories": [
+        "외교"
+      ],
+      "eventCount": 1,
+      "firstCoveredAt": "2026-12-16T09:05:18.839094+09:00",
+      "firstCoveredDate": "2026-12-16",
+      "id": "trump-alaska-lng-remarks-20261216",
+      "lastCoveredAt": "2026-12-16T09:05:18.839094+09:00",
+      "lastCoveredDate": "2026-12-16",
+      "latest": {
+        "archive": false,
+        "change": "트럼프 미국 대통령이 G20 둘째 날 세션에서 아시아 파트너들과 알래스카 천연가스 파이프라인 건설에 협력하고 있다고 말했습니다.",
+        "editionId": "2026-12-16-am",
+        "stage": "보도",
+        "storyId": "trump-alaska-lng-remarks-20261216",
+        "title": "트럼프, G20서 알래스카 LNG 사업 재차 언급"
+      },
+      "path": "trump-alaska-lng-remarks-20261216.json",
+      "title": "트럼프, G20서 알래스카 LNG 사업 재차 언급"
+    },
+    {
+      "categories": [
+        "과학기술"
+      ],
+      "eventCount": 2,
+      "firstCoveredAt": "2026-12-14T21:05:24.843473+09:00",
+      "firstCoveredDate": "2026-12-14",
+      "id": "public-ai-service-20261214",
+      "lastCoveredAt": "2026-12-16T09:05:18.839094+09:00",
+      "lastCoveredDate": "2026-12-16",
+      "latest": {
+        "archive": false,
+        "change": "연합뉴스가 모두의 AI에 참여한 SK텔레콤·KT·카카오의 약관과 개인정보 처리방침을 비교했습니다.",
+        "editionId": "2026-12-16-am",
+        "stage": "보도",
+        "storyId": "public-ai-terms-20261216",
+        "title": "모두의 AI, 서비스별 데이터 활용·책임 조건 달라"
+      },
+      "path": "public-ai-service-20261214.json",
+      "title": "정부·민간 대국민 AI 서비스 공개…15일부터 이용"
+    },
+    {
+      "categories": [
+        "외교"
+      ],
+      "eventCount": 5,
+      "firstCoveredAt": "2026-12-10T21:07:17.642557+09:00",
+      "firstCoveredDate": "2026-12-10",
+      "id": "president-g20-trip-20261210",
+      "lastCoveredAt": "2026-12-16T09:05:18.839094+09:00",
+      "lastCoveredDate": "2026-12-16",
+      "latest": {
+        "archive": false,
+        "change": "이재명 대통령이 현지시간 15일 마이애미 G20 정상회의장에서 시진핑 중국 국가주석과 약 16분간 회동했습니다.",
+        "editionId": "2026-12-16-am",
+        "stage": "보도",
+        "storyId": "lee-xi-miami-20261216",
+        "title": "이재명·시진핑, 마이애미 G20서 별도 회동"
+      },
+      "path": "president-g20-trip-20261210.json",
+      "title": "이 대통령, 13~19일 순방…미국 G20 참석 후 페루 방문"
+    },
+    {
+      "categories": [
+        "문화"
+      ],
+      "eventCount": 2,
+      "firstCoveredAt": "2026-12-08T09:00:16.357752+09:00",
+      "firstCoveredDate": "2026-12-08",
+      "id": "possible-love-golden-globes-20261208",
+      "lastCoveredAt": "2026-12-16T09:05:18.839094+09:00",
+      "lastCoveredDate": "2026-12-16",
+      "latest": {
+        "archive": false,
+        "change": "미국 영화예술과학아카데미가 이창동 감독의 가능한 사랑을 제99회 국제장편영화상 예비후보 15편에 포함했습니다.",
+        "editionId": "2026-12-16-am",
+        "stage": "보도",
+        "storyId": "possible-love-oscar-shortlist-20261216",
+        "title": "이창동 가능한 사랑, 아카데미 국제영화상 예비후보"
+      },
+      "path": "possible-love-golden-globes-20261208.json",
+      "title": "가능한 사랑, 골든글로브 4개 부문 후보"
+    },
+    {
+      "categories": [
+        "산업"
+      ],
+      "eventCount": 2,
+      "firstCoveredAt": "2026-12-11T09:00:29.418050+09:00",
+      "firstCoveredDate": "2026-12-11",
+      "id": "nvidia-house-intelligence-20261211",
+      "lastCoveredAt": "2026-12-16T09:05:18.839094+09:00",
+      "lastCoveredDate": "2026-12-16",
+      "latest": {
+        "archive": false,
+        "change": "엘리자베스 워런 미국 상원의원이 한국 등 10개국으로 수출된 첨단 AI 반도체에 대한 허가 예외 적용 내역을 상무부에 요청했습니다.",
+        "editionId": "2026-12-16-am",
+        "stage": "보도",
+        "storyId": "us-ai-chip-export-records-20261216",
+        "title": "미 상원의원, 한국 등 AI 반도체 수출허가 예외 자료 요구"
+      },
+      "path": "nvidia-house-intelligence-20261211.json",
+      "title": "젠슨 황, 미 의회 이달 세 번째 출석"
+    },
     {
       "categories": [
         "사회"
@@ -236,27 +404,6 @@
     },
     {
       "categories": [
-        "외교"
-      ],
-      "eventCount": 4,
-      "firstCoveredAt": "2026-12-10T21:07:17.642557+09:00",
-      "firstCoveredDate": "2026-12-10",
-      "id": "president-g20-trip-20261210",
-      "lastCoveredAt": "2026-12-15T09:00:54.503819+09:00",
-      "lastCoveredDate": "2026-12-15",
-      "latest": {
-        "archive": false,
-        "change": "이재명 대통령은 마이애미 G20 정상회의 첫 세션에서 구조적 저성장을 극복하려면 미래에 투자하고 혁신해야 한다고 말했습니다.",
-        "editionId": "2026-12-15-am",
-        "stage": "보도",
-        "storyId": "lee-g20-growth-20261215",
-        "title": "이 대통령, G20서 미래산업 투자·규제 혁신 강조"
-      },
-      "path": "president-g20-trip-20261210.json",
-      "title": "이 대통령, 13~19일 순방…미국 G20 참석 후 페루 방문"
-    },
-    {
-      "categories": [
         "북한"
       ],
       "eventCount": 1,
@@ -359,27 +506,6 @@
       },
       "path": "youth-pension-applications-20261214.json",
       "title": "청년 첫 연금보험료 지원 사전 신청 10만 명 넘어"
-    },
-    {
-      "categories": [
-        "과학기술"
-      ],
-      "eventCount": 1,
-      "firstCoveredAt": "2026-12-14T21:05:24.843473+09:00",
-      "firstCoveredDate": "2026-12-14",
-      "id": "public-ai-service-20261214",
-      "lastCoveredAt": "2026-12-14T21:05:24.843473+09:00",
-      "lastCoveredDate": "2026-12-14",
-      "latest": {
-        "archive": false,
-        "change": "정부와 민간 기업이 함께 추진한 대국민 AI 서비스 모두아이를 14일 공개했습니다.",
-        "editionId": "2026-12-14-pm",
-        "stage": "보도",
-        "storyId": "public-ai-service-20261214",
-        "title": "정부·민간 대국민 AI 서비스 공개…15일부터 이용"
-      },
-      "path": "public-ai-service-20261214.json",
-      "title": "정부·민간 대국민 AI 서비스 공개…15일부터 이용"
     },
     {
       "categories": [
@@ -992,27 +1118,6 @@
     },
     {
       "categories": [
-        "금융"
-      ],
-      "eventCount": 2,
-      "firstCoveredAt": "2026-12-11T09:00:29.418050+09:00",
-      "firstCoveredDate": "2026-12-11",
-      "id": "wall-street-selloff-20261211",
-      "lastCoveredAt": "2026-12-12T09:04:05.069499+09:00",
-      "lastCoveredDate": "2026-12-12",
-      "latest": {
-        "archive": false,
-        "change": "11일 뉴욕증시에서 나스닥은 1.09%, S&P 500은 0.28% 올랐고 다우는 0.31% 내렸습니다.",
-        "editionId": "2026-12-12-am",
-        "stage": "보도",
-        "storyId": "us-markets-fri-rebound-20261212",
-        "title": "뉴욕증시 혼조…나스닥 1.09% 반등"
-      },
-      "path": "wall-street-selloff-20261211.json",
-      "title": "뉴욕증시 급락…다우 3.13% 하락"
-    },
-    {
-      "categories": [
         "문화"
       ],
       "eventCount": 1,
@@ -1220,27 +1325,6 @@
       },
       "path": "us-base-vehicle-bill-20261211.json",
       "title": "미 의회, 중국 연계 차량의 미군기지 출입 제한 추진"
-    },
-    {
-      "categories": [
-        "산업"
-      ],
-      "eventCount": 1,
-      "firstCoveredAt": "2026-12-11T09:00:29.418050+09:00",
-      "firstCoveredDate": "2026-12-11",
-      "id": "nvidia-house-intelligence-20261211",
-      "lastCoveredAt": "2026-12-11T09:00:29.418050+09:00",
-      "lastCoveredDate": "2026-12-11",
-      "latest": {
-        "archive": false,
-        "change": "젠슨 황 엔비디아 최고경영자가 현지시간 10일 미국 의회에 이달 들어 세 번째로 출석했습니다.",
-        "editionId": "2026-12-11-am",
-        "stage": "보도",
-        "storyId": "nvidia-house-intelligence-20261211",
-        "title": "젠슨 황, 미 의회 이달 세 번째 출석"
-      },
-      "path": "nvidia-house-intelligence-20261211.json",
-      "title": "젠슨 황, 미 의회 이달 세 번째 출석"
     },
     {
       "categories": [
@@ -1955,27 +2039,6 @@
       },
       "path": "tesla-spacex-talks-end-20261208.json",
       "title": "테슬라·스페이스X 합병 협상 결렬 보도"
-    },
-    {
-      "categories": [
-        "문화"
-      ],
-      "eventCount": 1,
-      "firstCoveredAt": "2026-12-08T09:00:16.357752+09:00",
-      "firstCoveredDate": "2026-12-08",
-      "id": "possible-love-golden-globes-20261208",
-      "lastCoveredAt": "2026-12-08T09:00:16.357752+09:00",
-      "lastCoveredDate": "2026-12-08",
-      "latest": {
-        "archive": false,
-        "change": "이창동 감독의 영화 가능한 사랑이 골든글로브에서 드라마 작품상, 여우주연상, 각본상, 외국어 작품상 후보에 올랐습니다.",
-        "editionId": "2026-12-08-am",
-        "stage": "보도",
-        "storyId": "possible-love-golden-globes-20261208",
-        "title": "가능한 사랑, 골든글로브 4개 부문 후보"
-      },
-      "path": "possible-love-golden-globes-20261208.json",
-      "title": "가능한 사랑, 골든글로브 4개 부문 후보"
     },
     {
       "categories": [
@@ -17738,7 +17801,7 @@
     }
   ],
   "schemaVersion": 1,
-  "storyCount": 1335,
+  "storyCount": 1343,
   "unlinkedStoryCount": 0,
-  "updatedAt": "2026-12-15T21:00:28.650489+09:00"
+  "updatedAt": "2026-12-16T09:05:18.839094+09:00"
 }

@@ -98,10 +98,63 @@
       "supersededBy": [],
       "title": "뉴욕증시 혼조…나스닥 1.09% 반등",
       "uncertainty": "후속 발표를 확인할 필요가 있습니다."
+    },
+    {
+      "briefingPath": "2026-12-16/am.json",
+      "category": "금융",
+      "change": "뉴욕증시에서 현지시간 15일 다우가 1.62%, S&P 500이 1.30%, 나스닥이 0.87% 내렸습니다.",
+      "correctionOf": null,
+      "coveredAt": "2026-12-16T09:05:18.839094+09:00",
+      "coveredOn": "2026-12-16",
+      "edition": "am",
+      "editionDate": "2026-12-16",
+      "editionId": "2026-12-16-am",
+      "eventAt": null,
+      "eventDate": "2026-12-15",
+      "eventEndDate": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "eventTimezone": "America/New_York",
+      "followUp": {
+        "delta": "뉴욕증시에서 현지시간 15일 다우가 1.62%, S&P 500이 1.30%, 나스닥이 0.87% 내렸습니다.",
+        "editionId": "2026-12-12-am",
+        "storyId": "us-markets-fri-rebound-20261212"
+      },
+      "id": "2026-12-16-am/us-market-ppi-decline-20261216",
+      "keyFacts": {
+        "detail": "미국 11월 근원 생산자물가가 전월보다 0.4% 올라 시장 예상치를 웃돌았습니다.",
+        "result": "뉴욕증시에서 현지시간 15일 다우가 1.62%, S&P 500이 1.30%, 나스닥이 0.87% 내렸습니다."
+      },
+      "previous": {
+        "editionId": "2026-12-12-am",
+        "storyId": "us-markets-fri-rebound-20261212"
+      },
+      "publishedAt": "2026-12-16T06:16:34+09:00",
+      "sources": [
+        {
+          "imageUrl": "https://img8.yna.co.kr/photo/reuters/2026/12/16/PRU20261216016801009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-16T06:16:34+09:00",
+          "title": "뉴욕증시, 추가 긴축 우려에 약세…엔비디아 52주 최저 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261216011200072",
+          "verifiedAt": "2026-12-16T09:05:18.838445+09:00"
+        }
+      ],
+      "stage": "보도",
+      "status": "보도",
+      "storyId": "us-market-ppi-decline-20261216",
+      "summary": [
+        "뉴욕증시에서 현지시간 15일 다우가 1.62%, S&P 500이 1.30%, 나스닥이 0.87% 내렸습니다.",
+        "미국 11월 근원 생산자물가가 전월보다 0.4% 올라 시장 예상치를 웃돌았습니다."
+      ],
+      "supersededBy": [],
+      "title": "뉴욕증시 하락…다우 1.62% 내려",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다."
     }
   ],
   "id": "wall-street-selloff-20261211",
   "schemaVersion": 1,
   "title": "뉴욕증시 급락…다우 3.13% 하락",
-  "updatedAt": "2026-12-15T21:00:28.650489+09:00"
+  "updatedAt": "2026-12-16T09:05:18.839094+09:00"
 }
