@@ -1,0 +1,605 @@
+{
+  "activatedAt": "2026-10-09T12:20:40.979182+09:00",
+  "channel": "news",
+  "checks": [],
+  "empty": false,
+  "finalizedAt": "2026-12-17T09:04:05.471615+09:00",
+  "id": "2026-12-17-am",
+  "items": [],
+  "news": {
+    "brief": {
+      "cutoffAt": "2026-12-17T09:00:00+09:00",
+      "date": "2026-12-17",
+      "edition": "am",
+      "events": [],
+      "generatedAt": "2026-12-17T09:02:25.779231+09:00",
+      "generationMode": "codex-cli",
+      "id": "2026-12-17-am",
+      "intro": "12월 17일 아침 주요 뉴스입니다.",
+      "keywords": [
+        "대한항공",
+        "헌법재판소",
+        "전작권",
+        "뉴욕증시"
+      ],
+      "overview": [
+        "대한항공과 아시아나항공이 통합 운항을 시작했습니다. 헌재는 조희대 대법원장 탄핵심판의 첫 전원재판부 평의를 엽니다.",
+        "미국 반도체주가 반등했고, 올해 부실징후기업은 308곳으로 늘었습니다."
+      ],
+      "schemaVersion": 1,
+      "stories": [
+        {
+          "category": "산업",
+          "emphasis": [
+            "통합 대한항공으로 출범"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "ba1bef3222d5c58f2dcf459d3bad1429d8ba8afebb42de50499eda70bc9abf7a",
+          "id": "korean-air-integrated-launch-20261217",
+          "keyFacts": {
+            "detail": "통합 운항증명 승인에 따라 두 항공사의 운항체계가 하나로 합쳐졌습니다.",
+            "result": "대한항공과 아시아나항공이 17일 통합 대한항공으로 출범했습니다."
+          },
+          "publishedAt": "2026-12-17T06:01:10+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/etc/inner/KR/2026/12/16/AKR20261216154000003_02_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-17T06:01:10+09:00",
+              "title": "아시아나 품은 '통합 대한항공' 오늘 날갯짓…항공산업 새 시대 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261216154000003",
+              "verifiedAt": "2026-12-17T09:02:25.495092+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261216154000003",
+          "score": 95.5,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 100,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "통합 운항증명 승인에 따라 두 항공사의 운항체계가 하나로 합쳐졌습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/etc/inner/KR/2026/12/16/AKR20261216154000003_02_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-17T06:01:10+09:00",
+              "title": "아시아나 품은 '통합 대한항공' 오늘 날갯짓…항공산업 새 시대 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261216154000003",
+              "verifiedAt": "2026-12-17T09:02:25.495092+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "대한항공과 아시아나항공이 17일 통합 대한항공으로 출범했습니다.",
+            "통합 운항증명 승인에 따라 두 항공사의 운항체계가 하나로 합쳐졌습니다."
+          ],
+          "timeline": {
+            "change": "대한항공과 아시아나항공이 17일 통합 대한항공으로 출범했습니다.",
+            "eventDate": "2026-12-17",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "korean-air-integrated-launch-20261217",
+            "issueTitle": "통합 대한항공 출범…아시아나와 운항체계 일원화",
+            "stage": "보도"
+          },
+          "title": "통합 대한항공 출범…아시아나와 운항체계 일원화",
+          "topicKey": "korean-air-integrated-launch-20261217",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "대한항공과 아시아나항공이 17일 통합 대한항공으로 출범했습니다.",
+          "whyItMatters": "통합 운항증명 승인에 따라 두 항공사의 운항체계가 하나로 합쳐졌습니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "첫 전원재판부 평의"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "41585d3209954820f7e6d9e5283fc139b6e8ef94833503813c455cc9b623adcf",
+          "followUp": {
+            "delta": "헌법재판소가 17일 오전 10시 조희대 대법원장 탄핵심판 접수 이후 첫 전원재판부 평의를 엽니다.",
+            "editionId": "2026-12-15-pm",
+            "storyId": "seoul-bankruptcy-judges-statement-20261215"
+          },
+          "id": "cho-impeachment-first-deliberation-20261217",
+          "keyFacts": {
+            "detail": "재판관들은 사건의 진행 상황을 논의할 예정입니다.",
+            "result": "헌법재판소가 17일 오전 10시 조희대 대법원장 탄핵심판 접수 이후 첫 전원재판부 평의를 엽니다."
+          },
+          "publishedAt": "2026-12-17T04:30:01+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121604520001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-17T04:30:01+09:00",
+              "title": "조희대 탄핵심판 논의 본격화…헌재, 전원재판부 평의 개최 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261216172200004",
+              "verifiedAt": "2026-12-17T09:02:25.699722+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261216172200004",
+          "score": 95.15,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 99,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "재판관들은 사건의 진행 상황을 논의할 예정입니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121604520001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-17T04:30:01+09:00",
+              "title": "조희대 탄핵심판 논의 본격화…헌재, 전원재판부 평의 개최 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261216172200004",
+              "verifiedAt": "2026-12-17T09:02:25.699722+09:00"
+            }
+          ],
+          "status": "예정",
+          "summary": [
+            "헌법재판소가 17일 오전 10시 조희대 대법원장 탄핵심판 접수 이후 첫 전원재판부 평의를 엽니다.",
+            "재판관들은 사건의 진행 상황을 논의할 예정입니다."
+          ],
+          "timeline": {
+            "change": "헌법재판소가 17일 오전 10시 조희대 대법원장 탄핵심판 접수 이후 첫 전원재판부 평의를 엽니다.",
+            "eventDate": "2026-12-17",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "cho-hee-dae-impeachment-2026",
+            "issueTitle": "조희대 대법원장 탄핵 추진",
+            "stage": "예정"
+          },
+          "title": "헌재, 조희대 탄핵심판 첫 전원재판부 평의",
+          "topicKey": "cho-hee-dae-impeachment",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "헌법재판소가 17일 오전 10시 조희대 대법원장 탄핵심판 접수 이후 첫 전원재판부 평의를 엽니다.",
+          "whyItMatters": "재판관들은 사건의 진행 상황을 논의할 예정입니다."
+        },
+        {
+          "category": "외교",
+          "emphasis": [
+            "내년 초 한미안보협의회의"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "74bb40d3de732c3470a2307107bc66e5f615490f77e81b584ab4e0195e8b6b62",
+          "id": "us-kr-opcon-joint-statement-20261217",
+          "keyFacts": {
+            "detail": "이번 회담에서 전환 목표연도는 확정되지 않았습니다.",
+            "result": "한미 국방장관이 전시작전통제권 전환 목표연도 관련 논의를 내년 초 한미안보협의회의에서 진전시키겠다는 뜻을 밝혔습니다."
+          },
+          "publishedAt": "2026-12-17T00:01:14+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121601300007100_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-17T00:01:14+09:00",
+              "title": "한미, 전작권 원론 입장만 확인…정상회담서 톱다운 돌파구 찾나 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261216188200504",
+              "verifiedAt": "2026-12-17T09:02:25.736417+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261216188200504",
+          "score": 94.8,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 98,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "이번 회담에서 전환 목표연도는 확정되지 않았습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121601300007100_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-17T00:01:14+09:00",
+              "title": "한미, 전작권 원론 입장만 확인…정상회담서 톱다운 돌파구 찾나 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261216188200504",
+              "verifiedAt": "2026-12-17T09:02:25.736417+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "한미 국방장관이 전시작전통제권 전환 목표연도 관련 논의를 내년 초 한미안보협의회의에서 진전시키겠다는 뜻을 밝혔습니다.",
+            "이번 회담에서 전환 목표연도는 확정되지 않았습니다."
+          ],
+          "timeline": {
+            "change": "한미 국방장관이 전시작전통제권 전환 목표연도 관련 논의를 내년 초 한미안보협의회의에서 진전시키겠다는 뜻을 밝혔습니다.",
+            "eventDate": "2026-12-17",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "us-kr-opcon-joint-statement-20261217",
+            "issueTitle": "한미 국방장관, 전작권 전환 목표연도 논의 내년 초로",
+            "stage": "보도"
+          },
+          "title": "한미 국방장관, 전작권 전환 목표연도 논의 내년 초로",
+          "topicKey": "us-kr-opcon-joint-statement-20261217",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "한미 국방장관이 전시작전통제권 전환 목표연도 관련 논의를 내년 초 한미안보협의회의에서 진전시키겠다는 뜻을 밝혔습니다.",
+          "whyItMatters": "이번 회담에서 전환 목표연도는 확정되지 않았습니다."
+        },
+        {
+          "category": "금융",
+          "emphasis": [
+            "나스닥이 1.48%"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "65daf33f79cc3219278f1981bde7a0a640547e32d130cc5e08969faac9aa5a4e",
+          "followUp": {
+            "delta": "16일 미국 증시에서 나스닥이 1.48%, 필라델피아 반도체지수가 5.99% 올랐습니다.",
+            "editionId": "2026-12-16-am",
+            "storyId": "us-market-ppi-decline-20261216"
+          },
+          "id": "wall-street-rebounds-1217-20261217",
+          "keyFacts": {
+            "detail": "애플이 마이크론과 85억 달러 규모의 미국산 메모리 반도체 계약을 발표했습니다.",
+            "result": "16일 미국 증시에서 나스닥이 1.48%, 필라델피아 반도체지수가 5.99% 올랐습니다."
+          },
+          "publishedAt": "2026-12-17T07:00:04+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/etc/inner/KR/2026/12/17/AKR20261217010151072_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-17T07:00:04+09:00",
+              "title": "뉴욕증시, AI 반도체주 강세에 일제히 상승…나스닥 1.5%↑(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261217010151072",
+              "verifiedAt": "2026-12-17T09:02:25.371172+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261217010151072",
+          "score": 94.45,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 97,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "애플이 마이크론과 85억 달러 규모의 미국산 메모리 반도체 계약을 발표했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/etc/inner/KR/2026/12/17/AKR20261217010151072_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-17T07:00:04+09:00",
+              "title": "뉴욕증시, AI 반도체주 강세에 일제히 상승…나스닥 1.5%↑(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261217010151072",
+              "verifiedAt": "2026-12-17T09:02:25.371172+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "16일 미국 증시에서 나스닥이 1.48%, 필라델피아 반도체지수가 5.99% 올랐습니다.",
+            "애플이 마이크론과 85억 달러 규모의 미국산 메모리 반도체 계약을 발표했습니다."
+          ],
+          "timeline": {
+            "change": "16일 미국 증시에서 나스닥이 1.48%, 필라델피아 반도체지수가 5.99% 올랐습니다.",
+            "eventDate": "2026-12-16",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "wall-street-selloff-20261211",
+            "issueTitle": "뉴욕증시 급락…다우 3.13% 하락",
+            "stage": "보도"
+          },
+          "title": "미 반도체주 반등…나스닥 1.48% 상승",
+          "topicKey": "wall-street-selloff-20261211",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "16일 미국 증시에서 나스닥이 1.48%, 필라델피아 반도체지수가 5.99% 올랐습니다.",
+          "whyItMatters": "애플이 마이크론과 85억 달러 규모의 미국산 메모리 반도체 계약을 발표했습니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "308곳"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "8a991a649f524823cd8d123683042cfdda5ebcfd2b5c752997fa6848059c1e5c",
+          "fallbackNote": "직전 회차에 포함되지 않은 주요 소식입니다.",
+          "id": "fss-distressed-companies-2026-20261217",
+          "keyFacts": {
+            "detail": "지난해보다 87곳 늘었고, 부동산업과 중소기업의 부실이 두드러졌습니다.",
+            "result": "올해 채권은행 평가에서 구조조정이 필요한 부실징후기업이 308곳으로 집계됐습니다."
+          },
+          "publishedAt": "2026-12-16T12:00:11+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/cms/2020/07/20/05/PCM20200720000105990_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-16T12:00:11+09:00",
+              "title": "부실징후기업 1년 새 40% 급증…중소기업·부동산업 부실 확대 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261216070600002",
+              "verifiedAt": "2026-12-17T09:02:25.700745+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261216070600002",
+          "score": 84.1,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 96,
+            "interest": 85,
+            "recency": 50,
+            "reliability": 95
+          },
+          "scoreReason": "지난해보다 87곳 늘었고, 부동산업과 중소기업의 부실이 두드러졌습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/cms/2020/07/20/05/PCM20200720000105990_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-16T12:00:11+09:00",
+              "title": "부실징후기업 1년 새 40% 급증…중소기업·부동산업 부실 확대 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261216070600002",
+              "verifiedAt": "2026-12-17T09:02:25.700745+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "올해 채권은행 평가에서 구조조정이 필요한 부실징후기업이 308곳으로 집계됐습니다.",
+            "지난해보다 87곳 늘었고, 부동산업과 중소기업의 부실이 두드러졌습니다."
+          ],
+          "timeline": {
+            "change": "올해 채권은행 평가에서 구조조정이 필요한 부실징후기업이 308곳으로 집계됐습니다.",
+            "eventDate": "2026-12-16",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "fss-distressed-companies-2026-20261217",
+            "issueTitle": "부실징후기업 308곳…1년 새 39.4% 증가",
+            "stage": "보도"
+          },
+          "title": "부실징후기업 308곳…1년 새 39.4% 증가",
+          "topicKey": "fss-distressed-companies-2026-20261217",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "올해 채권은행 평가에서 구조조정이 필요한 부실징후기업이 308곳으로 집계됐습니다.",
+          "whyItMatters": "지난해보다 87곳 늘었고, 부동산업과 중소기업의 부실이 두드러졌습니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "유럽연합 정상들의 회동"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "0f9644eed2f79a36b7902ec60e62cb0edcf10a9977e1062a0db399bbd62851cf",
+          "id": "zelensky-brussels-leaders-1217-20261217",
+          "keyFacts": {
+            "detail": "참석 정상들은 젤렌스키 대통령을 환영하며 우크라이나와의 연대를 표명했습니다.",
+            "result": "볼로디미르 젤렌스키 우크라이나 대통령이 16일 밤 브뤼셀에서 유럽연합 정상들의 회동에 합류했습니다."
+          },
+          "publishedAt": "2026-12-17T07:17:00+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/etc/xi/2026/12/17/PXI20261217003001009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-17T07:17:00+09:00",
+              "title": "트럼프에 G20 퇴짜맞은 젤렌스키, 유럽에선 연대 확인 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261217017100098",
+              "verifiedAt": "2026-12-17T09:02:25.778498+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261217017100098",
+          "score": 93.75,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 95,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "참석 정상들은 젤렌스키 대통령을 환영하며 우크라이나와의 연대를 표명했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/etc/xi/2026/12/17/PXI20261217003001009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-17T07:17:00+09:00",
+              "title": "트럼프에 G20 퇴짜맞은 젤렌스키, 유럽에선 연대 확인 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261217017100098",
+              "verifiedAt": "2026-12-17T09:02:25.778498+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "볼로디미르 젤렌스키 우크라이나 대통령이 16일 밤 브뤼셀에서 유럽연합 정상들의 회동에 합류했습니다.",
+            "참석 정상들은 젤렌스키 대통령을 환영하며 우크라이나와의 연대를 표명했습니다."
+          ],
+          "timeline": {
+            "change": "볼로디미르 젤렌스키 우크라이나 대통령이 16일 밤 브뤼셀에서 유럽연합 정상들의 회동에 합류했습니다.",
+            "eventDate": "2026-12-16",
+            "eventEndDate": null,
+            "eventTimezone": "Europe/Brussels",
+            "issueId": "zelensky-brussels-leaders-1217-20261217",
+            "issueTitle": "젤렌스키, 브뤼셀서 EU 정상들과 회동",
+            "stage": "보도"
+          },
+          "title": "젤렌스키, 브뤼셀서 EU 정상들과 회동",
+          "topicKey": "zelensky-brussels-leaders-1217-20261217",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "볼로디미르 젤렌스키 우크라이나 대통령이 16일 밤 브뤼셀에서 유럽연합 정상들의 회동에 합류했습니다.",
+          "whyItMatters": "참석 정상들은 젤렌스키 대통령을 환영하며 우크라이나와의 연대를 표명했습니다."
+        },
+        {
+          "category": "과학기술",
+          "emphasis": [
+            "감독형 주행 보조 기능"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "ca40709b3aaa89bb5405a962e2149178bc911786d545294545cf15a9cf2b037c",
+          "fallbackNote": "직전 회차에 포함되지 않은 주요 소식입니다.",
+          "id": "eu-tesla-supervised-driving-20261217",
+          "keyFacts": {
+            "detail": "운전자가 주행을 계속 감독하고 필요할 때 개입해야 합니다.",
+            "result": "유럽연합이 테슬라의 감독형 주행 보조 기능을 회원국 전역에 도입할 길을 열었습니다."
+          },
+          "publishedAt": "2026-12-16T03:34:04+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/reuters/2026/12/11/PRU20261211321701009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-16T03:34:04+09:00",
+              "title": "EU, '테슬라 자율주행' 27개국 전역 허용…머스크 \"지지 감사\"(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261215118351009",
+              "verifiedAt": "2026-12-17T09:02:25.773362+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261215118351009",
+          "score": 83.4,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 94,
+            "interest": 85,
+            "recency": 50,
+            "reliability": 95
+          },
+          "scoreReason": "운전자가 주행을 계속 감독하고 필요할 때 개입해야 합니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/reuters/2026/12/11/PRU20261211321701009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-16T03:34:04+09:00",
+              "title": "EU, '테슬라 자율주행' 27개국 전역 허용…머스크 \"지지 감사\"(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261215118351009",
+              "verifiedAt": "2026-12-17T09:02:25.773362+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "유럽연합이 테슬라의 감독형 주행 보조 기능을 회원국 전역에 도입할 길을 열었습니다.",
+            "운전자가 주행을 계속 감독하고 필요할 때 개입해야 합니다."
+          ],
+          "timeline": {
+            "change": "유럽연합이 테슬라의 감독형 주행 보조 기능을 회원국 전역에 도입할 길을 열었습니다.",
+            "eventDate": "2026-12-15",
+            "eventEndDate": null,
+            "eventTimezone": "Europe/Brussels",
+            "issueId": "eu-tesla-supervised-driving-20261217",
+            "issueTitle": "유럽연합, 테슬라 감독형 주행 기능 역내 확대",
+            "stage": "보도"
+          },
+          "title": "유럽연합, 테슬라 감독형 주행 기능 역내 확대",
+          "topicKey": "eu-tesla-supervised-driving-20261217",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "유럽연합이 테슬라의 감독형 주행 보조 기능을 회원국 전역에 도입할 길을 열었습니다.",
+          "whyItMatters": "운전자가 주행을 계속 감독하고 필요할 때 개입해야 합니다."
+        },
+        {
+          "category": "산업",
+          "emphasis": [
+            "5.26%, 5.75% 하락"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "80bd374786f4be58cbab4c54cc7b8bba583d3612cc60ed92d15c9504662789ef",
+          "followUp": {
+            "delta": "16일 네이버와 카카오 주가가 각각 5.26%, 5.75% 하락했습니다.",
+            "editionId": "2026-12-16-am",
+            "storyId": "public-ai-terms-20261216"
+          },
+          "id": "naver-kakao-agent-market-20261217",
+          "keyFacts": {
+            "detail": "두 회사가 AI 비서 서비스를 선보인 가운데 연산 비용과 기존 광고 수익에 미칠 영향이 쟁점으로 떠올랐습니다.",
+            "result": "16일 네이버와 카카오 주가가 각각 5.26%, 5.75% 하락했습니다."
+          },
+          "publishedAt": "2026-12-17T07:00:02+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/etc/inner/KR/2026/12/16/AKR20261216167000008_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-17T07:00:02+09:00",
+              "title": "AI 에이전트 내놓자 주가↓…네카오 '기존 수익모델 잠식' 딜레마 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261216167000008",
+              "verifiedAt": "2026-12-17T09:02:25.602335+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261216167000008",
+          "score": 93.05,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 93,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "두 회사가 AI 비서 서비스를 선보인 가운데 연산 비용과 기존 광고 수익에 미칠 영향이 쟁점으로 떠올랐습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/etc/inner/KR/2026/12/16/AKR20261216167000008_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-17T07:00:02+09:00",
+              "title": "AI 에이전트 내놓자 주가↓…네카오 '기존 수익모델 잠식' 딜레마 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261216167000008",
+              "verifiedAt": "2026-12-17T09:02:25.602335+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "16일 네이버와 카카오 주가가 각각 5.26%, 5.75% 하락했습니다.",
+            "두 회사가 AI 비서 서비스를 선보인 가운데 연산 비용과 기존 광고 수익에 미칠 영향이 쟁점으로 떠올랐습니다."
+          ],
+          "timeline": {
+            "change": "16일 네이버와 카카오 주가가 각각 5.26%, 5.75% 하락했습니다.",
+            "eventDate": "2026-12-16",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "public-ai-service-20261214",
+            "issueTitle": "정부·민간 대국민 AI 서비스 공개…15일부터 이용",
+            "stage": "보도"
+          },
+          "title": "AI 비서 내놓은 네이버·카카오, 주가 5%대 하락",
+          "topicKey": "public-ai-service-20261214",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "16일 네이버와 카카오 주가가 각각 5.26%, 5.75% 하락했습니다.",
+          "whyItMatters": "두 회사가 AI 비서 서비스를 선보인 가운데 연산 비용과 기존 광고 수익에 미칠 영향이 쟁점으로 떠올랐습니다."
+        }
+      ],
+      "timezone": "Asia/Seoul"
+    },
+    "recordedAt": "2026-12-17T09:04:05.471615+09:00",
+    "revision": 1
+  },
+  "newsInputSha256": "754bf3f9fd9df2128a1ebef099543dd12cc38e15c591903add6b420cc928c8ec",
+  "opensAt": "2026-12-16T21:00:00+09:00",
+  "publicationMode": "single-run",
+  "scheduledFor": "2026-12-17T09:00:00+09:00",
+  "schemaVersion": 1,
+  "status": "finalized",
+  "timezone": "Asia/Seoul"
+}

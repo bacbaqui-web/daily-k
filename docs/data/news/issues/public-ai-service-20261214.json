@@ -98,10 +98,63 @@
       "supersededBy": [],
       "title": "모두의 AI, 서비스별 데이터 활용·책임 조건 달라",
       "uncertainty": "후속 발표를 확인할 필요가 있습니다."
+    },
+    {
+      "briefingPath": "2026-12-17/am.json",
+      "category": "산업",
+      "change": "16일 네이버와 카카오 주가가 각각 5.26%, 5.75% 하락했습니다.",
+      "correctionOf": null,
+      "coveredAt": "2026-12-17T09:02:25.779231+09:00",
+      "coveredOn": "2026-12-17",
+      "edition": "am",
+      "editionDate": "2026-12-17",
+      "editionId": "2026-12-17-am",
+      "eventAt": null,
+      "eventDate": "2026-12-16",
+      "eventEndDate": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "eventTimezone": "Asia/Seoul",
+      "followUp": {
+        "delta": "16일 네이버와 카카오 주가가 각각 5.26%, 5.75% 하락했습니다.",
+        "editionId": "2026-12-16-am",
+        "storyId": "public-ai-terms-20261216"
+      },
+      "id": "2026-12-17-am/naver-kakao-agent-market-20261217",
+      "keyFacts": {
+        "detail": "두 회사가 AI 비서 서비스를 선보인 가운데 연산 비용과 기존 광고 수익에 미칠 영향이 쟁점으로 떠올랐습니다.",
+        "result": "16일 네이버와 카카오 주가가 각각 5.26%, 5.75% 하락했습니다."
+      },
+      "previous": {
+        "editionId": "2026-12-16-am",
+        "storyId": "public-ai-terms-20261216"
+      },
+      "publishedAt": "2026-12-17T07:00:02+09:00",
+      "sources": [
+        {
+          "imageUrl": "https://img2.yna.co.kr/etc/inner/KR/2026/12/16/AKR20261216167000008_01_i_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-17T07:00:02+09:00",
+          "title": "AI 에이전트 내놓자 주가↓…네카오 '기존 수익모델 잠식' 딜레마 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261216167000008",
+          "verifiedAt": "2026-12-17T09:02:25.602335+09:00"
+        }
+      ],
+      "stage": "보도",
+      "status": "보도",
+      "storyId": "naver-kakao-agent-market-20261217",
+      "summary": [
+        "16일 네이버와 카카오 주가가 각각 5.26%, 5.75% 하락했습니다.",
+        "두 회사가 AI 비서 서비스를 선보인 가운데 연산 비용과 기존 광고 수익에 미칠 영향이 쟁점으로 떠올랐습니다."
+      ],
+      "supersededBy": [],
+      "title": "AI 비서 내놓은 네이버·카카오, 주가 5%대 하락",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다."
     }
   ],
   "id": "public-ai-service-20261214",
   "schemaVersion": 1,
   "title": "정부·민간 대국민 AI 서비스 공개…15일부터 이용",
-  "updatedAt": "2026-12-16T21:04:27.523351+09:00"
+  "updatedAt": "2026-12-17T09:02:25.779231+09:00"
 }
