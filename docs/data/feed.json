@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-18",
-  "collectedAt": "2026-12-18T06:24:56.550590+09:00",
-  "windowEnd": "2026-12-18T06:21:00.242693+09:00",
+  "collectedAt": "2026-12-17T21:35:25.454620+00:00",
+  "windowEnd": "2026-12-18T06:35:25.018022+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -6363,56 +6363,12 @@
       "sourceTitlesFetchedAt": "2026-12-17T00:37:47.589084+00:00",
       "collectedAt": "2026-12-17T09:37:47.589102+09:00",
       "firstPublishedAt": "2026-12-17T00:37:47.815230+00:00"
-    },
-    {
-      "id": "aagag-1677719-0",
-      "url": "https://aagag.com/issue/?idx=1677719",
-      "source": "애객",
-      "title": "귀여운 아기 염소 gif",
-      "publishedAt": "2026-12-17T06:20:46+09:00",
-      "content": [
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/LATke.mp4",
-          "poster": ""
-        }
-      ],
-      "images": [],
-      "videos": [
-        {
-          "src": "https://i.aagag.com/LATke.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        }
-      ],
-      "excerpt": "",
-      "reportedCommentCount": 0,
-      "commentsPartial": false,
-      "kCount": 0,
-      "commentCount": 0,
-      "laughingComments": 0,
-      "score": 0,
-      "kPerComment": 0.0,
-      "portalLinks": [],
-      "comments": [],
-      "commentsFetchedAt": "2026-12-17T06:25:44.423893+09:00",
-      "sourceTitles": [
-        "염소가 GOAT인 이유",
-        "옷을 물어뜯는 아기 염소.mp4",
-        "ㅇㅎ) 고트",
-        "귀여운 아기 염소 gif"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 4,
-      "sourceTitlesFetchedAt": "2026-12-16T21:25:51.275943+00:00",
-      "collectedAt": "2026-12-17T06:25:51.275961+09:00",
-      "firstPublishedAt": "2026-12-16T21:25:51.500151+00:00"
     }
   ],
   "partialCommentPosts": 3,
-  "candidateCount": 330,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
