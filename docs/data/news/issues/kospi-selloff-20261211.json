@@ -204,10 +204,63 @@
       "supersededBy": [],
       "title": "코스피, 장 초반 급락 뒤 5,039.69로 상승 마감",
       "uncertainty": "후속 발표를 확인할 필요가 있습니다."
+    },
+    {
+      "briefingPath": "2026-12-17/pm.json",
+      "category": "금융",
+      "change": "17일 코스피가 전 거래일보다 113.97포인트 오른 5,153.66에 마감했습니다.",
+      "correctionOf": null,
+      "coveredAt": "2026-12-17T21:04:53.612389+09:00",
+      "coveredOn": "2026-12-17",
+      "edition": "pm",
+      "editionDate": "2026-12-17",
+      "editionId": "2026-12-17-pm",
+      "eventAt": null,
+      "eventDate": "2026-12-17",
+      "eventEndDate": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "eventTimezone": "Asia/Seoul",
+      "followUp": {
+        "delta": "17일 코스피가 전 거래일보다 113.97포인트 오른 5,153.66에 마감했습니다.",
+        "editionId": "2026-12-16-pm",
+        "storyId": "kospi-rebounds-20261216"
+      },
+      "id": "2026-12-17-pm/kospi-closes-5153-20261217",
+      "keyFacts": {
+        "detail": "이틀 연속 오르며 5,100대를 회복했습니다.",
+        "result": "17일 코스피가 전 거래일보다 113.97포인트 오른 5,153.66에 마감했습니다."
+      },
+      "previous": {
+        "editionId": "2026-12-16-pm",
+        "storyId": "kospi-rebounds-20261216"
+      },
+      "publishedAt": "2026-12-17T16:48:08+09:00",
+      "sources": [
+        {
+          "imageUrl": "https://img7.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121719350001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-17T16:48:08+09:00",
+          "title": "국고채 금리 일제히 상승…美 금리 반등·유가 상승(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261217159251008",
+          "verifiedAt": "2026-12-17T21:04:53.072455+09:00"
+        }
+      ],
+      "stage": "보도",
+      "status": "보도",
+      "storyId": "kospi-closes-5153-20261217",
+      "summary": [
+        "17일 코스피가 전 거래일보다 113.97포인트 오른 5,153.66에 마감했습니다.",
+        "이틀 연속 오르며 5,100대를 회복했습니다."
+      ],
+      "supersededBy": [],
+      "title": "코스피 2.26% 올라 5,153.66 마감",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다."
     }
   ],
   "id": "kospi-selloff-20261211",
   "schemaVersion": 1,
   "title": "코스피 5.36% 급락…5,064.32 마감",
-  "updatedAt": "2026-12-17T09:02:25.779231+09:00"
+  "updatedAt": "2026-12-17T21:04:53.612389+09:00"
 }

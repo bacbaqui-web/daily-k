@@ -1,0 +1,611 @@
+{
+  "activatedAt": "2026-10-09T12:20:40.979182+09:00",
+  "channel": "news",
+  "checks": [],
+  "empty": false,
+  "finalizedAt": "2026-12-17T21:05:23.469646+09:00",
+  "id": "2026-12-17-pm",
+  "items": [],
+  "news": {
+    "brief": {
+      "cutoffAt": "2026-12-17T21:00:00+09:00",
+      "date": "2026-12-17",
+      "edition": "pm",
+      "events": [],
+      "generatedAt": "2026-12-17T21:04:53.612389+09:00",
+      "generationMode": "codex-cli",
+      "id": "2026-12-17-pm",
+      "intro": "12월 17일 저녁 주요 뉴스입니다.",
+      "keywords": [
+        "헌법재판소",
+        "서울 아파트",
+        "원전",
+        "북한인권"
+      ],
+      "overview": [
+        "헌재가 조희대 대법원장 탄핵심판의 첫 전원재판부 평의를 시작했습니다. 서울 아파트값은 3주 연속 내렸습니다.",
+        "원전 공론화위는 전력 수요에 따른 원전 비중을 권고했습니다. 유엔총회는 북한인권결의안을 표결로 채택했습니다."
+      ],
+      "schemaVersion": 1,
+      "stories": [
+        {
+          "category": "사회",
+          "emphasis": [
+            "재판관 9명"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "c2a8ee286ab15661a05535029b21c548ce6c9ff14eca3690625c91e7e0380f80",
+          "followUp": {
+            "delta": "헌법재판소 재판관 9명이 17일 오전 10시 조희대 대법원장 탄핵심판의 첫 전원재판부 평의를 시작했습니다.",
+            "editionId": "2026-12-17-am",
+            "storyId": "cho-impeachment-first-deliberation-20261217"
+          },
+          "id": "cho-impeachment-deliberation-opened-20261217",
+          "keyFacts": {
+            "detail": "비공개 평의에서는 재판관들이 사건의 법리와 쟁점에 대해 의견을 나눕니다.",
+            "result": "헌법재판소 재판관 9명이 17일 오전 10시 조희대 대법원장 탄핵심판의 첫 전원재판부 평의를 시작했습니다."
+          },
+          "publishedAt": "2026-12-17T10:05:39+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121704650001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-17T10:05:39+09:00",
+              "title": "조희대 탄핵심판 논의 본격화…헌재, 첫 전원재판부 평의 돌입(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261217060000004",
+              "verifiedAt": "2026-12-17T21:04:53.281814+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261217060000004",
+          "score": 92.5,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 100,
+            "interest": 85,
+            "recency": 85,
+            "reliability": 95
+          },
+          "scoreReason": "비공개 평의에서는 재판관들이 사건의 법리와 쟁점에 대해 의견을 나눕니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121704650001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-17T10:05:39+09:00",
+              "title": "조희대 탄핵심판 논의 본격화…헌재, 첫 전원재판부 평의 돌입(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261217060000004",
+              "verifiedAt": "2026-12-17T21:04:53.281814+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "헌법재판소 재판관 9명이 17일 오전 10시 조희대 대법원장 탄핵심판의 첫 전원재판부 평의를 시작했습니다.",
+            "비공개 평의에서는 재판관들이 사건의 법리와 쟁점에 대해 의견을 나눕니다."
+          ],
+          "timeline": {
+            "change": "헌법재판소 재판관 9명이 17일 오전 10시 조희대 대법원장 탄핵심판의 첫 전원재판부 평의를 시작했습니다.",
+            "eventDate": "2026-12-17",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "cho-hee-dae-impeachment-2026",
+            "issueTitle": "조희대 대법원장 탄핵 추진",
+            "stage": "보도"
+          },
+          "title": "헌재, 조희대 탄핵심판 첫 전원재판부 평의 돌입",
+          "topicKey": "cho-hee-dae-impeachment",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "헌법재판소 재판관 9명이 17일 오전 10시 조희대 대법원장 탄핵심판의 첫 전원재판부 평의를 시작했습니다.",
+          "whyItMatters": "비공개 평의에서는 재판관들이 사건의 법리와 쟁점에 대해 의견을 나눕니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "0.10%"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "bdbad9307d484bfbb908f94d0a1a4e30600dce621f7ded08ef70853dc866aeda",
+          "id": "seoul-apartment-prices-down-20261217",
+          "keyFacts": {
+            "detail": "전주보다 하락 폭이 0.05%포인트 커졌습니다.",
+            "result": "한국부동산원에 따르면 서울 아파트 매매가격이 한 주 전보다 0.10% 내렸습니다."
+          },
+          "publishedAt": "2026-12-17T15:49:54+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715660001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-17T15:49:54+09:00",
+              "title": "서울 아파트 매매가격 평균 0.10%↓…3주 연속 하락·낙폭 확대(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261217092651003",
+              "verifiedAt": "2026-12-17T21:04:53.309805+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261217092651003",
+          "score": 95.15,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 99,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "전주보다 하락 폭이 0.05%포인트 커졌습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121715660001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-17T15:49:54+09:00",
+              "title": "서울 아파트 매매가격 평균 0.10%↓…3주 연속 하락·낙폭 확대(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261217092651003",
+              "verifiedAt": "2026-12-17T21:04:53.309805+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "한국부동산원에 따르면 서울 아파트 매매가격이 한 주 전보다 0.10% 내렸습니다.",
+            "전주보다 하락 폭이 0.05%포인트 커졌습니다."
+          ],
+          "timeline": {
+            "change": "한국부동산원에 따르면 서울 아파트 매매가격이 한 주 전보다 0.10% 내렸습니다.",
+            "eventDate": "2026-12-17",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "seoul-apartment-prices-down-20261217",
+            "issueTitle": "서울 아파트값 0.10% 하락…3주 연속 내림세",
+            "stage": "보도"
+          },
+          "title": "서울 아파트값 0.10% 하락…3주 연속 내림세",
+          "topicKey": "seoul-apartment-prices-down-20261217",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "한국부동산원에 따르면 서울 아파트 매매가격이 한 주 전보다 0.10% 내렸습니다.",
+          "whyItMatters": "전주보다 하락 폭이 0.05%포인트 커졌습니다."
+        },
+        {
+          "category": "산업",
+          "emphasis": [
+            "30% 이상 50% 미만"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "189295fa978e6b922c2a3de23de0bde7e1db463cfa447df927a97efe63cb9a1d",
+          "id": "nuclear-panel-recommendation-20261217",
+          "keyFacts": {
+            "detail": "신규 원전 건설 여부는 정부가 전력 수요 전망 등을 토대로 결정합니다.",
+            "result": "원전 공론화위는 2040년 전력 수요가 750TWh 이상이면 원전 발전량 비중을 30% 이상 50% 미만으로 하라고 권고했습니다."
+          },
+          "publishedAt": "2026-12-17T11:00:01+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/yna/YH/2014/12/25/PYH2014122503680005100_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-17T11:00:01+09:00",
+              "title": "원전 공론화위 '결론 없는 결론'…신규건설 여부 다시 정부 손에 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261217001600530",
+              "verifiedAt": "2026-12-17T21:04:53.611574+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261217001600530",
+          "score": 91.8,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 98,
+            "interest": 85,
+            "recency": 85,
+            "reliability": 95
+          },
+          "scoreReason": "신규 원전 건설 여부는 정부가 전력 수요 전망 등을 토대로 결정합니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/yna/YH/2014/12/25/PYH2014122503680005100_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-17T11:00:01+09:00",
+              "title": "원전 공론화위 '결론 없는 결론'…신규건설 여부 다시 정부 손에 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261217001600530",
+              "verifiedAt": "2026-12-17T21:04:53.611574+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "원전 공론화위는 2040년 전력 수요가 750TWh 이상이면 원전 발전량 비중을 30% 이상 50% 미만으로 하라고 권고했습니다.",
+            "신규 원전 건설 여부는 정부가 전력 수요 전망 등을 토대로 결정합니다."
+          ],
+          "timeline": {
+            "change": "원전 공론화위는 2040년 전력 수요가 750TWh 이상이면 원전 발전량 비중을 30% 이상 50% 미만으로 하라고 권고했습니다.",
+            "eventDate": "2026-12-17",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "nuclear-panel-recommendation-20261217",
+            "issueTitle": "원전 공론화위, 전력 수요별 원전 비중 권고",
+            "stage": "보도"
+          },
+          "title": "원전 공론화위, 전력 수요별 원전 비중 권고",
+          "topicKey": "nuclear-panel-recommendation-20261217",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "원전 공론화위는 2040년 전력 수요가 750TWh 이상이면 원전 발전량 비중을 30% 이상 50% 미만으로 하라고 권고했습니다.",
+          "whyItMatters": "신규 원전 건설 여부는 정부가 전력 수요 전망 등을 토대로 결정합니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "11년 만에 표결"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "82f8d418f4bdde529a9edbb3859a30885c66c5dfcb9a14889dc7cb65ecb1086a",
+          "fallbackNote": "오전판에 포함되지 않은 당일 주요 소식입니다.",
+          "id": "un-nk-human-rights-vote-20261217",
+          "keyFacts": {
+            "detail": "미국은 국제형사재판소 회부 검토 문구가 국가 주권을 위협할 수 있다며 기권했습니다.",
+            "result": "유엔총회가 16일 현지시간 북한인권결의안을 11년 만에 표결로 채택했습니다."
+          },
+          "publishedAt": "2026-12-17T03:53:30+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/reuters/2026/12/16/PRU20261216223801009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-17T03:53:30+09:00",
+              "title": "유엔총회, 美 기권 속 북한인권결의안 11년만에 표결 채택(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261217003451072",
+              "verifiedAt": "2026-12-17T21:04:53.579600+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261217003451072",
+          "score": 84.45,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 97,
+            "interest": 85,
+            "recency": 50,
+            "reliability": 95
+          },
+          "scoreReason": "미국은 국제형사재판소 회부 검토 문구가 국가 주권을 위협할 수 있다며 기권했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/reuters/2026/12/16/PRU20261216223801009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-17T03:53:30+09:00",
+              "title": "유엔총회, 美 기권 속 북한인권결의안 11년만에 표결 채택(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261217003451072",
+              "verifiedAt": "2026-12-17T21:04:53.579600+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "유엔총회가 16일 현지시간 북한인권결의안을 11년 만에 표결로 채택했습니다.",
+            "미국은 국제형사재판소 회부 검토 문구가 국가 주권을 위협할 수 있다며 기권했습니다."
+          ],
+          "timeline": {
+            "change": "유엔총회가 16일 현지시간 북한인권결의안을 11년 만에 표결로 채택했습니다.",
+            "eventDate": "2026-12-16",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "un-nk-human-rights-vote-20261217",
+            "issueTitle": "유엔총회, 미국 기권 속 북한인권결의안 채택",
+            "stage": "보도"
+          },
+          "title": "유엔총회, 미국 기권 속 북한인권결의안 채택",
+          "topicKey": "un-nk-human-rights-vote-20261217",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "유엔총회가 16일 현지시간 북한인권결의안을 11년 만에 표결로 채택했습니다.",
+          "whyItMatters": "미국은 국제형사재판소 회부 검토 문구가 국가 주권을 위협할 수 있다며 기권했습니다."
+        },
+        {
+          "category": "금융",
+          "emphasis": [
+            "5,153.66"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "5b3593cc93188d28345a9a54a4b66a229eb6c56662682fb1d74ff41d33df7752",
+          "followUp": {
+            "delta": "17일 코스피가 전 거래일보다 113.97포인트 오른 5,153.66에 마감했습니다.",
+            "editionId": "2026-12-16-pm",
+            "storyId": "kospi-rebounds-20261216"
+          },
+          "id": "kospi-closes-5153-20261217",
+          "keyFacts": {
+            "detail": "이틀 연속 오르며 5,100대를 회복했습니다.",
+            "result": "17일 코스피가 전 거래일보다 113.97포인트 오른 5,153.66에 마감했습니다."
+          },
+          "publishedAt": "2026-12-17T16:48:08+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img7.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121719350001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-17T16:48:08+09:00",
+              "title": "국고채 금리 일제히 상승…美 금리 반등·유가 상승(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261217159251008",
+              "verifiedAt": "2026-12-17T21:04:53.072455+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261217159251008",
+          "score": 94.1,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 96,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "이틀 연속 오르며 5,100대를 회복했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img7.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121719350001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-17T16:48:08+09:00",
+              "title": "국고채 금리 일제히 상승…美 금리 반등·유가 상승(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261217159251008",
+              "verifiedAt": "2026-12-17T21:04:53.072455+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "17일 코스피가 전 거래일보다 113.97포인트 오른 5,153.66에 마감했습니다.",
+            "이틀 연속 오르며 5,100대를 회복했습니다."
+          ],
+          "timeline": {
+            "change": "17일 코스피가 전 거래일보다 113.97포인트 오른 5,153.66에 마감했습니다.",
+            "eventDate": "2026-12-17",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "kospi-selloff-20261211",
+            "issueTitle": "코스피 5.36% 급락…5,064.32 마감",
+            "stage": "보도"
+          },
+          "title": "코스피 2.26% 올라 5,153.66 마감",
+          "topicKey": "kospi-selloff-20261211",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "17일 코스피가 전 거래일보다 113.97포인트 오른 5,153.66에 마감했습니다.",
+          "whyItMatters": "이틀 연속 오르며 5,100대를 회복했습니다."
+        },
+        {
+          "category": "외교",
+          "emphasis": [
+            "임명안을 재가"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "ee9573f2da2fb41ebb73ba27203cd833ff9dd28530f496370d53e97f1bcf5e2b",
+          "fallbackNote": "오전판에 포함되지 않은 당일 주요 소식입니다.",
+          "followUp": {
+            "delta": "이재명 대통령이 한국시간 17일 임웅순 외교부 장관 임명안을 재가했습니다.",
+            "editionId": "2026-12-10-am",
+            "storyId": "cabinet-hearings-20261210"
+          },
+          "id": "lim-foreign-minister-appointment-20261217",
+          "keyFacts": {
+            "detail": "임 장관은 19일 한미 정상회담에 참석할 것으로 전망됩니다.",
+            "result": "이재명 대통령이 한국시간 17일 임웅순 외교부 장관 임명안을 재가했습니다."
+          },
+          "publishedAt": "2026-12-17T07:08:27+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121712120001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-17T07:08:27+09:00",
+              "title": "李대통령, 임웅순 외교장관 임명안 재가…한미회담 참석할 듯 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261217015100001",
+              "verifiedAt": "2026-12-17T21:04:53.385363+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261217015100001",
+          "score": 83.75,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 95,
+            "interest": 85,
+            "recency": 50,
+            "reliability": 95
+          },
+          "scoreReason": "임 장관은 19일 한미 정상회담에 참석할 것으로 전망됩니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121712120001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-17T07:08:27+09:00",
+              "title": "李대통령, 임웅순 외교장관 임명안 재가…한미회담 참석할 듯 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261217015100001",
+              "verifiedAt": "2026-12-17T21:04:53.385363+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "이재명 대통령이 한국시간 17일 임웅순 외교부 장관 임명안을 재가했습니다.",
+            "임 장관은 19일 한미 정상회담에 참석할 것으로 전망됩니다."
+          ],
+          "timeline": {
+            "change": "이재명 대통령이 한국시간 17일 임웅순 외교부 장관 임명안을 재가했습니다.",
+            "eventDate": "2026-12-17",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "cabinet-hearings-20261210",
+            "issueTitle": "국회, 한준호·임웅순 장관 후보자 청문회",
+            "stage": "보도"
+          },
+          "title": "이 대통령, 임웅순 외교장관 임명안 재가",
+          "topicKey": "cabinet-hearings-20261210",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "이재명 대통령이 한국시간 17일 임웅순 외교부 장관 임명안을 재가했습니다.",
+          "whyItMatters": "임 장관은 19일 한미 정상회담에 참석할 것으로 전망됩니다."
+        },
+        {
+          "category": "금융",
+          "emphasis": [
+            "공동성명"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "6a715d8a3cfbe60877f6914fa6b8eebd2d559b284f1ab162d5387cf10b72390f",
+          "followUp": {
+            "delta": "한국은행 본부 부서장과 지역본부장들이 17일 공동성명을 내고 본점 지방 이전 논의를 중단하라고 요구했습니다.",
+            "editionId": "2026-12-16-pm",
+            "storyId": "bok-relocation-opposition-20261216"
+          },
+          "id": "bok-department-heads-relocation-20261217",
+          "keyFacts": {
+            "detail": "전날 총재의 반대 입장에 이어 본부와 지역본부 간부들이 공동 의견을 냈습니다.",
+            "result": "한국은행 본부 부서장과 지역본부장들이 17일 공동성명을 내고 본점 지방 이전 논의를 중단하라고 요구했습니다."
+          },
+          "publishedAt": "2026-12-17T11:04:46+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121708300001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-17T11:04:46+09:00",
+              "title": "\"선 넘었다고 생각 안해\"…한은 부서장들도 지방 이전 반발(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261217068951002",
+              "verifiedAt": "2026-12-17T21:04:53.543956+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261217068951002",
+          "score": 90.4,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 94,
+            "interest": 85,
+            "recency": 85,
+            "reliability": 95
+          },
+          "scoreReason": "전날 총재의 반대 입장에 이어 본부와 지역본부 간부들이 공동 의견을 냈습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121708300001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-17T11:04:46+09:00",
+              "title": "\"선 넘었다고 생각 안해\"…한은 부서장들도 지방 이전 반발(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261217068951002",
+              "verifiedAt": "2026-12-17T21:04:53.543956+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "한국은행 본부 부서장과 지역본부장들이 17일 공동성명을 내고 본점 지방 이전 논의를 중단하라고 요구했습니다.",
+            "전날 총재의 반대 입장에 이어 본부와 지역본부 간부들이 공동 의견을 냈습니다."
+          ],
+          "timeline": {
+            "change": "한국은행 본부 부서장과 지역본부장들이 17일 공동성명을 내고 본점 지방 이전 논의를 중단하라고 요구했습니다.",
+            "eventDate": "2026-12-17",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "bok-relocation-opposition-20261216",
+            "issueTitle": "한은 총재, 본점 이전에 반대",
+            "stage": "보도"
+          },
+          "title": "한은 부서장들, 본점 이전 논의 중단 요구",
+          "topicKey": "bok-relocation-opposition-20261216",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "한국은행 본부 부서장과 지역본부장들이 17일 공동성명을 내고 본점 지방 이전 논의를 중단하라고 요구했습니다.",
+          "whyItMatters": "전날 총재의 반대 입장에 이어 본부와 지역본부 간부들이 공동 의견을 냈습니다."
+        },
+        {
+          "category": "외교",
+          "emphasis": [
+            "징역 8년"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "70167fc811fe6235d19b8778bcdfe9222a35a9d4b87918b64e45be1ab7d32c38",
+          "fallbackNote": "오전판에 포함되지 않은 당일 주요 소식입니다.",
+          "id": "china-korean-engineer-sentence-20261217",
+          "keyFacts": {
+            "detail": "한국 외교부는 중국 측에 신속하고 공정한 사법 절차를 요청해 왔다고 밝혔습니다.",
+            "result": "중국 법원이 반간첩법 위반 혐의로 재판에 넘겨진 한국인 반도체 기술자에게 징역 8년을 선고했습니다."
+          },
+          "publishedAt": "2026-12-17T00:36:31+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/etc/inner/KR/2026/12/16/AKR20261216190700083_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-17T00:36:31+09:00",
+              "title": "中, '반간첩법 위반 혐의' 韓반도체기술자에 징역 8년 선고 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261216190700083",
+              "verifiedAt": "2026-12-17T21:04:53.547208+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261216190700083",
+          "score": 83.05,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 93,
+            "interest": 85,
+            "recency": 50,
+            "reliability": 95
+          },
+          "scoreReason": "한국 외교부는 중국 측에 신속하고 공정한 사법 절차를 요청해 왔다고 밝혔습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/etc/inner/KR/2026/12/16/AKR20261216190700083_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-17T00:36:31+09:00",
+              "title": "中, '반간첩법 위반 혐의' 韓반도체기술자에 징역 8년 선고 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261216190700083",
+              "verifiedAt": "2026-12-17T21:04:53.547208+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "중국 법원이 반간첩법 위반 혐의로 재판에 넘겨진 한국인 반도체 기술자에게 징역 8년을 선고했습니다.",
+            "한국 외교부는 중국 측에 신속하고 공정한 사법 절차를 요청해 왔다고 밝혔습니다."
+          ],
+          "timeline": {
+            "change": "중국 법원이 반간첩법 위반 혐의로 재판에 넘겨진 한국인 반도체 기술자에게 징역 8년을 선고했습니다.",
+            "eventDate": "2026-12-16",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Shanghai",
+            "issueId": "china-korean-engineer-sentence-20261217",
+            "issueTitle": "중국 법원, 한국인 반도체 기술자에 징역 8년",
+            "stage": "보도"
+          },
+          "title": "중국 법원, 한국인 반도체 기술자에 징역 8년",
+          "topicKey": "china-korean-engineer-sentence-20261217",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "중국 법원이 반간첩법 위반 혐의로 재판에 넘겨진 한국인 반도체 기술자에게 징역 8년을 선고했습니다.",
+          "whyItMatters": "한국 외교부는 중국 측에 신속하고 공정한 사법 절차를 요청해 왔다고 밝혔습니다."
+        }
+      ],
+      "timezone": "Asia/Seoul"
+    },
+    "recordedAt": "2026-12-17T21:05:23.469646+09:00",
+    "revision": 1
+  },
+  "newsInputSha256": "0911aa85c21d717b2a84a1dc984bd64274010fc0eb259ea8d2f087ef78630873",
+  "opensAt": "2026-12-17T09:00:00+09:00",
+  "publicationMode": "single-run",
+  "scheduledFor": "2026-12-17T21:00:00+09:00",
+  "schemaVersion": 1,
+  "status": "finalized",
+  "timezone": "Asia/Seoul"
+}
