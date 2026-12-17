@@ -1,0 +1,403 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-17",
+  "itemCount": 12,
+  "capturedAt": "2026-12-17T09:04:40.395284+09:00",
+  "recommendations": [
+    {
+      "repo": "BurntSushi/ripgrep",
+      "title": "여러 파일에서 문구 찾기",
+      "reason": "폴더 안의 문서나 코드에서 특정 문구가 들어 있는 줄을 한꺼번에 찾을 수 있어요. · 누적 별 71,049개",
+      "imageUrl": "https://avatars.githubusercontent.com/u/456674?v=4"
+    },
+    {
+      "repo": "mpv-player/mpv",
+      "title": "동영상과 자막 재생하기",
+      "reason": "여러 형식의 동영상을 재생하고 자막과 음성 트랙을 바꿔 볼 수 있어요. · 누적 별 38,631개",
+      "imageUrl": "https://avatars.githubusercontent.com/u/2550273?v=4"
+    },
+    {
+      "repo": "KDE/kdenlive",
+      "title": "영상 자르고 자막 넣기",
+      "reason": "영상 조각을 타임라인에 놓고 자막과 소리를 얹어 한 편으로 편집할 수 있어요. · 누적 별 6,333개",
+      "imageUrl": "https://avatars.githubusercontent.com/u/14312869?v=4"
+    }
+  ],
+  "publishedAt": "2026-12-17T09:05:35.610880+09:00",
+  "rankingUrl": "https://github.com/trending?since=daily",
+  "intro": "GitHub가 공개한 일간 트렌딩 전체 목록입니다.",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "openai/plugins",
+      "title": "코덱스 플러그인 예제 모음",
+      "summary": "코덱스에서 디자인 파일을 읽거나 앱 개발을 돕는 플러그인이 어떤 파일로 구성되는지 예제로 보여 줍니다.",
+      "explanation": [
+        "플러그인의 기본 설정 파일과 작업 지침을 함께 살펴볼 수 있습니다."
+      ],
+      "useCase": "팀에서 반복하는 작업을 코덱스 플러그인으로 묶을 때 참고할 수 있습니다.",
+      "requirements": "예제마다 필요한 서비스나 연결 설정이 다릅니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/openai/plugins/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "어떤 파일로 구성되는지"
+      ],
+      "url": "https://github.com/openai/plugins",
+      "starsToday": 620,
+      "starsTotal": 10071,
+      "forks": 1249,
+      "language": "JavaScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-17/01.png",
+        "alt": "openai/plugins 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://opengraph.githubassets.com/285f63c297e683347f388cce6a67f99935325f18fab06fde8fc8842e4f6aef32/openai/plugins"
+      }
+    },
+    {
+      "rank": 2,
+      "repo": "danieldaeschle/rusty-teams",
+      "title": "팀즈 채팅과 회의 열기",
+      "summary": "회사 계정으로 로그인해 Microsoft Teams의 채팅, 채널, 회의를 데스크톱 앱에서 이용할 수 있습니다.",
+      "explanation": [
+        "팀즈 웹 서비스에 연결해 메시지와 회의 정보를 보여 줍니다."
+      ],
+      "useCase": "회사 채널에 새 글이 올라왔는지 확인하거나 회의에 들어갈 때 쓸 수 있습니다.",
+      "requirements": "윈도우, 맥, 리눅스용 비공식 앱입니다. 회사 계정이 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/danieldaeschle/rusty-teams/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "채팅, 채널, 회의"
+      ],
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "starsToday": 825,
+      "starsTotal": 2597,
+      "forks": 282,
+      "language": "Rust",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-17/02.png",
+        "alt": "danieldaeschle/rusty-teams 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/danieldaeschle/rusty-teams/main/site/assets/img/promo-youtube.jpg"
+      }
+    },
+    {
+      "rank": 3,
+      "repo": "heygen-com/hyperframes",
+      "title": "코드와 AI로 영상 만들기",
+      "summary": "사진이나 영상에 자막과 움직임을 더해 편집하고 MP4로 내보낼 수 있습니다.",
+      "explanation": [
+        "HTML로 만든 장면도 영상으로 내보낼 수 있습니다."
+      ],
+      "useCase": "블로그 글과 사진으로 짧은 소개 영상을 만들 수 있습니다.",
+      "requirements": "공개 도구를 명령줄에서 쓰려면 Node.js 22.19 이상이 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/heygen-com/hyperframes/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "자막과 움직임을 더해"
+      ],
+      "url": "https://github.com/heygen-com/hyperframes",
+      "starsToday": 2118,
+      "starsTotal": 108533,
+      "forks": 10135,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-17/03.png",
+        "alt": "heygen-com/hyperframes 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://static.heygen.ai/hyperframes-oss/docs/images/design-templates/biennale-yellow.png"
+      }
+    },
+    {
+      "rank": 4,
+      "repo": "shanraisshan/claude-code-best-practice",
+      "title": "Claude Code 설정 예제 모음",
+      "summary": "Claude Code로 여러 작업을 나눠 맡기거나 반복 명령을 저장할 때 참고할 설정과 예제를 모았습니다.",
+      "explanation": [
+        "작업 지침을 저장하는 위치와 설정 파일의 쓰임을 설명합니다."
+      ],
+      "useCase": "프로젝트에서 자주 쓰는 작업을 정해진 명령으로 묶을 때 참고할 수 있습니다.",
+      "requirements": "예제를 적용하려면 Claude Code가 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/shanraisshan/claude-code-best-practice/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "설정과 예제"
+      ],
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "starsToday": 753,
+      "starsTotal": 71257,
+      "forks": 7020,
+      "language": "HTML",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-17/04.png",
+        "alt": "shanraisshan/claude-code-best-practice 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/shanraisshan/claude-code-best-practice/main/!/root/boris-slider.gif"
+      }
+    },
+    {
+      "rank": 5,
+      "repo": "mattpocock/skills",
+      "title": "코딩 AI용 작업 지침 모음",
+      "summary": "코딩 AI에 요구사항을 질문하는 법이나 테스트를 작성하는 법 등 작업별 지침을 더할 수 있습니다.",
+      "explanation": [
+        "작업에 필요한 지침을 골라 사용할 수 있습니다."
+      ],
+      "useCase": "만들 기능의 범위가 모호할 때 AI가 질문을 통해 구체화하도록 할 수 있습니다.",
+      "requirements": "사용하는 코딩 AI에 설치해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/mattpocock/skills/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "작업별 지침"
+      ],
+      "url": "https://github.com/mattpocock/skills",
+      "starsToday": 1313,
+      "starsTotal": 349560,
+      "forks": 29662,
+      "language": "Shell",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-17/05.png",
+        "alt": "mattpocock/skills 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://res.cloudinary.com/total-typescript/image/upload/v1777382277/skill-repo-light_2x.png"
+      }
+    },
+    {
+      "rank": 6,
+      "repo": "BitterSecurity/Decepticon",
+      "title": "AI 모의 보안 점검 도구",
+      "summary": "허가된 모의 보안 점검을 자동화하는 AI 개발 도구입니다. 점검 작업을 한곳에서 살펴볼 수 있게 설계됐습니다.",
+      "explanation": [
+        "기업의 공격 대응을 살피는 모의 점검을 위한 프로젝트입니다."
+      ],
+      "useCase": "보안팀이 자체 점검 프로젝트를 검토할 때 참고할 수 있습니다.",
+      "requirements": "공식 문서에 따르면 Rust로 옮기는 중이며 데스크톱 앱은 개발 중입니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "허가된 모의 보안 점검"
+      ],
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "starsToday": 2614,
+      "starsTotal": 17900,
+      "forks": 3099,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-17/06.png",
+        "alt": "BitterSecurity/Decepticon 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/assets/logo_banner.png"
+      }
+    },
+    {
+      "rank": 7,
+      "repo": "Zaneris/passenger",
+      "title": "C# 앱 개발하고 오류 찾기",
+      "summary": "C# 코드를 쓰고 실행하면서 오류가 난 줄과 당시 변수 값을 확인할 수 있는 개발 앱입니다.",
+      "explanation": [
+        "앱 실행을 중간에 멈춰 코드와 실행 상태를 함께 살펴볼 수 있습니다."
+      ],
+      "useCase": "C# 앱이 멈췄을 때 어느 줄에서 문제가 났는지 찾을 수 있습니다.",
+      "requirements": "윈도우, 맥, 리눅스에서 쓰며 프로젝트는 .NET 8 이상을 대상으로 해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/Zaneris/passenger/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "오류가 난 줄과 당시 변수 값"
+      ],
+      "url": "https://github.com/Zaneris/passenger",
+      "starsToday": 523,
+      "starsTotal": 1883,
+      "forks": 136,
+      "language": "C#",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-17/07.png",
+        "alt": "Zaneris/passenger 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/Zaneris/passenger/main/site/images/step-back-dark.webp"
+      }
+    },
+    {
+      "rank": 8,
+      "repo": "horizon-rust/horizon",
+      "title": "마인크래프트 월드 실행하기",
+      "summary": "마인크래프트 자바 에디션의 저장 월드를 열고 친구와 멀티플레이를 할 수 있는 별도 실행 프로그램입니다.",
+      "explanation": [
+        "윈도우, 맥, 리눅스에서 쓸 수 있습니다."
+      ],
+      "useCase": "기존 월드를 불러와 플레이할 수 있습니다.",
+      "requirements": "구매한 마인크래프트 자바 에디션이 필요합니다. 공식 문서는 26.3 버전을 한 번 실행하도록 안내합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/horizon-rust/horizon/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "저장 월드를 열고"
+      ],
+      "url": "https://github.com/horizon-rust/horizon",
+      "starsToday": 1040,
+      "starsTotal": 14806,
+      "forks": 2517,
+      "language": "Rust",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-17/08.png",
+        "alt": "horizon-rust/horizon 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/horizon-rust/horizon/main/docs/media/readme/hero-lookout.webp"
+      }
+    },
+    {
+      "rank": 9,
+      "repo": "jamwithai/production-agentic-rag-course",
+      "title": "논문 찾아 답하는 AI 만들기",
+      "summary": "논문을 자동으로 모으고, 질문하면 관련 논문을 찾아 답을 쓰는 AI를 만들어 보는 실습입니다.",
+      "explanation": [
+        "논문을 찾는 단계와 찾은 내용을 답변에 쓰는 단계를 연결합니다."
+      ],
+      "useCase": "연구 주제에 맞는 논문을 찾아 답하는 도구를 만들어 볼 수 있습니다.",
+      "requirements": "실습에는 Python 3.12 이상과 Docker가 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/jamwithai/production-agentic-rag-course/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "관련 논문을 찾아 답을 쓰는 AI"
+      ],
+      "url": "https://github.com/jamwithai/production-agentic-rag-course",
+      "starsToday": 173,
+      "starsTotal": 10883,
+      "forks": 2353,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-17/09.png",
+        "alt": "jamwithai/production-agentic-rag-course 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/jamwithai/production-agentic-rag-course/main/static/mother_of_ai_project_rag_architecture.gif"
+      }
+    },
+    {
+      "rank": 10,
+      "repo": "vllm-project/vllm-ascend",
+      "title": "화웨이 AI 칩에서 모델 돌리기",
+      "summary": "AI 모델을 서비스하는 vLLM이 화웨이 Ascend 칩에서 동작하도록 연결하는 확장 기능입니다.",
+      "explanation": [
+        "AI 계산을 맡는 Ascend 칩을 vLLM에서 사용할 수 있게 합니다."
+      ],
+      "useCase": "Ascend 서버에서 앱에 AI 모델 응답을 제공할 때 쓰입니다.",
+      "requirements": "지원하는 Ascend 장비와 리눅스 환경이 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/vllm-project/vllm-ascend/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "화웨이 Ascend 칩에서 동작"
+      ],
+      "url": "https://github.com/vllm-project/vllm-ascend",
+      "starsToday": 6,
+      "starsTotal": 3357,
+      "forks": 3055,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-17/10.png",
+        "alt": "vllm-project/vllm-ascend 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/vllm-project/vllm-ascend/main/docs/source/logos/vllm-ascend-logo-text-light.png"
+      }
+    },
+    {
+      "rank": 11,
+      "repo": "aquasecurity/trivy",
+      "title": "배포 전 보안 문제 검사하기",
+      "summary": "배포할 프로그램 묶음이나 프로젝트 폴더를 검사해 알려진 취약점, 잘못된 설정, 노출된 비밀값을 찾습니다.",
+      "explanation": [
+        "검사 결과를 보고 업데이트가 필요한 패키지를 확인할 수 있습니다."
+      ],
+      "useCase": "새 버전을 배포하기 전에 사용 중인 패키지에 알려진 보안 문제가 있는지 확인할 수 있습니다.",
+      "requirements": "컴퓨터나 배포 자동화 환경에 검사 도구를 설치해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/aquasecurity/trivy/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "알려진 취약점, 잘못된 설정"
+      ],
+      "url": "https://github.com/aquasecurity/trivy",
+      "starsToday": 48,
+      "starsTotal": 40477,
+      "forks": 1063,
+      "language": "Go",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-17/11.png",
+        "alt": "aquasecurity/trivy 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/aquasecurity/trivy/main/docs/imgs/logo.png"
+      }
+    },
+    {
+      "rank": 12,
+      "repo": "gofiber/fiber",
+      "title": "Go로 웹 서버 만들기",
+      "summary": "주소마다 어떤 응답을 보낼지 정해 웹사이트나 앱에 데이터를 주는 서버를 만들 수 있습니다.",
+      "explanation": [
+        "주소 설정과 요청 처리에 필요한 기능을 모아 둔 개발 도구입니다."
+      ],
+      "useCase": "앱에서 상품 목록을 요청하면 서버가 목록을 보내 주도록 만들 수 있습니다.",
+      "requirements": "Go 1.26 이상이 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/gofiber/fiber/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "어떤 응답을 보낼지"
+      ],
+      "url": "https://github.com/gofiber/fiber",
+      "starsToday": 33,
+      "starsTotal": 40668,
+      "forks": 2297,
+      "language": "Go",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-17/12.png",
+        "alt": "gofiber/fiber 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://repository-images.githubusercontent.com/234231371/00fd8700-5430-11ea-820b-15fd85b2472c"
+      }
+    }
+  ]
+}
