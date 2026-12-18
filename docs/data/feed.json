@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-19",
-  "collectedAt": "2026-12-18T23:21:33.392112+00:00",
+  "collectedAt": "2026-12-18T23:25:06.067201+00:00",
   "windowEnd": "2026-12-19T08:21:32.977617+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -7847,7 +7847,7 @@
     }
   ],
   "partialCommentPosts": 5,
-  "candidateCount": 0,
+  "candidateCount": 22,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
@@ -7874,6 +7874,56 @@
   },
   "mode": "snapshot",
   "comicPosts": [
+    {
+      "id": "aagag-1678259-0",
+      "url": "https://aagag.com/issue/?idx=1678259",
+      "source": "애객",
+      "title": "친동생에게 2만원 준 만화",
+      "publishedAt": "2026-12-19T08:06:21+09:00",
+      "content": [
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/Kl2CJ.webp",
+          "alt": ""
+        }
+      ],
+      "images": [
+        "https://i.aagag.com/o/Kl2CJ.webp"
+      ],
+      "videos": [],
+      "excerpt": "",
+      "reportedCommentCount": 2,
+      "commentsPartial": false,
+      "kCount": 0,
+      "commentCount": 2,
+      "laughingComments": 0,
+      "score": 0,
+      "kPerComment": 0.0,
+      "portalLinks": [],
+      "comments": [
+        {
+          "id": "9127421",
+          "text": "신념을 바꿀수도 있는 것(10시간정도)"
+        },
+        {
+          "id": "9127438",
+          "text": "약 2시간"
+        }
+      ],
+      "commentsFetchedAt": "2026-12-19T08:24:55.600020+09:00",
+      "sourceTitles": [
+        "친동생에게 2만원 준 만화",
+        "남동생에게 심부름값으로 2만원을 줬는데",
+        "친동생에게 2만원 준 만화",
+        "동생에게 용돈 준 만화.",
+        "동생에게 심부름 값을 줬을 때."
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 5,
+      "sourceTitlesFetchedAt": "2026-12-18T23:25:05.988239+00:00",
+      "collectedAt": "2026-12-19T08:25:05.988258+09:00",
+      "firstPublishedAt": "2026-12-18T23:25:06.114241+00:00"
+    },
     {
       "id": "aagag-1678217-0",
       "url": "https://aagag.com/issue/?idx=1678217",
