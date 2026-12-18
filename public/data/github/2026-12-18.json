@@ -1,0 +1,376 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-18",
+  "itemCount": 11,
+  "capturedAt": "2026-12-18T09:00:02.586548+09:00",
+  "recommendations": [
+    {
+      "repo": "espanso/espanso",
+      "title": "짧은 글자로 긴 문장 입력하기",
+      "reason": "정해 둔 짧은 글자를 입력하면 자주 쓰는 긴 문장으로 자동으로 바꿔 줍니다. · 누적 별 14,958개",
+      "imageUrl": "https://avatars.githubusercontent.com/u/64536333?v=4"
+    },
+    {
+      "repo": "open-webui/open-webui",
+      "title": "내 AI 모델과 웹에서 대화하기",
+      "reason": "연결해 둔 AI 모델과 브라우저에서 대화할 수 있는 화면을 제공합니다. · 누적 별 161,369개",
+      "imageUrl": "https://avatars.githubusercontent.com/u/158137808?v=4"
+    },
+    {
+      "repo": "ml-explore/mlx",
+      "title": "맥에서 AI 모델 계산하기",
+      "reason": "애플 실리콘의 메모리와 그래픽 칩을 활용해 AI 모델을 실행하는 개발 도구입니다. · 누적 별 29,530개",
+      "imageUrl": "https://avatars.githubusercontent.com/u/102832242?v=4"
+    }
+  ],
+  "publishedAt": "2026-12-18T09:00:37.297348+09:00",
+  "rankingUrl": "https://github.com/trending?since=daily",
+  "intro": "GitHub가 공개한 일간 트렌딩 전체 목록입니다.",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "openai/plugins",
+      "title": "코덱스 플러그인 예제 모음",
+      "summary": "코덱스에서 디자인 파일을 읽거나 앱 개발을 돕는 플러그인이 어떤 파일로 구성되는지 예제로 보여 줍니다.",
+      "explanation": [
+        "플러그인의 기본 설정 파일과 작업 지침을 함께 살펴볼 수 있습니다."
+      ],
+      "useCase": "팀에서 반복하는 작업을 코덱스 플러그인으로 묶을 때 참고할 수 있습니다.",
+      "requirements": "예제마다 필요한 서비스나 연결 설정이 다릅니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/openai/plugins/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "어떤 파일로 구성되는지"
+      ],
+      "url": "https://github.com/openai/plugins",
+      "starsToday": 1248,
+      "starsTotal": 11216,
+      "forks": 1338,
+      "language": "JavaScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-18/01.png",
+        "alt": "openai/plugins 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://opengraph.githubassets.com/fcbc1cd8396a78e5d8d30658f1721017a9c5c929d328480b0b8932a3f39f2da1/openai/plugins"
+      }
+    },
+    {
+      "rank": 2,
+      "repo": "mattpocock/skills",
+      "title": "코딩 AI용 작업 지침 모음",
+      "summary": "코딩 AI에 요구사항을 질문하는 법이나 테스트를 작성하는 법 등 작업별 지침을 더할 수 있습니다.",
+      "explanation": [
+        "작업에 필요한 지침을 골라 사용할 수 있습니다."
+      ],
+      "useCase": "만들 기능의 범위가 모호할 때 AI가 질문을 통해 구체화하도록 할 수 있습니다.",
+      "requirements": "사용하는 코딩 AI에 설치해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/mattpocock/skills/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "작업별 지침"
+      ],
+      "url": "https://github.com/mattpocock/skills",
+      "starsToday": 1347,
+      "starsTotal": 350822,
+      "forks": 29743,
+      "language": "Shell",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-18/02.png",
+        "alt": "mattpocock/skills 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://res.cloudinary.com/total-typescript/image/upload/v1777382277/skill-repo-light_2x.png"
+      }
+    },
+    {
+      "rank": 3,
+      "repo": "shanraisshan/claude-code-best-practice",
+      "title": "Claude Code 설정 예제 모음",
+      "summary": "Claude Code로 여러 작업을 나눠 맡기거나 반복 명령을 저장할 때 참고할 설정과 예제를 모았습니다.",
+      "explanation": [
+        "작업 지침을 저장하는 위치와 설정 파일의 쓰임을 설명합니다."
+      ],
+      "useCase": "프로젝트에서 자주 쓰는 작업을 정해진 명령으로 묶을 때 참고할 수 있습니다.",
+      "requirements": "예제를 적용하려면 Claude Code가 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/shanraisshan/claude-code-best-practice/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "설정과 예제"
+      ],
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "starsToday": 1265,
+      "starsTotal": 72484,
+      "forks": 7099,
+      "language": "HTML",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-18/03.png",
+        "alt": "shanraisshan/claude-code-best-practice 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/shanraisshan/claude-code-best-practice/main/!/root/boris-slider.gif"
+      }
+    },
+    {
+      "rank": 4,
+      "repo": "google-gemini/gemini-skills",
+      "title": "AI에 Gemini 개발법 알려주기",
+      "summary": "코딩 AI가 Gemini의 글·이미지·음성 기능을 앱에 연결할 때 참고할 작업 지침입니다.",
+      "explanation": [
+        "Gemini API의 사용법과 관련 예제를 모았습니다."
+      ],
+      "useCase": "앱에서 음성으로 Gemini에게 질문하는 기능을 구현할 때 참고할 수 있습니다.",
+      "requirements": "지원하는 코딩 AI에 지침을 추가해야 합니다. 실제 Gemini 서비스 이용 조건은 기능마다 다릅니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/google-gemini/gemini-skills/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "Gemini의 글·이미지·음성 기능"
+      ],
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "starsToday": 265,
+      "starsTotal": 5937,
+      "forks": 641,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-18/04.png",
+        "alt": "google-gemini/gemini-skills 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://opengraph.githubassets.com/7814bd92fa7d92ec1017b358822c452de9b1134f3faadeee5e1ee27db06c8af8/google-gemini/gemini-skills"
+      }
+    },
+    {
+      "rank": 5,
+      "repo": "danieldaeschle/rusty-teams",
+      "title": "팀즈 채팅과 회의 열기",
+      "summary": "회사 계정으로 로그인해 Microsoft Teams의 채팅, 채널, 회의를 데스크톱 앱에서 이용할 수 있습니다.",
+      "explanation": [
+        "팀즈 웹 서비스에 연결해 메시지와 회의 정보를 보여 줍니다."
+      ],
+      "useCase": "회사 채널에 새 글이 올라왔는지 확인하거나 회의에 들어갈 때 쓸 수 있습니다.",
+      "requirements": "윈도우, 맥, 리눅스용 비공식 앱입니다. 회사 계정이 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/danieldaeschle/rusty-teams/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "채팅, 채널, 회의"
+      ],
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "starsToday": 670,
+      "starsTotal": 3051,
+      "forks": 325,
+      "language": "Rust",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-18/05.png",
+        "alt": "danieldaeschle/rusty-teams 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/danieldaeschle/rusty-teams/main/site/assets/img/promo-youtube.jpg"
+      }
+    },
+    {
+      "rank": 6,
+      "repo": "gofiber/fiber",
+      "title": "Go로 웹 서버 만들기",
+      "summary": "주소마다 어떤 응답을 보낼지 정해 웹사이트나 앱에 데이터를 주는 서버를 만들 수 있습니다.",
+      "explanation": [
+        "주소 설정과 요청 처리에 필요한 기능을 모아 둔 개발 도구입니다."
+      ],
+      "useCase": "앱에서 상품 목록을 요청하면 서버가 목록을 보내 주도록 만들 수 있습니다.",
+      "requirements": "Go 1.26 이상이 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/gofiber/fiber/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "어떤 응답을 보낼지"
+      ],
+      "url": "https://github.com/gofiber/fiber",
+      "starsToday": 385,
+      "starsTotal": 40963,
+      "forks": 2250,
+      "language": "Go",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-18/06.png",
+        "alt": "gofiber/fiber 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://repository-images.githubusercontent.com/234231371/00fd8700-5430-11ea-820b-15fd85b2472c"
+      }
+    },
+    {
+      "rank": 7,
+      "repo": "commaai/openpilot",
+      "title": "자동차 운전 보조 소프트웨어",
+      "summary": "지원하는 차량에서 운전을 보조하는 소프트웨어입니다.",
+      "explanation": [
+        "차량과 연결된 장치에서 운전 보조 기능을 제공하는 프로젝트입니다."
+      ],
+      "useCase": "내 차량이 지원 목록에 들어 있는지 확인할 수 있습니다.",
+      "requirements": "지원 차량과 연결 장비가 필요하며 운전자가 계속 감독해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/commaai/openpilot/master/README.md"
+        },
+        {
+          "label": "공식 안전 안내",
+          "url": "https://raw.githubusercontent.com/commaai/openpilot/master/docs/SAFETY.md"
+        }
+      ],
+      "emphasis": [
+        "운전을 보조하는 소프트웨어"
+      ],
+      "url": "https://github.com/commaai/openpilot",
+      "starsToday": 218,
+      "starsTotal": 65303,
+      "forks": 11575,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-18/07.png",
+        "alt": "commaai/openpilot 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://github.com/commaai/openpilot/assets/8762862/2f7112ae-f748-4f39-b617-fabd689c3772"
+      }
+    },
+    {
+      "rank": 8,
+      "repo": "aquasecurity/trivy",
+      "title": "배포 전 보안 문제 검사하기",
+      "summary": "배포할 프로그램 묶음이나 프로젝트 폴더를 검사해 알려진 취약점, 잘못된 설정, 노출된 비밀값을 찾습니다.",
+      "explanation": [
+        "검사 결과를 보고 업데이트가 필요한 패키지를 확인할 수 있습니다."
+      ],
+      "useCase": "새 버전을 배포하기 전에 사용 중인 패키지에 알려진 보안 문제가 있는지 확인할 수 있습니다.",
+      "requirements": "컴퓨터나 배포 자동화 환경에 검사 도구를 설치해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/aquasecurity/trivy/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "알려진 취약점, 잘못된 설정"
+      ],
+      "url": "https://github.com/aquasecurity/trivy",
+      "starsToday": 369,
+      "starsTotal": 40801,
+      "forks": 1081,
+      "language": "Go",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-18/08.png",
+        "alt": "aquasecurity/trivy 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/aquasecurity/trivy/main/docs/imgs/logo.png"
+      }
+    },
+    {
+      "rank": 9,
+      "repo": "Zaneris/passenger",
+      "title": "C# 앱 개발하고 오류 찾기",
+      "summary": "C# 코드를 쓰고 실행하면서 오류가 난 줄과 당시 변수 값을 확인할 수 있는 개발 앱입니다.",
+      "explanation": [
+        "앱 실행을 중간에 멈춰 코드와 실행 상태를 함께 살펴볼 수 있습니다."
+      ],
+      "useCase": "C# 앱이 멈췄을 때 어느 줄에서 문제가 났는지 찾을 수 있습니다.",
+      "requirements": "윈도우, 맥, 리눅스에서 쓰며 프로젝트는 .NET 8 이상을 대상으로 해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/Zaneris/passenger/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "오류가 난 줄과 당시 변수 값"
+      ],
+      "url": "https://github.com/Zaneris/passenger",
+      "starsToday": 386,
+      "starsTotal": 2150,
+      "forks": 151,
+      "language": "C#",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-18/09.png",
+        "alt": "Zaneris/passenger 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/Zaneris/passenger/main/site/images/step-back-dark.webp"
+      }
+    },
+    {
+      "rank": 10,
+      "repo": "BitterSecurity/Decepticon",
+      "title": "AI 모의 보안 점검 도구",
+      "summary": "허가된 모의 보안 점검을 자동화하는 AI 개발 도구입니다. 점검 작업을 한곳에서 살펴볼 수 있게 설계됐습니다.",
+      "explanation": [
+        "기업의 공격 대응을 살피는 모의 점검을 위한 프로젝트입니다."
+      ],
+      "useCase": "보안팀이 자체 점검 프로젝트를 검토할 때 참고할 수 있습니다.",
+      "requirements": "공식 문서에 따르면 Rust로 옮기는 중이며 데스크톱 앱은 개발 중입니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "허가된 모의 보안 점검"
+      ],
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "starsToday": 1419,
+      "starsTotal": 19155,
+      "forks": 3246,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-18/10.png",
+        "alt": "BitterSecurity/Decepticon 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/assets/logo_banner.png"
+      }
+    },
+    {
+      "rank": 11,
+      "repo": "obra/superpowers",
+      "title": "코딩 AI에 작업 순서 알려주기",
+      "summary": "코딩 AI가 만들 기능을 먼저 확인하고 계획을 세운 뒤 코드를 쓰고 검토하도록 안내합니다.",
+      "explanation": [
+        "설계와 계획, 구현, 검토에 쓰는 지침을 묶어 제공합니다."
+      ],
+      "useCase": "새 기능을 부탁했을 때 코드를 쓰기 전에 작업 범위를 함께 정할 수 있습니다.",
+      "requirements": "코덱스나 Claude Code 등 지원하는 도구에 추가해서 씁니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/obra/superpowers/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "계획을 세운 뒤"
+      ],
+      "url": "https://github.com/obra/superpowers",
+      "starsToday": 571,
+      "starsTotal": 339774,
+      "forks": 30257,
+      "language": "Shell",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-18/11.png",
+        "alt": "obra/superpowers 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://opengraph.githubassets.com/a869003191a514a9b3f8a2bf7dc20e4ac6a10a018b2658b63a6167bf4d875b7c/obra/superpowers"
+      }
+    }
+  ]
+}
