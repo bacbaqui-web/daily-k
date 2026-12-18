@@ -1,0 +1,599 @@
+{
+  "activatedAt": "2026-10-09T12:20:40.979182+09:00",
+  "channel": "news",
+  "checks": [],
+  "empty": false,
+  "finalizedAt": "2026-12-18T21:03:57.996644+09:00",
+  "id": "2026-12-18-pm",
+  "items": [],
+  "news": {
+    "brief": {
+      "cutoffAt": "2026-12-18T21:00:00+09:00",
+      "date": "2026-12-18",
+      "edition": "pm",
+      "events": [],
+      "generatedAt": "2026-12-18T21:02:37.651467+09:00",
+      "generationMode": "codex-cli",
+      "id": "2026-12-18-pm",
+      "intro": "12월 18일 저녁 주요 뉴스입니다.",
+      "keywords": [
+        "대미투자",
+        "일본은행",
+        "AI 정부 실험실",
+        "평택 창고 붕괴"
+      ],
+      "overview": [
+        "정부가 대미 전략투자 1호 사업에 76억 달러를 추가 집행하기로 했습니다. 일본은행은 금리를 1.5%로 올렸습니다.",
+        "평택 위험물 창고의 고립 작업자 2명이 숨진 채 발견됐습니다. 행안부는 AI 정부 실험실 해킹 피해를 공개했습니다."
+      ],
+      "schemaVersion": 1,
+      "stories": [
+        {
+          "category": "경제",
+          "emphasis": [
+            "76억 달러 추가 집행"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "256d4e66251191cdc63020677938cffc6cb58b3533befd6417f9717fa6bf26ef",
+          "id": "us-investment-texas-second-payment-20261218",
+          "keyFacts": {
+            "detail": "미국 동부시간 22일까지 송금하면 누적 투자금이 100억 달러로 전체 사업비의 약 45%가 됩니다.",
+            "result": "정부가 미국 텍사스 엔시날 가스복합화력발전소 건설 사업에 대한 76억 달러 추가 집행안을 의결했습니다."
+          },
+          "publishedAt": "2026-12-18T11:35:34+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/cms/2026/10/12/21/PCM20261012000021990_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-18T11:35:34+09:00",
+              "title": "정부, 대미투자 1호에 76억달러 추가 송금…총 100억달러(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261218074151002",
+              "verifiedAt": "2026-12-18T21:02:37.650683+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261218074151002",
+          "score": 92.5,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 100,
+            "interest": 85,
+            "recency": 85,
+            "reliability": 95
+          },
+          "scoreReason": "미국 동부시간 22일까지 송금하면 누적 투자금이 100억 달러로 전체 사업비의 약 45%가 됩니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/cms/2026/10/12/21/PCM20261012000021990_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-18T11:35:34+09:00",
+              "title": "정부, 대미투자 1호에 76억달러 추가 송금…총 100억달러(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261218074151002",
+              "verifiedAt": "2026-12-18T21:02:37.650683+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "정부가 미국 텍사스 엔시날 가스복합화력발전소 건설 사업에 대한 76억 달러 추가 집행안을 의결했습니다.",
+            "미국 동부시간 22일까지 송금하면 누적 투자금이 100억 달러로 전체 사업비의 약 45%가 됩니다."
+          ],
+          "timeline": {
+            "change": "정부가 미국 텍사스 엔시날 가스복합화력발전소 건설 사업에 대한 76억 달러 추가 집행안을 의결했습니다.",
+            "eventDate": "2026-12-18",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "us-investment-texas-second-payment-20261218",
+            "issueTitle": "정부, 대미투자 1호 사업에 76억 달러 추가 집행 결정",
+            "stage": "보도"
+          },
+          "title": "정부, 대미투자 1호 사업에 76억 달러 추가 집행 결정",
+          "topicKey": "us-investment-texas-second-payment-20261218",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "정부가 미국 텍사스 엔시날 가스복합화력발전소 건설 사업에 대한 76억 달러 추가 집행안을 의결했습니다.",
+          "whyItMatters": "미국 동부시간 22일까지 송금하면 누적 투자금이 100억 달러로 전체 사업비의 약 45%가 됩니다."
+        },
+        {
+          "category": "금융",
+          "emphasis": [
+            "1.5%"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "6d1b2fcf3ee58fbc8f64123ff252107fc5fd796629a574094896d778dcca1b76",
+          "id": "boj-rate-hike-december-20261218",
+          "keyFacts": {
+            "detail": "올해 세 번째 인상으로 1995년 이후 가장 높은 수준입니다.",
+            "result": "일본은행이 18일 기준금리를 1.25%에서 1.5% 수준으로 올렸습니다."
+          },
+          "publishedAt": "2026-12-18T12:38:04+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/cms/2026/09/30/98/PCM20260930000098073_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-18T12:38:04+09:00",
+              "title": "일본은행, 기준금리 1.5%로 인상…31년 만에 최고 수준(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261218084752073",
+              "verifiedAt": "2026-12-18T21:02:37.578814+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261218084752073",
+          "score": 95.15,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 99,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "올해 세 번째 인상으로 1995년 이후 가장 높은 수준입니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/cms/2026/09/30/98/PCM20260930000098073_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-18T12:38:04+09:00",
+              "title": "일본은행, 기준금리 1.5%로 인상…31년 만에 최고 수준(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261218084752073",
+              "verifiedAt": "2026-12-18T21:02:37.578814+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "일본은행이 18일 기준금리를 1.25%에서 1.5% 수준으로 올렸습니다.",
+            "올해 세 번째 인상으로 1995년 이후 가장 높은 수준입니다."
+          ],
+          "timeline": {
+            "change": "일본은행이 18일 기준금리를 1.25%에서 1.5% 수준으로 올렸습니다.",
+            "eventDate": "2026-12-18",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Tokyo",
+            "issueId": "boj-rate-hike-december-20261218",
+            "issueTitle": "일본은행, 기준금리 1.5%로 인상…31년 만의 최고",
+            "stage": "보도"
+          },
+          "title": "일본은행, 기준금리 1.5%로 인상…31년 만의 최고",
+          "topicKey": "boj-rate-hike-december-20261218",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "일본은행이 18일 기준금리를 1.25%에서 1.5% 수준으로 올렸습니다.",
+          "whyItMatters": "올해 세 번째 인상으로 1995년 이후 가장 높은 수준입니다."
+        },
+        {
+          "category": "정치",
+          "emphasis": [
+            "31%"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "ce3adf464919eb80cd74f5a7926cf50212620428217e3534431c1a5fe5ab8bf4",
+          "followUp": {
+            "delta": "한국갤럽이 15~17일 전국 성인 1,004명을 조사한 결과 이재명 대통령의 직무 긍정 평가가 31%였습니다. 지난 조사보다 4%포인트 하락해 한국갤럽 조사 기준 최저치를 기록했습니다.",
+            "editionId": "2026-12-11-pm",
+            "storyId": "gallup-december-approval-20261211"
+          },
+          "id": "gallup-president-approval-20261218",
+          "keyFacts": {
+            "detail": "지난 조사보다 4%포인트 하락해 한국갤럽 조사 기준 최저치를 기록했습니다.",
+            "result": "한국갤럽이 15~17일 전국 성인 1,004명을 조사한 결과 이재명 대통령의 직무 긍정 평가가 31%였습니다."
+          },
+          "publishedAt": "2026-12-18T11:36:34+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/etc/inner/KR/2026/12/18/AKR20261218056551001_02_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-18T11:36:34+09:00",
+              "title": "李대통령 지지율, 31%로 또 최저치…3주새 10%p 하락[한국갤럽](종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261218056551001",
+              "verifiedAt": "2026-12-18T21:02:37.541300+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261218056551001",
+          "score": 91.8,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 98,
+            "interest": 85,
+            "recency": 85,
+            "reliability": 95
+          },
+          "scoreReason": "지난 조사보다 4%포인트 하락해 한국갤럽 조사 기준 최저치를 기록했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/etc/inner/KR/2026/12/18/AKR20261218056551001_02_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-18T11:36:34+09:00",
+              "title": "李대통령 지지율, 31%로 또 최저치…3주새 10%p 하락[한국갤럽](종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261218056551001",
+              "verifiedAt": "2026-12-18T21:02:37.541300+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "한국갤럽이 15~17일 전국 성인 1,004명을 조사한 결과 이재명 대통령의 직무 긍정 평가가 31%였습니다.",
+            "지난 조사보다 4%포인트 하락해 한국갤럽 조사 기준 최저치를 기록했습니다."
+          ],
+          "timeline": {
+            "change": "한국갤럽이 15~17일 전국 성인 1,004명을 조사한 결과 이재명 대통령의 직무 긍정 평가가 31%였습니다.",
+            "eventDate": "2026-12-18",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "gallup-december-approval-20261211",
+            "issueTitle": "한국갤럽 조사, 이 대통령 직무 긍정평가 35%",
+            "stage": "보도"
+          },
+          "title": "한국갤럽, 이 대통령 직무 긍정 평가 31%",
+          "topicKey": "gallup-december-approval-20261211",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "한국갤럽이 15~17일 전국 성인 1,004명을 조사한 결과 이재명 대통령의 직무 긍정 평가가 31%였습니다.",
+          "whyItMatters": "지난 조사보다 4%포인트 하락해 한국갤럽 조사 기준 최저치를 기록했습니다."
+        },
+        {
+          "category": "과학기술",
+          "emphasis": [
+            "개발과제 69개"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "b6229fa5e40e8536adc973ca37a2dfe0aaca8962b92ca13331cfc01994504266",
+          "id": "government-ai-lab-hack-20261218",
+          "keyFacts": {
+            "detail": "기관명·성명·이메일 등 개인정보 14건도 무단 조회됐으며, 저장소 접속 범위를 제한했습니다.",
+            "result": "행정안전부는 지난 10월 공공 개발 산출물 저장소가 공격받아 개발과제 69개가 외부로 반출됐다고 밝혔습니다."
+          },
+          "publishedAt": "2026-12-18T13:47:16+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/photo/yna/YH/2026/07/22/PYH2026072207510001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-18T13:47:16+09:00",
+              "title": "행안부 'AI 정부 실험실' 해킹…개발과제 69개 유출 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261218096600530",
+              "verifiedAt": "2026-12-18T21:02:37.572961+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261218096600530",
+          "score": 94.45,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 97,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "기관명·성명·이메일 등 개인정보 14건도 무단 조회됐으며, 저장소 접속 범위를 제한했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/photo/yna/YH/2026/07/22/PYH2026072207510001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-18T13:47:16+09:00",
+              "title": "행안부 'AI 정부 실험실' 해킹…개발과제 69개 유출 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261218096600530",
+              "verifiedAt": "2026-12-18T21:02:37.572961+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "행정안전부는 지난 10월 공공 개발 산출물 저장소가 공격받아 개발과제 69개가 외부로 반출됐다고 밝혔습니다.",
+            "기관명·성명·이메일 등 개인정보 14건도 무단 조회됐으며, 저장소 접속 범위를 제한했습니다."
+          ],
+          "timeline": {
+            "change": "행정안전부는 지난 10월 공공 개발 산출물 저장소가 공격받아 개발과제 69개가 외부로 반출됐다고 밝혔습니다.",
+            "eventDate": "2026-12-18",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "government-ai-lab-hack-20261218",
+            "issueTitle": "행안부 AI 정부 실험실 해킹…개발과제 69개 유출",
+            "stage": "보도"
+          },
+          "title": "행안부 AI 정부 실험실 해킹…개발과제 69개 유출",
+          "topicKey": "government-ai-lab-hack-20261218",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "행정안전부는 지난 10월 공공 개발 산출물 저장소가 공격받아 개발과제 69개가 외부로 반출됐다고 밝혔습니다.",
+          "whyItMatters": "기관명·성명·이메일 등 개인정보 14건도 무단 조회됐으며, 저장소 접속 범위를 제한했습니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "작업자 두 명"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "a03f8f9f8950baf41d331421d54f9757ce3f1cb5f9fc8c26f06c03f387eddcc2",
+          "followUp": {
+            "delta": "평택 위험물 보관 창고 붕괴로 고립됐던 작업자 두 명이 18일 오전 숨진 채 발견됐습니다.",
+            "editionId": "2026-12-18-am",
+            "storyId": "pyeongtaek-warehouse-collapse-20261218"
+          },
+          "id": "pyeongtaek-collapse-two-dead-20261218",
+          "keyFacts": {
+            "detail": "소방 당국은 오전 11시 43분께 마지막 작업자의 수습을 완료했습니다.",
+            "result": "평택 위험물 보관 창고 붕괴로 고립됐던 작업자 두 명이 18일 오전 숨진 채 발견됐습니다."
+          },
+          "publishedAt": "2026-12-18T12:57:19+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img7.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121722740006100_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-18T12:57:19+09:00",
+              "title": "평택 창고 선반 붕괴 21시간 만에 고립자 2명 모두 숨진 채 발견 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261218090200061",
+              "verifiedAt": "2026-12-18T21:02:37.412066+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261218090200061",
+          "score": 94.1,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 96,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "소방 당국은 오전 11시 43분께 마지막 작업자의 수습을 완료했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img7.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121722740006100_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-18T12:57:19+09:00",
+              "title": "평택 창고 선반 붕괴 21시간 만에 고립자 2명 모두 숨진 채 발견 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261218090200061",
+              "verifiedAt": "2026-12-18T21:02:37.412066+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "평택 위험물 보관 창고 붕괴로 고립됐던 작업자 두 명이 18일 오전 숨진 채 발견됐습니다.",
+            "소방 당국은 오전 11시 43분께 마지막 작업자의 수습을 완료했습니다."
+          ],
+          "timeline": {
+            "change": "평택 위험물 보관 창고 붕괴로 고립됐던 작업자 두 명이 18일 오전 숨진 채 발견됐습니다.",
+            "eventDate": "2026-12-18",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "pyeongtaek-warehouse-collapse-20261218",
+            "issueTitle": "평택 위험물 창고 붕괴…작업자 2명 고립",
+            "stage": "보도"
+          },
+          "title": "평택 위험물 창고 붕괴…고립 작업자 2명 숨져",
+          "topicKey": "pyeongtaek-warehouse-collapse-20261218",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "평택 위험물 보관 창고 붕괴로 고립됐던 작업자 두 명이 18일 오전 숨진 채 발견됐습니다.",
+          "whyItMatters": "소방 당국은 오전 11시 43분께 마지막 작업자의 수습을 완료했습니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "AI 구독료"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "db97a3145e69b09377150991757917e33a49f888f20adde32e1e99e94a9136f9",
+          "id": "cpi-basket-revision-20261218",
+          "keyFacts": {
+            "detail": "AI 구독료 등 10개 품목이 새로 포함되고 전월세 가중치도 높아졌습니다.",
+            "result": "국가데이터처가 18일 소비자물가지수 개편 결과를 공개했습니다."
+          },
+          "publishedAt": "2026-12-18T13:10:49+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://image.imnews.imbc.com/news/2026/econo/article/__icsFiles/afieldfile/2026/12/18/sieun_20261218_131044_b4c15852.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "MBC",
+              "publishedAt": "2026-12-18T13:10:49+09:00",
+              "title": "고사리·도라지 빠지고 챗GPT·마라탕 추가‥소비자물가지수 개편",
+              "url": "https://imnews.imbc.com/news/2026/econo/article/10001570_36932.html",
+              "verifiedAt": "2026-12-18T21:02:37.573451+09:00"
+            }
+          ],
+          "representativeUrl": "https://imnews.imbc.com/news/2026/econo/article/10001570_36932.html",
+          "score": 93.75,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 95,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "AI 구독료 등 10개 품목이 새로 포함되고 전월세 가중치도 높아졌습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://image.imnews.imbc.com/news/2026/econo/article/__icsFiles/afieldfile/2026/12/18/sieun_20261218_131044_b4c15852.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "MBC",
+              "publishedAt": "2026-12-18T13:10:49+09:00",
+              "title": "고사리·도라지 빠지고 챗GPT·마라탕 추가‥소비자물가지수 개편",
+              "url": "https://imnews.imbc.com/news/2026/econo/article/10001570_36932.html",
+              "verifiedAt": "2026-12-18T21:02:37.573451+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "국가데이터처가 18일 소비자물가지수 개편 결과를 공개했습니다.",
+            "AI 구독료 등 10개 품목이 새로 포함되고 전월세 가중치도 높아졌습니다."
+          ],
+          "timeline": {
+            "change": "국가데이터처가 18일 소비자물가지수 개편 결과를 공개했습니다.",
+            "eventDate": "2026-12-18",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "cpi-basket-revision-20261218",
+            "issueTitle": "소비자물가지수 개편…AI 구독료 추가·전월세 비중 확대",
+            "stage": "보도"
+          },
+          "title": "소비자물가지수 개편…AI 구독료 추가·전월세 비중 확대",
+          "topicKey": "cpi-basket-revision-20261218",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "국가데이터처가 18일 소비자물가지수 개편 결과를 공개했습니다.",
+          "whyItMatters": "AI 구독료 등 10개 품목이 새로 포함되고 전월세 가중치도 높아졌습니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "2042년까지"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "3b2c0962dff55bea58d29c78abec7a039fc9de3f57897bb3090df1d0049398b4",
+          "fallbackNote": "오전판에 포함되지 않은 당일 주요 소식입니다.",
+          "id": "us-chinese-vehicle-ban-house-20261218",
+          "keyFacts": {
+            "detail": "상원에 이어 하원에서도 통과해 대통령 서명 절차가 남았습니다.",
+            "result": "미국 하원이 현지시간 17일 2042년까지 중국산 자동차의 미국 시장 진입을 금지하는 법안을 찬성 405표, 반대 7표로 가결했습니다."
+          },
+          "publishedAt": "2026-12-18T05:43:21+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121500440001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-18T05:43:21+09:00",
+              "title": "美상원 이어 하원도 중국車금지법 가결…트럼프 서명 여부 주목 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261218009500075",
+              "verifiedAt": "2026-12-18T21:02:37.572304+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261218009500075",
+          "score": 83.4,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 94,
+            "interest": 85,
+            "recency": 50,
+            "reliability": 95
+          },
+          "scoreReason": "상원에 이어 하원에서도 통과해 대통령 서명 절차가 남았습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121500440001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-18T05:43:21+09:00",
+              "title": "美상원 이어 하원도 중국車금지법 가결…트럼프 서명 여부 주목 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261218009500075",
+              "verifiedAt": "2026-12-18T21:02:37.572304+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "미국 하원이 현지시간 17일 2042년까지 중국산 자동차의 미국 시장 진입을 금지하는 법안을 찬성 405표, 반대 7표로 가결했습니다.",
+            "상원에 이어 하원에서도 통과해 대통령 서명 절차가 남았습니다."
+          ],
+          "timeline": {
+            "change": "미국 하원이 현지시간 17일 2042년까지 중국산 자동차의 미국 시장 진입을 금지하는 법안을 찬성 405표, 반대 7표로 가결했습니다.",
+            "eventDate": "2026-12-17",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "us-chinese-vehicle-ban-house-20261218",
+            "issueTitle": "미 의회, 중국산 자동차 시장 진입 금지 법안 가결",
+            "stage": "보도"
+          },
+          "title": "미 의회, 중국산 자동차 시장 진입 금지 법안 가결",
+          "topicKey": "us-chinese-vehicle-ban-house-20261218",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "미국 하원이 현지시간 17일 2042년까지 중국산 자동차의 미국 시장 진입을 금지하는 법안을 찬성 405표, 반대 7표로 가결했습니다.",
+          "whyItMatters": "상원에 이어 하원에서도 통과해 대통령 서명 절차가 남았습니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "유죄 부분을 파기해 서울고법으로 돌려보냈습니다."
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "d6b7bcc3681f0a54537c481b77d981d51508dd08a1952377e0cf51275241a15a",
+          "id": "im-seong-geun-perjury-remand-20261218",
+          "keyFacts": {
+            "detail": "비밀번호 관련 발언의 내용이 구체적이지 않다고 판단했습니다. 채상병 순직 사고 관련 별도 징역 3년 확정판결은 별개입니다.",
+            "result": "대법원이 18일 임성근 전 해병대 1사단장의 국회 위증 사건에서 항소심의 유죄 부분을 파기해 서울고법으로 돌려보냈습니다."
+          },
+          "publishedAt": "2026-12-18T11:14:32+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/photo/yna/YH/2025/10/27/PYH2025102702710001301_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-18T11:14:32+09:00",
+              "title": "'국회 위증' 임성근 무죄 취지 파기환송…남은 유죄도 뒤집혀 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261218075900004",
+              "verifiedAt": "2026-12-18T21:02:37.506169+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261218075900004",
+          "score": 90.05,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 93,
+            "interest": 85,
+            "recency": 85,
+            "reliability": 95
+          },
+          "scoreReason": "비밀번호 관련 발언의 내용이 구체적이지 않다고 판단했습니다. 채상병 순직 사고 관련 별도 징역 3년 확정판결은 별개입니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/photo/yna/YH/2025/10/27/PYH2025102702710001301_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-18T11:14:32+09:00",
+              "title": "'국회 위증' 임성근 무죄 취지 파기환송…남은 유죄도 뒤집혀 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261218075900004",
+              "verifiedAt": "2026-12-18T21:02:37.506169+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "대법원이 18일 임성근 전 해병대 1사단장의 국회 위증 사건에서 항소심의 유죄 부분을 파기해 서울고법으로 돌려보냈습니다.",
+            "비밀번호 관련 발언의 내용이 구체적이지 않다고 판단했습니다. 채상병 순직 사고 관련 별도 징역 3년 확정판결은 별개입니다."
+          ],
+          "timeline": {
+            "change": "대법원이 18일 임성근 전 해병대 1사단장의 국회 위증 사건에서 항소심의 유죄 부분을 파기해 서울고법으로 돌려보냈습니다.",
+            "eventDate": "2026-12-18",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "im-seong-geun-perjury-remand-20261218",
+            "issueTitle": "대법, 임성근 국회 위증 사건 무죄 취지 파기환송",
+            "stage": "보도"
+          },
+          "title": "대법, 임성근 국회 위증 사건 무죄 취지 파기환송",
+          "topicKey": "im-seong-geun-perjury-remand-20261218",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "대법원이 18일 임성근 전 해병대 1사단장의 국회 위증 사건에서 항소심의 유죄 부분을 파기해 서울고법으로 돌려보냈습니다.",
+          "whyItMatters": "비밀번호 관련 발언의 내용이 구체적이지 않다고 판단했습니다. 채상병 순직 사고 관련 별도 징역 3년 확정판결은 별개입니다."
+        }
+      ],
+      "timezone": "Asia/Seoul"
+    },
+    "recordedAt": "2026-12-18T21:03:57.996644+09:00",
+    "revision": 1
+  },
+  "newsInputSha256": "f1feb54f8aeeec724f810b5acb9c22352ac8add4cf6a84b3eb2b0c54ee03da74",
+  "opensAt": "2026-12-18T09:00:00+09:00",
+  "publicationMode": "single-run",
+  "scheduledFor": "2026-12-18T21:00:00+09:00",
+  "schemaVersion": 1,
+  "status": "finalized",
+  "timezone": "Asia/Seoul"
+}
