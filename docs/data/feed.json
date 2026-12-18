@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-18",
-  "collectedAt": "2026-12-18T04:57:13.572220+00:00",
+  "collectedAt": "2026-12-18T04:59:41.473399+00:00",
   "windowEnd": "2026-12-18T13:57:13.256871+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -6175,6 +6175,64 @@
       "firstPublishedAt": "2026-12-18T00:38:42.392098+00:00"
     },
     {
+      "id": "aagag-1678084-0",
+      "url": "https://aagag.com/issue/?idx=1678084",
+      "source": "애객",
+      "title": "라잇썸 워터밤 애티튜드",
+      "publishedAt": "2026-12-18T13:52:02+09:00",
+      "content": [
+        {
+          "type": "video",
+          "src": "https://i.aagag.com/LB30V.mp4",
+          "poster": ""
+        }
+      ],
+      "images": [],
+      "videos": [
+        {
+          "src": "https://i.aagag.com/LB30V.mp4",
+          "poster": "",
+          "type": "video/mp4"
+        }
+      ],
+      "excerpt": "",
+      "reportedCommentCount": 3,
+      "commentsPartial": false,
+      "kCount": 0,
+      "commentCount": 3,
+      "laughingComments": 0,
+      "score": 0,
+      "kPerComment": 0.0,
+      "portalLinks": [],
+      "comments": [
+        {
+          "id": "9124790",
+          "text": "초원이 당하지만 말고 너도 해"
+        },
+        {
+          "id": "9124797",
+          "text": "나영이 너 이녀석 파이팅!"
+        },
+        {
+          "id": "9124809",
+          "text": "미안한데 니네 그런거라도 해야지...어쩔수없는 사회란다..ㅠ"
+        }
+      ],
+      "commentsFetchedAt": "2026-12-18T13:59:34.752298+09:00",
+      "sourceTitles": [
+        "ㅇㅎ?) 관객이 무엇을 원하는지 잘 아는 직장 동료",
+        "(ㅇㅎ?) 라잇썸 워터밤 애티튜드",
+        "라잇썸 워터밤 애티튜드",
+        "데뷔 5주년인 라잇썸",
+        "초원이 겉옷을 벗기는 나영이"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 5,
+      "sourceTitlesFetchedAt": "2026-12-18T04:59:41.376587+00:00",
+      "collectedAt": "2026-12-18T13:59:41.376605+09:00",
+      "firstPublishedAt": "2026-12-18T04:59:41.520958+00:00"
+    },
+    {
       "id": "aagag-1678038-0",
       "url": "https://aagag.com/issue/?idx=1678038",
       "source": "애객",
@@ -6803,7 +6861,7 @@
     }
   ],
   "partialCommentPosts": 4,
-  "candidateCount": 0,
+  "candidateCount": 22,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
