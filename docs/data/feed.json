@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-19",
-  "collectedAt": "2026-12-18T22:33:44.611821+00:00",
+  "collectedAt": "2026-12-18T22:34:54.771925+00:00",
   "windowEnd": "2026-12-19T07:33:44.230590+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -5106,6 +5106,85 @@
       "firstPublishedAt": "2026-12-18T05:34:37.743510+00:00"
     },
     {
+      "id": "aagag-1678249-0",
+      "url": "https://aagag.com/issue/?idx=1678249",
+      "source": "애객",
+      "title": "김밥 한줄에 6,900원 시대 ㄷㄷ",
+      "publishedAt": "2026-12-19T07:26:13+09:00",
+      "content": [
+        {
+          "type": "video",
+          "src": "https://i.aagag.com/LBOlT.mp4",
+          "poster": ""
+        },
+        {
+          "type": "video",
+          "src": "https://i.aagag.com/LBOlf.mp4",
+          "poster": ""
+        },
+        {
+          "type": "text",
+          "text": "부산 김면장 \n출처: hit_busan"
+        }
+      ],
+      "images": [],
+      "videos": [
+        {
+          "src": "https://i.aagag.com/LBOlT.mp4",
+          "poster": "",
+          "type": "video/mp4"
+        },
+        {
+          "src": "https://i.aagag.com/LBOlf.mp4",
+          "poster": "",
+          "type": "video/mp4"
+        }
+      ],
+      "excerpt": "부산 김면장 \n출처: hit_busan",
+      "reportedCommentCount": 5,
+      "commentsPartial": false,
+      "kCount": 12,
+      "commentCount": 5,
+      "laughingComments": 2,
+      "score": 12,
+      "kPerComment": 2.4,
+      "portalLinks": [],
+      "comments": [
+        {
+          "id": "9127335",
+          "text": "혜자네 ㄷㄷㄷ ㅋㅋㅋㅋㅋ"
+        },
+        {
+          "id": "9127338",
+          "text": "ㅋㅋㅋㅋㅋㅋㅋ이정도면 인정이다"
+        },
+        {
+          "id": "9127343",
+          "text": "짜장면 만원하드라... 어이가..."
+        },
+        {
+          "id": "9127345",
+          "text": "저 김밥 두줄먹으면 하루종일 안먹어도 되겠는데?"
+        },
+        {
+          "id": "9127352",
+          "text": "어우 좋아"
+        }
+      ],
+      "commentsFetchedAt": "2026-12-19T07:34:43.478662+09:00",
+      "sourceTitles": [
+        "김밥 한 줄에 6,900원 시대?.mp4",
+        "김밥 한줄에 6,900원 시대 ㄷㄷ",
+        "김밥 한줄에 6,900원 시대 ㄷㄷ",
+        "김밥 한줄에 6,900원 시대 ㄷㄷ"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 4,
+      "sourceTitlesFetchedAt": "2026-12-18T22:34:54.662446+00:00",
+      "collectedAt": "2026-12-19T07:34:54.662462+09:00",
+      "firstPublishedAt": "2026-12-18T22:34:54.948551+00:00"
+    },
+    {
       "id": "aagag-1591107-0",
       "url": "https://aagag.com/issue/?idx=1591107",
       "source": "애객",
@@ -8398,7 +8477,7 @@
     }
   ],
   "partialCommentPosts": 5,
-  "candidateCount": 0,
+  "candidateCount": 22,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
