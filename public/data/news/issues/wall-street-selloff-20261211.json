@@ -204,10 +204,63 @@
       "supersededBy": [],
       "title": "미 반도체주 반등…나스닥 1.48% 상승",
       "uncertainty": "후속 발표를 확인할 필요가 있습니다."
+    },
+    {
+      "briefingPath": "2026-12-18/am.json",
+      "category": "금융",
+      "change": "현지시간 17일 나스닥이 4.14%, S&P 500이 3.19%, 다우가 2.21% 상승했습니다.",
+      "correctionOf": null,
+      "coveredAt": "2026-12-18T09:05:11.583287+09:00",
+      "coveredOn": "2026-12-18",
+      "edition": "am",
+      "editionDate": "2026-12-18",
+      "editionId": "2026-12-18-am",
+      "eventAt": null,
+      "eventDate": "2026-12-17",
+      "eventEndDate": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "eventTimezone": "America/New_York",
+      "followUp": {
+        "delta": "현지시간 17일 나스닥이 4.14%, S&P 500이 3.19%, 다우가 2.21% 상승했습니다.",
+        "editionId": "2026-12-17-am",
+        "storyId": "wall-street-rebounds-1217-20261217"
+      },
+      "id": "2026-12-18-am/us-stocks-rally-20261218",
+      "keyFacts": {
+        "detail": "인공지능 투자심리가 회복되며 미국 3대 주가지수가 이틀 연속 올랐습니다.",
+        "result": "현지시간 17일 나스닥이 4.14%, S&P 500이 3.19%, 다우가 2.21% 상승했습니다."
+      },
+      "previous": {
+        "editionId": "2026-12-17-am",
+        "storyId": "wall-street-rebounds-1217-20261217"
+      },
+      "publishedAt": "2026-12-18T07:23:46+09:00",
+      "sources": [
+        {
+          "imageUrl": "https://image.ajunews.com/content/image/2026/12/18/20261218072212380836.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "아주경제",
+          "publishedAt": "2026-12-18T07:23:46+09:00",
+          "title": "[뉴욕증시 마감] AI 투자심리 회복에 일제히 상승…나스닥 4.14%↑ | 아주경제",
+          "url": "https://www.ajunews.com/view/20261218072028815",
+          "verifiedAt": "2026-12-18T09:05:11.582124+09:00"
+        }
+      ],
+      "stage": "보도",
+      "status": "보도",
+      "storyId": "us-stocks-rally-20261218",
+      "summary": [
+        "현지시간 17일 나스닥이 4.14%, S&P 500이 3.19%, 다우가 2.21% 상승했습니다.",
+        "인공지능 투자심리가 회복되며 미국 3대 주가지수가 이틀 연속 올랐습니다."
+      ],
+      "supersededBy": [],
+      "title": "뉴욕증시 급등…나스닥 4.14% 상승",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다."
     }
   ],
   "id": "wall-street-selloff-20261211",
   "schemaVersion": 1,
   "title": "뉴욕증시 급락…다우 3.13% 하락",
-  "updatedAt": "2026-12-17T21:04:53.612389+09:00"
+  "updatedAt": "2026-12-18T09:05:11.583287+09:00"
 }
