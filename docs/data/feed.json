@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-18",
-  "collectedAt": "2026-12-18T12:38:58.580198+00:00",
+  "collectedAt": "2026-12-18T12:40:02.292506+00:00",
   "windowEnd": "2026-12-18T21:38:58.189674+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -8427,7 +8427,7 @@
     }
   ],
   "partialCommentPosts": 3,
-  "candidateCount": 0,
+  "candidateCount": 22,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
@@ -8454,6 +8454,64 @@
   },
   "mode": "snapshot",
   "comicPosts": [
+    {
+      "id": "aagag-1678184-0",
+      "url": "https://aagag.com/issue/?idx=1678184",
+      "source": "애객",
+      "title": "이거 문제 정답은?",
+      "publishedAt": "2026-12-18T21:24:21+09:00",
+      "content": [
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/LBA3V.webp",
+          "alt": ""
+        }
+      ],
+      "images": [
+        "https://i.aagag.com/o/LBA3V.webp"
+      ],
+      "videos": [],
+      "excerpt": "",
+      "reportedCommentCount": 4,
+      "commentsPartial": false,
+      "kCount": 0,
+      "commentCount": 4,
+      "laughingComments": 0,
+      "score": 0,
+      "kPerComment": 0.0,
+      "portalLinks": [],
+      "comments": [
+        {
+          "id": "9126546",
+          "text": "4 됐으니 2 하시죠 아닐까"
+        },
+        {
+          "id": "9126552",
+          "text": "5.니가 그걸 왜 궁금해해 입니다"
+        },
+        {
+          "id": "9126565",
+          "text": "4 別れました。"
+        },
+        {
+          "id": "9126571",
+          "text": "카레 마싰다고 당당하게 말하고 있네"
+        }
+      ],
+      "commentsFetchedAt": "2026-12-18T21:39:49.311974+09:00",
+      "sourceTitles": [
+        "일본어 문제.manhwa",
+        "제법 어려운 문제",
+        "제법 어려운 문제.webp",
+        "제법 어려운 문제",
+        "이거 문제 정답은?"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 5,
+      "sourceTitlesFetchedAt": "2026-12-18T12:40:02.204472+00:00",
+      "collectedAt": "2026-12-18T21:40:02.204490+09:00",
+      "firstPublishedAt": "2026-12-18T12:40:02.342333+00:00"
+    },
     {
       "id": "aagag-1391036-0",
       "url": "https://aagag.com/issue/?idx=1391036",
