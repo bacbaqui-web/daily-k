@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-19",
-  "collectedAt": "2026-12-18T20:08:54.229217+00:00",
+  "collectedAt": "2026-12-18T20:10:40.408218+00:00",
   "windowEnd": "2026-12-19T05:08:53.734985+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -8447,6 +8447,60 @@
       "firstPublishedAt": "2026-12-17T23:47:47.604955+00:00"
     },
     {
+      "id": "aagag-1678224-0",
+      "url": "https://aagag.com/issue/?idx=1678224",
+      "source": "애객",
+      "title": "오늘자 이주은 산타",
+      "publishedAt": "2026-12-19T05:06:34+09:00",
+      "content": [
+        {
+          "type": "video",
+          "src": "https://i.aagag.com/LB5DF.mp4",
+          "poster": ""
+        },
+        {
+          "type": "video",
+          "src": "https://i.aagag.com/LB5DP.mp4",
+          "poster": ""
+        }
+      ],
+      "images": [],
+      "videos": [
+        {
+          "src": "https://i.aagag.com/LB5DF.mp4",
+          "poster": "",
+          "type": "video/mp4"
+        },
+        {
+          "src": "https://i.aagag.com/LB5DP.mp4",
+          "poster": "",
+          "type": "video/mp4"
+        }
+      ],
+      "excerpt": "",
+      "reportedCommentCount": 0,
+      "commentsPartial": false,
+      "kCount": 0,
+      "commentCount": 0,
+      "laughingComments": 0,
+      "score": 0,
+      "kPerComment": 0.0,
+      "portalLinks": [],
+      "comments": [],
+      "commentsFetchedAt": "2026-12-19T05:10:26.550222+09:00",
+      "sourceTitles": [
+        "이주은 치어리더",
+        "이주은 치어리더 산타걸",
+        "ㅇㅎ?) 이주은 치어리더 어제자 산타걸...gif",
+        "오늘자 이주은 산타"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 4,
+      "sourceTitlesFetchedAt": "2026-12-18T20:10:40.323184+00:00",
+      "collectedAt": "2026-12-19T05:10:40.323199+09:00",
+      "firstPublishedAt": "2026-12-18T20:10:40.453413+00:00"
+    },
+    {
       "id": "aagag-1678204-0",
       "url": "https://aagag.com/issue/?idx=1678204",
       "source": "애객",
@@ -8532,7 +8586,7 @@
     }
   ],
   "partialCommentPosts": 4,
-  "candidateCount": 0,
+  "candidateCount": 22,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
