@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-19",
-  "collectedAt": "2026-12-19T08:43:43.320801+09:00",
-  "windowEnd": "2026-12-19T08:39:26.571720+09:00",
+  "collectedAt": "2026-12-18T23:54:06.404038+00:00",
+  "windowEnd": "2026-12-19T08:54:06.131255+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -7619,51 +7619,6 @@
       "firstPublishedAt": "2026-12-18T13:09:50.075447+00:00"
     },
     {
-      "id": "aagag-1678020-0",
-      "url": "https://aagag.com/issue/?idx=1678020",
-      "source": "애객",
-      "title": "ㅇㅆㅇㅆ)여동생을 덕질하는 친구 만화",
-      "publishedAt": "2026-12-18T08:44:45+09:00",
-      "content": [
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LBHn8.webp",
-          "alt": ""
-        }
-      ],
-      "images": [
-        "https://i.aagag.com/o/LBHn8.webp"
-      ],
-      "videos": [],
-      "excerpt": "",
-      "reportedCommentCount": 1,
-      "commentsPartial": false,
-      "kCount": 0,
-      "commentCount": 1,
-      "laughingComments": 0,
-      "score": 0,
-      "kPerComment": 0.0,
-      "portalLinks": [],
-      "comments": [
-        {
-          "id": "9123505",
-          "text": ""
-        }
-      ],
-      "commentsFetchedAt": "2026-12-18T08:47:39.834370+09:00",
-      "sourceTitles": [
-        "ㅇㅆㅇㅆ)여동생을 덕질하는 친구.manwha",
-        "ㅇㅆㅇㅆ)여동생을 덕질하는 친구 만화",
-        "ㅇㅎ) 여동생을 덕질하는 친구 만화",
-        "ㅇㅆㅇㅆ)여동생을 덕질하는 친구 만화"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 4,
-      "sourceTitlesFetchedAt": "2026-12-17T23:47:47.332531+00:00",
-      "collectedAt": "2026-12-18T08:47:47.332549+09:00",
-      "firstPublishedAt": "2026-12-17T23:47:47.604955+00:00"
-    },
-    {
       "id": "aagag-1678245-0",
       "url": "https://aagag.com/issue/?idx=1678245",
       "source": "애객",
@@ -7847,9 +7802,9 @@
     }
   ],
   "partialCommentPosts": 5,
-  "candidateCount": 307,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
