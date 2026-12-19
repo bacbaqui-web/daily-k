@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-19",
-  "collectedAt": "2026-12-19T21:59:30.866383+09:00",
-  "windowEnd": "2026-12-19T21:53:10.101240+09:00",
+  "collectedAt": "2026-12-19T13:09:53.434661+00:00",
+  "windowEnd": "2026-12-19T22:09:53.076691+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -5156,76 +5156,6 @@
       "firstPublishedAt": "2026-12-18T15:25:10.302111+00:00"
     },
     {
-      "id": "aagag-1678192-0",
-      "url": "https://aagag.com/issue/?idx=1678192",
-      "source": "애객",
-      "title": "이주은 산타",
-      "publishedAt": "2026-12-18T21:59:14+09:00",
-      "content": [
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/LBGGz.mp4",
-          "poster": ""
-        },
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/LBGHB.mp4",
-          "poster": ""
-        },
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/LBGHK.mp4",
-          "poster": ""
-        }
-      ],
-      "images": [],
-      "videos": [
-        {
-          "src": "https://i.aagag.com/LBGGz.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        },
-        {
-          "src": "https://i.aagag.com/LBGHB.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        },
-        {
-          "src": "https://i.aagag.com/LBGHK.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        }
-      ],
-      "excerpt": "",
-      "reportedCommentCount": 1,
-      "commentsPartial": false,
-      "kCount": 0,
-      "commentCount": 1,
-      "laughingComments": 0,
-      "score": 0,
-      "kPerComment": 0.0,
-      "portalLinks": [],
-      "comments": [
-        {
-          "id": "9126635",
-          "text": "곱다... 고와"
-        }
-      ],
-      "commentsFetchedAt": "2026-12-18T22:09:42.092677+09:00",
-      "sourceTitles": [
-        "ㅇㅎ?) 산타 이주은 치어리더",
-        "(ㅇㅎ?) 오늘 하루 고생하셨습니다 여러분!!",
-        "ㅇㅎ?) 산타걸 이주은 치어리더...gif",
-        "이주은 치어리더",
-        "이주은 산타"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 5,
-      "sourceTitlesFetchedAt": "2026-12-18T13:09:49.933185+00:00",
-      "collectedAt": "2026-12-18T22:09:49.933202+09:00",
-      "firstPublishedAt": "2026-12-18T13:09:50.075447+00:00"
-    },
-    {
       "id": "aagag-1678267-0",
       "url": "https://aagag.com/issue/?idx=1678267",
       "source": "애객",
@@ -5466,9 +5396,9 @@
     }
   ],
   "partialCommentPosts": 4,
-  "candidateCount": 328,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
