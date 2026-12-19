@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-19",
-  "collectedAt": "2026-12-19T08:02:54.921675+00:00",
+  "collectedAt": "2026-12-19T08:05:02.054144+00:00",
   "windowEnd": "2026-12-19T17:02:54.498314+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -2139,6 +2139,59 @@
       "sourceTitlesFetchedAt": "2026-12-19T05:06:29.006527+00:00",
       "collectedAt": "2026-12-19T14:06:29.006545+09:00",
       "firstPublishedAt": "2026-12-19T05:06:29.125858+00:00"
+    },
+    {
+      "id": "aagag-1678364-0",
+      "url": "https://aagag.com/issue/?idx=1678364",
+      "source": "애객",
+      "title": "독일인한테 한국인이 김치 얻어먹는 상황.",
+      "publishedAt": "2026-12-19T16:58:11+09:00",
+      "content": [
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/LBTSV.webp",
+          "alt": ""
+        }
+      ],
+      "images": [
+        "https://i.aagag.com/o/LBTSV.webp"
+      ],
+      "videos": [],
+      "excerpt": "",
+      "reportedCommentCount": 3,
+      "commentsPartial": false,
+      "kCount": 11,
+      "commentCount": 3,
+      "laughingComments": 2,
+      "score": 11,
+      "kPerComment": 3.6666666666666665,
+      "portalLinks": [],
+      "comments": [
+        {
+          "id": "9129189",
+          "text": "ㅋㅋㅋㅋㅋㅋㅋㅋㅋ"
+        },
+        {
+          "id": "9129190",
+          "text": "배추 낱장마다 양념 바른다고 강조하는 순간 이미 장인인데 이건 받아야지ㅋㅋ"
+        },
+        {
+          "id": "9129194",
+          "text": "정신차려.. 대학원생된다고 !!"
+        }
+      ],
+      "commentsFetchedAt": "2026-12-19T17:04:54.767303+09:00",
+      "sourceTitles": [
+        "독일인한테한국인이김치얻어먹는상황.jpg",
+        "독일인한테 한국인이 김치 얻어먹는 상황.jpg",
+        "독일인한테 한국인이 김치 얻어먹는 상황.",
+        "독일인한테 한국인이 김치 얻어먹는 상황.jpg"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 4,
+      "sourceTitlesFetchedAt": "2026-12-19T08:05:01.955120+00:00",
+      "collectedAt": "2026-12-19T17:05:01.955137+09:00",
+      "firstPublishedAt": "2026-12-19T08:05:02.096107+00:00"
     }
   ],
   "taggedPosts": [
@@ -5704,7 +5757,7 @@
     }
   ],
   "partialCommentPosts": 3,
-  "candidateCount": 0,
+  "candidateCount": 22,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
