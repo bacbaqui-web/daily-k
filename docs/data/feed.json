@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-20",
-  "collectedAt": "2026-12-19T16:05:03.473143+00:00",
+  "collectedAt": "2026-12-19T16:05:57.001097+00:00",
   "windowEnd": "2026-12-20T01:05:03.060686+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -5733,7 +5733,7 @@
     }
   ],
   "partialCommentPosts": 3,
-  "candidateCount": 0,
+  "candidateCount": 22,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
@@ -5760,6 +5760,54 @@
   },
   "mode": "snapshot",
   "comicPosts": [
+    {
+      "id": "aagag-1678152-0",
+      "url": "https://aagag.com/issue/?idx=1678152",
+      "source": "애객",
+      "title": "초지능의 인류 말살 계획을 알아차린.manhwa",
+      "publishedAt": "2026-12-20T00:57:16+09:00",
+      "content": [
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/L9fkS.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/L9fkc.webp",
+          "alt": ""
+        }
+      ],
+      "images": [
+        "https://i.aagag.com/o/L9fkS.webp",
+        "https://i.aagag.com/o/L9fkc.webp"
+      ],
+      "videos": [],
+      "excerpt": "",
+      "reportedCommentCount": 0,
+      "commentsPartial": false,
+      "kCount": 0,
+      "commentCount": 0,
+      "laughingComments": 0,
+      "score": 0,
+      "kPerComment": 0.0,
+      "portalLinks": [],
+      "comments": [],
+      "commentsFetchedAt": "2026-12-20T01:05:50.928905+09:00",
+      "sourceTitles": [
+        "초지능의 인류 말살 계획을 알아차린.manhwa",
+        "ㅆㄷ) 인류가 ai에게 멸종당하는 manhwa",
+        "ㅆㄷ) 인류가 ai에게 멸종당하는 manhwa",
+        "초지능의 인류 말살 계획을 알아차린.manhwa",
+        "초지능의 인류 말살 계획을 알아차린 Manhwa",
+        "초지능의 인류 말살 계획을 알아차린 Manhwa"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 6,
+      "sourceTitlesFetchedAt": "2026-12-19T16:05:56.890484+00:00",
+      "collectedAt": "2026-12-20T01:05:56.890502+09:00",
+      "firstPublishedAt": "2026-12-19T16:05:57.183579+00:00"
+    },
     {
       "id": "aagag-1369339-0",
       "url": "https://aagag.com/issue/?idx=1369339",
