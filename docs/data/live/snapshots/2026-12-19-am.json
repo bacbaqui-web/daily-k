@@ -1,0 +1,604 @@
+{
+  "activatedAt": "2026-10-09T12:20:40.979182+09:00",
+  "channel": "news",
+  "checks": [],
+  "empty": false,
+  "finalizedAt": "2026-12-20T20:57:39.292559+09:00",
+  "id": "2026-12-19-am",
+  "items": [],
+  "news": {
+    "brief": {
+      "cutoffAt": "2026-12-19T09:00:00+09:00",
+      "date": "2026-12-19",
+      "edition": "am",
+      "events": [],
+      "generatedAt": "2026-12-19T21:08:59.772601+09:00",
+      "generationMode": "codex-cli",
+      "id": "2026-12-19-am",
+      "intro": "12월 19일 아침 주요 뉴스입니다.",
+      "keywords": [
+        "한미 정상회담",
+        "토지거래허가구역",
+        "뉴욕증시",
+        "레바논"
+      ],
+      "overview": [
+        "한미 정상이 마러라고에서 회담을 시작했습니다. 서울·경기 토지거래허가구역은 6개월 연장됩니다.",
+        "미국 증시는 사흘째 상승했고 유엔 안보리는 레바논 평화유지군의 단계적 철수를 결의했습니다."
+      ],
+      "schemaVersion": 1,
+      "stories": [
+        {
+          "category": "외교",
+          "emphasis": [
+            "경제·안보 협력"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "cc3a8c95602f3933d45fcebb7fcce894b9fa850260dda0f14bead79aedfc70ab",
+          "followUp": {
+            "delta": "이재명 대통령과 도널드 트럼프 미국 대통령이 현지시간 18일 마러라고에서 만났습니다.",
+            "editionId": "2026-12-18-am",
+            "storyId": "korea-peru-defense-deal-20261218"
+          },
+          "id": "lee-trump-maralago-20261219",
+          "keyFacts": {
+            "detail": "이 대통령은 모두발언에서 경제·안보 협력 방안을 논의하겠다고 밝혔습니다.",
+            "result": "이재명 대통령과 도널드 트럼프 미국 대통령이 현지시간 18일 마러라고에서 만났습니다."
+          },
+          "publishedAt": "2026-12-19T06:37:11+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121900600001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-19T06:37:11+09:00",
+              "title": "李대통령 \"美협조에 韓 경제·안보 안정…트럼프 위대한 리더십\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261219012200001",
+              "verifiedAt": "2026-12-19T21:08:59.703396+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261219012200001",
+          "score": 95.5,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 100,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "이 대통령은 모두발언에서 경제·안보 협력 방안을 논의하겠다고 밝혔습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2026/12/19/PYH2026121900600001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-19T06:37:11+09:00",
+              "title": "李대통령 \"美협조에 韓 경제·안보 안정…트럼프 위대한 리더십\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261219012200001",
+              "verifiedAt": "2026-12-19T21:08:59.703396+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "이재명 대통령과 도널드 트럼프 미국 대통령이 현지시간 18일 마러라고에서 만났습니다.",
+            "이 대통령은 모두발언에서 경제·안보 협력 방안을 논의하겠다고 밝혔습니다."
+          ],
+          "timeline": {
+            "change": "이재명 대통령과 도널드 트럼프 미국 대통령이 현지시간 18일 마러라고에서 만났습니다.",
+            "eventDate": "2026-12-18",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "president-g20-trip-20261210",
+            "issueTitle": "이 대통령, 13~19일 순방…미국 G20 참석 후 페루 방문",
+            "stage": "보도"
+          },
+          "title": "한미 정상, 마러라고서 네 번째 회담",
+          "topicKey": "president-g20-trip-20261210",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "이재명 대통령과 도널드 트럼프 미국 대통령이 현지시간 18일 마러라고에서 만났습니다.",
+          "whyItMatters": "이 대통령은 모두발언에서 경제·안보 협력 방안을 논의하겠다고 밝혔습니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "6개월 연장"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "7767d39eb42cee2d277169b4c7aa69af2ff2a3e8dbdfef98a04b58efd5dfac73",
+          "fallbackNote": "직전 회차에 포함되지 않은 주요 소식입니다.",
+          "id": "land-permit-extension-20261219",
+          "keyFacts": {
+            "detail": "연장 지정기간은 2027년 1월 1일부터 6월 30일까지입니다.",
+            "result": "국토부가 서울 전역과 경기 12개 지역의 토지거래허가구역을 6개월 연장하기로 했습니다."
+          },
+          "publishedAt": "2026-12-18T14:02:49+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/yna/YH/2026/09/27/PYH2026092708100001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-18T14:02:49+09:00",
+              "title": "[1보] 서울 전역·경기 12개 지역 토지거래허가구역 6개월 연장 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261218101700003",
+              "verifiedAt": "2026-12-19T21:08:59.595829+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261218101700003",
+          "score": 85.15,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 99,
+            "interest": 85,
+            "recency": 50,
+            "reliability": 95
+          },
+          "scoreReason": "연장 지정기간은 2027년 1월 1일부터 6월 30일까지입니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/yna/YH/2026/09/27/PYH2026092708100001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-18T14:02:49+09:00",
+              "title": "[1보] 서울 전역·경기 12개 지역 토지거래허가구역 6개월 연장 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261218101700003",
+              "verifiedAt": "2026-12-19T21:08:59.595829+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "국토부가 서울 전역과 경기 12개 지역의 토지거래허가구역을 6개월 연장하기로 했습니다.",
+            "연장 지정기간은 2027년 1월 1일부터 6월 30일까지입니다."
+          ],
+          "timeline": {
+            "change": "국토부가 서울 전역과 경기 12개 지역의 토지거래허가구역을 6개월 연장하기로 했습니다.",
+            "eventDate": "2026-12-18",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "land-permit-extension-20261219",
+            "issueTitle": "서울 전역·경기 12곳 토지거래허가구역 6개월 연장",
+            "stage": "보도"
+          },
+          "title": "서울 전역·경기 12곳 토지거래허가구역 6개월 연장",
+          "topicKey": "land-permit-extension-20261219",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "국토부가 서울 전역과 경기 12개 지역의 토지거래허가구역을 6개월 연장하기로 했습니다.",
+          "whyItMatters": "연장 지정기간은 2027년 1월 1일부터 6월 30일까지입니다."
+        },
+        {
+          "category": "금융",
+          "emphasis": [
+            "1.92%"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "201089d8cdfd98e57c4a9ab10b845c53591efcbbbc8fb388691aa8f7b9c2d5af",
+          "followUp": {
+            "delta": "현지시간 18일 뉴욕증시에서 나스닥이 1.92%, S&P 500이 1.46%, 다우가 1.23% 올랐습니다.",
+            "editionId": "2026-12-18-am",
+            "storyId": "us-stocks-rally-20261218"
+          },
+          "id": "wall-street-third-rise-20261219",
+          "keyFacts": {
+            "detail": "기술주 강세에 힘입어 3대 지수가 사흘 연속 상승했습니다.",
+            "result": "현지시간 18일 뉴욕증시에서 나스닥이 1.92%, S&P 500이 1.46%, 다우가 1.23% 올랐습니다."
+          },
+          "publishedAt": "2026-12-19T06:14:37+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/photo/reuters/2026/12/19/PRU20261219023901009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-19T06:14:37+09:00",
+              "title": "뉴욕증시, 기술주 강세에 사흘째 상승…나스닥 1.9%↑ | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261219008900072",
+              "verifiedAt": "2026-12-19T21:08:59.595360+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261219008900072",
+          "score": 94.8,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 98,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "기술주 강세에 힘입어 3대 지수가 사흘 연속 상승했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/photo/reuters/2026/12/19/PRU20261219023901009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-19T06:14:37+09:00",
+              "title": "뉴욕증시, 기술주 강세에 사흘째 상승…나스닥 1.9%↑ | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261219008900072",
+              "verifiedAt": "2026-12-19T21:08:59.595360+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "현지시간 18일 뉴욕증시에서 나스닥이 1.92%, S&P 500이 1.46%, 다우가 1.23% 올랐습니다.",
+            "기술주 강세에 힘입어 3대 지수가 사흘 연속 상승했습니다."
+          ],
+          "timeline": {
+            "change": "현지시간 18일 뉴욕증시에서 나스닥이 1.92%, S&P 500이 1.46%, 다우가 1.23% 올랐습니다.",
+            "eventDate": "2026-12-18",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "wall-street-selloff-20261211",
+            "issueTitle": "뉴욕증시 급락…다우 3.13% 하락",
+            "stage": "보도"
+          },
+          "title": "뉴욕증시 사흘째 상승…나스닥 1.92% 올라",
+          "topicKey": "wall-street-selloff-20261211",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "현지시간 18일 뉴욕증시에서 나스닥이 1.92%, S&P 500이 1.46%, 다우가 1.23% 올랐습니다.",
+          "whyItMatters": "기술주 강세에 힘입어 3대 지수가 사흘 연속 상승했습니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "단계적 철수"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "44dc234605b26066a97d06811e8333e866ab05e40b3bdc277f29756d41ce8fa3",
+          "id": "lebanon-unifil-withdrawal-20261219",
+          "keyFacts": {
+            "detail": "2027년 말까지 철수하되 일부 임무를 유지하도록 했습니다.",
+            "result": "유엔 안전보장이사회가 현지시간 18일 레바논 평화유지군의 단계적 철수 결의안을 채택했습니다."
+          },
+          "publishedAt": "2026-12-19T07:52:42+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/reuters/2026/12/19/PRU20261219011101009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-19T07:52:42+09:00",
+              "title": "안보리, 레바논 평화유지군 단계적 철수 결의…일부 임무 지속 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261219017600072",
+              "verifiedAt": "2026-12-19T21:08:59.629849+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261219017600072",
+          "score": 94.45,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 97,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "2027년 말까지 철수하되 일부 임무를 유지하도록 했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/reuters/2026/12/19/PRU20261219011101009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-19T07:52:42+09:00",
+              "title": "안보리, 레바논 평화유지군 단계적 철수 결의…일부 임무 지속 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261219017600072",
+              "verifiedAt": "2026-12-19T21:08:59.629849+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "유엔 안전보장이사회가 현지시간 18일 레바논 평화유지군의 단계적 철수 결의안을 채택했습니다.",
+            "2027년 말까지 철수하되 일부 임무를 유지하도록 했습니다."
+          ],
+          "timeline": {
+            "change": "유엔 안전보장이사회가 현지시간 18일 레바논 평화유지군의 단계적 철수 결의안을 채택했습니다.",
+            "eventDate": "2026-12-18",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "lebanon-unifil-withdrawal-20261219",
+            "issueTitle": "유엔 안보리, 레바논 평화유지군 단계 철수 결의",
+            "stage": "보도"
+          },
+          "title": "유엔 안보리, 레바논 평화유지군 단계 철수 결의",
+          "topicKey": "lebanon-unifil-withdrawal-20261219",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "유엔 안전보장이사회가 현지시간 18일 레바논 평화유지군의 단계적 철수 결의안을 채택했습니다.",
+          "whyItMatters": "2027년 말까지 철수하되 일부 임무를 유지하도록 했습니다."
+        },
+        {
+          "category": "과학기술",
+          "emphasis": [
+            "위장 업체"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "4414e3a6931c3a2a16d3219afad7988ce02ab38da7ecbe1363dbb8d817704152",
+          "id": "binance-hack-cover-company-20261219",
+          "keyFacts": {
+            "detail": "미 연방수사국은 시타랩이 가상화폐 엔지니어를 노린 위장 업체라고 확인했습니다.",
+            "result": "블룸버그는 북한 연계 해킹조직이 가짜 기업 시타랩을 세워 바이낸스 엔지니어에게 접근했다고 보도했습니다."
+          },
+          "publishedAt": "2026-12-19T07:45:11+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/reuters/2026/12/08/PRU20261208000601009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-19T07:45:11+09:00",
+              "title": "바이낸스 8.5조원 해킹 뒤엔 北위장회사…가짜 블록체인스타트업 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261219017200091",
+              "verifiedAt": "2026-12-19T21:08:59.771710+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261219017200091",
+          "score": 94.1,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 96,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "미 연방수사국은 시타랩이 가상화폐 엔지니어를 노린 위장 업체라고 확인했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/reuters/2026/12/08/PRU20261208000601009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-19T07:45:11+09:00",
+              "title": "바이낸스 8.5조원 해킹 뒤엔 北위장회사…가짜 블록체인스타트업 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261219017200091",
+              "verifiedAt": "2026-12-19T21:08:59.771710+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "블룸버그는 북한 연계 해킹조직이 가짜 기업 시타랩을 세워 바이낸스 엔지니어에게 접근했다고 보도했습니다.",
+            "미 연방수사국은 시타랩이 가상화폐 엔지니어를 노린 위장 업체라고 확인했습니다."
+          ],
+          "timeline": {
+            "change": "블룸버그는 북한 연계 해킹조직이 가짜 기업 시타랩을 세워 바이낸스 엔지니어에게 접근했다고 보도했습니다.",
+            "eventDate": "2026-12-18",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "binance-hack-cover-company-20261219",
+            "issueTitle": "바이낸스 해킹에 가짜 기업 활용 정황 확인",
+            "stage": "보도"
+          },
+          "title": "바이낸스 해킹에 가짜 기업 활용 정황 확인",
+          "topicKey": "binance-hack-cover-company-20261219",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "블룸버그는 북한 연계 해킹조직이 가짜 기업 시타랩을 세워 바이낸스 엔지니어에게 접근했다고 보도했습니다.",
+          "whyItMatters": "미 연방수사국은 시타랩이 가상화폐 엔지니어를 노린 위장 업체라고 확인했습니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "군사 작전을 논의"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "2f142c47ced2863c3b36df7aae384c3c8c748a5db1e9a45f975e65c73fc52ab3",
+          "id": "cuba-us-military-options-20261219",
+          "keyFacts": {
+            "detail": "쿠바도 예비군과 민병대를 대기시키며 방위 태세를 강화했다고 밝혔습니다.",
+            "result": "CNN은 미 국방부 고위 관계자들이 쿠바에 대한 군사 작전을 논의했다고 보도했습니다."
+          },
+          "publishedAt": "2026-12-19T02:11:47+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/photo/ap/2026/12/15/PAP20261215211001009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-19T02:11:47+09:00",
+              "title": "전운 감도는 카리브해…美국방부 '쿠바 군사작전' 극비 회의 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261219002300087",
+              "verifiedAt": "2026-12-19T21:08:59.667967+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261219002300087",
+          "score": 93.75,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 95,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "쿠바도 예비군과 민병대를 대기시키며 방위 태세를 강화했다고 밝혔습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/photo/ap/2026/12/15/PAP20261215211001009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-19T02:11:47+09:00",
+              "title": "전운 감도는 카리브해…美국방부 '쿠바 군사작전' 극비 회의 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261219002300087",
+              "verifiedAt": "2026-12-19T21:08:59.667967+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "CNN은 미 국방부 고위 관계자들이 쿠바에 대한 군사 작전을 논의했다고 보도했습니다.",
+            "쿠바도 예비군과 민병대를 대기시키며 방위 태세를 강화했다고 밝혔습니다."
+          ],
+          "timeline": {
+            "change": "CNN은 미 국방부 고위 관계자들이 쿠바에 대한 군사 작전을 논의했다고 보도했습니다.",
+            "eventDate": "2026-12-17",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "cuba-us-military-options-20261219",
+            "issueTitle": "미 국방부, 쿠바 군사 작전 검토 보도",
+            "stage": "보도"
+          },
+          "title": "미 국방부, 쿠바 군사 작전 검토 보도",
+          "topicKey": "cuba-us-military-options-20261219",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "CNN은 미 국방부 고위 관계자들이 쿠바에 대한 군사 작전을 논의했다고 보도했습니다.",
+          "whyItMatters": "쿠바도 예비군과 민병대를 대기시키며 방위 태세를 강화했다고 밝혔습니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "학생총회 개최"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "bb3ae581d9b7f2bf0ce76f9a7474ccbc009d9cd0af2614e5eaadd6c1ded836a8",
+          "followUp": {
+            "delta": "연세대 중앙운영위원회가 18일 밤 대법원장 탄핵소추 규탄 결의를 위한 학생총회 개최를 결정했습니다.",
+            "editionId": "2026-12-18-am",
+            "storyId": "korea-university-impeachment-vote-20261218"
+          },
+          "id": "yonsei-student-meeting-20261219",
+          "keyFacts": {
+            "detail": "고려대 학생총회 이후 다른 대학에서도 학생총회 움직임이 확대됐습니다.",
+            "result": "연세대 중앙운영위원회가 18일 밤 대법원장 탄핵소추 규탄 결의를 위한 학생총회 개최를 결정했습니다."
+          },
+          "publishedAt": "2026-12-19T01:15:47+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/cms/2026/04/27/32/PCM20260427000032990_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-19T01:15:47+09:00",
+              "title": "고려대·서울대 이어 연세대도 '대법원장 탄핵규탄' 학생총회 연다 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261219001100004",
+              "verifiedAt": "2026-12-19T21:08:59.685692+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261219001100004",
+          "score": 93.4,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 94,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "고려대 학생총회 이후 다른 대학에서도 학생총회 움직임이 확대됐습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/cms/2026/04/27/32/PCM20260427000032990_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-19T01:15:47+09:00",
+              "title": "고려대·서울대 이어 연세대도 '대법원장 탄핵규탄' 학생총회 연다 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261219001100004",
+              "verifiedAt": "2026-12-19T21:08:59.685692+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "연세대 중앙운영위원회가 18일 밤 대법원장 탄핵소추 규탄 결의를 위한 학생총회 개최를 결정했습니다.",
+            "고려대 학생총회 이후 다른 대학에서도 학생총회 움직임이 확대됐습니다."
+          ],
+          "timeline": {
+            "change": "연세대 중앙운영위원회가 18일 밤 대법원장 탄핵소추 규탄 결의를 위한 학생총회 개최를 결정했습니다.",
+            "eventDate": "2026-12-18",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "cho-hee-dae-impeachment-2026",
+            "issueTitle": "조희대 대법원장 탄핵 추진",
+            "stage": "보도"
+          },
+          "title": "연세대도 대법원장 탄핵 규탄 학생총회 개최 결정",
+          "topicKey": "cho-hee-dae-impeachment",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "연세대 중앙운영위원회가 18일 밤 대법원장 탄핵소추 규탄 결의를 위한 학생총회 개최를 결정했습니다.",
+          "whyItMatters": "고려대 학생총회 이후 다른 대학에서도 학생총회 움직임이 확대됐습니다."
+        },
+        {
+          "category": "과학기술",
+          "emphasis": [
+            "양자내성암호 전환"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "d7deda381287183685c09f5c2290e5f0d16bbdd50b10b8ce1734e43d86dde765",
+          "id": "jpmorgan-pqc-20261219",
+          "keyFacts": {
+            "detail": "양자컴퓨터의 공격에 대비하려는 금융권 보안 전환 움직임입니다.",
+            "result": "로이터는 JP모건 체이스가 내년 7월 1일까지 양자내성암호 전환을 목표로 한다고 소식통을 인용해 보도했습니다."
+          },
+          "publishedAt": "2026-12-19T07:13:52+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/photo/reuters/2026/12/06/PRU20261206126601009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-19T07:13:52+09:00",
+              "title": "\"JP모건 내년 7월 PQC 전환 목표\"…사이버보안주 줄상승 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261219014800009",
+              "verifiedAt": "2026-12-19T21:08:59.664004+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261219014800009",
+          "score": 93.05,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 93,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "양자컴퓨터의 공격에 대비하려는 금융권 보안 전환 움직임입니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/photo/reuters/2026/12/06/PRU20261206126601009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-19T07:13:52+09:00",
+              "title": "\"JP모건 내년 7월 PQC 전환 목표\"…사이버보안주 줄상승 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261219014800009",
+              "verifiedAt": "2026-12-19T21:08:59.664004+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "로이터는 JP모건 체이스가 내년 7월 1일까지 양자내성암호 전환을 목표로 한다고 소식통을 인용해 보도했습니다.",
+            "양자컴퓨터의 공격에 대비하려는 금융권 보안 전환 움직임입니다."
+          ],
+          "timeline": {
+            "change": "로이터는 JP모건 체이스가 내년 7월 1일까지 양자내성암호 전환을 목표로 한다고 소식통을 인용해 보도했습니다.",
+            "eventDate": "2026-12-18",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "jpmorgan-pqc-20261219",
+            "issueTitle": "JP모건, 내년 7월 양자내성암호 전환 목표 보도",
+            "stage": "보도"
+          },
+          "title": "JP모건, 내년 7월 양자내성암호 전환 목표 보도",
+          "topicKey": "jpmorgan-pqc-20261219",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "로이터는 JP모건 체이스가 내년 7월 1일까지 양자내성암호 전환을 목표로 한다고 소식통을 인용해 보도했습니다.",
+          "whyItMatters": "양자컴퓨터의 공격에 대비하려는 금융권 보안 전환 움직임입니다."
+        }
+      ],
+      "timezone": "Asia/Seoul"
+    },
+    "recordedAt": "2026-12-20T20:57:39.292559+09:00",
+    "revision": 1
+  },
+  "newsInputSha256": "799e696d19c93922ceb5f1ba5a7d53a483a949c6f83b2146baceb314a2dfe636",
+  "opensAt": "2026-12-18T21:00:00+09:00",
+  "publicationMode": "single-run",
+  "scheduledFor": "2026-12-19T09:00:00+09:00",
+  "schemaVersion": 1,
+  "status": "finalized",
+  "timezone": "Asia/Seoul"
+}
