@@ -1,0 +1,591 @@
+{
+  "activatedAt": "2026-10-09T12:20:40.979182+09:00",
+  "channel": "news",
+  "checks": [],
+  "empty": false,
+  "finalizedAt": "2026-12-20T21:02:54.020392+09:00",
+  "id": "2026-12-20-pm",
+  "items": [],
+  "news": {
+    "brief": {
+      "cutoffAt": "2026-12-20T21:00:00+09:00",
+      "date": "2026-12-20",
+      "edition": "pm",
+      "events": [],
+      "generatedAt": "2026-12-20T21:02:08.641900+09:00",
+      "generationMode": "codex-cli",
+      "id": "2026-12-20-pm",
+      "intro": "12월 20일 저녁 주요 뉴스입니다.",
+      "keywords": [
+        "정년 연장",
+        "탄핵심판",
+        "비대면 진료",
+        "대설"
+      ],
+      "overview": [
+        "당정이 정년 연장에 따른 상생고용 방안을 마련하기로 했습니다. 국회는 대법원장 탄핵심판 소추 대리인단을 발표했습니다.",
+        "미국은 소말리아 난민 추방 절차를 추진합니다. 경북 일부에 대설주의보가 내려졌습니다."
+      ],
+      "schemaVersion": 1,
+      "stories": [
+        {
+          "category": "정치",
+          "emphasis": [
+            "상생고용추진단"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "6c249581791c4e30d97aab363c6cc1b6e9c1d2758073688940e7834d9f988423",
+          "id": "retirement-support-taskforce-20261220",
+          "keyFacts": {
+            "detail": "경제부총리가 단장을 맡는 상생고용추진단을 신설하고 청년 고용과 임금체계 개편 지원을 마련하기로 했습니다.",
+            "result": "당정은 20일 정년 연장에 따른 청년과 고령층의 고용 영향을 점검하기로 했습니다."
+          },
+          "publishedAt": "2026-12-20T20:29:59+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2026/08/27/PYH2026082708190001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-20T20:29:59+09:00",
+              "title": "당정 \"정년연장 상생책 마련…공공기관 이전, 충분히 의견 청취\"(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261220050751001",
+              "verifiedAt": "2026-12-20T21:02:08.468654+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261220050751001",
+          "score": 95.5,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 100,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "경제부총리가 단장을 맡는 상생고용추진단을 신설하고 청년 고용과 임금체계 개편 지원을 마련하기로 했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2026/08/27/PYH2026082708190001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-20T20:29:59+09:00",
+              "title": "당정 \"정년연장 상생책 마련…공공기관 이전, 충분히 의견 청취\"(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261220050751001",
+              "verifiedAt": "2026-12-20T21:02:08.468654+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "당정은 20일 정년 연장에 따른 청년과 고령층의 고용 영향을 점검하기로 했습니다.",
+            "경제부총리가 단장을 맡는 상생고용추진단을 신설하고 청년 고용과 임금체계 개편 지원을 마련하기로 했습니다."
+          ],
+          "timeline": {
+            "change": "당정은 20일 정년 연장에 따른 청년과 고령층의 고용 영향을 점검하기로 했습니다.",
+            "eventDate": "2026-12-20",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "retirement-support-taskforce-20261220",
+            "issueTitle": "당정, 정년 연장에 상생고용추진단 신설키로",
+            "stage": "보도"
+          },
+          "title": "당정, 정년 연장에 상생고용추진단 신설키로",
+          "topicKey": "retirement-support-taskforce-20261220",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "당정은 20일 정년 연장에 따른 청년과 고령층의 고용 영향을 점검하기로 했습니다.",
+          "whyItMatters": "경제부총리가 단장을 맡는 상생고용추진단을 신설하고 청년 고용과 임금체계 개편 지원을 마련하기로 했습니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "대리인단 9명"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "8f077101403be9e508f886a6c8db5b184a34adf1ceb7b908709cb0eca53896cd",
+          "followUp": {
+            "delta": "국회가 20일 조희대 대법원장 탄핵심판에 나설 소추 대리인단 9명을 발표했습니다.",
+            "editionId": "2026-12-19-pm",
+            "storyId": "cho-impeachment-rallies-20261219"
+          },
+          "id": "cho-impeachment-legal-team-20261220",
+          "keyFacts": {
+            "detail": "조 대법원장 측 대리인 4명과 국회 측 대리인단의 구성이 확정됐습니다.",
+            "result": "국회가 20일 조희대 대법원장 탄핵심판에 나설 소추 대리인단 9명을 발표했습니다."
+          },
+          "publishedAt": "2026-12-20T12:36:45+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/cms/2026/12/20/01/PCM20261220000001990_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-20T12:36:45+09:00",
+              "title": "진용 갖춰진 '曺탄핵' 창과 방패…前탄핵 대리인 vs 前재판관 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261220028100004",
+              "verifiedAt": "2026-12-20T21:02:08.294016+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261220028100004",
+          "score": 95.15,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 99,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "조 대법원장 측 대리인 4명과 국회 측 대리인단의 구성이 확정됐습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/cms/2026/12/20/01/PCM20261220000001990_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-20T12:36:45+09:00",
+              "title": "진용 갖춰진 '曺탄핵' 창과 방패…前탄핵 대리인 vs 前재판관 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261220028100004",
+              "verifiedAt": "2026-12-20T21:02:08.294016+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "국회가 20일 조희대 대법원장 탄핵심판에 나설 소추 대리인단 9명을 발표했습니다.",
+            "조 대법원장 측 대리인 4명과 국회 측 대리인단의 구성이 확정됐습니다."
+          ],
+          "timeline": {
+            "change": "국회가 20일 조희대 대법원장 탄핵심판에 나설 소추 대리인단 9명을 발표했습니다.",
+            "eventDate": "2026-12-20",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "cho-hee-dae-impeachment-2026",
+            "issueTitle": "조희대 대법원장 탄핵 추진",
+            "stage": "보도"
+          },
+          "title": "국회, 대법원장 탄핵심판 소추 대리인단 9명 발표",
+          "topicKey": "cho-hee-dae-impeachment",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "국회가 20일 조희대 대법원장 탄핵심판에 나설 소추 대리인단 9명을 발표했습니다.",
+          "whyItMatters": "조 대법원장 측 대리인 4명과 국회 측 대리인단의 구성이 확정됐습니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "7일 이내"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "28d470fcb35b37981127461e31de183ba9b2826dc76df7332dbe411ccdb9f2dc",
+          "id": "telemedicine-formal-start-20261220",
+          "keyFacts": {
+            "detail": "최근 6개월 내 같은 증상으로 대면 진료를 받은 적이 없는 의료기관에서 비대면 진료를 받으면 처방일수가 7일 이내로 제한됩니다.",
+            "result": "시범사업으로 운영되던 비대면 진료가 24일부터 정식 시행됩니다."
+          },
+          "publishedAt": "2026-12-20T12:00:13+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/photo/cms/2020/07/30/42/PCM20200730000042990_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-20T12:00:13+09:00",
+              "title": "비대면 진료 24일 정식 시행…초진 처방 7일·연 1회 최대 30일 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261217185700530",
+              "verifiedAt": "2026-12-20T21:02:08.639391+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261217185700530",
+          "score": 94.8,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 98,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "최근 6개월 내 같은 증상으로 대면 진료를 받은 적이 없는 의료기관에서 비대면 진료를 받으면 처방일수가 7일 이내로 제한됩니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/photo/cms/2020/07/30/42/PCM20200730000042990_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-20T12:00:13+09:00",
+              "title": "비대면 진료 24일 정식 시행…초진 처방 7일·연 1회 최대 30일 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261217185700530",
+              "verifiedAt": "2026-12-20T21:02:08.639391+09:00"
+            }
+          ],
+          "status": "예정",
+          "summary": [
+            "시범사업으로 운영되던 비대면 진료가 24일부터 정식 시행됩니다.",
+            "최근 6개월 내 같은 증상으로 대면 진료를 받은 적이 없는 의료기관에서 비대면 진료를 받으면 처방일수가 7일 이내로 제한됩니다."
+          ],
+          "timeline": {
+            "change": "시범사업으로 운영되던 비대면 진료가 24일부터 정식 시행됩니다.",
+            "eventDate": "2026-12-24",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "telemedicine-formal-start-20261220",
+            "issueTitle": "비대면 진료 24일 정식 시행…초진 처방 7일 제한",
+            "stage": "예정"
+          },
+          "title": "비대면 진료 24일 정식 시행…초진 처방 7일 제한",
+          "topicKey": "telemedicine-formal-start-20261220",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "시범사업으로 운영되던 비대면 진료가 24일부터 정식 시행됩니다.",
+          "whyItMatters": "최근 6개월 내 같은 증상으로 대면 진료를 받은 적이 없는 의료기관에서 비대면 진료를 받으면 처방일수가 7일 이내로 제한됩니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "4,400명"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "619cc977579a092a1765ac7b015f9bab0ab206169412387bd0cd38308d3b5a83",
+          "id": "us-somali-refugee-deportation-20261220",
+          "keyFacts": {
+            "detail": "백악관은 대상 인원을 4,400명 넘게 추산했으며 집행 시점과 방식은 아직 알려지지 않았습니다.",
+            "result": "미국 정부가 영주권을 얻지 못한 소말리아 난민 수천 명에 대한 추방 절차를 추진하는 것으로 전해졌습니다."
+          },
+          "publishedAt": "2026-12-20T15:40:09+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/reuters/2026/12/19/PRU20261219134401009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-20T15:40:09+09:00",
+              "title": "美, 영주권 미취득 소말리아 난민 4천여명 추방 추진 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261220035800009",
+              "verifiedAt": "2026-12-20T21:02:08.470342+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261220035800009",
+          "score": 94.45,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 97,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "백악관은 대상 인원을 4,400명 넘게 추산했으며 집행 시점과 방식은 아직 알려지지 않았습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/reuters/2026/12/19/PRU20261219134401009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-20T15:40:09+09:00",
+              "title": "美, 영주권 미취득 소말리아 난민 4천여명 추방 추진 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261220035800009",
+              "verifiedAt": "2026-12-20T21:02:08.470342+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "미국 정부가 영주권을 얻지 못한 소말리아 난민 수천 명에 대한 추방 절차를 추진하는 것으로 전해졌습니다.",
+            "백악관은 대상 인원을 4,400명 넘게 추산했으며 집행 시점과 방식은 아직 알려지지 않았습니다."
+          ],
+          "timeline": {
+            "change": "미국 정부가 영주권을 얻지 못한 소말리아 난민 수천 명에 대한 추방 절차를 추진하는 것으로 전해졌습니다.",
+            "eventDate": "2026-12-19",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "us-somali-refugee-deportation-20261220",
+            "issueTitle": "미국, 영주권 미취득 소말리아 난민 추방 추진",
+            "stage": "보도"
+          },
+          "title": "미국, 영주권 미취득 소말리아 난민 추방 추진",
+          "topicKey": "us-somali-refugee-deportation-20261220",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "미국 정부가 영주권을 얻지 못한 소말리아 난민 수천 명에 대한 추방 절차를 추진하는 것으로 전해졌습니다.",
+          "whyItMatters": "백악관은 대상 인원을 4,400명 넘게 추산했으며 집행 시점과 방식은 아직 알려지지 않았습니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "45개 중 41개"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "20273063e854a0989a003e56ab71b16fa23999aa4efa8757a1a16d21e2b275f9",
+          "id": "kiep-exchange-rate-industries-20261220",
+          "keyFacts": {
+            "detail": "수출 업종 37개 중에서도 24개에서 원가 부담이 더 큰 것으로 분석됐습니다.",
+            "result": "대외경제정책연구원 분석에 따르면 환율이 10% 상승할 때 내수 업종 45개 중 41개에서 원가 상승 효과가 매출 개선 효과를 웃돌았습니다."
+          },
+          "publishedAt": "2026-12-20T07:00:00+09:00",
+          "relatedArticles": [
+            {
+              "kind": "news",
+              "language": "ko",
+              "name": "뉴스1",
+              "publishedAt": "2026-12-20T07:00:00+09:00",
+              "title": "고환율에 내수 45개 업종 중 41개 원가 부담 우세",
+              "url": "https://www.news1.kr/economy/trend/6392056",
+              "verifiedAt": "2026-12-20T21:02:06.504060+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.news1.kr/economy/trend/6392056",
+          "score": 84.1,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 96,
+            "interest": 85,
+            "recency": 50,
+            "reliability": 95
+          },
+          "scoreReason": "수출 업종 37개 중에서도 24개에서 원가 부담이 더 큰 것으로 분석됐습니다.",
+          "sources": [
+            {
+              "kind": "news",
+              "language": "ko",
+              "name": "뉴스1",
+              "publishedAt": "2026-12-20T07:00:00+09:00",
+              "title": "고환율에 내수 45개 업종 중 41개 원가 부담 우세",
+              "url": "https://www.news1.kr/economy/trend/6392056",
+              "verifiedAt": "2026-12-20T21:02:06.504060+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "대외경제정책연구원 분석에 따르면 환율이 10% 상승할 때 내수 업종 45개 중 41개에서 원가 상승 효과가 매출 개선 효과를 웃돌았습니다.",
+            "수출 업종 37개 중에서도 24개에서 원가 부담이 더 큰 것으로 분석됐습니다."
+          ],
+          "timeline": {
+            "change": "대외경제정책연구원 분석에 따르면 환율이 10% 상승할 때 내수 업종 45개 중 41개에서 원가 상승 효과가 매출 개선 효과를 웃돌았습니다.",
+            "eventDate": "2026-12-19",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "kiep-exchange-rate-industries-20261220",
+            "issueTitle": "고환율에 내수 45개 업종 중 41개 원가 부담 우세",
+            "stage": "보도"
+          },
+          "title": "고환율에 내수 45개 업종 중 41개 원가 부담 우세",
+          "topicKey": "kiep-exchange-rate-industries-20261220",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "대외경제정책연구원 분석에 따르면 환율이 10% 상승할 때 내수 업종 45개 중 41개에서 원가 상승 효과가 매출 개선 효과를 웃돌았습니다.",
+          "whyItMatters": "수출 업종 37개 중에서도 24개에서 원가 부담이 더 큰 것으로 분석됐습니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "국제사회에 수사 지원"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "3ad5272ae4f5f7486828df5b3579de48a6541312b9c93634277a967ef77db20b",
+          "id": "serbia-blast-international-probe-20261220",
+          "keyFacts": {
+            "detail": "지난 12일 폭발로 최소 16명이 숨졌으며 당국은 고의적 파괴 가능성을 배제하지 않았습니다.",
+            "result": "세르비아 정부가 현지시간 19일 폭약공장 폭발 사고의 진상 규명을 위해 국제사회에 수사 지원을 요청했습니다."
+          },
+          "publishedAt": "2026-12-20T08:54:04+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img1.newsis.com/2026/12/18/NISI20261218_0002324378_web.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "뉴시스",
+              "publishedAt": "2026-12-20T08:54:04+09:00",
+              "title": "세르비아, 폭약공장 폭발사고 러 배후설에 국제사회 수사지원 요청 --AP",
+              "url": "https://www.newsis.com/view/NISX20261220_0003916155",
+              "verifiedAt": "2026-12-20T21:02:08.498556+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.newsis.com/view/NISX20261220_0003916155",
+          "score": 83.75,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 95,
+            "interest": 85,
+            "recency": 50,
+            "reliability": 95
+          },
+          "scoreReason": "지난 12일 폭발로 최소 16명이 숨졌으며 당국은 고의적 파괴 가능성을 배제하지 않았습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img1.newsis.com/2026/12/18/NISI20261218_0002324378_web.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "뉴시스",
+              "publishedAt": "2026-12-20T08:54:04+09:00",
+              "title": "세르비아, 폭약공장 폭발사고 러 배후설에 국제사회 수사지원 요청 --AP",
+              "url": "https://www.newsis.com/view/NISX20261220_0003916155",
+              "verifiedAt": "2026-12-20T21:02:08.498556+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "세르비아 정부가 현지시간 19일 폭약공장 폭발 사고의 진상 규명을 위해 국제사회에 수사 지원을 요청했습니다.",
+            "지난 12일 폭발로 최소 16명이 숨졌으며 당국은 고의적 파괴 가능성을 배제하지 않았습니다."
+          ],
+          "timeline": {
+            "change": "세르비아 정부가 현지시간 19일 폭약공장 폭발 사고의 진상 규명을 위해 국제사회에 수사 지원을 요청했습니다.",
+            "eventDate": "2026-12-19",
+            "eventEndDate": null,
+            "eventTimezone": "Europe/Belgrade",
+            "issueId": "serbia-blast-international-probe-20261220",
+            "issueTitle": "세르비아, 폭약공장 폭발 사고 국제 수사 지원 요청",
+            "stage": "보도"
+          },
+          "title": "세르비아, 폭약공장 폭발 사고 국제 수사 지원 요청",
+          "topicKey": "serbia-blast-international-probe-20261220",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "세르비아 정부가 현지시간 19일 폭약공장 폭발 사고의 진상 규명을 위해 국제사회에 수사 지원을 요청했습니다.",
+          "whyItMatters": "지난 12일 폭발로 최소 16명이 숨졌으며 당국은 고의적 파괴 가능성을 배제하지 않았습니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "6.8㎝"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "a2cd4fa785fb6759388476085a36b23f84fe96468e9ef9a1a18c6d918700954d",
+          "id": "gyeongbuk-snow-advisory-20261220",
+          "keyFacts": {
+            "detail": "일부 지자체는 비상근무에 들어가 제설제 살포와 산간 도로 통행 제한 등 대응에 나섰습니다.",
+            "result": "20일 오후 6시 기준 경주 토함산에 눈 6.8㎝가 쌓인 것으로 집계됐습니다."
+          },
+          "publishedAt": "2026-12-20T18:48:29+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/etc/inner/KR/2026/12/20/AKR20261220048500053_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-20T18:48:29+09:00",
+              "title": "포항·경주·청송 대설특보…오후 6시 기준 경주 토함산 6.8㎝ | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261220048500053",
+              "verifiedAt": "2026-12-20T21:02:08.469614+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261220048500053",
+          "score": 93.4,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 94,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "일부 지자체는 비상근무에 들어가 제설제 살포와 산간 도로 통행 제한 등 대응에 나섰습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/etc/inner/KR/2026/12/20/AKR20261220048500053_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-20T18:48:29+09:00",
+              "title": "포항·경주·청송 대설특보…오후 6시 기준 경주 토함산 6.8㎝ | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261220048500053",
+              "verifiedAt": "2026-12-20T21:02:08.469614+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "20일 오후 6시 기준 경주 토함산에 눈 6.8㎝가 쌓인 것으로 집계됐습니다.",
+            "일부 지자체는 비상근무에 들어가 제설제 살포와 산간 도로 통행 제한 등 대응에 나섰습니다."
+          ],
+          "timeline": {
+            "change": "20일 오후 6시 기준 경주 토함산에 눈 6.8㎝가 쌓인 것으로 집계됐습니다.",
+            "eventDate": "2026-12-20",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "gyeongbuk-snow-advisory-20261220",
+            "issueTitle": "포항·경주·청송 대설주의보…토함산 6.8㎝ 적설",
+            "stage": "보도"
+          },
+          "title": "포항·경주·청송 대설주의보…토함산 6.8㎝ 적설",
+          "topicKey": "gyeongbuk-snow-advisory-20261220",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "20일 오후 6시 기준 경주 토함산에 눈 6.8㎝가 쌓인 것으로 집계됐습니다.",
+          "whyItMatters": "일부 지자체는 비상근무에 들어가 제설제 살포와 산간 도로 통행 제한 등 대응에 나섰습니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "2028년부터"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "e15227c4062ff4a45fbb8899f38e850202eb950d9711c285081b767215397e32",
+          "id": "brussels-energy-rent-20261220",
+          "keyFacts": {
+            "detail": "해당 건물은 2033년까지 에너지 성능 개선 공사를 마쳐야 합니다.",
+            "result": "브뤼셀시 정부가 에너지 성능 F·G 등급 주택의 임대료 물가연동 인상을 2028년부터 제한하는 방안을 잠정 승인했습니다."
+          },
+          "publishedAt": "2026-12-20T18:42:32+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/etc/inner/KR/2026/12/20/AKR20261220048100098_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-20T18:42:32+09:00",
+              "title": "브뤼셀, 에너지 효율 낮은 주택에 물가 연동 임대료 인상 불허 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261220048100098",
+              "verifiedAt": "2026-12-20T21:02:08.640959+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261220048100098",
+          "score": 93.05,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 93,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "해당 건물은 2033년까지 에너지 성능 개선 공사를 마쳐야 합니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/etc/inner/KR/2026/12/20/AKR20261220048100098_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-20T18:42:32+09:00",
+              "title": "브뤼셀, 에너지 효율 낮은 주택에 물가 연동 임대료 인상 불허 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261220048100098",
+              "verifiedAt": "2026-12-20T21:02:08.640959+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "브뤼셀시 정부가 에너지 성능 F·G 등급 주택의 임대료 물가연동 인상을 2028년부터 제한하는 방안을 잠정 승인했습니다.",
+            "해당 건물은 2033년까지 에너지 성능 개선 공사를 마쳐야 합니다."
+          ],
+          "timeline": {
+            "change": "브뤼셀시 정부가 에너지 성능 F·G 등급 주택의 임대료 물가연동 인상을 2028년부터 제한하는 방안을 잠정 승인했습니다.",
+            "eventDate": "2026-12-19",
+            "eventEndDate": null,
+            "eventTimezone": "Europe/Brussels",
+            "issueId": "brussels-energy-rent-20261220",
+            "issueTitle": "브뤼셀, 에너지 효율 낮은 주택 임대료 물가연동 인상 제한",
+            "stage": "보도"
+          },
+          "title": "브뤼셀, 에너지 효율 낮은 주택 임대료 물가연동 인상 제한",
+          "topicKey": "brussels-energy-rent-20261220",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "브뤼셀시 정부가 에너지 성능 F·G 등급 주택의 임대료 물가연동 인상을 2028년부터 제한하는 방안을 잠정 승인했습니다.",
+          "whyItMatters": "해당 건물은 2033년까지 에너지 성능 개선 공사를 마쳐야 합니다."
+        }
+      ],
+      "timezone": "Asia/Seoul"
+    },
+    "recordedAt": "2026-12-20T21:02:54.020392+09:00",
+    "revision": 1
+  },
+  "newsInputSha256": "9f6e217e83bf03d9d651165e602694ceb0b59c8b945993c08a508aad186f7257",
+  "opensAt": "2026-12-20T09:00:00+09:00",
+  "publicationMode": "single-run",
+  "scheduledFor": "2026-12-20T21:00:00+09:00",
+  "schemaVersion": 1,
+  "status": "finalized",
+  "timezone": "Asia/Seoul"
+}
