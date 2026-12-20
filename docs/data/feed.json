@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-21",
-  "collectedAt": "2026-12-21T08:26:19.907139+09:00",
-  "windowEnd": "2026-12-21T08:20:47.745342+09:00",
+  "collectedAt": "2026-12-20T23:36:45.610114+00:00",
+  "windowEnd": "2026-12-21T08:36:45.215966+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -7426,74 +7426,6 @@
       "firstPublishedAt": "2026-12-20T11:50:20.966709+00:00"
     },
     {
-      "id": "aagag-1678492-0",
-      "url": "https://aagag.com/issue/?idx=1678492",
-      "source": "애객",
-      "title": "속옷 협찬 잘 들어오는 처자",
-      "publishedAt": "2026-12-20T08:12:24+09:00",
-      "content": [
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/LBQIj.mp4",
-          "poster": ""
-        },
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/LBQIv.mp4",
-          "poster": ""
-        },
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/LBQJ5.mp4",
-          "poster": ""
-        }
-      ],
-      "images": [],
-      "videos": [
-        {
-          "src": "https://i.aagag.com/LBQIj.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        },
-        {
-          "src": "https://i.aagag.com/LBQIv.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        },
-        {
-          "src": "https://i.aagag.com/LBQJ5.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        }
-      ],
-      "excerpt": "",
-      "reportedCommentCount": 1,
-      "commentsPartial": false,
-      "kCount": 0,
-      "commentCount": 1,
-      "laughingComments": 0,
-      "score": 0,
-      "kPerComment": 0.0,
-      "portalLinks": [],
-      "comments": [
-        {
-          "id": "9131115",
-          "text": "너무빨리왔다"
-        }
-      ],
-      "commentsFetchedAt": "2026-12-20T08:27:53.882696+09:00",
-      "sourceTitles": [
-        "ㅎㅂ) 속옷 협찬 잘 들어온다는 눈나",
-        "(ㅎㅂ) 속옷 협찬 잘 들어온다는 눈나",
-        "속옷 협찬 잘 들어오는 처자"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 3,
-      "sourceTitlesFetchedAt": "2026-12-19T23:28:07.559877+00:00",
-      "collectedAt": "2026-12-20T08:28:07.559894+09:00",
-      "firstPublishedAt": "2026-12-19T23:28:07.683511+00:00"
-    },
-    {
       "id": "aagag-1678580-0",
       "url": "https://aagag.com/issue/?idx=1678580",
       "source": "애객",
@@ -7574,9 +7506,9 @@
     }
   ],
   "partialCommentPosts": 8,
-  "candidateCount": 330,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
