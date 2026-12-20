@@ -1,0 +1,596 @@
+{
+  "activatedAt": "2026-10-09T12:20:40.979182+09:00",
+  "channel": "news",
+  "checks": [],
+  "empty": false,
+  "finalizedAt": "2026-12-20T20:59:10.389244+09:00",
+  "id": "2026-12-19-pm",
+  "items": [],
+  "news": {
+    "brief": {
+      "cutoffAt": "2026-12-19T21:00:00+09:00",
+      "date": "2026-12-19",
+      "edition": "pm",
+      "events": [],
+      "generatedAt": "2026-12-20T20:58:39.312501+09:00",
+      "generationMode": "codex-cli",
+      "id": "2026-12-19-pm",
+      "intro": "12월 19일 저녁 주요 뉴스입니다.",
+      "keywords": [
+        "한미 정상회담",
+        "대전 화재",
+        "인도·캐나다",
+        "탄핵 집회"
+      ],
+      "overview": [
+        "한미 정상회담에서 핵잠과 원자력 협의의 가속화 방안을 논의했습니다. 대전 숙박시설 화재로 7명이 병원으로 이송됐습니다.",
+        "인도 장관은 캐나다 투자를 발표했고 서울에서는 대법원장 탄핵 찬반 집회가 열렸습니다."
+      ],
+      "schemaVersion": 1,
+      "stories": [
+        {
+          "category": "외교",
+          "emphasis": [
+            "약 2시간"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "f931cf8e63648ecce5944259e484af3a77fe8cc978febc640b36a17d62a83dc0",
+          "followUp": {
+            "delta": "이재명 대통령과 트럼프 대통령이 현지시간 18일 약 2시간 동안 정상회담을 열고 핵추진잠수함과 조선 협력 등을 논의했습니다.",
+            "editionId": "2026-12-19-am",
+            "storyId": "lee-trump-maralago-20261219"
+          },
+          "id": "lee-trump-maralago-result-20261219",
+          "keyFacts": {
+            "detail": "청와대는 내년 초 실무협의 진전을 기대한다고 밝혔습니다.",
+            "result": "이재명 대통령과 트럼프 대통령이 현지시간 18일 약 2시간 동안 정상회담을 열고 핵추진잠수함과 조선 협력 등을 논의했습니다."
+          },
+          "publishedAt": "2026-12-19T15:21:46+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/ap/2026/12/19/PAP20261219062101009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-19T15:21:46+09:00",
+              "title": "李대통령 핵잠·원자력 논의가속 당부…靑 \"내년초 실무협의 진전\"(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261219044800001",
+              "verifiedAt": "2026-12-20T20:58:39.280754+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261219044800001",
+          "score": 95.5,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 100,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "청와대는 내년 초 실무협의 진전을 기대한다고 밝혔습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/ap/2026/12/19/PAP20261219062101009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-19T15:21:46+09:00",
+              "title": "李대통령 핵잠·원자력 논의가속 당부…靑 \"내년초 실무협의 진전\"(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261219044800001",
+              "verifiedAt": "2026-12-20T20:58:39.280754+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "이재명 대통령과 트럼프 대통령이 현지시간 18일 약 2시간 동안 정상회담을 열고 핵추진잠수함과 조선 협력 등을 논의했습니다.",
+            "청와대는 내년 초 실무협의 진전을 기대한다고 밝혔습니다."
+          ],
+          "timeline": {
+            "change": "이재명 대통령과 트럼프 대통령이 현지시간 18일 약 2시간 동안 정상회담을 열고 핵추진잠수함과 조선 협력 등을 논의했습니다.",
+            "eventDate": "2026-12-18",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "president-g20-trip-20261210",
+            "issueTitle": "이 대통령, 13~19일 순방…미국 G20 참석 후 페루 방문",
+            "stage": "보도"
+          },
+          "title": "한미 정상회담, 핵잠·원자력 협의 가속화 논의",
+          "topicKey": "president-g20-trip-20261210",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "이재명 대통령과 트럼프 대통령이 현지시간 18일 약 2시간 동안 정상회담을 열고 핵추진잠수함과 조선 협력 등을 논의했습니다.",
+          "whyItMatters": "청와대는 내년 초 실무협의 진전을 기대한다고 밝혔습니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "7명이 병원으로 이송"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "7357c461b3d20ba0703bdce1698429239997ef9971db66a9ad3c2853d123ce97",
+          "id": "daejeon-motel-fire-20261219",
+          "keyFacts": {
+            "detail": "심정지 상태로 발견된 여성은 맥박을 되찾았으나 의식을 회복하지 못했다고 당국은 밝혔습니다.",
+            "result": "19일 오전 8시 28분 대전 대덕구 중리동 숙박시설에서 불이 나 7명이 병원으로 이송됐습니다."
+          },
+          "publishedAt": "2026-12-19T12:17:59+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/cms/2026/12/19/04/PCM20261219000004990_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-19T12:17:59+09:00",
+              "title": "대전 모텔서 전열기 발화 추정 불…의식불명 1명 등 7명 병원 이송(종합2보) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261219027752063",
+              "verifiedAt": "2026-12-20T20:58:39.200811+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261219027752063",
+          "score": 95.15,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 99,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "심정지 상태로 발견된 여성은 맥박을 되찾았으나 의식을 회복하지 못했다고 당국은 밝혔습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/cms/2026/12/19/04/PCM20261219000004990_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-19T12:17:59+09:00",
+              "title": "대전 모텔서 전열기 발화 추정 불…의식불명 1명 등 7명 병원 이송(종합2보) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261219027752063",
+              "verifiedAt": "2026-12-20T20:58:39.200811+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "19일 오전 8시 28분 대전 대덕구 중리동 숙박시설에서 불이 나 7명이 병원으로 이송됐습니다.",
+            "심정지 상태로 발견된 여성은 맥박을 되찾았으나 의식을 회복하지 못했다고 당국은 밝혔습니다."
+          ],
+          "timeline": {
+            "change": "19일 오전 8시 28분 대전 대덕구 중리동 숙박시설에서 불이 나 7명이 병원으로 이송됐습니다.",
+            "eventDate": "2026-12-19",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "daejeon-motel-fire-20261219",
+            "issueTitle": "대전 숙박시설 화재…7명 병원 이송",
+            "stage": "보도"
+          },
+          "title": "대전 숙박시설 화재…7명 병원 이송",
+          "topicKey": "daejeon-motel-fire-20261219",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "19일 오전 8시 28분 대전 대덕구 중리동 숙박시설에서 불이 나 7명이 병원으로 이송됐습니다.",
+          "whyItMatters": "심정지 상태로 발견된 여성은 맥박을 되찾았으나 의식을 회복하지 못했다고 당국은 밝혔습니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "2,500억 달러"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "923015bc204fd9a16dc4b457c9271fc23c93aa6894c0106aacbeda0088623c03",
+          "id": "india-canada-investment-20261219",
+          "keyFacts": {
+            "detail": "두 나라는 지난 12일 정상회담에서 포괄적경제동반자협정 협상을 타결했습니다.",
+            "result": "피유시 고얄 인도 상공부 장관은 18일 캐나다가 향후 15년 동안 2,500억 달러 규모의 외국인 직접 투자를 하기로 했다고 밝혔습니다."
+          },
+          "publishedAt": "2026-12-19T16:45:43+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/etc/inner/KR/2026/12/19/AKR20261219052400104_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-19T16:45:43+09:00",
+              "title": "인도 \"캐나다, 15년 동안 336조 투자 약속…일자리 창출 기대\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261219052400104",
+              "verifiedAt": "2026-12-20T20:58:39.167024+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261219052400104",
+          "score": 94.8,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 98,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "두 나라는 지난 12일 정상회담에서 포괄적경제동반자협정 협상을 타결했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/etc/inner/KR/2026/12/19/AKR20261219052400104_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-19T16:45:43+09:00",
+              "title": "인도 \"캐나다, 15년 동안 336조 투자 약속…일자리 창출 기대\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261219052400104",
+              "verifiedAt": "2026-12-20T20:58:39.167024+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "피유시 고얄 인도 상공부 장관은 18일 캐나다가 향후 15년 동안 2,500억 달러 규모의 외국인 직접 투자를 하기로 했다고 밝혔습니다.",
+            "두 나라는 지난 12일 정상회담에서 포괄적경제동반자협정 협상을 타결했습니다."
+          ],
+          "timeline": {
+            "change": "피유시 고얄 인도 상공부 장관은 18일 캐나다가 향후 15년 동안 2,500억 달러 규모의 외국인 직접 투자를 하기로 했다고 밝혔습니다.",
+            "eventDate": "2026-12-18",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Kolkata",
+            "issueId": "india-canada-investment-20261219",
+            "issueTitle": "인도 장관, 캐나다의 2,500억 달러 투자 약속 발표",
+            "stage": "보도"
+          },
+          "title": "인도 장관, 캐나다의 2,500억 달러 투자 약속 발표",
+          "topicKey": "india-canada-investment-20261219",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "피유시 고얄 인도 상공부 장관은 18일 캐나다가 향후 15년 동안 2,500억 달러 규모의 외국인 직접 투자를 하기로 했다고 밝혔습니다.",
+          "whyItMatters": "두 나라는 지난 12일 정상회담에서 포괄적경제동반자협정 협상을 타결했습니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "찬반 집회"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "ba5bc9eac5c2d2941878c3bb23f1d4da0c4a779499b2e9109d4cbf74eb3a4660",
+          "followUp": {
+            "delta": "19일 서울 도심 곳곳에서 대법원장 탄핵소추를 둘러싼 찬반 집회가 열렸습니다.",
+            "editionId": "2026-12-19-am",
+            "storyId": "yonsei-student-meeting-20261219"
+          },
+          "id": "cho-impeachment-rallies-20261219",
+          "keyFacts": {
+            "detail": "안국역과 시청역 등에서 탄핵에 반대하는 집회가 열렸고 탄핵을 찬성하는 단체들도 집회를 개최했습니다.",
+            "result": "19일 서울 도심 곳곳에서 대법원장 탄핵소추를 둘러싼 찬반 집회가 열렸습니다."
+          },
+          "publishedAt": "2026-12-19T17:56:25+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/etc/inner/KR/2026/12/19/AKR20261219054800004_03_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-19T17:56:25+09:00",
+              "title": "주말 도심 대법원장 탄핵 찬반집회 맞서…\"사법부 독립\"vs\"개혁\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261219054800004",
+              "verifiedAt": "2026-12-20T20:58:39.311632+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261219054800004",
+          "score": 94.45,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 97,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "안국역과 시청역 등에서 탄핵에 반대하는 집회가 열렸고 탄핵을 찬성하는 단체들도 집회를 개최했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/etc/inner/KR/2026/12/19/AKR20261219054800004_03_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-19T17:56:25+09:00",
+              "title": "주말 도심 대법원장 탄핵 찬반집회 맞서…\"사법부 독립\"vs\"개혁\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261219054800004",
+              "verifiedAt": "2026-12-20T20:58:39.311632+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "19일 서울 도심 곳곳에서 대법원장 탄핵소추를 둘러싼 찬반 집회가 열렸습니다.",
+            "안국역과 시청역 등에서 탄핵에 반대하는 집회가 열렸고 탄핵을 찬성하는 단체들도 집회를 개최했습니다."
+          ],
+          "timeline": {
+            "change": "19일 서울 도심 곳곳에서 대법원장 탄핵소추를 둘러싼 찬반 집회가 열렸습니다.",
+            "eventDate": "2026-12-19",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "cho-hee-dae-impeachment-2026",
+            "issueTitle": "조희대 대법원장 탄핵 추진",
+            "stage": "보도"
+          },
+          "title": "주말 서울 도심서 대법원장 탄핵 찬반 집회",
+          "topicKey": "cho-hee-dae-impeachment",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "19일 서울 도심 곳곳에서 대법원장 탄핵소추를 둘러싼 찬반 집회가 열렸습니다.",
+          "whyItMatters": "안국역과 시청역 등에서 탄핵에 반대하는 집회가 열렸고 탄핵을 찬성하는 단체들도 집회를 개최했습니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "사직서를 제출"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "be8aff5af339cacdcfcbecedfe5975019be015fa4473bd4f1b89e11e7dbd628e",
+          "id": "zaluzhnyi-resignation-20261219",
+          "keyFacts": {
+            "detail": "젤렌스키 대통령의 유력한 정치적 경쟁자로 꼽히는 인물의 향후 행보에 관심이 쏠립니다.",
+            "result": "발레리 잘루즈니 우크라이나 주영국 대사가 사직서를 제출했다고 외신들이 보도했습니다."
+          },
+          "publishedAt": "2026-12-19T18:39:00+09:00",
+          "relatedArticles": [
+            {
+              "kind": "news",
+              "language": "ko",
+              "name": "YTN",
+              "publishedAt": "2026-12-19T18:39:00+09:00",
+              "title": "'젤렌스키 정적' 잘루즈니 주영대사 사임...우크라 대선 출마 수순",
+              "url": "https://www.ytn.co.kr/_ln/0104_202612191839428171",
+              "verifiedAt": "2026-12-20T20:58:38.522029+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.ytn.co.kr/_ln/0104_202612191839428171",
+          "score": 94.1,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 96,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "젤렌스키 대통령의 유력한 정치적 경쟁자로 꼽히는 인물의 향후 행보에 관심이 쏠립니다.",
+          "sources": [
+            {
+              "kind": "news",
+              "language": "ko",
+              "name": "YTN",
+              "publishedAt": "2026-12-19T18:39:00+09:00",
+              "title": "'젤렌스키 정적' 잘루즈니 주영대사 사임...우크라 대선 출마 수순",
+              "url": "https://www.ytn.co.kr/_ln/0104_202612191839428171",
+              "verifiedAt": "2026-12-20T20:58:38.522029+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "발레리 잘루즈니 우크라이나 주영국 대사가 사직서를 제출했다고 외신들이 보도했습니다.",
+            "젤렌스키 대통령의 유력한 정치적 경쟁자로 꼽히는 인물의 향후 행보에 관심이 쏠립니다."
+          ],
+          "timeline": {
+            "change": "발레리 잘루즈니 우크라이나 주영국 대사가 사직서를 제출했다고 외신들이 보도했습니다.",
+            "eventDate": "2026-12-18",
+            "eventEndDate": null,
+            "eventTimezone": "Europe/London",
+            "issueId": "zaluzhnyi-resignation-20261219",
+            "issueTitle": "우크라이나 잘루즈니 주영 대사 사직서 제출 보도",
+            "stage": "보도"
+          },
+          "title": "우크라이나 잘루즈니 주영 대사 사직서 제출 보도",
+          "topicKey": "zaluzhnyi-resignation-20261219",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "발레리 잘루즈니 우크라이나 주영국 대사가 사직서를 제출했다고 외신들이 보도했습니다.",
+          "whyItMatters": "젤렌스키 대통령의 유력한 정치적 경쟁자로 꼽히는 인물의 향후 행보에 관심이 쏠립니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "성관계 의무가 존재하지 않는다는"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "e453f2aeebefb6acada3c5ec26bd6d7c904d19242737e6472387f0555a42dd1b",
+          "id": "france-marital-consent-20261219",
+          "keyFacts": {
+            "detail": "기존 공동생활 의무 조항을 근거로 성관계 거부에 이혼 책임을 묻던 해석을 명확히 바로잡았습니다.",
+            "result": "프랑스 의회가 부부 사이에 성관계 의무가 존재하지 않는다는 민법 개정안을 통과시켰습니다."
+          },
+          "publishedAt": "2026-12-19T15:38:00+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://flexible.img.hani.co.kr/flexible/normal/900/600/imgdb/original/2026/1219/20261219500540.webp",
+              "kind": "news",
+              "language": "ko",
+              "name": "한겨레",
+              "publishedAt": "2026-12-19T15:38:00+09:00",
+              "title": "프랑스, 부부간 성관계 의무 없앴다…민법 개정안 통과",
+              "url": "https://www.hani.co.kr/arti/international/europe/1292744.html",
+              "verifiedAt": "2026-12-20T20:58:38.975865+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.hani.co.kr/arti/international/europe/1292744.html",
+          "score": 93.75,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 95,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "기존 공동생활 의무 조항을 근거로 성관계 거부에 이혼 책임을 묻던 해석을 명확히 바로잡았습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://flexible.img.hani.co.kr/flexible/normal/900/600/imgdb/original/2026/1219/20261219500540.webp",
+              "kind": "news",
+              "language": "ko",
+              "name": "한겨레",
+              "publishedAt": "2026-12-19T15:38:00+09:00",
+              "title": "프랑스, 부부간 성관계 의무 없앴다…민법 개정안 통과",
+              "url": "https://www.hani.co.kr/arti/international/europe/1292744.html",
+              "verifiedAt": "2026-12-20T20:58:38.975865+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "프랑스 의회가 부부 사이에 성관계 의무가 존재하지 않는다는 민법 개정안을 통과시켰습니다.",
+            "기존 공동생활 의무 조항을 근거로 성관계 거부에 이혼 책임을 묻던 해석을 명확히 바로잡았습니다."
+          ],
+          "timeline": {
+            "change": "프랑스 의회가 부부 사이에 성관계 의무가 존재하지 않는다는 민법 개정안을 통과시켰습니다.",
+            "eventDate": "2026-12-17",
+            "eventEndDate": null,
+            "eventTimezone": "Europe/Paris",
+            "issueId": "france-marital-consent-20261219",
+            "issueTitle": "프랑스 의회, 부부간 성관계 의무 부정 명문화",
+            "stage": "보도"
+          },
+          "title": "프랑스 의회, 부부간 성관계 의무 부정 명문화",
+          "topicKey": "france-marital-consent-20261219",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "프랑스 의회가 부부 사이에 성관계 의무가 존재하지 않는다는 민법 개정안을 통과시켰습니다.",
+          "whyItMatters": "기존 공동생활 의무 조항을 근거로 성관계 거부에 이혼 책임을 묻던 해석을 명확히 바로잡았습니다."
+        },
+        {
+          "category": "외교",
+          "emphasis": [
+            "긴밀한 공조"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "372477f3ec4bd41ee2310c8f68483ee7c22ddedb043243fe44e7f9ec91ea15ce",
+          "id": "north-korea-envoy-us-20261219",
+          "keyFacts": {
+            "detail": "외교부는 양측이 한반도 정세에 관한 의견을 교환하고 긴밀한 공조를 유지하기로 했다고 밝혔습니다.",
+            "result": "정연두 외교부 외교전략정보본부장이 현지시간 18일 워싱턴에서 앨리슨 후커 미 국무부 정무차관을 만났습니다."
+          },
+          "publishedAt": "2026-12-19T18:40:00+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img.etoday.co.kr/pto_db/2026/12/20261219183926_2436136_1200_800.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "이투데이",
+              "publishedAt": "2026-12-19T18:40:00+09:00",
+              "title": "한미 정상회담 열린 날 북핵수석대표도 방미…대북 공조 점검",
+              "url": "https://www.etoday.co.kr/news/view/2662989",
+              "verifiedAt": "2026-12-20T20:58:39.308686+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.etoday.co.kr/news/view/2662989",
+          "score": 93.4,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 94,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "외교부는 양측이 한반도 정세에 관한 의견을 교환하고 긴밀한 공조를 유지하기로 했다고 밝혔습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img.etoday.co.kr/pto_db/2026/12/20261219183926_2436136_1200_800.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "이투데이",
+              "publishedAt": "2026-12-19T18:40:00+09:00",
+              "title": "한미 정상회담 열린 날 북핵수석대표도 방미…대북 공조 점검",
+              "url": "https://www.etoday.co.kr/news/view/2662989",
+              "verifiedAt": "2026-12-20T20:58:39.308686+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "정연두 외교부 외교전략정보본부장이 현지시간 18일 워싱턴에서 앨리슨 후커 미 국무부 정무차관을 만났습니다.",
+            "외교부는 양측이 한반도 정세에 관한 의견을 교환하고 긴밀한 공조를 유지하기로 했다고 밝혔습니다."
+          ],
+          "timeline": {
+            "change": "정연두 외교부 외교전략정보본부장이 현지시간 18일 워싱턴에서 앨리슨 후커 미 국무부 정무차관을 만났습니다.",
+            "eventDate": "2026-12-18",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "north-korea-envoy-us-20261219",
+            "issueTitle": "한미 북핵 수석 협의…대북 공조 점검",
+            "stage": "보도"
+          },
+          "title": "한미 북핵 수석 협의…대북 공조 점검",
+          "topicKey": "north-korea-envoy-us-20261219",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "정연두 외교부 외교전략정보본부장이 현지시간 18일 워싱턴에서 앨리슨 후커 미 국무부 정무차관을 만났습니다.",
+          "whyItMatters": "외교부는 양측이 한반도 정세에 관한 의견을 교환하고 긴밀한 공조를 유지하기로 했다고 밝혔습니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "제재 감면 가능성"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "d183ab8c8a9f7d9f8e7e1b5624f2f0d5cc58d68e7f54ca5952d4b9cc141aedca",
+          "id": "iran-hormuz-sanction-relief-20261219",
+          "keyFacts": {
+            "detail": "통항 제한 속 선박별 규정 위반 여부 등에 따라 조치가 달라질 수 있습니다.",
+            "result": "이란이 당국의 허가 없이 호르무즈 해협을 통과한 선박에 대한 제재 감면 가능성을 열어뒀습니다."
+          },
+          "publishedAt": "2026-12-19T06:22:54+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img1.newsis.com/2026/07/01/NISI20260701_0002175749_web.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "뉴시스",
+              "publishedAt": "2026-12-19T06:22:54+09:00",
+              "title": "이란, 호르무즈 '불법 통항' 선박에 제재 감면 시사",
+              "url": "https://www.newsis.com/view/NISX20261219_0003915793",
+              "verifiedAt": "2026-12-20T20:58:39.235444+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.newsis.com/view/NISX20261219_0003915793",
+          "score": 83.05,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 93,
+            "interest": 85,
+            "recency": 50,
+            "reliability": 95
+          },
+          "scoreReason": "통항 제한 속 선박별 규정 위반 여부 등에 따라 조치가 달라질 수 있습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img1.newsis.com/2026/07/01/NISI20260701_0002175749_web.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "뉴시스",
+              "publishedAt": "2026-12-19T06:22:54+09:00",
+              "title": "이란, 호르무즈 '불법 통항' 선박에 제재 감면 시사",
+              "url": "https://www.newsis.com/view/NISX20261219_0003915793",
+              "verifiedAt": "2026-12-20T20:58:39.235444+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "이란이 당국의 허가 없이 호르무즈 해협을 통과한 선박에 대한 제재 감면 가능성을 열어뒀습니다.",
+            "통항 제한 속 선박별 규정 위반 여부 등에 따라 조치가 달라질 수 있습니다."
+          ],
+          "timeline": {
+            "change": "이란이 당국의 허가 없이 호르무즈 해협을 통과한 선박에 대한 제재 감면 가능성을 열어뒀습니다.",
+            "eventDate": "2026-12-18",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Tehran",
+            "issueId": "iran-hormuz-sanction-relief-20261219",
+            "issueTitle": "이란, 호르무즈 해협 무허가 통항 선박 제재 감면 시사",
+            "stage": "보도"
+          },
+          "title": "이란, 호르무즈 해협 무허가 통항 선박 제재 감면 시사",
+          "topicKey": "iran-hormuz-sanction-relief-20261219",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "이란이 당국의 허가 없이 호르무즈 해협을 통과한 선박에 대한 제재 감면 가능성을 열어뒀습니다.",
+          "whyItMatters": "통항 제한 속 선박별 규정 위반 여부 등에 따라 조치가 달라질 수 있습니다."
+        }
+      ],
+      "timezone": "Asia/Seoul"
+    },
+    "recordedAt": "2026-12-20T20:59:10.389244+09:00",
+    "revision": 1
+  },
+  "newsInputSha256": "280e2b83d3e306fe5459437a3bca5dc5fe962f05467e3a4914dabd8c65e4e91e",
+  "opensAt": "2026-12-19T09:00:00+09:00",
+  "publicationMode": "single-run",
+  "scheduledFor": "2026-12-19T21:00:00+09:00",
+  "schemaVersion": 1,
+  "status": "finalized",
+  "timezone": "Asia/Seoul"
+}

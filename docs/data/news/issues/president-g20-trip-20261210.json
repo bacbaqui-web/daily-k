@@ -416,10 +416,63 @@
       "supersededBy": [],
       "title": "한미 정상, 마러라고서 네 번째 회담",
       "uncertainty": "후속 발표를 확인할 필요가 있습니다."
+    },
+    {
+      "briefingPath": "2026-12-19/pm.json",
+      "category": "외교",
+      "change": "이재명 대통령과 트럼프 대통령이 현지시간 18일 약 2시간 동안 정상회담을 열고 핵추진잠수함과 조선 협력 등을 논의했습니다.",
+      "correctionOf": null,
+      "coveredAt": "2026-12-20T20:58:39.312501+09:00",
+      "coveredOn": "2026-12-19",
+      "edition": "pm",
+      "editionDate": "2026-12-19",
+      "editionId": "2026-12-19-pm",
+      "eventAt": null,
+      "eventDate": "2026-12-18",
+      "eventEndDate": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "eventTimezone": "America/New_York",
+      "followUp": {
+        "delta": "이재명 대통령과 트럼프 대통령이 현지시간 18일 약 2시간 동안 정상회담을 열고 핵추진잠수함과 조선 협력 등을 논의했습니다.",
+        "editionId": "2026-12-19-am",
+        "storyId": "lee-trump-maralago-20261219"
+      },
+      "id": "2026-12-19-pm/lee-trump-maralago-result-20261219",
+      "keyFacts": {
+        "detail": "청와대는 내년 초 실무협의 진전을 기대한다고 밝혔습니다.",
+        "result": "이재명 대통령과 트럼프 대통령이 현지시간 18일 약 2시간 동안 정상회담을 열고 핵추진잠수함과 조선 협력 등을 논의했습니다."
+      },
+      "previous": {
+        "editionId": "2026-12-19-am",
+        "storyId": "lee-trump-maralago-20261219"
+      },
+      "publishedAt": "2026-12-19T15:21:46+09:00",
+      "sources": [
+        {
+          "imageUrl": "https://img1.yna.co.kr/photo/ap/2026/12/19/PAP20261219062101009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-19T15:21:46+09:00",
+          "title": "李대통령 핵잠·원자력 논의가속 당부…靑 \"내년초 실무협의 진전\"(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261219044800001",
+          "verifiedAt": "2026-12-20T20:58:39.280754+09:00"
+        }
+      ],
+      "stage": "보도",
+      "status": "보도",
+      "storyId": "lee-trump-maralago-result-20261219",
+      "summary": [
+        "이재명 대통령과 트럼프 대통령이 현지시간 18일 약 2시간 동안 정상회담을 열고 핵추진잠수함과 조선 협력 등을 논의했습니다.",
+        "청와대는 내년 초 실무협의 진전을 기대한다고 밝혔습니다."
+      ],
+      "supersededBy": [],
+      "title": "한미 정상회담, 핵잠·원자력 협의 가속화 논의",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다."
     }
   ],
   "id": "president-g20-trip-20261210",
   "schemaVersion": 1,
   "title": "이 대통령, 13~19일 순방…미국 G20 참석 후 페루 방문",
-  "updatedAt": "2026-12-19T21:08:59.772601+09:00"
+  "updatedAt": "2026-12-20T20:58:39.312501+09:00"
 }
