@@ -1,0 +1,582 @@
+{
+  "cutoffAt": "2026-12-20T09:00:00+09:00",
+  "date": "2026-12-20",
+  "edition": "am",
+  "events": [],
+  "finalizedAt": "2026-12-20T21:00:47.809116+09:00",
+  "generatedAt": "2026-12-20T21:00:18.839134+09:00",
+  "generationMode": "codex-cli",
+  "id": "2026-12-20-am",
+  "intro": "12월 20일 아침 주요 뉴스입니다.",
+  "keywords": [
+    "한국은행",
+    "이스라엘",
+    "앤트로픽",
+    "마이크론"
+  ],
+  "overview": [
+    "이재명 대통령이 한국은행에 지방 이전 정책 협조를 요구했습니다. 이스라엘에서는 네타냐후 전 총리가 반정부 집회에서 연설했습니다.",
+    "앤트로픽은 모델 복제 방지 조치를 발표했고 마이크론은 미국 내 HBM 패키징 공장을 추진합니다."
+  ],
+  "recordId": "2026-12-20-am",
+  "scheduledFor": "2026-12-20T09:00:00+09:00",
+  "schemaVersion": 1,
+  "stories": [
+    {
+      "category": "정치",
+      "emphasis": [
+        "정책 독립성"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "74915e5be095780bc3de6de2f871261a4044b5aa39af65f3e34e028653138e9d",
+      "fallbackNote": "직전 회차에 포함되지 않은 주요 소식입니다.",
+      "followUp": {
+        "delta": "이재명 대통령이 한국은행 본점 이전에 반발하는 임직원들에게 지방 이전 정책에 협조해 달라고 밝혔습니다.",
+        "editionId": "2026-12-17-pm",
+        "storyId": "bok-department-heads-relocation-20261217"
+      },
+      "id": "bok-president-relocation-20261220",
+      "keyFacts": {
+        "detail": "금리 결정 등 정책 독립성은 보장하겠지만 이전 정책의 예외 근거가 될 수 없다고 말했습니다.",
+        "result": "이재명 대통령이 한국은행 본점 이전에 반발하는 임직원들에게 지방 이전 정책에 협조해 달라고 밝혔습니다."
+      },
+      "publishedAt": "2026-12-19T05:47:32+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121802500001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-19T05:47:32+09:00",
+          "title": "李대통령,한은에 \"지방이전 협조해야…정책독립, 예외근거 아냐\" | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261219005200001",
+          "verifiedAt": "2026-12-20T21:00:18.804112+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261219005200001",
+      "score": 85.5,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 100,
+        "interest": 85,
+        "recency": 50,
+        "reliability": 95
+      },
+      "scoreReason": "금리 결정 등 정책 독립성은 보장하겠지만 이전 정책의 예외 근거가 될 수 없다고 말했습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/12/18/PYH2026121802500001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-19T05:47:32+09:00",
+          "title": "李대통령,한은에 \"지방이전 협조해야…정책독립, 예외근거 아냐\" | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261219005200001",
+          "verifiedAt": "2026-12-20T21:00:18.804112+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "이재명 대통령이 한국은행 본점 이전에 반발하는 임직원들에게 지방 이전 정책에 협조해 달라고 밝혔습니다.",
+        "금리 결정 등 정책 독립성은 보장하겠지만 이전 정책의 예외 근거가 될 수 없다고 말했습니다."
+      ],
+      "timeline": {
+        "change": "이재명 대통령이 한국은행 본점 이전에 반발하는 임직원들에게 지방 이전 정책에 협조해 달라고 밝혔습니다.",
+        "eventDate": "2026-12-18",
+        "eventEndDate": null,
+        "eventTimezone": "America/New_York",
+        "issueId": "bok-relocation-opposition-20261216",
+        "issueTitle": "한은 총재, 본점 이전에 반대",
+        "stage": "보도"
+      },
+      "title": "이 대통령, 한국은행에 지방 이전 협조 요구",
+      "topicKey": "bok-relocation-opposition-20261216",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "이재명 대통령이 한국은행 본점 이전에 반발하는 임직원들에게 지방 이전 정책에 협조해 달라고 밝혔습니다.",
+      "whyItMatters": "금리 결정 등 정책 독립성은 보장하겠지만 이전 정책의 예외 근거가 될 수 없다고 말했습니다."
+    },
+    {
+      "category": "국제",
+      "emphasis": [
+        "화상 연설"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "40b4e05ab8ab26a9a0630c0b92504c59ff4914112bece948ce8e6884bff78091",
+      "followUp": {
+        "delta": "베냐민 네타냐후 전 이스라엘 총리가 현지시간 19일 텔아비브 반정부 집회에서 화상 연설을 했습니다.",
+        "editionId": "2026-12-11-am",
+        "storyId": "eisenkot-government-20261211"
+      },
+      "id": "netanyahu-opposition-protest-20261220",
+      "keyFacts": {
+        "detail": "아이젠코트 정부에 맞서겠다는 입장을 밝혔고 수천 명이 집회에 모였습니다.",
+        "result": "베냐민 네타냐후 전 이스라엘 총리가 현지시간 19일 텔아비브 반정부 집회에서 화상 연설을 했습니다."
+      },
+      "publishedAt": "2026-12-20T05:10:45+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img1.yna.co.kr/etc/inner/KR/2026/12/20/AKR20261220002900079_01_i_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-20T05:10:45+09:00",
+          "title": "네타냐후, 우파 반정부 시위 화상 연설…\"현정부와 계속 싸울 것\" | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261220002900079",
+          "verifiedAt": "2026-12-20T21:00:18.701655+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261220002900079",
+      "score": 95.15,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 99,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "아이젠코트 정부에 맞서겠다는 입장을 밝혔고 수천 명이 집회에 모였습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img1.yna.co.kr/etc/inner/KR/2026/12/20/AKR20261220002900079_01_i_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-20T05:10:45+09:00",
+          "title": "네타냐후, 우파 반정부 시위 화상 연설…\"현정부와 계속 싸울 것\" | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261220002900079",
+          "verifiedAt": "2026-12-20T21:00:18.701655+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "베냐민 네타냐후 전 이스라엘 총리가 현지시간 19일 텔아비브 반정부 집회에서 화상 연설을 했습니다.",
+        "아이젠코트 정부에 맞서겠다는 입장을 밝혔고 수천 명이 집회에 모였습니다."
+      ],
+      "timeline": {
+        "change": "베냐민 네타냐후 전 이스라엘 총리가 현지시간 19일 텔아비브 반정부 집회에서 화상 연설을 했습니다.",
+        "eventDate": "2026-12-19",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Jerusalem",
+        "issueId": "israel-eisenkot-coalition",
+        "issueTitle": "아이젠코트, 이스라엘 소수정부 구성 통보",
+        "stage": "보도"
+      },
+      "title": "네타냐후 전 총리, 반정부 시위에서 화상 연설",
+      "topicKey": "israel-eisenkot-coalition",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "베냐민 네타냐후 전 이스라엘 총리가 현지시간 19일 텔아비브 반정부 집회에서 화상 연설을 했습니다.",
+      "whyItMatters": "아이젠코트 정부에 맞서겠다는 입장을 밝혔고 수천 명이 집회에 모였습니다."
+    },
+    {
+      "category": "과학기술",
+      "emphasis": [
+        "사전학습 관련 연구"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "3b730c4748ecb1bbc1d24749a2f86193143ee3fc1a6d06eab27f9cd2cefa51d8",
+      "id": "anthropic-research-restriction-20261220",
+      "keyFacts": {
+        "detail": "중국의 모델 복제를 막는 것이 목적이라고 밝혔습니다.",
+        "result": "앤트로픽이 현지시간 19일 클로드 오퍼스 차기 모델부터 대형언어모델 사전학습 관련 연구를 차단한다고 발표했습니다."
+      },
+      "publishedAt": "2026-12-20T05:42:47+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img1.yna.co.kr/photo/reuters/2026/12/11/PRU20261211048801009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-20T05:42:47+09:00",
+          "title": "中 AI 베끼기에 칼빼든 앤트로픽…\"기술격차 불과 6∼12개월\" | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261220003100091",
+          "verifiedAt": "2026-12-20T21:00:18.804717+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261220003100091",
+      "score": 94.8,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 98,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "중국의 모델 복제를 막는 것이 목적이라고 밝혔습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img1.yna.co.kr/photo/reuters/2026/12/11/PRU20261211048801009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-20T05:42:47+09:00",
+          "title": "中 AI 베끼기에 칼빼든 앤트로픽…\"기술격차 불과 6∼12개월\" | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261220003100091",
+          "verifiedAt": "2026-12-20T21:00:18.804717+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "앤트로픽이 현지시간 19일 클로드 오퍼스 차기 모델부터 대형언어모델 사전학습 관련 연구를 차단한다고 발표했습니다.",
+        "중국의 모델 복제를 막는 것이 목적이라고 밝혔습니다."
+      ],
+      "timeline": {
+        "change": "앤트로픽이 현지시간 19일 클로드 오퍼스 차기 모델부터 대형언어모델 사전학습 관련 연구를 차단한다고 발표했습니다.",
+        "eventDate": "2026-12-19",
+        "eventEndDate": null,
+        "eventTimezone": "America/Los_Angeles",
+        "issueId": "anthropic-research-restriction-20261220",
+        "issueTitle": "앤트로픽, 모델 복제 방지 위해 사전학습 연구 제한",
+        "stage": "보도"
+      },
+      "title": "앤트로픽, 모델 복제 방지 위해 사전학습 연구 제한",
+      "topicKey": "anthropic-research-restriction-20261220",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "앤트로픽이 현지시간 19일 클로드 오퍼스 차기 모델부터 대형언어모델 사전학습 관련 연구를 차단한다고 발표했습니다.",
+      "whyItMatters": "중국의 모델 복제를 막는 것이 목적이라고 밝혔습니다."
+    },
+    {
+      "category": "산업",
+      "emphasis": [
+        "250억 달러"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "892d305ce5c056667559d431771635af14463819ff6da5e53cefe0134ba935ab",
+      "fallbackNote": "직전 회차에 포함되지 않은 주요 소식입니다.",
+      "id": "micron-hbm-packaging-20261220",
+      "keyFacts": {
+        "detail": "회사 측은 시설이 완공되면 총 1만 8천 개의 일자리가 생길 것으로 전망했습니다.",
+        "result": "마이크론이 미국 뉴욕주에 250억 달러 규모의 고대역폭메모리 첨단 패키징 시설을 건설할 계획입니다."
+      },
+      "publishedAt": "2026-12-18T04:25:00+09:00",
+      "relatedArticles": [
+        {
+          "kind": "news",
+          "language": "ko",
+          "name": "SBS Biz",
+          "publishedAt": "2026-12-18T04:25:00+09:00",
+          "title": "마이크론, 미국에 첫 HBM 패키징 공장 추진",
+          "url": "https://biz.sbs.co.kr/amp/article/20000353574",
+          "verifiedAt": "2026-12-20T21:00:17.804303+09:00"
+        }
+      ],
+      "representativeUrl": "https://biz.sbs.co.kr/amp/article/20000353574",
+      "score": 79.45,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 97,
+        "interest": 85,
+        "recency": 25,
+        "reliability": 95
+      },
+      "scoreReason": "회사 측은 시설이 완공되면 총 1만 8천 개의 일자리가 생길 것으로 전망했습니다.",
+      "sources": [
+        {
+          "kind": "news",
+          "language": "ko",
+          "name": "SBS Biz",
+          "publishedAt": "2026-12-18T04:25:00+09:00",
+          "title": "마이크론, 미국에 첫 HBM 패키징 공장 추진",
+          "url": "https://biz.sbs.co.kr/amp/article/20000353574",
+          "verifiedAt": "2026-12-20T21:00:17.804303+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "마이크론이 미국 뉴욕주에 250억 달러 규모의 고대역폭메모리 첨단 패키징 시설을 건설할 계획입니다.",
+        "회사 측은 시설이 완공되면 총 1만 8천 개의 일자리가 생길 것으로 전망했습니다."
+      ],
+      "timeline": {
+        "change": "마이크론이 미국 뉴욕주에 250억 달러 규모의 고대역폭메모리 첨단 패키징 시설을 건설할 계획입니다.",
+        "eventDate": "2026-12-17",
+        "eventEndDate": null,
+        "eventTimezone": "America/New_York",
+        "issueId": "micron-hbm-packaging-20261220",
+        "issueTitle": "마이크론, 미국에 첫 HBM 패키징 공장 추진",
+        "stage": "보도"
+      },
+      "title": "마이크론, 미국에 첫 HBM 패키징 공장 추진",
+      "topicKey": "micron-hbm-packaging-20261220",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "마이크론이 미국 뉴욕주에 250억 달러 규모의 고대역폭메모리 첨단 패키징 시설을 건설할 계획입니다.",
+      "whyItMatters": "회사 측은 시설이 완공되면 총 1만 8천 개의 일자리가 생길 것으로 전망했습니다."
+    },
+    {
+      "category": "외교",
+      "emphasis": [
+        "안보 관련 3문서"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "5c184f1e8bba9975aad594875a93c4b9a4fb8d7efe139f4b7081b0692cea15f2",
+      "id": "us-japan-security-documents-20261220",
+      "keyFacts": {
+        "detail": "일본의 방위능력 강화가 인도태평양 지역과 미일동맹에 긍정적이라고 평가했습니다.",
+        "result": "미국 국무부는 현지시간 19일 일본의 안보 관련 3문서 개정안을 환영한다고 발표했습니다."
+      },
+      "publishedAt": "2026-12-20T07:10:23+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img1.newsis.com/2026/12/15/NISI20261215_0001822373_web.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "뉴시스",
+          "publishedAt": "2026-12-20T07:10:23+09:00",
+          "title": "美국무부 \"日안보3문서 개정, 미일 동맹 강화…긍정적 진전\"",
+          "url": "https://www.newsis.com/view/NISX20261220_0003916124",
+          "verifiedAt": "2026-12-20T21:00:18.394972+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.newsis.com/view/NISX20261220_0003916124",
+      "score": 94.1,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 96,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "일본의 방위능력 강화가 인도태평양 지역과 미일동맹에 긍정적이라고 평가했습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img1.newsis.com/2026/12/15/NISI20261215_0001822373_web.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "뉴시스",
+          "publishedAt": "2026-12-20T07:10:23+09:00",
+          "title": "美국무부 \"日안보3문서 개정, 미일 동맹 강화…긍정적 진전\"",
+          "url": "https://www.newsis.com/view/NISX20261220_0003916124",
+          "verifiedAt": "2026-12-20T21:00:18.394972+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "미국 국무부는 현지시간 19일 일본의 안보 관련 3문서 개정안을 환영한다고 발표했습니다.",
+        "일본의 방위능력 강화가 인도태평양 지역과 미일동맹에 긍정적이라고 평가했습니다."
+      ],
+      "timeline": {
+        "change": "미국 국무부는 현지시간 19일 일본의 안보 관련 3문서 개정안을 환영한다고 발표했습니다.",
+        "eventDate": "2026-12-19",
+        "eventEndDate": null,
+        "eventTimezone": "America/New_York",
+        "issueId": "us-japan-security-documents-20261220",
+        "issueTitle": "미 국무부, 일본 안보 3문서 개정 환영",
+        "stage": "보도"
+      },
+      "title": "미 국무부, 일본 안보 3문서 개정 환영",
+      "topicKey": "us-japan-security-documents-20261220",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "미국 국무부는 현지시간 19일 일본의 안보 관련 3문서 개정안을 환영한다고 발표했습니다.",
+      "whyItMatters": "일본의 방위능력 강화가 인도태평양 지역과 미일동맹에 긍정적이라고 평가했습니다."
+    },
+    {
+      "category": "과학기술",
+      "emphasis": [
+        "900여 명"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "391a443ce76fd478cccd8cd2787f41612c8fbc4b207462191fd301cfe858073e",
+      "id": "un-ai-governance-20261220",
+      "keyFacts": {
+        "detail": "차지훈 주유엔대사가 공동의장으로 AI 격차와 안전 규범 관련 논의를 주재했습니다.",
+        "result": "주유엔 한국대표부는 내년 5월 AI 거버넌스 글로벌 대화를 준비하는 첫 비공식 협의에 900여 명이 참여했다고 밝혔습니다."
+      },
+      "publishedAt": "2026-12-20T05:07:26+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img3.yna.co.kr/etc/inner/KR/2026/12/20/AKR20261220002800072_01_i_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-20T05:07:26+09:00",
+          "title": "유엔 AI 거버넌스 논의에 세계 각계 900여명 참여…韓 공동의장 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261220002800072",
+          "verifiedAt": "2026-12-20T21:00:18.744836+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261220002800072",
+      "score": 93.75,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 95,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "차지훈 주유엔대사가 공동의장으로 AI 격차와 안전 규범 관련 논의를 주재했습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img3.yna.co.kr/etc/inner/KR/2026/12/20/AKR20261220002800072_01_i_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-20T05:07:26+09:00",
+          "title": "유엔 AI 거버넌스 논의에 세계 각계 900여명 참여…韓 공동의장 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261220002800072",
+          "verifiedAt": "2026-12-20T21:00:18.744836+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "주유엔 한국대표부는 내년 5월 AI 거버넌스 글로벌 대화를 준비하는 첫 비공식 협의에 900여 명이 참여했다고 밝혔습니다.",
+        "차지훈 주유엔대사가 공동의장으로 AI 격차와 안전 규범 관련 논의를 주재했습니다."
+      ],
+      "timeline": {
+        "change": "주유엔 한국대표부는 내년 5월 AI 거버넌스 글로벌 대화를 준비하는 첫 비공식 협의에 900여 명이 참여했다고 밝혔습니다.",
+        "eventDate": "2026-12-17",
+        "eventEndDate": null,
+        "eventTimezone": "America/New_York",
+        "issueId": "un-ai-governance-20261220",
+        "issueTitle": "유엔 AI 거버넌스 준비 협의에 900여 명 참여",
+        "stage": "보도"
+      },
+      "title": "유엔 AI 거버넌스 준비 협의에 900여 명 참여",
+      "topicKey": "un-ai-governance-20261220",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "주유엔 한국대표부는 내년 5월 AI 거버넌스 글로벌 대화를 준비하는 첫 비공식 협의에 900여 명이 참여했다고 밝혔습니다.",
+      "whyItMatters": "차지훈 주유엔대사가 공동의장으로 AI 격차와 안전 규범 관련 논의를 주재했습니다."
+    },
+    {
+      "category": "국제",
+      "emphasis": [
+        "체포됐다고"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "0eb866c124ac6655911f738e3bd155450c6fd7c20793ccb19b4ed1a59c38f63c",
+      "fallbackNote": "직전 회차에 포함되지 않은 주요 소식입니다.",
+      "id": "berlin-christmas-plot-20261220",
+      "keyFacts": {
+        "detail": "현지시간 19일 전해진 수사 소식입니다.",
+        "result": "독일 언론은 베를린 등지의 성탄마켓을 공격하려 했다는 의심을 받는 이슬람국가 추종자가 체포됐다고 보도했습니다."
+      },
+      "publishedAt": "2026-12-19T23:35:36+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img8.yna.co.kr/photo/reuters/2026/11/24/PRU20261124053901009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-19T23:35:36+09:00",
+          "title": "베를린 성탄마켓 테러 모의 IS 추종자 체포 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261219061700082",
+          "verifiedAt": "2026-12-20T21:00:18.703052+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261219061700082",
+      "score": 89.8,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 94,
+        "interest": 85,
+        "recency": 82,
+        "reliability": 95
+      },
+      "scoreReason": "현지시간 19일 전해진 수사 소식입니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img8.yna.co.kr/photo/reuters/2026/11/24/PRU20261124053901009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-19T23:35:36+09:00",
+          "title": "베를린 성탄마켓 테러 모의 IS 추종자 체포 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261219061700082",
+          "verifiedAt": "2026-12-20T21:00:18.703052+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "독일 언론은 베를린 등지의 성탄마켓을 공격하려 했다는 의심을 받는 이슬람국가 추종자가 체포됐다고 보도했습니다.",
+        "현지시간 19일 전해진 수사 소식입니다."
+      ],
+      "timeline": {
+        "change": "독일 언론은 베를린 등지의 성탄마켓을 공격하려 했다는 의심을 받는 이슬람국가 추종자가 체포됐다고 보도했습니다.",
+        "eventDate": "2026-12-19",
+        "eventEndDate": null,
+        "eventTimezone": "Europe/Berlin",
+        "issueId": "berlin-christmas-plot-20261220",
+        "issueTitle": "독일, 성탄마켓 공격 모의 혐의 IS 추종자 체포",
+        "stage": "보도"
+      },
+      "title": "독일, 성탄마켓 공격 모의 혐의 IS 추종자 체포",
+      "topicKey": "berlin-christmas-plot-20261220",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "독일 언론은 베를린 등지의 성탄마켓을 공격하려 했다는 의심을 받는 이슬람국가 추종자가 체포됐다고 보도했습니다.",
+      "whyItMatters": "현지시간 19일 전해진 수사 소식입니다."
+    },
+    {
+      "category": "사회",
+      "emphasis": [
+        "주민 43명"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "d98fbc3bf98d0288f9eb48092a5535cb408b6a9319459c20576edcf50c34b160",
+      "id": "seodaemun-apartment-fire-20261220",
+      "keyFacts": {
+        "detail": "화재로 주민 43명이 대피했습니다.",
+        "result": "20일 오전 3시 14분 서울 서대문구 천연동 아파트 3층에서 불이 났습니다."
+      },
+      "publishedAt": "2026-12-20T06:08:58+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img7.yna.co.kr/etc/inner/KR/2026/12/20/AKR20261220004100004_01_i_P4.gif",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-20T06:08:58+09:00",
+          "title": "한밤 서울 서대문구 아파트서 불…주민 43명 대피 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261220004100004",
+          "verifiedAt": "2026-12-20T21:00:18.838227+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261220004100004",
+      "score": 93.05,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 93,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "화재로 주민 43명이 대피했습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img7.yna.co.kr/etc/inner/KR/2026/12/20/AKR20261220004100004_01_i_P4.gif",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-20T06:08:58+09:00",
+          "title": "한밤 서울 서대문구 아파트서 불…주민 43명 대피 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261220004100004",
+          "verifiedAt": "2026-12-20T21:00:18.838227+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "20일 오전 3시 14분 서울 서대문구 천연동 아파트 3층에서 불이 났습니다.",
+        "화재로 주민 43명이 대피했습니다."
+      ],
+      "timeline": {
+        "change": "20일 오전 3시 14분 서울 서대문구 천연동 아파트 3층에서 불이 났습니다.",
+        "eventDate": "2026-12-20",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "seodaemun-apartment-fire-20261220",
+        "issueTitle": "서울 서대문구 아파트 화재, 43명 대피",
+        "stage": "보도"
+      },
+      "title": "서울 서대문구 아파트 화재, 43명 대피",
+      "topicKey": "seodaemun-apartment-fire-20261220",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "20일 오전 3시 14분 서울 서대문구 천연동 아파트 3층에서 불이 났습니다.",
+      "whyItMatters": "화재로 주민 43명이 대피했습니다."
+    }
+  ],
+  "timezone": "Asia/Seoul"
+}
