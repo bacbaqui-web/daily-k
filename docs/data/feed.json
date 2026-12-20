@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-20",
-  "collectedAt": "2026-12-20T14:48:51.566057+00:00",
+  "collectedAt": "2026-12-20T14:49:47.497836+00:00",
   "windowEnd": "2026-12-20T23:48:51.114156+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -3869,6 +3869,69 @@
       "sourceTitlesFetchedAt": "2026-12-20T07:32:19.663126+00:00",
       "collectedAt": "2026-12-20T16:32:19.663144+09:00",
       "firstPublishedAt": "2026-12-20T07:32:19.830070+00:00"
+    },
+    {
+      "id": "aagag-1678667-0",
+      "url": "https://aagag.com/issue/?idx=1678667",
+      "source": "애객",
+      "title": "그건 고양이가 아니야!",
+      "publishedAt": "2026-12-20T23:43:20+09:00",
+      "content": [
+        {
+          "type": "video",
+          "src": "https://i.aagag.com/LBgkv.mp4",
+          "poster": ""
+        }
+      ],
+      "images": [],
+      "videos": [
+        {
+          "src": "https://i.aagag.com/LBgkv.mp4",
+          "poster": "",
+          "type": "video/mp4"
+        }
+      ],
+      "excerpt": "",
+      "reportedCommentCount": 4,
+      "commentsPartial": false,
+      "kCount": 15,
+      "commentCount": 4,
+      "laughingComments": 4,
+      "score": 15,
+      "kPerComment": 3.75,
+      "portalLinks": [],
+      "comments": [
+        {
+          "id": "9133994",
+          "text": "ㅋㅋㅋㅋ 진짜 잘만들었네"
+        },
+        {
+          "id": "9133996",
+          "text": "정말 화난것 같은뎅?ㅋㅋㅋ"
+        },
+        {
+          "id": "9134000",
+          "text": "애들이 경끼를 하네 ㅋㅋㅋㅋㅋ"
+        },
+        {
+          "id": "9134004",
+          "text": "ㅋㅋㅋ 정작 건드리지도 못해"
+        }
+      ],
+      "commentsFetchedAt": "2026-12-20T23:49:39.680310+09:00",
+      "sourceTitles": [
+        "그건 고양이가 아니야!",
+        "그건 단또가 아니야.mp4",
+        "엉성하게 생긴놈이 우리 밥을 먹고 있어!!!",
+        "고양이 인형에 깜놀한 고양이 ㅋㅋㅋ",
+        "그건 단또가 아니야.mp4",
+        "고양이 키우는집에 고양이 인형 놔두기"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 6,
+      "sourceTitlesFetchedAt": "2026-12-20T14:49:47.420749+00:00",
+      "collectedAt": "2026-12-20T23:49:47.420764+09:00",
+      "firstPublishedAt": "2026-12-20T14:49:47.541094+00:00"
     },
     {
       "id": "aagag-401784-0",
@@ -7914,7 +7977,7 @@
     }
   ],
   "partialCommentPosts": 8,
-  "candidateCount": 0,
+  "candidateCount": 22,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
