@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-21",
-  "collectedAt": "2026-12-21T04:42:50.575060+00:00",
+  "collectedAt": "2026-12-21T04:45:32.689102+00:00",
   "windowEnd": "2026-12-21T13:42:50.224903+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -7637,7 +7637,7 @@
     }
   ],
   "partialCommentPosts": 7,
-  "candidateCount": 0,
+  "candidateCount": 22,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
@@ -7664,6 +7664,65 @@
   },
   "mode": "snapshot",
   "comicPosts": [
+    {
+      "id": "aagag-1678776-0",
+      "url": "https://aagag.com/issue/?idx=1678776",
+      "source": "애객",
+      "title": "모든지 큰 여사친",
+      "publishedAt": "2026-12-21T13:33:03+09:00",
+      "content": [
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/KxqsD.webp",
+          "alt": ""
+        }
+      ],
+      "images": [
+        "https://i.aagag.com/o/KxqsD.webp"
+      ],
+      "videos": [],
+      "excerpt": "",
+      "reportedCommentCount": 4,
+      "commentsPartial": false,
+      "kCount": 0,
+      "commentCount": 4,
+      "laughingComments": 0,
+      "score": 0,
+      "kPerComment": 0.0,
+      "portalLinks": [],
+      "comments": [
+        {
+          "id": "9136230",
+          "text": "너무 싱나!!!"
+        },
+        {
+          "id": "9136232",
+          "text": "입큰거 빼먹은거보니 작가가 꼴알못이구만"
+        },
+        {
+          "id": "9136250",
+          "text": "음.. 언냐.. 동굴일까?"
+        },
+        {
+          "id": "9136259",
+          "text": "그리고 필요했던 큰 고추"
+        }
+      ],
+      "commentsFetchedAt": "2026-12-21T13:45:26.136050+09:00",
+      "sourceTitles": [
+        "모든지 큰 여사친",
+        "모든게 큰 여친",
+        "뭐든지 큰 여사친",
+        "뭐든지 큰 여사친",
+        "보이시 소꿉친구와 피크닉 온 manhwa",
+        "큼지막하고 보이시한 소꿉친구와 피크닉.manhwa"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 6,
+      "sourceTitlesFetchedAt": "2026-12-21T04:45:32.598689+00:00",
+      "collectedAt": "2026-12-21T13:45:32.598706+09:00",
+      "firstPublishedAt": "2026-12-21T04:45:32.733359+00:00"
+    },
     {
       "id": "aagag-1678766-0",
       "url": "https://aagag.com/issue/?idx=1678766",
