@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-21",
-  "collectedAt": "2026-12-21T13:45:02.751204+00:00",
+  "collectedAt": "2026-12-21T13:45:52.748296+00:00",
   "windowEnd": "2026-12-21T22:45:02.285105+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -8382,7 +8382,7 @@
     }
   ],
   "partialCommentPosts": 4,
-  "candidateCount": 0,
+  "candidateCount": 22,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
@@ -8409,6 +8409,77 @@
   },
   "mode": "snapshot",
   "comicPosts": [
+    {
+      "id": "aagag-1678923-0",
+      "url": "https://aagag.com/issue/?idx=1678923",
+      "source": "애객",
+      "title": "존엄성을 짖밟는 만화",
+      "publishedAt": "2026-12-21T22:32:09+09:00",
+      "content": [
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/KkpRV.webp",
+          "alt": ""
+        },
+        {
+          "type": "text",
+          "text": "왈왈 멍멍, 핥핥핥핥핥"
+        }
+      ],
+      "images": [
+        "https://i.aagag.com/o/KkpRV.webp"
+      ],
+      "videos": [],
+      "excerpt": "왈왈 멍멍, 핥핥핥핥핥",
+      "reportedCommentCount": 5,
+      "commentsPartial": false,
+      "kCount": 0,
+      "commentCount": 5,
+      "laughingComments": 0,
+      "score": 0,
+      "kPerComment": 0.0,
+      "portalLinks": [],
+      "comments": [
+        {
+          "id": "9138568",
+          "text": "저거 안줘도 짖을 수 있음"
+        },
+        {
+          "id": "9138584",
+          "text": "핥을수도 있음"
+        },
+        {
+          "id": "9138587",
+          "text": "하 군침돈다"
+        },
+        {
+          "id": "9138571",
+          "text": "캐릭터 이름 : 우키나미 유즈하 출신 : 젠레스 존 제로 핥핥"
+        },
+        {
+          "id": "9138585",
+          "text": "육성으로 멍 했네"
+        }
+      ],
+      "commentsFetchedAt": "2026-12-21T22:45:42.894172+09:00",
+      "sourceTitles": [
+        "존엄성을 짖밟는 만화",
+        "존엄성을 짖밟는 만화",
+        "어른의 존엄성을 짖밟는 땅꼬마",
+        "갖고싶어? 멍멍 해봐",
+        "갖고싶어? 멍멍 해봐~",
+        "아무리 세상이 망했다지만 이런 인간의 존엄이 무너지는 일은..",
+        "가지고 싶어? 멍멍 해봐~.",
+        "젠레스)갖고싶어? 멍멍 해봐~",
+        "개처럼 짖어봐",
+        "[젠레스]크르르... 멍멍!! 왈왈왈!"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 10,
+      "sourceTitlesFetchedAt": "2026-12-21T13:45:52.674620+00:00",
+      "collectedAt": "2026-12-21T22:45:52.674637+09:00",
+      "firstPublishedAt": "2026-12-21T13:45:53.037569+00:00"
+    },
     {
       "id": "aagag-1646534-0",
       "url": "https://aagag.com/issue/?idx=1646534",
