@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-21",
-  "collectedAt": "2026-12-21T04:25:47.327569+00:00",
+  "collectedAt": "2026-12-21T04:26:56.686672+00:00",
   "windowEnd": "2026-12-21T13:25:46.923106+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -7091,6 +7091,71 @@
       "firstPublishedAt": "2026-12-20T10:24:54.733516+00:00"
     },
     {
+      "id": "aagag-1678773-0",
+      "url": "https://aagag.com/issue/?idx=1678773",
+      "source": "애객",
+      "title": "이채영 천국의계단",
+      "publishedAt": "2026-12-21T13:19:02+09:00",
+      "content": [
+        {
+          "type": "video",
+          "src": "https://i.aagag.com/LBdTS.mp4",
+          "poster": ""
+        }
+      ],
+      "images": [],
+      "videos": [
+        {
+          "src": "https://i.aagag.com/LBdTS.mp4",
+          "poster": "",
+          "type": "video/mp4"
+        }
+      ],
+      "excerpt": "",
+      "reportedCommentCount": 5,
+      "commentsPartial": false,
+      "kCount": 0,
+      "commentCount": 5,
+      "laughingComments": 0,
+      "score": 0,
+      "kPerComment": 0.0,
+      "portalLinks": [],
+      "comments": [
+        {
+          "id": "9136151",
+          "text": "이거 틀어놓고 자야겠다"
+        },
+        {
+          "id": "9136152",
+          "text": "와 채영씨 천계 30분타네 ㄷㄷ;;"
+        },
+        {
+          "id": "9136154",
+          "text": "어머니~"
+        },
+        {
+          "id": "9136157",
+          "text": "천국의계단도 2칸씩 하는거였어????"
+        },
+        {
+          "id": "9136169",
+          "text": "2칸씩 하면 허벅지 불타오를텐데 ㄷㄷ"
+        }
+      ],
+      "commentsFetchedAt": "2026-12-21T13:26:44.638305+09:00",
+      "sourceTitles": [
+        "ㅇㅎ 이채영  천국의 계단",
+        "ㅇㅎ 이채영 누나 천국의 계단",
+        "ㅇㅎ 이채영 누나 천국의 계단",
+        "이채영 천국의계단"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 4,
+      "sourceTitlesFetchedAt": "2026-12-21T04:26:56.603921+00:00",
+      "collectedAt": "2026-12-21T13:26:56.603937+09:00",
+      "firstPublishedAt": "2026-12-21T04:26:56.922037+00:00"
+    },
+    {
       "id": "aagag-1678577-0",
       "url": "https://aagag.com/issue/?idx=1678577",
       "source": "애객",
@@ -7572,7 +7637,7 @@
     }
   ],
   "partialCommentPosts": 7,
-  "candidateCount": 0,
+  "candidateCount": 22,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
