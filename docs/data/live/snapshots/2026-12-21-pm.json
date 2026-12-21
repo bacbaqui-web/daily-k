@@ -1,0 +1,603 @@
+{
+  "activatedAt": "2026-10-09T12:20:40.979182+09:00",
+  "channel": "news",
+  "checks": [],
+  "empty": false,
+  "finalizedAt": "2026-12-21T21:06:43.694459+09:00",
+  "id": "2026-12-21-pm",
+  "items": [],
+  "news": {
+    "brief": {
+      "cutoffAt": "2026-12-21T21:00:00+09:00",
+      "date": "2026-12-21",
+      "edition": "pm",
+      "events": [],
+      "generatedAt": "2026-12-21T21:06:07.309800+09:00",
+      "generationMode": "codex-cli",
+      "id": "2026-12-21-pm",
+      "intro": "12월 21일 저녁 주요 뉴스입니다.",
+      "keywords": [
+        "수출",
+        "반도체",
+        "법관대표회의",
+        "전기요금"
+      ],
+      "overview": [
+        "12월 중순까지의 수출이 같은 기간 기준 역대 최대치를 기록했고, 미국 상원은 대중 반도체 수출 통제를 강화하는 법안을 처리했습니다.",
+        "전국법관대표회의와 조작기소 의혹 특검의 출범 소식, 내년 첫 분기 전기요금 동결도 확인됐습니다."
+      ],
+      "schemaVersion": 1,
+      "stories": [
+        {
+          "category": "경제",
+          "emphasis": [
+            "83.5% 증가"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "18afd3b63180c3c0c56fc58150877f2cb57f13897ca5dc230fac786312a12ef7",
+          "followUp": {
+            "delta": "관세청 잠정 집계에 따르면 12월 1~20일 수출액은 788억5800만 달러로 전년 같은 기간보다 83.5% 증가했습니다.",
+            "editionId": "2026-12-11-pm",
+            "storyId": "december-early-exports-20261211"
+          },
+          "id": "december-twenty-day-exports-20261221",
+          "keyFacts": {
+            "detail": "반도체 수출이 약 393억 달러에 달해 전체 수출의 절반 가까이를 차지했습니다.",
+            "result": "관세청 잠정 집계에 따르면 12월 1~20일 수출액은 788억5800만 달러로 전년 같은 기간보다 83.5% 증가했습니다."
+          },
+          "publishedAt": "2026-12-21T09:06:35+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://image.ajunews.com/content/image/2026/12/21/20261221090607835883.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "아주경제",
+              "publishedAt": "2026-12-21T09:06:35+09:00",
+              "title": "12월 1~20일 수출 83.5% 급증한 789억弗 '역대 최대'…반도체 393억 달러 | 아주경제",
+              "url": "https://www.ajunews.com/view/20261221090454142",
+              "verifiedAt": "2026-12-21T21:06:07.308875+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.ajunews.com/view/20261221090454142",
+          "score": 92.5,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 100,
+            "interest": 85,
+            "recency": 85,
+            "reliability": 95
+          },
+          "scoreReason": "반도체 수출이 약 393억 달러에 달해 전체 수출의 절반 가까이를 차지했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://image.ajunews.com/content/image/2026/12/21/20261221090607835883.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "아주경제",
+              "publishedAt": "2026-12-21T09:06:35+09:00",
+              "title": "12월 1~20일 수출 83.5% 급증한 789억弗 '역대 최대'…반도체 393억 달러 | 아주경제",
+              "url": "https://www.ajunews.com/view/20261221090454142",
+              "verifiedAt": "2026-12-21T21:06:07.308875+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "관세청 잠정 집계에 따르면 12월 1~20일 수출액은 788억5800만 달러로 전년 같은 기간보다 83.5% 증가했습니다.",
+            "반도체 수출이 약 393억 달러에 달해 전체 수출의 절반 가까이를 차지했습니다."
+          ],
+          "timeline": {
+            "change": "관세청 잠정 집계에 따르면 12월 1~20일 수출액은 788억5800만 달러로 전년 같은 기간보다 83.5% 증가했습니다.",
+            "eventDate": "2026-12-21",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "december-early-exports-20261211",
+            "issueTitle": "12월 초 열흘 수출 377억 달러…역대 최대",
+            "stage": "보도"
+          },
+          "title": "12월 1~20일 수출 789억 달러…같은 기간 역대 최대",
+          "topicKey": "december-early-exports-20261211",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "관세청 잠정 집계에 따르면 12월 1~20일 수출액은 788억5800만 달러로 전년 같은 기간보다 83.5% 증가했습니다.",
+          "whyItMatters": "반도체 수출이 약 393억 달러에 달해 전체 수출의 절반 가까이를 차지했습니다."
+        },
+        {
+          "category": "산업",
+          "emphasis": [
+            "5개 법안 묶음"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "302e7b1ddddd6c78fd8f7ce9ec581c5c808c3328ba2e290ac66541b603683f03",
+          "id": "us-chip-export-package-20261221",
+          "keyFacts": {
+            "detail": "한국 등 동맹국에 장비 수출통제 공조를 요구하는 내용도 포함됐으며 하원 표결과 대통령 서명이 남았습니다.",
+            "result": "미국 상원이 첨단 AI 반도체와 제조장비의 중국 수출 통제를 강화하는 5개 법안 묶음을 만장일치로 가결했습니다."
+          },
+          "publishedAt": "2026-12-21T11:16:24+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img1.newsis.com/2026/02/25/NISI20260225_0001055436_web.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "뉴시스",
+              "publishedAt": "2026-12-21T11:16:24+09:00",
+              "title": "'韓도 대중 반도체통제 동참' 등 5법 상원 통과…내일 하원 표결(종합)",
+              "url": "https://mobile.newsis.com/view/NISX20261221_0003917252",
+              "verifiedAt": "2026-12-21T21:06:06.703870+09:00"
+            }
+          ],
+          "representativeUrl": "https://mobile.newsis.com/view/NISX20261221_0003917252",
+          "score": 92.15,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 99,
+            "interest": 85,
+            "recency": 85,
+            "reliability": 95
+          },
+          "scoreReason": "한국 등 동맹국에 장비 수출통제 공조를 요구하는 내용도 포함됐으며 하원 표결과 대통령 서명이 남았습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img1.newsis.com/2026/02/25/NISI20260225_0001055436_web.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "뉴시스",
+              "publishedAt": "2026-12-21T11:16:24+09:00",
+              "title": "'韓도 대중 반도체통제 동참' 등 5법 상원 통과…내일 하원 표결(종합)",
+              "url": "https://mobile.newsis.com/view/NISX20261221_0003917252",
+              "verifiedAt": "2026-12-21T21:06:06.703870+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "미국 상원이 첨단 AI 반도체와 제조장비의 중국 수출 통제를 강화하는 5개 법안 묶음을 만장일치로 가결했습니다.",
+            "한국 등 동맹국에 장비 수출통제 공조를 요구하는 내용도 포함됐으며 하원 표결과 대통령 서명이 남았습니다."
+          ],
+          "timeline": {
+            "change": "미국 상원이 첨단 AI 반도체와 제조장비의 중국 수출 통제를 강화하는 5개 법안 묶음을 만장일치로 가결했습니다.",
+            "eventDate": "2026-12-20",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "us-chip-export-package-20261221",
+            "issueTitle": "미 상원, 대중 반도체 수출통제 강화 법안 통과",
+            "stage": "보도"
+          },
+          "title": "미 상원, 대중 반도체 수출통제 강화 법안 통과",
+          "topicKey": "us-chip-export-package-20261221",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "미국 상원이 첨단 AI 반도체와 제조장비의 중국 수출 통제를 강화하는 5개 법안 묶음을 만장일치로 가결했습니다.",
+          "whyItMatters": "한국 등 동맹국에 장비 수출통제 공조를 요구하는 내용도 포함됐으며 하원 표결과 대통령 서명이 남았습니다."
+        },
+        {
+          "category": "정치",
+          "emphasis": [
+            "130명 중 90명"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "8e4b6dc3fffad543bcbaeb63b17f334b0083a7ece8be132d2989817eac26aa3f",
+          "followUp": {
+            "delta": "전국법관대표회의가 21일 오전 조희대 대법원장 탄핵소추에 대한 의견을 논의하기 위해 임시회의를 열었습니다.",
+            "editionId": "2026-12-20-pm",
+            "storyId": "cho-impeachment-legal-team-20261220"
+          },
+          "id": "judges-conference-20261221",
+          "keyFacts": {
+            "detail": "법관 대표 130명 중 90명이 참석했으며 회의 개의 당시 의결 결과는 나오지 않았습니다.",
+            "result": "전국법관대표회의가 21일 오전 조희대 대법원장 탄핵소추에 대한 의견을 논의하기 위해 임시회의를 열었습니다."
+          },
+          "publishedAt": "2026-12-21T10:13:35+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122105540006000_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-21T10:13:35+09:00",
+              "title": "전국법관대표회의 임시회의 개의…구성원 130명 중 90명 참석 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261221045800004",
+              "verifiedAt": "2026-12-21T21:06:06.894415+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261221045800004",
+          "score": 91.8,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 98,
+            "interest": 85,
+            "recency": 85,
+            "reliability": 95
+          },
+          "scoreReason": "법관 대표 130명 중 90명이 참석했으며 회의 개의 당시 의결 결과는 나오지 않았습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122105540006000_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-21T10:13:35+09:00",
+              "title": "전국법관대표회의 임시회의 개의…구성원 130명 중 90명 참석 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261221045800004",
+              "verifiedAt": "2026-12-21T21:06:06.894415+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "전국법관대표회의가 21일 오전 조희대 대법원장 탄핵소추에 대한 의견을 논의하기 위해 임시회의를 열었습니다.",
+            "법관 대표 130명 중 90명이 참석했으며 회의 개의 당시 의결 결과는 나오지 않았습니다."
+          ],
+          "timeline": {
+            "change": "전국법관대표회의가 21일 오전 조희대 대법원장 탄핵소추에 대한 의견을 논의하기 위해 임시회의를 열었습니다.",
+            "eventDate": "2026-12-21",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "cho-hee-dae-impeachment-2026",
+            "issueTitle": "조희대 대법원장 탄핵 추진",
+            "stage": "보도"
+          },
+          "title": "전국법관대표회의, 대법원장 탄핵 관련 임시회의 개의",
+          "topicKey": "cho-hee-dae-impeachment",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "전국법관대표회의가 21일 오전 조희대 대법원장 탄핵소추에 대한 의견을 논의하기 위해 임시회의를 열었습니다.",
+          "whyItMatters": "법관 대표 130명 중 90명이 참석했으며 회의 개의 당시 의결 결과는 나오지 않았습니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "특별검사팀"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "6f2b7d57ac29f6227fe48a5f695950fdb4ebe22c85d9d979fbf3dbefd9502944",
+          "followUp": {
+            "delta": "이임성 특별검사팀이 21일 사무실 개소식을 열고 검찰 수사·기소 과정의 위법 의혹을 조사하는 업무에 돌입했습니다.",
+            "editionId": "2026-12-06-pm",
+            "storyId": "special-counsel-preparation-20261206"
+          },
+          "id": "special-counsel-launch-20261221",
+          "keyFacts": {
+            "detail": "이 특검은 증거와 법에 따라 수사하겠다고 밝혔고 수사 인력 확보에는 어려움을 겪고 있다고 설명했습니다.",
+            "result": "이임성 특별검사팀이 21일 사무실 개소식을 열고 검찰 수사·기소 과정의 위법 의혹을 조사하는 업무에 돌입했습니다."
+          },
+          "publishedAt": "2026-12-21T12:24:00+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://image.ytn.co.kr/general/jpg/2026/1221/202612211224253033_t.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "YTN",
+              "publishedAt": "2026-12-21T12:24:00+09:00",
+              "title": "조작기소 특검 공식 출범...\"결론 정하지 않고 수사\" | YTN",
+              "url": "https://m.ytn.co.kr/news_view.php?key=202612211224253033&s_mcd=0103",
+              "verifiedAt": "2026-12-21T21:06:07.101239+09:00"
+            }
+          ],
+          "representativeUrl": "https://m.ytn.co.kr/news_view.php?key=202612211224253033&s_mcd=0103",
+          "score": 94.45,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 97,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "이 특검은 증거와 법에 따라 수사하겠다고 밝혔고 수사 인력 확보에는 어려움을 겪고 있다고 설명했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://image.ytn.co.kr/general/jpg/2026/1221/202612211224253033_t.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "YTN",
+              "publishedAt": "2026-12-21T12:24:00+09:00",
+              "title": "조작기소 특검 공식 출범...\"결론 정하지 않고 수사\" | YTN",
+              "url": "https://m.ytn.co.kr/news_view.php?key=202612211224253033&s_mcd=0103",
+              "verifiedAt": "2026-12-21T21:06:07.101239+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "이임성 특별검사팀이 21일 사무실 개소식을 열고 검찰 수사·기소 과정의 위법 의혹을 조사하는 업무에 돌입했습니다.",
+            "이 특검은 증거와 법에 따라 수사하겠다고 밝혔고 수사 인력 확보에는 어려움을 겪고 있다고 설명했습니다."
+          ],
+          "timeline": {
+            "change": "이임성 특별검사팀이 21일 사무실 개소식을 열고 검찰 수사·기소 과정의 위법 의혹을 조사하는 업무에 돌입했습니다.",
+            "eventDate": "2026-12-21",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "special-counsel-preparation-20261206",
+            "issueTitle": "조작기소 의혹 특검, 사무실·수사 인력 확보 착수",
+            "stage": "보도"
+          },
+          "title": "조작기소 의혹 특검 공식 출범",
+          "topicKey": "special-counsel-preparation-20261206",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "이임성 특별검사팀이 21일 사무실 개소식을 열고 검찰 수사·기소 과정의 위법 의혹을 조사하는 업무에 돌입했습니다.",
+          "whyItMatters": "이 특검은 증거와 법에 따라 수사하겠다고 밝혔고 수사 인력 확보에는 어려움을 겪고 있다고 설명했습니다."
+        },
+        {
+          "category": "정치",
+          "emphasis": [
+            "기술집약형 부사관"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "c16e2e60f343298ed4421adc7cd412459eea7df837632de2dc9ae18315d1ed5b",
+          "id": "selective-recruitment-20261221",
+          "keyFacts": {
+            "detail": "기존 징병제를 유지하면서 첨단 장비 운용·정비에 필요한 전문 인력을 확보하려는 구상입니다.",
+            "result": "정부와 더불어민주당이 21일 현역병과 기술집약형 부사관 중 복무 방식을 선택할 수 있는 제도의 도입 방안을 논의했습니다."
+          },
+          "publishedAt": "2026-12-21T08:48:34+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026122108390329646_1.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "머니투데이",
+              "publishedAt": "2026-12-21T08:48:34+09:00",
+              "title": "당정 '선택적 모병제' 추진…\"징병제 유지, 복무방식 선택 확대\" - 머니투데이",
+              "url": "https://www.mt.co.kr/politics/2026/12/21/2026122108390329646",
+              "verifiedAt": "2026-12-21T21:06:06.781676+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.mt.co.kr/politics/2026/12/21/2026122108390329646",
+          "score": 84.1,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 96,
+            "interest": 85,
+            "recency": 50,
+            "reliability": 95
+          },
+          "scoreReason": "기존 징병제를 유지하면서 첨단 장비 운용·정비에 필요한 전문 인력을 확보하려는 구상입니다.",
+          "sources": [
+            {
+              "imageUrl": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026122108390329646_1.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "머니투데이",
+              "publishedAt": "2026-12-21T08:48:34+09:00",
+              "title": "당정 '선택적 모병제' 추진…\"징병제 유지, 복무방식 선택 확대\" - 머니투데이",
+              "url": "https://www.mt.co.kr/politics/2026/12/21/2026122108390329646",
+              "verifiedAt": "2026-12-21T21:06:06.781676+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "정부와 더불어민주당이 21일 현역병과 기술집약형 부사관 중 복무 방식을 선택할 수 있는 제도의 도입 방안을 논의했습니다.",
+            "기존 징병제를 유지하면서 첨단 장비 운용·정비에 필요한 전문 인력을 확보하려는 구상입니다."
+          ],
+          "timeline": {
+            "change": "정부와 더불어민주당이 21일 현역병과 기술집약형 부사관 중 복무 방식을 선택할 수 있는 제도의 도입 방안을 논의했습니다.",
+            "eventDate": "2026-12-21",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "selective-recruitment-20261221",
+            "issueTitle": "당정, 기술집약형 부사관 확대 추진",
+            "stage": "보도"
+          },
+          "title": "당정, 기술집약형 부사관 확대 추진",
+          "topicKey": "selective-recruitment-20261221",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "정부와 더불어민주당이 21일 현역병과 기술집약형 부사관 중 복무 방식을 선택할 수 있는 제도의 도입 방안을 논의했습니다.",
+          "whyItMatters": "기존 징병제를 유지하면서 첨단 장비 운용·정비에 필요한 전문 인력을 확보하려는 구상입니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "kWh당 5원"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "9284a40b0786417e2caf8bb799ac67ee6a1ab2ef1e568c1cbd111a9df50ee762",
+          "id": "korea-electricity-rates-20261221",
+          "keyFacts": {
+            "detail": "다른 요금 항목에도 별도 인상 발표가 없어 새해 첫 분기 전기요금은 현 수준을 유지할 전망입니다.",
+            "result": "한국전력이 2027년 1분기 연료비 조정단가를 현재와 동일한 kWh당 5원으로 유지한다고 밝혔습니다."
+          },
+          "publishedAt": "2026-12-21T08:06:39+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122104380001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-21T08:06:39+09:00",
+              "title": "내년 1분기 전기요금 동결…연료비 조정단가 '+5원' 유지 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261221016151003",
+              "verifiedAt": "2026-12-21T21:06:06.801626+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261221016151003",
+          "score": 83.75,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 95,
+            "interest": 85,
+            "recency": 50,
+            "reliability": 95
+          },
+          "scoreReason": "다른 요금 항목에도 별도 인상 발표가 없어 새해 첫 분기 전기요금은 현 수준을 유지할 전망입니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122104380001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-21T08:06:39+09:00",
+              "title": "내년 1분기 전기요금 동결…연료비 조정단가 '+5원' 유지 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261221016151003",
+              "verifiedAt": "2026-12-21T21:06:06.801626+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "한국전력이 2027년 1분기 연료비 조정단가를 현재와 동일한 kWh당 5원으로 유지한다고 밝혔습니다.",
+            "다른 요금 항목에도 별도 인상 발표가 없어 새해 첫 분기 전기요금은 현 수준을 유지할 전망입니다."
+          ],
+          "timeline": {
+            "change": "한국전력이 2027년 1분기 연료비 조정단가를 현재와 동일한 kWh당 5원으로 유지한다고 밝혔습니다.",
+            "eventDate": "2026-12-21",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "korea-electricity-rates-20261221",
+            "issueTitle": "내년 1분기 전기요금 동결",
+            "stage": "보도"
+          },
+          "title": "내년 1분기 전기요금 동결",
+          "topicKey": "korea-electricity-rates-20261221",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "한국전력이 2027년 1분기 연료비 조정단가를 현재와 동일한 kWh당 5원으로 유지한다고 밝혔습니다.",
+          "whyItMatters": "다른 요금 항목에도 별도 인상 발표가 없어 새해 첫 분기 전기요금은 현 수준을 유지할 전망입니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "19개월째 동결"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "d780cf34e555f8c7a5260042965a3adfc8f156ab09adf8fad1d1ab3800136768",
+          "id": "china-lpr-december-20261221",
+          "keyFacts": {
+            "detail": "1년물은 연 3.0%, 5년물은 연 3.5%로 지난해 5월 인하 이후 19개월째 동결입니다.",
+            "result": "중국 인민은행이 올해 마지막 대출우대금리(LPR)를 기존 수준으로 유지했습니다."
+          },
+          "publishedAt": "2026-12-21T11:39:55+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26122101002511400263291.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "이데일리",
+              "publishedAt": "2026-12-21T11:39:55+09:00",
+              "title": "내수 부진에도 금리 인하 주저, 중국 사실상 기준금리 19개월째 동결",
+              "url": "https://www1.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02187766645680816",
+              "verifiedAt": "2026-12-21T21:06:07.239447+09:00"
+            }
+          ],
+          "representativeUrl": "https://www1.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02187766645680816",
+          "score": 90.4,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 94,
+            "interest": 85,
+            "recency": 85,
+            "reliability": 95
+          },
+          "scoreReason": "1년물은 연 3.0%, 5년물은 연 3.5%로 지난해 5월 인하 이후 19개월째 동결입니다.",
+          "sources": [
+            {
+              "imageUrl": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26122101002511400263291.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "이데일리",
+              "publishedAt": "2026-12-21T11:39:55+09:00",
+              "title": "내수 부진에도 금리 인하 주저, 중국 사실상 기준금리 19개월째 동결",
+              "url": "https://www1.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02187766645680816",
+              "verifiedAt": "2026-12-21T21:06:07.239447+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "중국 인민은행이 올해 마지막 대출우대금리(LPR)를 기존 수준으로 유지했습니다.",
+            "1년물은 연 3.0%, 5년물은 연 3.5%로 지난해 5월 인하 이후 19개월째 동결입니다."
+          ],
+          "timeline": {
+            "change": "중국 인민은행이 올해 마지막 대출우대금리(LPR)를 기존 수준으로 유지했습니다.",
+            "eventDate": "2026-12-21",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Shanghai",
+            "issueId": "china-lpr-december-20261221",
+            "issueTitle": "중국 대출우대금리 19개월째 동결",
+            "stage": "보도"
+          },
+          "title": "중국 대출우대금리 19개월째 동결",
+          "topicKey": "china-lpr-december-20261221",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "중국 인민은행이 올해 마지막 대출우대금리(LPR)를 기존 수준으로 유지했습니다.",
+          "whyItMatters": "1년물은 연 3.0%, 5년물은 연 3.5%로 지난해 5월 인하 이후 19개월째 동결입니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "74명"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "b6509334317b5f22388f52953a5a9a3c74f76256a0b5ab48d5275b784748a1f7",
+          "id": "ecuador-flood-death-toll-20261221",
+          "keyFacts": {
+            "detail": "현지시간 20일 서부 산비센테 마을의 사망자도 19명으로 늘었으며 구조대가 실종자 수색을 이어가고 있습니다.",
+            "result": "에콰도르 당국은 8월부터 이어진 폭우 피해로 누적 사망자가 74명에 이르렀다고 밝혔습니다."
+          },
+          "publishedAt": "2026-12-21T07:48:25+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img1.newsis.com/2026/12/19/NISI20261219_0001832186_web.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "뉴시스",
+              "publishedAt": "2026-12-21T07:48:25+09:00",
+              "title": "에콰도르 엘니뇨 홍수 참사 사망자 74명으로 증가 --AP",
+              "url": "https://mobile.newsis.com/view/NISX20261221_0003916677",
+              "verifiedAt": "2026-12-21T21:06:06.785943+09:00"
+            }
+          ],
+          "representativeUrl": "https://mobile.newsis.com/view/NISX20261221_0003916677",
+          "score": 83.05,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 93,
+            "interest": 85,
+            "recency": 50,
+            "reliability": 95
+          },
+          "scoreReason": "현지시간 20일 서부 산비센테 마을의 사망자도 19명으로 늘었으며 구조대가 실종자 수색을 이어가고 있습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img1.newsis.com/2026/12/19/NISI20261219_0001832186_web.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "뉴시스",
+              "publishedAt": "2026-12-21T07:48:25+09:00",
+              "title": "에콰도르 엘니뇨 홍수 참사 사망자 74명으로 증가 --AP",
+              "url": "https://mobile.newsis.com/view/NISX20261221_0003916677",
+              "verifiedAt": "2026-12-21T21:06:06.785943+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "에콰도르 당국은 8월부터 이어진 폭우 피해로 누적 사망자가 74명에 이르렀다고 밝혔습니다.",
+            "현지시간 20일 서부 산비센테 마을의 사망자도 19명으로 늘었으며 구조대가 실종자 수색을 이어가고 있습니다."
+          ],
+          "timeline": {
+            "change": "에콰도르 당국은 8월부터 이어진 폭우 피해로 누적 사망자가 74명에 이르렀다고 밝혔습니다.",
+            "eventDate": "2026-12-20",
+            "eventEndDate": null,
+            "eventTimezone": "America/Guayaquil",
+            "issueId": "ecuador-flood-death-toll-20261221",
+            "issueTitle": "에콰도르 엘니뇨 폭우로 누적 사망자 74명",
+            "stage": "보도"
+          },
+          "title": "에콰도르 엘니뇨 폭우로 누적 사망자 74명",
+          "topicKey": "ecuador-flood-death-toll-20261221",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "에콰도르 당국은 8월부터 이어진 폭우 피해로 누적 사망자가 74명에 이르렀다고 밝혔습니다.",
+          "whyItMatters": "현지시간 20일 서부 산비센테 마을의 사망자도 19명으로 늘었으며 구조대가 실종자 수색을 이어가고 있습니다."
+        }
+      ],
+      "timezone": "Asia/Seoul"
+    },
+    "recordedAt": "2026-12-21T21:06:43.694459+09:00",
+    "revision": 1
+  },
+  "newsInputSha256": "d465f071c6ed044b2d4070d392097ec3ccf2db6b402c63646d6f6a2425378803",
+  "opensAt": "2026-12-21T09:00:00+09:00",
+  "publicationMode": "single-run",
+  "scheduledFor": "2026-12-21T21:00:00+09:00",
+  "schemaVersion": 1,
+  "status": "finalized",
+  "timezone": "Asia/Seoul"
+}
