@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-21",
-  "collectedAt": "2026-12-21T11:32:55.859031+00:00",
+  "collectedAt": "2026-12-21T11:33:58.544877+00:00",
   "windowEnd": "2026-12-21T20:32:55.440184+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -8331,7 +8331,7 @@
     }
   ],
   "partialCommentPosts": 4,
-  "candidateCount": 0,
+  "candidateCount": 22,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
@@ -8358,6 +8358,53 @@
   },
   "mode": "snapshot",
   "comicPosts": [
+    {
+      "id": "aagag-1678883-0",
+      "url": "https://aagag.com/issue/?idx=1678883",
+      "source": "애객",
+      "title": "땀냄새가 많이 나는 힘센 친구",
+      "publishedAt": "2026-12-21T20:32:14+09:00",
+      "content": [
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/LBi7A.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/LBi7C.webp",
+          "alt": ""
+        }
+      ],
+      "images": [
+        "https://i.aagag.com/o/LBi7A.webp",
+        "https://i.aagag.com/o/LBi7C.webp"
+      ],
+      "videos": [],
+      "excerpt": "",
+      "reportedCommentCount": 0,
+      "commentsPartial": false,
+      "kCount": 0,
+      "commentCount": 0,
+      "laughingComments": 0,
+      "score": 0,
+      "kPerComment": 0.0,
+      "portalLinks": [],
+      "comments": [],
+      "commentsFetchedAt": "2026-12-21T20:33:43.708410+09:00",
+      "sourceTitles": [
+        "땀냄새가 많이 나는 힘센 친구",
+        "땀냄새가 많이 나는 힘센 친구",
+        "땀냄새가 많이 나는 힘센 친구",
+        "땀냄새가 많이 나는 힘센 친구",
+        "냄새나는 만화"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 5,
+      "sourceTitlesFetchedAt": "2026-12-21T11:33:58.474200+00:00",
+      "collectedAt": "2026-12-21T20:33:58.474217+09:00",
+      "firstPublishedAt": "2026-12-21T11:33:58.588243+00:00"
+    },
     {
       "id": "aagag-1652484-0",
       "url": "https://aagag.com/issue/?idx=1652484",
