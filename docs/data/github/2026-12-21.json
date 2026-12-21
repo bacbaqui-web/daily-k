@@ -1,0 +1,465 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-21",
+  "itemCount": 14,
+  "capturedAt": "2026-12-21T09:00:49.843090+09:00",
+  "recommendations": [
+    {
+      "repo": "kopia/kopia",
+      "title": "파일을 암호화해 백업하기",
+      "reason": "파일을 암호화한 백업으로 저장하고 필요할 때 되돌릴 수 있어요. · 누적 별 15,138개",
+      "imageUrl": "https://avatars.githubusercontent.com/u/16365723?v=4"
+    },
+    {
+      "repo": "logseq/logseq",
+      "title": "메모를 서로 연결하기",
+      "reason": "글을 쓰고 관련 메모를 연결해 나중에 다시 찾아볼 수 있어요. · 누적 별 45,958개",
+      "imageUrl": "https://avatars.githubusercontent.com/u/63385289?v=4"
+    },
+    {
+      "repo": "atuinsh/atuin",
+      "title": "예전에 입력한 명령 찾기",
+      "reason": "터미널에 입력했던 명령을 검색하고 다시 사용할 수 있어요. · 누적 별 33,054개",
+      "imageUrl": "https://avatars.githubusercontent.com/u/122059230?v=4"
+    }
+  ],
+  "publishedAt": "2026-12-21T09:01:54.202396+09:00",
+  "rankingUrl": "https://github.com/trending?since=daily",
+  "intro": "GitHub가 공개한 일간 트렌딩 전체 목록입니다.",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "google/GNM",
+      "title": "사진으로 3D 얼굴 만들기",
+      "summary": "사람 얼굴 사진이나 영상을 입력해 표정과 머리 방향을 바꿀 수 있는 3D 얼굴 모델을 만드는 연구 도구입니다.",
+      "explanation": [
+        "얼굴의 형태와 표정을 조절하는 기능을 제공합니다."
+      ],
+      "useCase": "사진에서 3D 머리 모델을 만드는 연구에 참고할 수 있습니다.",
+      "requirements": "Python 3.12 이상이 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/google/GNM/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "3D 얼굴 모델"
+      ],
+      "url": "https://github.com/google/GNM",
+      "starsToday": 1240,
+      "starsTotal": 4183,
+      "forks": 384,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-21/01.png",
+        "alt": "google/GNM 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/google/GNM/main/assets/readme/gnm_logo.png"
+      }
+    },
+    {
+      "rank": 2,
+      "repo": "HiveForensics-AI/knolo-core",
+      "title": "AI끼리 자료와 출처 공유하기",
+      "summary": "여러 AI가 자료를 주고받으면서 어떤 출처를 참고했는지 기록하고 확인할 수 있는 개발 도구입니다.",
+      "explanation": [
+        "자료의 변경 여부와 출처를 확인할 수 있습니다."
+      ],
+      "useCase": "여러 AI가 함께 조사한 정보의 출처를 확인하는 앱에 연결할 수 있습니다.",
+      "requirements": "기존 AI 앱에 연결하는 개발 작업이 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/HiveForensics-AI/knolo-core/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "어떤 출처를 참고했는지"
+      ],
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "starsToday": 327,
+      "starsTotal": 792,
+      "forks": 315,
+      "language": "JavaScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-21/02.png",
+        "alt": "HiveForensics-AI/knolo-core 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://opengraph.githubassets.com/125733be6ef77a480499fe68542938480f4e73c93c7ad0d392251aa3f0dfb12c/HiveForensics-AI/knolo-core"
+      }
+    },
+    {
+      "rank": 3,
+      "repo": "Leonxlnx/cinetic",
+      "title": "AI에 영상 연출 방법 알려주기",
+      "summary": "코딩 AI가 영상의 대본을 쓰고 장면에 움직임을 더하며 음악에 맞춰 편집할 때 참고하는 지침입니다.",
+      "explanation": [
+        "영상 연출과 제작 과정에 쓰는 자료를 묶었습니다."
+      ],
+      "useCase": "제품 소개 영상의 장면 구성을 만들 때 참고할 수 있습니다.",
+      "requirements": "지원하는 코딩 AI가 필요합니다. 로컬 영상 제작 도구는 Python 3.10 이상과 FFmpeg가 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/Leonxlnx/cinetic/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "장면에 움직임을 더하며"
+      ],
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "starsToday": 1369,
+      "starsTotal": 6827,
+      "forks": 451,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-21/03.png",
+        "alt": "Leonxlnx/cinetic 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3-launch.gif"
+      }
+    },
+    {
+      "rank": 4,
+      "repo": "ag-ui-protocol/ag-ui",
+      "title": "AI와 앱 화면 연결하기",
+      "summary": "AI가 답변하거나 작업한 내용을 앱 화면에 실시간으로 보여 줄 수 있도록 연결하는 개발 규격입니다.",
+      "explanation": [
+        "AI의 작업 상태와 응답을 화면으로 전달하는 공통 규격입니다."
+      ],
+      "useCase": "AI 작업 진행 상태를 앱 화면에 보여 줄 때 참고할 수 있습니다.",
+      "requirements": "기존 AI와 앱에 연결하는 개발 작업이 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/ag-ui-protocol/ag-ui/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "실시간으로 보여 줄"
+      ],
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
+      "starsToday": 57,
+      "starsTotal": 23332,
+      "forks": 2064,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-21/04.png",
+        "alt": "ag-ui-protocol/ag-ui 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://opengraph.githubassets.com/f72c71467f7f957c98cb931618925c08c8582b6ba7599cccf15d31a36dd2df8f/ag-ui-protocol/ag-ui"
+      }
+    },
+    {
+      "rank": 5,
+      "repo": "1jehuang/jcode",
+      "title": "터미널에서 AI에 코딩 맡기기",
+      "summary": "프로젝트를 읽고 코드를 고치거나 검사하도록 AI에 요청할 수 있는 터미널용 프로그램입니다.",
+      "explanation": [
+        "코딩 요청을 보내고 도구 실행 결과를 확인할 수 있습니다."
+      ],
+      "useCase": "프로젝트의 오류를 찾아 수정하도록 요청할 수 있습니다.",
+      "requirements": "설치 후 지원하는 AI 모델이나 계정을 연결해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/1jehuang/jcode/master/README.md"
+        }
+      ],
+      "emphasis": [
+        "코드를 고치거나 검사"
+      ],
+      "url": "https://github.com/1jehuang/jcode",
+      "starsToday": 180,
+      "starsTotal": 23045,
+      "forks": 2727,
+      "language": "Rust",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-21/05.png",
+        "alt": "1jehuang/jcode 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/1jehuang/jcode/master/assets/brand/jcode-mark.png"
+      }
+    },
+    {
+      "rank": 6,
+      "repo": "antirez/ds4",
+      "title": "내 컴퓨터에서 대형 AI 실행하기",
+      "summary": "지원하는 대형 AI 모델을 맥이나 그래픽카드가 있는 컴퓨터에서 직접 실행하는 도구입니다.",
+      "explanation": [
+        "지원 모델을 직접 실행하고 응답을 생성할 수 있습니다."
+      ],
+      "useCase": "내 장비에서 지원 모델을 돌릴 수 있는지 검토할 때 참고할 수 있습니다.",
+      "requirements": "모델마다 필요한 메모리와 지원 장비가 다릅니다. 전용 모델 파일이 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/antirez/ds4/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "대형 AI 모델을 맥이나 그래픽카드가 있는 컴퓨터에서 직접 실행"
+      ],
+      "url": "https://github.com/antirez/ds4",
+      "starsToday": 202,
+      "starsTotal": 25043,
+      "forks": 2458,
+      "language": "C",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-21/06.png",
+        "alt": "antirez/ds4 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://opengraph.githubassets.com/f8956f8cb33f096ae3fbe77dbee703a4a525b53335e02702a073f3e49b429c5c/antirez/ds4"
+      }
+    },
+    {
+      "rank": 7,
+      "repo": "sickn33/agentic-awesome-skills",
+      "title": "코딩 AI용 작업 지침 모음",
+      "summary": "코드 검토나 데이터베이스 변경처럼 반복하는 작업의 순서를 코딩 AI에 알려 주는 지침 모음입니다.",
+      "explanation": [
+        "작업별로 설치할 수 있는 지침 파일을 제공합니다."
+      ],
+      "useCase": "프로젝트에 필요한 작업 지침을 골라 쓸 수 있습니다.",
+      "requirements": "지원하는 코딩 AI에 원하는 지침을 추가해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/sickn33/agentic-awesome-skills/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "반복하는 작업의 순서"
+      ],
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "starsToday": 613,
+      "starsTotal": 52750,
+      "forks": 7646,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-21/07.png",
+        "alt": "sickn33/agentic-awesome-skills 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/sickn33/agentic-awesome-skills/main/apps/core-remote/plugin/assets/aas-logo.png"
+      }
+    },
+    {
+      "rank": 8,
+      "repo": "google-research/harness2",
+      "title": "AI 작업 수행 방식 연구하기",
+      "summary": "AI에 어떤 지침과 도구를 연결하느냐에 따라 작업 결과가 어떻게 달라지는지 비교하는 연구용 코드입니다.",
+      "explanation": [
+        "AI 작업 방식의 성능을 비교하는 실험을 제공합니다."
+      ],
+      "useCase": "같은 작업에서 서로 다른 AI 설정의 결과를 비교할 수 있습니다.",
+      "requirements": "실험마다 필요한 개발 환경과 모델 연결 조건이 다릅니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/google-research/harness2/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "작업 결과가 어떻게 달라지는지"
+      ],
+      "url": "https://github.com/google-research/harness2",
+      "starsToday": 352,
+      "starsTotal": 30884,
+      "forks": 3076,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-21/08.png",
+        "alt": "google-research/harness2 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/google-research/harness2/main/assets/Harness2-wordmark.png"
+      }
+    },
+    {
+      "rank": 9,
+      "repo": "SnailSploit/Claude-Red",
+      "title": "AI 보안 점검 지침 모음",
+      "summary": "허가된 보안 연구와 모의 점검에서 Claude가 참고하도록 만든 작업 지침 모음입니다.",
+      "explanation": [
+        "보안 점검 분야의 작업 지침을 모은 프로젝트입니다."
+      ],
+      "useCase": "보안팀이 내부 점검 지침을 검토할 때 참고할 수 있습니다.",
+      "requirements": "Claude의 스킬 기능이 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/SnailSploit/Claude-Red/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "허가된 보안 연구와 모의 점검"
+      ],
+      "url": "https://github.com/SnailSploit/Claude-Red",
+      "starsToday": 188,
+      "starsTotal": 12944,
+      "forks": 1840,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-21/09.png",
+        "alt": "SnailSploit/Claude-Red 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/SnailSploit/Claude-Red/main/assets/banner.png"
+      }
+    },
+    {
+      "rank": 10,
+      "repo": "fastrepl/anarlog",
+      "title": "회의 내용 받아쓰고 정리하기",
+      "summary": "컴퓨터에서 재생되는 회의 소리를 받아쓰고 회의 내용을 요약해 저장할 수 있습니다.",
+      "explanation": [
+        "회의 내용을 글로 옮기고 기록을 저장합니다."
+      ],
+      "useCase": "온라인 회의에서 나온 할 일을 다시 찾아볼 수 있습니다.",
+      "requirements": "맥 15 이상을 지원하며 윈도우와 리눅스판은 베타입니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/fastrepl/anarlog/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "회의 내용을 요약해 저장"
+      ],
+      "url": "https://github.com/fastrepl/anarlog",
+      "starsToday": 533,
+      "starsTotal": 11750,
+      "forks": 940,
+      "language": "Rust",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-21/10.png",
+        "alt": "fastrepl/anarlog 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/fastrepl/anarlog/main/assets/readme/anarlog-2.0-demo.gif"
+      }
+    },
+    {
+      "rank": 11,
+      "repo": "immich-app/immich",
+      "title": "내 사진과 영상 관리하기",
+      "summary": "휴대전화 사진과 영상을 직접 관리하는 서버에 모아 검색하고 앨범으로 볼 수 있습니다.",
+      "explanation": [
+        "사진과 영상을 보관하고 정리하는 기능을 제공합니다."
+      ],
+      "useCase": "여러 기기의 사진을 한곳에서 찾아볼 수 있습니다.",
+      "requirements": "서버 설치와 저장 공간이 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/immich-app/immich/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "검색하고 앨범으로"
+      ],
+      "url": "https://github.com/immich-app/immich",
+      "starsToday": 682,
+      "starsTotal": 122945,
+      "forks": 7979,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-21/11.png",
+        "alt": "immich-app/immich 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/immich-app/immich/main/design/immich-screenshots.png"
+      }
+    },
+    {
+      "rank": 12,
+      "repo": "openhackai/OpenHack",
+      "title": "코드의 보안 문제 점검하기",
+      "summary": "소스 코드와 허가된 웹앱을 검사하고 확인된 보안 문제를 화면에서 검토하는 도구입니다.",
+      "explanation": [
+        "보안 검토 기록을 로컬 작업 공간에 저장합니다."
+      ],
+      "useCase": "개발팀이 코드 검토 결과를 확인할 때 참고할 수 있습니다.",
+      "requirements": "맥과 리눅스용 설치판이 있고 AI 모델 연결이 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/openhackai/OpenHack/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "확인된 보안 문제를 화면에서 검토"
+      ],
+      "url": "https://github.com/openhackai/OpenHack",
+      "starsToday": 511,
+      "starsTotal": 2921,
+      "forks": 538,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-21/12.png",
+        "alt": "openhackai/OpenHack 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://opengraph.githubassets.com/10639486c57e727bec5d61a3ac2f0bdff359052d78c64d43fb77506a5303a783/openhackai/OpenHack"
+      }
+    },
+    {
+      "rank": 13,
+      "repo": "ZigZagBoi1/V14.00-v14.23-Research",
+      "title": "PS5 시스템 보안 연구 자료",
+      "summary": "PS5의 특정 시스템 소프트웨어 버전에서 발견한 보안 관련 연구 기록을 모은 저장소입니다.",
+      "explanation": [
+        "시스템 소프트웨어 연구의 진행 결과와 자료를 모았습니다."
+      ],
+      "useCase": "게임기 시스템 보안 연구를 읽는 자료로 활용할 수 있습니다.",
+      "requirements": "대상 버전은 14.00~14.23입니다. 실제 동작은 직접 확인하지 않았습니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/ZigZagBoi1/V14.00-v14.23-Research/master/README.md"
+        }
+      ],
+      "emphasis": [
+        "보안 관련 연구 기록"
+      ],
+      "url": "https://github.com/ZigZagBoi1/V14.00-v14.23-Research",
+      "starsToday": 42,
+      "starsTotal": 926,
+      "forks": 177,
+      "language": "Assembly",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-21/13.png",
+        "alt": "ZigZagBoi1/V14.00-v14.23-Research 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://opengraph.githubassets.com/7e3c3a6db99cbfe45a489c211be37261da82843181d46a8e7ee983df3135f3f8/ZigZagBoi1/V14.00-v14.23-Research"
+      }
+    },
+    {
+      "rank": 14,
+      "repo": "debpalash/VoiceStudio",
+      "title": "AI로 목소리와 자막 만들기",
+      "summary": "텍스트를 음성으로 읽거나 녹음한 말을 글로 옮기고 더빙할 수 있는 음성 제작 앱입니다.",
+      "explanation": [
+        "음성 생성과 받아쓰기 등을 한 앱에서 제공합니다."
+      ],
+      "useCase": "영상에 넣을 나레이션을 만들거나 녹음 내용을 글로 정리할 수 있습니다.",
+      "requirements": "지원하는 컴퓨터와 모델이 필요합니다. 별도 Pro 및 클라우드 서비스가 있습니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/debpalash/VoiceStudio/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "녹음한 말을 글로 옮기고"
+      ],
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "starsToday": 659,
+      "starsTotal": 131458,
+      "forks": 14812,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-21/14.png",
+        "alt": "debpalash/VoiceStudio 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/debpalash/VoiceStudio/main/docs/logo.png"
+      }
+    }
+  ]
+}
