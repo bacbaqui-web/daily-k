@@ -1,0 +1,569 @@
+{
+  "command": "publish-news",
+  "payload": {
+    "brief": {
+      "cutoffAt": "2026-12-21T09:00:00+09:00",
+      "date": "2026-12-21",
+      "edition": "am",
+      "events": [],
+      "generatedAt": "2026-12-21T09:03:21.212086+09:00",
+      "generationMode": "codex-cli",
+      "id": "2026-12-21-am",
+      "intro": "12월 21일 아침 주요 뉴스입니다.",
+      "keywords": [
+        "국방수권법",
+        "AI 해킹",
+        "크름대교",
+        "개인정보"
+      ],
+      "overview": [
+        "미국 국방수권법 처리 지연으로 한미 안보 현안에 미칠 영향이 주목됩니다. AI 해킹 도구 악용과 우크라이나 전쟁의 추가 피해도 확인됐습니다.",
+        "중국 성장률 전망과 전기차 리콜, 웅진씽크빅 개인정보 추가 유출 소식도 전해졌습니다."
+      ],
+      "schemaVersion": 1,
+      "stories": [
+        {
+          "category": "외교",
+          "emphasis": [
+            "찬성 56표, 반대 42표"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "us-ndaa-stalled-20261221",
+          "keyFacts": {
+            "detail": "이란 군사작전 예산 제한을 둘러싼 이견으로 법안 처리가 지연되면서 주한미군 병력 감축과 전작권 전환을 감독할 의회 장치에도 영향을 줄 수 있습니다.",
+            "result": "미국 상원에서 2027회계연도 국방수권법 심의를 위한 표결이 찬성 56표, 반대 42표로 부결됐습니다."
+          },
+          "publishedAt": "2026-12-21T00:46:27+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/yna/YH/2026/03/14/PYH2026031407330006000_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-21T00:46:27+09:00",
+              "title": "美국방수권법 65년만에 연내처리 사실상 무산…주한미군감축 견제 공백 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261221000300071",
+              "verifiedAt": "2026-12-21T09:03:21.136042+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261221000300071",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 100,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "이란 군사작전 예산 제한을 둘러싼 이견으로 법안 처리가 지연되면서 주한미군 병력 감축과 전작권 전환을 감독할 의회 장치에도 영향을 줄 수 있습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/yna/YH/2026/03/14/PYH2026031407330006000_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-21T00:46:27+09:00",
+              "title": "美국방수권법 65년만에 연내처리 사실상 무산…주한미군감축 견제 공백 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261221000300071",
+              "verifiedAt": "2026-12-21T09:03:21.136042+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "미국 상원에서 2027회계연도 국방수권법 심의를 위한 표결이 찬성 56표, 반대 42표로 부결됐습니다.",
+            "이란 군사작전 예산 제한을 둘러싼 이견으로 법안 처리가 지연되면서 주한미군 병력 감축과 전작권 전환을 감독할 의회 장치에도 영향을 줄 수 있습니다."
+          ],
+          "timeline": {
+            "change": "미국 상원에서 2027회계연도 국방수권법 심의를 위한 표결이 찬성 56표, 반대 42표로 부결됐습니다.",
+            "eventDate": "2026-12-20",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "us-ndaa-stalled-20261221",
+            "issueTitle": "미 국방수권법 연내 처리 난항…주한미군 감축 견제 공백 우려",
+            "stage": "보도"
+          },
+          "title": "미 국방수권법 연내 처리 난항…주한미군 감축 견제 공백 우려",
+          "topicKey": "us-ndaa-stalled-20261221",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "미국 상원에서 2027회계연도 국방수권법 심의를 위한 표결이 찬성 56표, 반대 42표로 부결됐습니다.",
+          "whyItMatters": "이란 군사작전 예산 제한을 둘러싼 이견으로 법안 처리가 지연되면서 주한미군 병력 감축과 전작권 전환을 감독할 의회 장치에도 영향을 줄 수 있습니다."
+        },
+        {
+          "category": "과학기술",
+          "emphasis": [
+            "11월 457건"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "artex-cyberattacks-20261221",
+          "keyFacts": {
+            "detail": "보안업체 크라우드스트라이크가 대응한 AI 기반 공격은 7월 5건에서 11월 457건으로 늘었습니다.",
+            "result": "월스트리트저널은 보안 점검용으로 공개됐던 AI 도구 아르텍스가 해킹에 악용되면서 각국 금융기관도 피해를 입었다고 보도했습니다."
+          },
+          "publishedAt": "2026-12-21T01:43:19+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/reuters/2026/12/11/PRU20261211322901009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-21T01:43:19+09:00",
+              "title": "보안 점검용이었는데…AI도구 '아르텍스', 전세계 해킹 주무기로 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261221001000072",
+              "verifiedAt": "2026-12-21T09:03:20.889750+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261221001000072",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 99,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "보안업체 크라우드스트라이크가 대응한 AI 기반 공격은 7월 5건에서 11월 457건으로 늘었습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/reuters/2026/12/11/PRU20261211322901009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-21T01:43:19+09:00",
+              "title": "보안 점검용이었는데…AI도구 '아르텍스', 전세계 해킹 주무기로 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261221001000072",
+              "verifiedAt": "2026-12-21T09:03:20.889750+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "월스트리트저널은 보안 점검용으로 공개됐던 AI 도구 아르텍스가 해킹에 악용되면서 각국 금융기관도 피해를 입었다고 보도했습니다.",
+            "보안업체 크라우드스트라이크가 대응한 AI 기반 공격은 7월 5건에서 11월 457건으로 늘었습니다."
+          ],
+          "timeline": {
+            "change": "월스트리트저널은 보안 점검용으로 공개됐던 AI 도구 아르텍스가 해킹에 악용되면서 각국 금융기관도 피해를 입었다고 보도했습니다.",
+            "eventDate": "2026-12-20",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "artex-cyberattacks-20261221",
+            "issueTitle": "AI 해킹 도구 확산…금융권 사이버 공격 급증",
+            "stage": "보도"
+          },
+          "title": "AI 해킹 도구 확산…금융권 사이버 공격 급증",
+          "topicKey": "artex-cyberattacks-20261221",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "월스트리트저널은 보안 점검용으로 공개됐던 AI 도구 아르텍스가 해킹에 악용되면서 각국 금융기관도 피해를 입었다고 보도했습니다.",
+          "whyItMatters": "보안업체 크라우드스트라이크가 대응한 AI 기반 공격은 7월 5건에서 11월 457건으로 늘었습니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "철도 운행이 중단"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "fallbackNote": "직전 회차에 포함되지 않은 주요 소식입니다.",
+          "id": "kerch-rail-suspended-20261221",
+          "keyFacts": {
+            "detail": "우크라이나 당국은 자포리자 지역에서 러시아군 공격으로 4명이 숨지고 65명이 다쳤다고 발표했습니다.",
+            "result": "우크라이나군이 크름반도와 러시아를 잇는 케르치 대교를 다시 공격해 철도 운행이 중단됐다고 러시아 측이 밝혔습니다."
+          },
+          "publishedAt": "2026-12-20T21:34:27+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img1.newsis.com/2026/12/20/NISI20261220_0001833797_web.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "뉴시스",
+              "publishedAt": "2026-12-20T21:34:27+09:00",
+              "title": "러, 우크라 남동부 공격해 민간인 4명 사망",
+              "url": "https://files.newsis.com/view/NISX20261220_0003916605",
+              "verifiedAt": "2026-12-21T09:03:21.097275+09:00"
+            }
+          ],
+          "representativeUrl": "https://files.newsis.com/view/NISX20261220_0003916605",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 98,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "우크라이나 당국은 자포리자 지역에서 러시아군 공격으로 4명이 숨지고 65명이 다쳤다고 발표했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img1.newsis.com/2026/12/20/NISI20261220_0001833797_web.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "뉴시스",
+              "publishedAt": "2026-12-20T21:34:27+09:00",
+              "title": "러, 우크라 남동부 공격해 민간인 4명 사망",
+              "url": "https://files.newsis.com/view/NISX20261220_0003916605",
+              "verifiedAt": "2026-12-21T09:03:21.097275+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "우크라이나군이 크름반도와 러시아를 잇는 케르치 대교를 다시 공격해 철도 운행이 중단됐다고 러시아 측이 밝혔습니다.",
+            "우크라이나 당국은 자포리자 지역에서 러시아군 공격으로 4명이 숨지고 65명이 다쳤다고 발표했습니다."
+          ],
+          "timeline": {
+            "change": "우크라이나군이 크름반도와 러시아를 잇는 케르치 대교를 다시 공격해 철도 운행이 중단됐다고 러시아 측이 밝혔습니다.",
+            "eventDate": "2026-12-20",
+            "eventEndDate": null,
+            "eventTimezone": "Europe/Kyiv",
+            "issueId": "kerch-rail-suspended-20261221",
+            "issueTitle": "크름대교 철도 운행 중단…러시아 공격에 우크라 민간인 피해",
+            "stage": "보도"
+          },
+          "title": "크름대교 철도 운행 중단…러시아 공격에 우크라 민간인 피해",
+          "topicKey": "kerch-rail-suspended-20261221",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "우크라이나군이 크름반도와 러시아를 잇는 케르치 대교를 다시 공격해 철도 운행이 중단됐다고 러시아 측이 밝혔습니다.",
+          "whyItMatters": "우크라이나 당국은 자포리자 지역에서 러시아군 공격으로 4명이 숨지고 65명이 다쳤다고 발표했습니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "제다의 LPG 회사"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "fallbackNote": "직전 회차에 포함되지 않은 주요 소식입니다.",
+          "followUp": {
+            "delta": "사우디 주도 연합군은 20일 후티 반군이 드론으로 제다의 LPG 회사를 공격했다고 밝혔습니다.",
+            "editionId": "2026-12-04-am",
+            "storyId": "saudi-houthi-claim-20261204"
+          },
+          "id": "houthi-jeddah-lpg-20261221",
+          "keyFacts": {
+            "detail": "사우디가 전날 예멘 라스이사 항구의 선박들을 공격한 뒤 후티가 보복을 예고한 상황에서 홍해 주변 긴장이 높아졌습니다.",
+            "result": "사우디 주도 연합군은 20일 후티 반군이 드론으로 제다의 LPG 회사를 공격했다고 밝혔습니다."
+          },
+          "publishedAt": "2026-12-20T23:31:02+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/reuters/2026/12/14/PRU20261214271901009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-20T23:31:02+09:00",
+              "title": "사우디 연합군 \"후티 드론, 제다 LPG 회사 공격\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261220057800099",
+              "verifiedAt": "2026-12-21T09:03:21.066337+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261220057800099",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 97,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "사우디가 전날 예멘 라스이사 항구의 선박들을 공격한 뒤 후티가 보복을 예고한 상황에서 홍해 주변 긴장이 높아졌습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/reuters/2026/12/14/PRU20261214271901009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-20T23:31:02+09:00",
+              "title": "사우디 연합군 \"후티 드론, 제다 LPG 회사 공격\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261220057800099",
+              "verifiedAt": "2026-12-21T09:03:21.066337+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "사우디 주도 연합군은 20일 후티 반군이 드론으로 제다의 LPG 회사를 공격했다고 밝혔습니다.",
+            "사우디가 전날 예멘 라스이사 항구의 선박들을 공격한 뒤 후티가 보복을 예고한 상황에서 홍해 주변 긴장이 높아졌습니다."
+          ],
+          "timeline": {
+            "change": "사우디 주도 연합군은 20일 후티 반군이 드론으로 제다의 LPG 회사를 공격했다고 밝혔습니다.",
+            "eventDate": "2026-12-20",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Riyadh",
+            "issueId": "saudi-houthi-claim-20261204",
+            "issueTitle": "후티, 사우디 시설 공격 주장…피해 확인은 엇갈려",
+            "stage": "보도"
+          },
+          "title": "사우디 연합군, 후티 반군의 제다 가스시설 공격 발표",
+          "topicKey": "saudi-houthi-claim-20261204",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "사우디 주도 연합군은 20일 후티 반군이 드론으로 제다의 LPG 회사를 공격했다고 밝혔습니다.",
+          "whyItMatters": "사우디가 전날 예멘 라스이사 항구의 선박들을 공격한 뒤 후티가 보복을 예고한 상황에서 홍해 주변 긴장이 높아졌습니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "16개로 늘었습니다"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "fallbackNote": "직전 회차에 포함되지 않은 주요 소식입니다.",
+          "id": "woongjin-data-breach-20261221",
+          "keyFacts": {
+            "detail": "암호화된 주민등록번호와 계좌정보뿐 아니라 아동의 이름·연락처 등이 포함됐으며 전체 피해 건수는 아직 공개되지 않았습니다.",
+            "result": "웅진씽크빅이 19일 추가로 10개 서비스에서 개인정보가 유출됐다고 공개해 피해 대상 시스템이 16개로 늘었습니다."
+          },
+          "publishedAt": "2026-12-20T11:07:53+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/photo/yna/YH/2025/01/08/PYH2025010816470001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-20T11:07:53+09:00",
+              "title": "웅진씽크빅, 보름새 6차례 정보 유출 공지…이번엔 주민번호까지 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261220021900030",
+              "verifiedAt": "2026-12-21T09:03:21.065811+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261220021900030",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 96,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "암호화된 주민등록번호와 계좌정보뿐 아니라 아동의 이름·연락처 등이 포함됐으며 전체 피해 건수는 아직 공개되지 않았습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/photo/yna/YH/2025/01/08/PYH2025010816470001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-20T11:07:53+09:00",
+              "title": "웅진씽크빅, 보름새 6차례 정보 유출 공지…이번엔 주민번호까지 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261220021900030",
+              "verifiedAt": "2026-12-21T09:03:21.065811+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "웅진씽크빅이 19일 추가로 10개 서비스에서 개인정보가 유출됐다고 공개해 피해 대상 시스템이 16개로 늘었습니다.",
+            "암호화된 주민등록번호와 계좌정보뿐 아니라 아동의 이름·연락처 등이 포함됐으며 전체 피해 건수는 아직 공개되지 않았습니다."
+          ],
+          "timeline": {
+            "change": "웅진씽크빅이 19일 추가로 10개 서비스에서 개인정보가 유출됐다고 공개해 피해 대상 시스템이 16개로 늘었습니다.",
+            "eventDate": "2026-12-19",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "woongjin-data-breach-20261221",
+            "issueTitle": "웅진씽크빅 개인정보 유출 확대…아동 정보도 포함",
+            "stage": "보도"
+          },
+          "title": "웅진씽크빅 개인정보 유출 확대…아동 정보도 포함",
+          "topicKey": "woongjin-data-breach-20261221",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "웅진씽크빅이 19일 추가로 10개 서비스에서 개인정보가 유출됐다고 공개해 피해 대상 시스템이 16개로 늘었습니다.",
+          "whyItMatters": "암호화된 주민등록번호와 계좌정보뿐 아니라 아동의 이름·연락처 등이 포함됐으며 전체 피해 건수는 아직 공개되지 않았습니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "4.5~4.6%"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "fallbackNote": "직전 회차에 포함되지 않은 주요 소식입니다.",
+          "id": "china-growth-outlook-20261221",
+          "keyFacts": {
+            "detail": "수출 회복력과 투자·소비 개선을 전제로 한 전망이며 부동산 경기와 정책 효과에 따라 성장률이 달라질 수 있습니다.",
+            "result": "중국 사회과학원 부원장은 20일 내년 중국 경제성장률이 4.5~4.6%에 이를 것으로 내다봤습니다."
+          },
+          "publishedAt": "2026-12-20T21:11:16+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/etc/inner/KR/2026/12/20/AKR20261220055100083_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-20T21:11:16+09:00",
+              "title": "中사회과학원 부원장 \"내년 경제성장률 4.5∼4.6% 전망\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261220055100083",
+              "verifiedAt": "2026-12-21T09:03:21.211126+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261220055100083",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 95,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "수출 회복력과 투자·소비 개선을 전제로 한 전망이며 부동산 경기와 정책 효과에 따라 성장률이 달라질 수 있습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/etc/inner/KR/2026/12/20/AKR20261220055100083_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-20T21:11:16+09:00",
+              "title": "中사회과학원 부원장 \"내년 경제성장률 4.5∼4.6% 전망\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261220055100083",
+              "verifiedAt": "2026-12-21T09:03:21.211126+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "중국 사회과학원 부원장은 20일 내년 중국 경제성장률이 4.5~4.6%에 이를 것으로 내다봤습니다.",
+            "수출 회복력과 투자·소비 개선을 전제로 한 전망이며 부동산 경기와 정책 효과에 따라 성장률이 달라질 수 있습니다."
+          ],
+          "timeline": {
+            "change": "중국 사회과학원 부원장은 20일 내년 중국 경제성장률이 4.5~4.6%에 이를 것으로 내다봤습니다.",
+            "eventDate": "2026-12-20",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Shanghai",
+            "issueId": "china-growth-outlook-20261221",
+            "issueTitle": "중국 사회과학원 부원장, 내년 성장률 4.5~4.6% 전망",
+            "stage": "보도"
+          },
+          "title": "중국 사회과학원 부원장, 내년 성장률 4.5~4.6% 전망",
+          "topicKey": "china-growth-outlook-20261221",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "중국 사회과학원 부원장은 20일 내년 중국 경제성장률이 4.5~4.6%에 이를 것으로 내다봤습니다.",
+          "whyItMatters": "수출 회복력과 투자·소비 개선을 전제로 한 전망이며 부동산 경기와 정책 효과에 따라 성장률이 달라질 수 있습니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "40% 줄었습니다"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "france-protests-retail-20261221",
+          "keyFacts": {
+            "detail": "연말 소비가 집중되는 시기에 영업 중단과 방문객 감소가 겹치면서 자영업계의 피해가 커졌습니다.",
+            "result": "프랑스 상공회의소에 따르면 19일 전국적인 물가 항의 시위가 열린 날 상인들의 매출은 지난해 성탄절 직전 토요일보다 40% 줄었습니다."
+          },
+          "publishedAt": "2026-12-21T00:25:19+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/ap/2026/12/20/PAP20261220043701009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-21T00:25:19+09:00",
+              "title": "\"매출 40% 추락\" 연말 대목 시위에 佛상인들 '망연자실' | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261221000200081",
+              "verifiedAt": "2026-12-21T09:03:20.896224+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261221000200081",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 94,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "연말 소비가 집중되는 시기에 영업 중단과 방문객 감소가 겹치면서 자영업계의 피해가 커졌습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/ap/2026/12/20/PAP20261220043701009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-21T00:25:19+09:00",
+              "title": "\"매출 40% 추락\" 연말 대목 시위에 佛상인들 '망연자실' | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261221000200081",
+              "verifiedAt": "2026-12-21T09:03:20.896224+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "프랑스 상공회의소에 따르면 19일 전국적인 물가 항의 시위가 열린 날 상인들의 매출은 지난해 성탄절 직전 토요일보다 40% 줄었습니다.",
+            "연말 소비가 집중되는 시기에 영업 중단과 방문객 감소가 겹치면서 자영업계의 피해가 커졌습니다."
+          ],
+          "timeline": {
+            "change": "프랑스 상공회의소에 따르면 19일 전국적인 물가 항의 시위가 열린 날 상인들의 매출은 지난해 성탄절 직전 토요일보다 40% 줄었습니다.",
+            "eventDate": "2026-12-19",
+            "eventEndDate": null,
+            "eventTimezone": "Europe/Paris",
+            "issueId": "france-protests-retail-20261221",
+            "issueTitle": "프랑스 고물가 시위 여파…성탄절 직전 상점 매출 감소",
+            "stage": "보도"
+          },
+          "title": "프랑스 고물가 시위 여파…성탄절 직전 상점 매출 감소",
+          "topicKey": "france-protests-retail-20261221",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "프랑스 상공회의소에 따르면 19일 전국적인 물가 항의 시위가 열린 날 상인들의 매출은 지난해 성탄절 직전 토요일보다 40% 줄었습니다.",
+          "whyItMatters": "연말 소비가 집중되는 시기에 영업 중단과 방문객 감소가 겹치면서 자영업계의 피해가 커졌습니다."
+        },
+        {
+          "category": "산업",
+          "emphasis": [
+            "약 2만5천 대"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "fallbackNote": "직전 회차에 포함되지 않은 주요 소식입니다.",
+          "id": "maestro-brake-recall-20261221",
+          "keyFacts": {
+            "detail": "장화이자동차는 약 2만5천 대를 리콜해 브레이크를 무상 교체하겠다고 발표했습니다.",
+            "result": "중국 당국의 조사에서 화웨이와 장화이자동차가 공동 개발한 마에스트로 V800의 브레이크 페달 지지대 설계 결함이 확인됐습니다."
+          },
+          "publishedAt": "2026-12-20T19:29:07+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img7.yna.co.kr/etc/inner/KR/2026/12/20/AKR20261220048000083_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-20T19:29:07+09:00",
+              "title": "中, 2억원대 고급 전기차 '브레이크 결함' 확인…2만5천대 리콜 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261220048000083",
+              "verifiedAt": "2026-12-21T09:03:20.697690+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261220048000083",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 93,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "장화이자동차는 약 2만5천 대를 리콜해 브레이크를 무상 교체하겠다고 발표했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img7.yna.co.kr/etc/inner/KR/2026/12/20/AKR20261220048000083_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-20T19:29:07+09:00",
+              "title": "中, 2억원대 고급 전기차 '브레이크 결함' 확인…2만5천대 리콜 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261220048000083",
+              "verifiedAt": "2026-12-21T09:03:20.697690+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "중국 당국의 조사에서 화웨이와 장화이자동차가 공동 개발한 마에스트로 V800의 브레이크 페달 지지대 설계 결함이 확인됐습니다.",
+            "장화이자동차는 약 2만5천 대를 리콜해 브레이크를 무상 교체하겠다고 발표했습니다."
+          ],
+          "timeline": {
+            "change": "중국 당국의 조사에서 화웨이와 장화이자동차가 공동 개발한 마에스트로 V800의 브레이크 페달 지지대 설계 결함이 확인됐습니다.",
+            "eventDate": "2026-12-19",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Shanghai",
+            "issueId": "maestro-brake-recall-20261221",
+            "issueTitle": "중국 고급 전기차 브레이크 결함 확인…2만5천대 리콜",
+            "stage": "보도"
+          },
+          "title": "중국 고급 전기차 브레이크 결함 확인…2만5천대 리콜",
+          "topicKey": "maestro-brake-recall-20261221",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "중국 당국의 조사에서 화웨이와 장화이자동차가 공동 개발한 마에스트로 V800의 브레이크 페달 지지대 설계 결함이 확인됐습니다.",
+          "whyItMatters": "장화이자동차는 약 2만5천 대를 리콜해 브레이크를 무상 교체하겠다고 발표했습니다."
+        }
+      ],
+      "timezone": "Asia/Seoul"
+    },
+    "operationId": "publish-news-2026-12-21-am",
+    "schemaVersion": 1
+  },
+  "recordedAt": "2026-12-21T09:08:38.082492+09:00",
+  "result": {
+    "id": "2026-12-21-am",
+    "operationId": "publish-news-2026-12-21-am",
+    "recordedAt": "2026-12-21T09:08:38.082492+09:00",
+    "sha256": "3fbf303e6eefddd97f07d91f6ed3a625b5baae5e27ff6c2b24af72b7a15352c3",
+    "windowId": "2026-12-21-am"
+  }
+}
