@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-21",
-  "collectedAt": "2026-12-21T11:16:28.515698+09:00",
-  "windowEnd": "2026-12-21T11:08:53.525191+09:00",
+  "collectedAt": "2026-12-21T02:26:59.623683+00:00",
+  "windowEnd": "2026-12-21T11:26:59.266715+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -6032,76 +6032,6 @@
       "firstPublishedAt": "2026-12-20T19:48:15.293034+00:00"
     },
     {
-      "id": "aagag-1678518-0",
-      "url": "https://aagag.com/issue/?idx=1678518",
-      "source": "애객",
-      "title": "'남장 남자'에 대해 알아보자.manwha",
-      "publishedAt": "2026-12-20T11:10:14+09:00",
-      "content": [
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LAM76.webp",
-          "alt": ""
-        },
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LAM79.webp",
-          "alt": ""
-        },
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LAM7B.webp",
-          "alt": ""
-        },
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LAM7D.webp",
-          "alt": ""
-        }
-      ],
-      "images": [
-        "https://i.aagag.com/o/LAM76.webp",
-        "https://i.aagag.com/o/LAM79.webp",
-        "https://i.aagag.com/o/LAM7B.webp",
-        "https://i.aagag.com/o/LAM7D.webp"
-      ],
-      "videos": [],
-      "excerpt": "",
-      "reportedCommentCount": 3,
-      "commentsPartial": false,
-      "kCount": 11,
-      "commentCount": 3,
-      "laughingComments": 1,
-      "score": 11,
-      "kPerComment": 3.6666666666666665,
-      "portalLinks": [],
-      "comments": [
-        {
-          "id": "9131563",
-          "text": "어흐~~"
-        },
-        {
-          "id": "9131570",
-          "text": "뀨뀨 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ"
-        },
-        {
-          "id": "9131573",
-          "text": "슬슬 한글로 써있어도 이해가 안가기 시작했어"
-        }
-      ],
-      "commentsFetchedAt": "2026-12-20T11:26:29.510859+09:00",
-      "sourceTitles": [
-        "'남장 남자'에 대해 알아보자.manwha",
-        "남장남자는 무엇인가?",
-        "남장 남자는 무엇인가?"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 3,
-      "sourceTitlesFetchedAt": "2026-12-20T02:26:35.188957+00:00",
-      "collectedAt": "2026-12-20T11:26:35.188974+09:00",
-      "firstPublishedAt": "2026-12-20T02:26:35.398111+00:00"
-    },
-    {
       "id": "aagag-1678525-0",
       "url": "https://aagag.com/issue/?idx=1678525",
       "source": "애객",
@@ -8110,9 +8040,9 @@
     }
   ],
   "partialCommentPosts": 7,
-  "candidateCount": 349,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
