@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-22",
-  "collectedAt": "2026-12-22T13:29:29.889942+00:00",
+  "collectedAt": "2026-12-22T22:34:55.425815+09:00",
   "windowEnd": "2026-12-22T22:29:29.521754+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -7555,10 +7555,10 @@
       "firstPublishedAt": "2026-12-21T15:50:35.836428+00:00"
     }
   ],
-  "partialCommentPosts": 1,
-  "candidateCount": 0,
-  "collectionStatus": "partial",
-  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
+  "partialCommentPosts": 2,
+  "candidateCount": 374,
+  "collectionStatus": "complete",
+  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
   "sources": [
     {
       "name": "애객",
