@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-23",
-  "collectedAt": "2026-12-23T04:51:36.224746+09:00",
-  "windowEnd": "2026-12-23T04:41:07.496496+09:00",
+  "collectedAt": "2026-12-22T20:02:00.047645+00:00",
+  "windowEnd": "2026-12-23T05:01:59.591561+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -7312,56 +7312,12 @@
       "sourceTitlesFetchedAt": "2026-12-21T20:24:22.842409+00:00",
       "collectedAt": "2026-12-22T05:24:22.842425+09:00",
       "firstPublishedAt": "2026-12-21T20:24:22.983937+00:00"
-    },
-    {
-      "id": "aagag-1678948-0",
-      "url": "https://aagag.com/issue/?idx=1678948",
-      "source": "애객",
-      "title": "산타걸 카리나 의상 유익한 정보",
-      "publishedAt": "2026-12-22T04:46:24+09:00",
-      "content": [
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/LBtEt.mp4",
-          "poster": ""
-        }
-      ],
-      "images": [],
-      "videos": [
-        {
-          "src": "https://i.aagag.com/LBtEt.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        }
-      ],
-      "excerpt": "",
-      "reportedCommentCount": 0,
-      "commentsPartial": false,
-      "kCount": 0,
-      "commentCount": 0,
-      "laughingComments": 0,
-      "score": 0,
-      "kPerComment": 0.0,
-      "portalLinks": [],
-      "comments": [],
-      "commentsFetchedAt": "2026-12-22T05:01:24.615036+09:00",
-      "sourceTitles": [
-        "산타걸 카리나 의상 유익한 정보",
-        "(ㅇㅎ?) 산타걸 카리나 의상 유익한 정보",
-        "산타걸 카리나 의상 유익한 정보.mp4",
-        "ㅇㅎ?) 산타걸 카리나 의상 유익한 정보.mp4"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 4,
-      "sourceTitlesFetchedAt": "2026-12-21T20:01:29.793264+00:00",
-      "collectedAt": "2026-12-22T05:01:29.793284+09:00",
-      "firstPublishedAt": "2026-12-21T20:01:29.925419+00:00"
     }
   ],
   "partialCommentPosts": 2,
-  "candidateCount": 366,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
