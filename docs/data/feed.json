@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-22",
-  "collectedAt": "2026-12-22T08:40:20.461750+00:00",
+  "collectedAt": "2026-12-22T08:47:04.366416+00:00",
   "windowEnd": "2026-12-22T17:40:20.003839+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -6694,7 +6694,7 @@
     }
   ],
   "partialCommentPosts": 2,
-  "candidateCount": 0,
+  "candidateCount": 22,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
@@ -6721,6 +6721,81 @@
   },
   "mode": "snapshot",
   "comicPosts": [
+    {
+      "id": "aagag-1679123-0",
+      "url": "https://aagag.com/issue/?idx=1679123",
+      "source": "애객",
+      "title": "이 캐릭터를 아시나요.Mnahwa",
+      "publishedAt": "2026-12-22T17:26:37+09:00",
+      "content": [
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/LC22R.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/LC22T.webp",
+          "alt": ""
+        },
+        {
+          "type": "text",
+          "text": "저는 모르겠습니다..\nai한테 물어보니 무슨 미미미누? 알려주는데 아닌거 같아요"
+        }
+      ],
+      "images": [
+        "https://i.aagag.com/o/LC22R.webp",
+        "https://i.aagag.com/o/LC22T.webp"
+      ],
+      "videos": [],
+      "excerpt": "저는 모르겠습니다..\nai한테 물어보니 무슨 미미미누? 알려주는데 아닌거 같아요",
+      "reportedCommentCount": 6,
+      "commentsPartial": false,
+      "kCount": 0,
+      "commentCount": 6,
+      "laughingComments": 0,
+      "score": 0,
+      "kPerComment": 0.0,
+      "portalLinks": [],
+      "comments": [
+        {
+          "id": "9142259",
+          "text": "알베도?"
+        },
+        {
+          "id": "9142275",
+          "text": "알베도의 뿔은 루돌프 같은 저런 뿔이 아니라 양 같은 휘어진 부드러운 뿔입니다"
+        },
+        {
+          "id": "9142269",
+          "text": "로보토미 코퍼레이션 이라는 게임의 돈키호테 라고 하네요"
+        },
+        {
+          "id": "9142274",
+          "text": "르누아르 브랜드 매니저 돈키호테 라고 검색하니 나오네요~"
+        },
+        {
+          "id": "9142288",
+          "text": ""
+        },
+        {
+          "id": "9142343",
+          "text": "림버스컴퍼니 돈키호테!"
+        }
+      ],
+      "commentsFetchedAt": "2026-12-22T17:46:50.461169+09:00",
+      "sourceTitles": [
+        "이 캐릭터를 아시나요.Mnahwa",
+        "이 캐릭터를 아시나요.Mnahwa",
+        "이 캐릭터를 아시나요.Manhwa",
+        "이 캐릭터를 아시나요.Mnahwa"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 4,
+      "sourceTitlesFetchedAt": "2026-12-22T08:47:04.277027+00:00",
+      "collectedAt": "2026-12-22T17:47:04.277048+09:00",
+      "firstPublishedAt": "2026-12-22T08:47:04.414531+00:00"
+    },
     {
       "id": "aagag-1679119-0",
       "url": "https://aagag.com/issue/?idx=1679119",
