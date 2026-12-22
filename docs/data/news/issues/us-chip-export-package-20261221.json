@@ -98,10 +98,63 @@
       "supersededBy": [],
       "title": "미 하원, 대중 반도체 수출통제 강화법 만장일치 가결",
       "uncertainty": "후속 발표를 확인할 필요가 있습니다."
+    },
+    {
+      "briefingPath": "2026-12-22/pm.json",
+      "category": "산업",
+      "change": "유럽연합은 미국 의회에서 통과된 매치법이 유럽 기업에 피해를 줄 수 있다며 다자간 수출통제 협의를 촉구했습니다.",
+      "correctionOf": null,
+      "coveredAt": "2026-12-22T21:00:10.210558+09:00",
+      "coveredOn": "2026-12-22",
+      "edition": "pm",
+      "editionDate": "2026-12-22",
+      "editionId": "2026-12-22-pm",
+      "eventAt": null,
+      "eventDate": "2026-12-22",
+      "eventEndDate": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "eventTimezone": "Europe/Amsterdam",
+      "followUp": {
+        "delta": "유럽연합은 미국 의회에서 통과된 매치법이 유럽 기업에 피해를 줄 수 있다며 다자간 수출통제 협의를 촉구했습니다.",
+        "editionId": "2026-12-22-am",
+        "storyId": "us-chip-export-house-20261222"
+      },
+      "id": "2026-12-22-pm/eu-match-act-response-20261222",
+      "keyFacts": {
+        "detail": "네덜란드 반도체 장비업체 ASML도 22일 공급망 혼란과 공급 부족이 심해질 수 있다고 밝혔습니다.",
+        "result": "유럽연합은 미국 의회에서 통과된 매치법이 유럽 기업에 피해를 줄 수 있다며 다자간 수출통제 협의를 촉구했습니다."
+      },
+      "previous": {
+        "editionId": "2026-12-22-am",
+        "storyId": "us-chip-export-house-20261222"
+      },
+      "publishedAt": "2026-12-22T18:19:53+09:00",
+      "sources": [
+        {
+          "imageUrl": "https://img0.yna.co.kr/photo/reuters/2026/12/10/PRU20261210033301009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-22T18:19:53+09:00",
+          "title": "유럽, 미국 매치법 통과에 반발…ASML \"반도체 공급망 교란\" | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261222174100082",
+          "verifiedAt": "2026-12-22T21:00:10.172637+09:00"
+        }
+      ],
+      "stage": "보도",
+      "status": "보도",
+      "storyId": "eu-match-act-response-20261222",
+      "summary": [
+        "유럽연합은 미국 의회에서 통과된 매치법이 유럽 기업에 피해를 줄 수 있다며 다자간 수출통제 협의를 촉구했습니다.",
+        "네덜란드 반도체 장비업체 ASML도 22일 공급망 혼란과 공급 부족이 심해질 수 있다고 밝혔습니다."
+      ],
+      "supersededBy": [],
+      "title": "EU·ASML, 미국 반도체 장비 수출통제 강화에 반발",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다."
     }
   ],
   "id": "us-chip-export-package-20261221",
   "schemaVersion": 1,
   "title": "미 상원, 대중 반도체 수출통제 강화 법안 통과",
-  "updatedAt": "2026-12-22T09:00:11.871321+09:00"
+  "updatedAt": "2026-12-22T21:00:10.210558+09:00"
 }

@@ -1,0 +1,575 @@
+{
+  "command": "publish-news",
+  "payload": {
+    "brief": {
+      "cutoffAt": "2026-12-22T21:00:00+09:00",
+      "date": "2026-12-22",
+      "edition": "pm",
+      "events": [],
+      "generatedAt": "2026-12-22T21:00:10.210558+09:00",
+      "generationMode": "codex-cli",
+      "id": "2026-12-22-pm",
+      "intro": "12월 22일 저녁 주요 뉴스입니다.",
+      "keywords": [
+        "경제정책",
+        "탄핵심판",
+        "반도체",
+        "휴전",
+        "AI"
+      ],
+      "overview": [
+        "정부는 내년 성장률을 3.9%로 전망하고 민생 회복에 50조 원을 투입할 계획입니다. 국회 소추단은 대법원장 탄핵심판 증인을 신청했습니다.",
+        "유럽은 미국 반도체 수출통제 강화에 반발했습니다. 러시아는 성탄 휴전 방침을 재확인했고 중국은 AI법 초안 심의를 예고했습니다."
+      ],
+      "schemaVersion": 1,
+      "stories": [
+        {
+          "category": "경제",
+          "emphasis": [
+            "50조 원"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "korea-economic-plan-20261222",
+          "keyFacts": {
+            "detail": "일자리·서민금융·주거 지원에 올해보다 16조 원 늘어난 50조 원 규모의 재정을 투입할 계획입니다.",
+            "result": "정부는 22일 발표한 2027년 경제정책방향에서 내년 성장률을 3.9%로 전망했습니다."
+          },
+          "publishedAt": "2026-12-22T10:39:00+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img.khan.co.kr/news/2026/12/22/news-p.v1.20261222.ddd8c0e9c0554d64a47f3e752a3bb62d_P1.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "경향신문",
+              "publishedAt": "2026-12-22T10:39:00+09:00",
+              "title": "[2027 경제정책]정부, 공적 주택 30조 등 K양극화 완화에 내년 50조 투입···경제성장률 3.9% 전망",
+              "url": "https://www.khan.co.kr/article/202612221039001",
+              "verifiedAt": "2026-12-22T21:00:10.180609+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.khan.co.kr/article/202612221039001",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 100,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "일자리·서민금융·주거 지원에 올해보다 16조 원 늘어난 50조 원 규모의 재정을 투입할 계획입니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img.khan.co.kr/news/2026/12/22/news-p.v1.20261222.ddd8c0e9c0554d64a47f3e752a3bb62d_P1.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "경향신문",
+              "publishedAt": "2026-12-22T10:39:00+09:00",
+              "title": "[2027 경제정책]정부, 공적 주택 30조 등 K양극화 완화에 내년 50조 투입···경제성장률 3.9% 전망",
+              "url": "https://www.khan.co.kr/article/202612221039001",
+              "verifiedAt": "2026-12-22T21:00:10.180609+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "정부는 22일 발표한 2027년 경제정책방향에서 내년 성장률을 3.9%로 전망했습니다.",
+            "일자리·서민금융·주거 지원에 올해보다 16조 원 늘어난 50조 원 규모의 재정을 투입할 계획입니다."
+          ],
+          "timeline": {
+            "change": "정부는 22일 발표한 2027년 경제정책방향에서 내년 성장률을 3.9%로 전망했습니다.",
+            "eventDate": "2026-12-22",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "korea-economic-plan-20261222",
+            "issueTitle": "내년 성장률 3.9% 전망…민생에 50조 원 투입",
+            "stage": "보도"
+          },
+          "title": "내년 성장률 3.9% 전망…민생에 50조 원 투입",
+          "topicKey": "korea-economic-plan-20261222",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "정부는 22일 발표한 2027년 경제정책방향에서 내년 성장률을 3.9%로 전망했습니다.",
+          "whyItMatters": "일자리·서민금융·주거 지원에 올해보다 16조 원 늘어난 50조 원 규모의 재정을 투입할 계획입니다."
+        },
+        {
+          "category": "정치",
+          "emphasis": [
+            "30여 명"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "국회 탄핵소추단이 22일 헌법재판소에 전·현직 대법관과 이재명 대통령의 선거법 사건 파기환송심 판사 등 30여 명을 증인으로 신청했습니다.",
+            "editionId": "2026-12-22-am",
+            "storyId": "chungang-student-resolution-20261222"
+          },
+          "id": "chief-justice-witness-request-20261222",
+          "keyFacts": {
+            "detail": "조희대 대법원장 측은 재판 독립 침해를 이유로 반대해 29일 변론준비기일에서 증인 채택을 둘러싼 공방이 예상됩니다.",
+            "result": "국회 탄핵소추단이 22일 헌법재판소에 전·현직 대법관과 이재명 대통령의 선거법 사건 파기환송심 판사 등 30여 명을 증인으로 신청했습니다."
+          },
+          "publishedAt": "2026-12-22T20:04:36+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216150001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-22T20:04:36+09:00",
+              "title": "국회측, 전현직 대법관·李대통령 파기환송심 판사 증인 신청(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261222176251004",
+              "verifiedAt": "2026-12-22T21:00:10.209688+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261222176251004",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 99,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "조희대 대법원장 측은 재판 독립 침해를 이유로 반대해 29일 변론준비기일에서 증인 채택을 둘러싼 공방이 예상됩니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122216150001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-22T20:04:36+09:00",
+              "title": "국회측, 전현직 대법관·李대통령 파기환송심 판사 증인 신청(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261222176251004",
+              "verifiedAt": "2026-12-22T21:00:10.209688+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "국회 탄핵소추단이 22일 헌법재판소에 전·현직 대법관과 이재명 대통령의 선거법 사건 파기환송심 판사 등 30여 명을 증인으로 신청했습니다.",
+            "조희대 대법원장 측은 재판 독립 침해를 이유로 반대해 29일 변론준비기일에서 증인 채택을 둘러싼 공방이 예상됩니다."
+          ],
+          "timeline": {
+            "change": "국회 탄핵소추단이 22일 헌법재판소에 전·현직 대법관과 이재명 대통령의 선거법 사건 파기환송심 판사 등 30여 명을 증인으로 신청했습니다.",
+            "eventDate": "2026-12-22",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "cho-hee-dae-impeachment-2026",
+            "issueTitle": "조희대 대법원장 탄핵 추진",
+            "stage": "보도"
+          },
+          "title": "국회 소추단, 대법원장 탄핵심판 증인 30여 명 신청",
+          "topicKey": "cho-hee-dae-impeachment",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "국회 탄핵소추단이 22일 헌법재판소에 전·현직 대법관과 이재명 대통령의 선거법 사건 파기환송심 판사 등 30여 명을 증인으로 신청했습니다.",
+          "whyItMatters": "조희대 대법원장 측은 재판 독립 침해를 이유로 반대해 29일 변론준비기일에서 증인 채택을 둘러싼 공방이 예상됩니다."
+        },
+        {
+          "category": "산업",
+          "emphasis": [
+            "다자간 수출통제 협의"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "유럽연합은 미국 의회에서 통과된 매치법이 유럽 기업에 피해를 줄 수 있다며 다자간 수출통제 협의를 촉구했습니다.",
+            "editionId": "2026-12-22-am",
+            "storyId": "us-chip-export-house-20261222"
+          },
+          "id": "eu-match-act-response-20261222",
+          "keyFacts": {
+            "detail": "네덜란드 반도체 장비업체 ASML도 22일 공급망 혼란과 공급 부족이 심해질 수 있다고 밝혔습니다.",
+            "result": "유럽연합은 미국 의회에서 통과된 매치법이 유럽 기업에 피해를 줄 수 있다며 다자간 수출통제 협의를 촉구했습니다."
+          },
+          "publishedAt": "2026-12-22T18:19:53+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/reuters/2026/12/10/PRU20261210033301009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-22T18:19:53+09:00",
+              "title": "유럽, 미국 매치법 통과에 반발…ASML \"반도체 공급망 교란\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261222174100082",
+              "verifiedAt": "2026-12-22T21:00:10.172637+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261222174100082",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 98,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "네덜란드 반도체 장비업체 ASML도 22일 공급망 혼란과 공급 부족이 심해질 수 있다고 밝혔습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/reuters/2026/12/10/PRU20261210033301009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-22T18:19:53+09:00",
+              "title": "유럽, 미국 매치법 통과에 반발…ASML \"반도체 공급망 교란\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261222174100082",
+              "verifiedAt": "2026-12-22T21:00:10.172637+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "유럽연합은 미국 의회에서 통과된 매치법이 유럽 기업에 피해를 줄 수 있다며 다자간 수출통제 협의를 촉구했습니다.",
+            "네덜란드 반도체 장비업체 ASML도 22일 공급망 혼란과 공급 부족이 심해질 수 있다고 밝혔습니다."
+          ],
+          "timeline": {
+            "change": "유럽연합은 미국 의회에서 통과된 매치법이 유럽 기업에 피해를 줄 수 있다며 다자간 수출통제 협의를 촉구했습니다.",
+            "eventDate": "2026-12-22",
+            "eventEndDate": null,
+            "eventTimezone": "Europe/Amsterdam",
+            "issueId": "us-chip-export-package-20261221",
+            "issueTitle": "미 상원, 대중 반도체 수출통제 강화 법안 통과",
+            "stage": "보도"
+          },
+          "title": "EU·ASML, 미국 반도체 장비 수출통제 강화에 반발",
+          "topicKey": "us-chip-export-package-20261221",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "유럽연합은 미국 의회에서 통과된 매치법이 유럽 기업에 피해를 줄 수 있다며 다자간 수출통제 협의를 촉구했습니다.",
+          "whyItMatters": "네덜란드 반도체 장비업체 ASML도 22일 공급망 혼란과 공급 부족이 심해질 수 있다고 밝혔습니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "48시간"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "러시아 크렘린궁은 22일 우크라이나군의 크름대교 공격에도 연말 휴전 합의는 유효하다고 밝혔습니다.",
+            "editionId": "2026-12-12-pm",
+            "storyId": "ukraine-truce-dates-20261212"
+          },
+          "id": "kremlin-holiday-truce-20261222",
+          "keyFacts": {
+            "detail": "첫 휴전은 현지시간 24일 0시 1분부터 48시간 동안 예정돼 있으며 양측의 공격은 계속되고 있습니다.",
+            "result": "러시아 크렘린궁은 22일 우크라이나군의 크름대교 공격에도 연말 휴전 합의는 유효하다고 밝혔습니다."
+          },
+          "publishedAt": "2026-12-22T20:02:33+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img7.yna.co.kr/photo/ap/2026/12/21/PAP20261221075701009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-22T20:02:33+09:00",
+              "title": "크렘린궁 \"우크라 크림대교 공격에도 성탄·새해 휴전 그대로\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261222180700108",
+              "verifiedAt": "2026-12-22T21:00:09.904635+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261222180700108",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 97,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "첫 휴전은 현지시간 24일 0시 1분부터 48시간 동안 예정돼 있으며 양측의 공격은 계속되고 있습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img7.yna.co.kr/photo/ap/2026/12/21/PAP20261221075701009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-22T20:02:33+09:00",
+              "title": "크렘린궁 \"우크라 크림대교 공격에도 성탄·새해 휴전 그대로\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261222180700108",
+              "verifiedAt": "2026-12-22T21:00:09.904635+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "러시아 크렘린궁은 22일 우크라이나군의 크름대교 공격에도 연말 휴전 합의는 유효하다고 밝혔습니다.",
+            "첫 휴전은 현지시간 24일 0시 1분부터 48시간 동안 예정돼 있으며 양측의 공격은 계속되고 있습니다."
+          ],
+          "timeline": {
+            "change": "러시아 크렘린궁은 22일 우크라이나군의 크름대교 공격에도 연말 휴전 합의는 유효하다고 밝혔습니다.",
+            "eventDate": "2026-12-22",
+            "eventEndDate": null,
+            "eventTimezone": "Europe/Moscow",
+            "issueId": "ukraine-holiday-truce-20261212",
+            "issueTitle": "젤렌스키, 미국 제안 성탄·새해 휴전 지지",
+            "stage": "보도"
+          },
+          "title": "러시아, 크름대교 공격에도 성탄·새해 휴전 유지 방침",
+          "topicKey": "ukraine-holiday-truce-20261212",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "러시아 크렘린궁은 22일 우크라이나군의 크름대교 공격에도 연말 휴전 합의는 유효하다고 밝혔습니다.",
+          "whyItMatters": "첫 휴전은 현지시간 24일 0시 1분부터 48시간 동안 예정돼 있으며 양측의 공격은 계속되고 있습니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "보복을 경고"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "iran-iraq-attack-response-20261222",
+          "keyFacts": {
+            "detail": "22일 이란은 공격 배후로 미국을 지목하고 보복을 경고했으며 AFP는 숨진 이란인들이 혁명수비대 소속이라고 보도했습니다.",
+            "result": "이란 외무부는 21일 이라크 남부에서 차량이 피격돼 이란인 3명과 이라크인 1명이 숨졌다고 밝혔습니다."
+          },
+          "publishedAt": "2026-12-22T19:00:42+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/reuters/2026/12/22/PRU20261222109601009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-22T19:00:42+09:00",
+              "title": "\"이라크서 차량 피격에 혁수대원 사망\"…이란, 미국에 보복 예고 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261222175700079",
+              "verifiedAt": "2026-12-22T21:00:10.137262+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261222175700079",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 96,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "22일 이란은 공격 배후로 미국을 지목하고 보복을 경고했으며 AFP는 숨진 이란인들이 혁명수비대 소속이라고 보도했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/reuters/2026/12/22/PRU20261222109601009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-22T19:00:42+09:00",
+              "title": "\"이라크서 차량 피격에 혁수대원 사망\"…이란, 미국에 보복 예고 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261222175700079",
+              "verifiedAt": "2026-12-22T21:00:10.137262+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "이란 외무부는 21일 이라크 남부에서 차량이 피격돼 이란인 3명과 이라크인 1명이 숨졌다고 밝혔습니다.",
+            "22일 이란은 공격 배후로 미국을 지목하고 보복을 경고했으며 AFP는 숨진 이란인들이 혁명수비대 소속이라고 보도했습니다."
+          ],
+          "timeline": {
+            "change": "이란 외무부는 21일 이라크 남부에서 차량이 피격돼 이란인 3명과 이라크인 1명이 숨졌다고 밝혔습니다.",
+            "eventDate": "2026-12-22",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Tehran",
+            "issueId": "iran-iraq-attack-response-20261222",
+            "issueTitle": "이란, 이라크 차량 피격 사망 사건에 미국 지목·보복 예고",
+            "stage": "보도"
+          },
+          "title": "이란, 이라크 차량 피격 사망 사건에 미국 지목·보복 예고",
+          "topicKey": "iran-iraq-attack-response-20261222",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "이란 외무부는 21일 이라크 남부에서 차량이 피격돼 이란인 3명과 이라크인 1명이 숨졌다고 밝혔습니다.",
+          "whyItMatters": "22일 이란은 공격 배후로 미국을 지목하고 보복을 경고했으며 AFP는 숨진 이란인들이 혁명수비대 소속이라고 보도했습니다."
+        },
+        {
+          "category": "과학기술",
+          "emphasis": [
+            "AI법 초안"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "china-ai-legislation-draft-20261222",
+          "keyFacts": {
+            "detail": "중국 내 인공지능 관련 규제를 전국 단위의 전문 법률로 마련하려는 입법 절차가 시작됩니다.",
+            "result": "중국 전국인민대표대회 상무위원회가 28일부터 31일까지 열리는 회의에서 국무원이 제출한 AI법 초안을 논의할 예정입니다."
+          },
+          "publishedAt": "2026-12-22T17:36:47+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/ap/2026/06/06/PAP20260606139901009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-22T17:36:47+09:00",
+              "title": "中전인대 상무위, 다음주 AI법 초안 심의…AI 급속 발전 대응 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261222166000089",
+              "verifiedAt": "2026-12-22T21:00:10.195380+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261222166000089",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 95,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "중국 내 인공지능 관련 규제를 전국 단위의 전문 법률로 마련하려는 입법 절차가 시작됩니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/ap/2026/06/06/PAP20260606139901009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-22T17:36:47+09:00",
+              "title": "中전인대 상무위, 다음주 AI법 초안 심의…AI 급속 발전 대응 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261222166000089",
+              "verifiedAt": "2026-12-22T21:00:10.195380+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "중국 전국인민대표대회 상무위원회가 28일부터 31일까지 열리는 회의에서 국무원이 제출한 AI법 초안을 논의할 예정입니다.",
+            "중국 내 인공지능 관련 규제를 전국 단위의 전문 법률로 마련하려는 입법 절차가 시작됩니다."
+          ],
+          "timeline": {
+            "change": "중국 전국인민대표대회 상무위원회가 28일부터 31일까지 열리는 회의에서 국무원이 제출한 AI법 초안을 논의할 예정입니다.",
+            "eventDate": "2026-12-22",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Shanghai",
+            "issueId": "china-ai-legislation-draft-20261222",
+            "issueTitle": "중국 전인대 상무위, AI법 초안 심의 예정",
+            "stage": "보도"
+          },
+          "title": "중국 전인대 상무위, AI법 초안 심의 예정",
+          "topicKey": "china-ai-legislation-draft-20261222",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "중국 전국인민대표대회 상무위원회가 28일부터 31일까지 열리는 회의에서 국무원이 제출한 AI법 초안을 논의할 예정입니다.",
+          "whyItMatters": "중국 내 인공지능 관련 규제를 전국 단위의 전문 법률로 마련하려는 입법 절차가 시작됩니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "첫 판단"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "constitutional-appeal-first-ruling-20261222",
+          "keyFacts": {
+            "detail": "올해 3월 제도 시행 이후 첫 판단으로 대법원의 심리불속행 제도와 압수수색 영장 사본 교부 관련 쟁점이 다뤄집니다.",
+            "result": "헌법재판소가 23일 오후 2시 법원의 확정재판에 대한 위헌 여부를 다투는 재판소원 사건 두 건을 선고할 예정입니다."
+          },
+          "publishedAt": "2026-12-22T10:08:50+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/11/26/PYH2026112613520001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-22T10:08:50+09:00",
+              "title": "헌법재판소, 23일 재판소원 첫 선고…'재제청' 권한쟁의 심판도 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261222058000004",
+              "verifiedAt": "2026-12-22T21:00:10.194986+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261222058000004",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 94,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "올해 3월 제도 시행 이후 첫 판단으로 대법원의 심리불속행 제도와 압수수색 영장 사본 교부 관련 쟁점이 다뤄집니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/11/26/PYH2026112613520001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-22T10:08:50+09:00",
+              "title": "헌법재판소, 23일 재판소원 첫 선고…'재제청' 권한쟁의 심판도 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261222058000004",
+              "verifiedAt": "2026-12-22T21:00:10.194986+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "헌법재판소가 23일 오후 2시 법원의 확정재판에 대한 위헌 여부를 다투는 재판소원 사건 두 건을 선고할 예정입니다.",
+            "올해 3월 제도 시행 이후 첫 판단으로 대법원의 심리불속행 제도와 압수수색 영장 사본 교부 관련 쟁점이 다뤄집니다."
+          ],
+          "timeline": {
+            "change": "헌법재판소가 23일 오후 2시 법원의 확정재판에 대한 위헌 여부를 다투는 재판소원 사건 두 건을 선고할 예정입니다.",
+            "eventDate": "2026-12-22",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "constitutional-appeal-first-ruling-20261222",
+            "issueTitle": "헌재, 23일 재판소원 제도 도입 후 첫 선고",
+            "stage": "보도"
+          },
+          "title": "헌재, 23일 재판소원 제도 도입 후 첫 선고",
+          "topicKey": "constitutional-appeal-first-ruling-20261222",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "헌법재판소가 23일 오후 2시 법원의 확정재판에 대한 위헌 여부를 다투는 재판소원 사건 두 건을 선고할 예정입니다.",
+          "whyItMatters": "올해 3월 제도 시행 이후 첫 판단으로 대법원의 심리불속행 제도와 압수수색 영장 사본 교부 관련 쟁점이 다뤄집니다."
+        },
+        {
+          "category": "문화",
+          "emphasis": [
+            "실질적인 창작 기여"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "komca-ai-music-royalties-20261222",
+          "keyFacts": {
+            "detail": "내년 1월 4일부터 작사·작곡·편곡에 사람의 실질적인 창작 기여가 인정되면 등록할 수 있고 AI 활용 방식과 기여 내용을 신고해야 합니다.",
+            "result": "한국음악저작권협회가 22일 이사회에서 AI 활용 음악 등록 관련 규정 개정안을 의결했습니다."
+          },
+          "publishedAt": "2026-12-22T19:24:52+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img7.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222174600005_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-22T19:24:52+09:00",
+              "title": "AI 활용곡도 저작권료 받는다…인간 창작 기여 인정시 지급 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261222174600005",
+              "verifiedAt": "2026-12-22T21:00:09.998076+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261222174600005",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 93,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "내년 1월 4일부터 작사·작곡·편곡에 사람의 실질적인 창작 기여가 인정되면 등록할 수 있고 AI 활용 방식과 기여 내용을 신고해야 합니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img7.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222174600005_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-22T19:24:52+09:00",
+              "title": "AI 활용곡도 저작권료 받는다…인간 창작 기여 인정시 지급 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261222174600005",
+              "verifiedAt": "2026-12-22T21:00:09.998076+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "한국음악저작권협회가 22일 이사회에서 AI 활용 음악 등록 관련 규정 개정안을 의결했습니다.",
+            "내년 1월 4일부터 작사·작곡·편곡에 사람의 실질적인 창작 기여가 인정되면 등록할 수 있고 AI 활용 방식과 기여 내용을 신고해야 합니다."
+          ],
+          "timeline": {
+            "change": "한국음악저작권협회가 22일 이사회에서 AI 활용 음악 등록 관련 규정 개정안을 의결했습니다.",
+            "eventDate": "2026-12-22",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "komca-ai-music-royalties-20261222",
+            "issueTitle": "AI 활용 음악, 인간의 창작 기여 인정되면 저작권료 지급",
+            "stage": "보도"
+          },
+          "title": "AI 활용 음악, 인간의 창작 기여 인정되면 저작권료 지급",
+          "topicKey": "komca-ai-music-royalties-20261222",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "한국음악저작권협회가 22일 이사회에서 AI 활용 음악 등록 관련 규정 개정안을 의결했습니다.",
+          "whyItMatters": "내년 1월 4일부터 작사·작곡·편곡에 사람의 실질적인 창작 기여가 인정되면 등록할 수 있고 AI 활용 방식과 기여 내용을 신고해야 합니다."
+        }
+      ],
+      "timezone": "Asia/Seoul"
+    },
+    "operationId": "publish-news-2026-12-22-pm",
+    "schemaVersion": 1
+  },
+  "recordedAt": "2026-12-22T21:00:53.925710+09:00",
+  "result": {
+    "id": "2026-12-22-pm",
+    "operationId": "publish-news-2026-12-22-pm",
+    "recordedAt": "2026-12-22T21:00:53.925710+09:00",
+    "sha256": "53258846b8cee42033649e12d4074221b097aee0ca956990dcdd7d9ca956bc39",
+    "windowId": "2026-12-22-pm"
+  }
+}
