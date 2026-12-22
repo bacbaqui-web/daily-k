@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-23",
-  "collectedAt": "2026-12-22T16:52:45.210610+00:00",
+  "collectedAt": "2026-12-22T16:54:26.336217+00:00",
   "windowEnd": "2026-12-23T01:52:44.843508+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -8096,7 +8096,7 @@
     }
   ],
   "partialCommentPosts": 2,
-  "candidateCount": 0,
+  "candidateCount": 22,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
@@ -8123,6 +8123,77 @@
   },
   "mode": "snapshot",
   "comicPosts": [
+    {
+      "id": "aagag-1679220-0",
+      "url": "https://aagag.com/issue/?idx=1679220",
+      "source": "애객",
+      "title": "일본인의 눈으로 본 한국 지하철의 신기한 문화들",
+      "publishedAt": "2026-12-23T01:46:03+09:00",
+      "content": [
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/LBuin.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/LBuiv.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/LBuj3.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/LBuj9.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/LBujC.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/LBujG.webp",
+          "alt": ""
+        }
+      ],
+      "images": [
+        "https://i.aagag.com/o/LBuin.webp",
+        "https://i.aagag.com/o/LBuiv.webp",
+        "https://i.aagag.com/o/LBuj3.webp",
+        "https://i.aagag.com/o/LBuj9.webp",
+        "https://i.aagag.com/o/LBujC.webp",
+        "https://i.aagag.com/o/LBujG.webp"
+      ],
+      "videos": [],
+      "excerpt": "",
+      "reportedCommentCount": 0,
+      "commentsPartial": false,
+      "kCount": 0,
+      "commentCount": 0,
+      "laughingComments": 0,
+      "score": 0,
+      "kPerComment": 0.0,
+      "portalLinks": [],
+      "comments": [],
+      "commentsFetchedAt": "2026-12-23T01:54:11.681376+09:00",
+      "sourceTitles": [
+        "일본인이 본 한국 지하철의 신기한 문화들...",
+        "일본인이 본 한국 지하철의 신기한 문화들...",
+        "일본인의 눈으로 본 한국 지하철의 신기한 문화들",
+        "일본아저씨가 그린 한국 지하철 특.jpg",
+        "일본인이 겪은 한국지하철 문화 만화"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 5,
+      "sourceTitlesFetchedAt": "2026-12-22T16:54:26.267926+00:00",
+      "collectedAt": "2026-12-23T01:54:26.267943+09:00",
+      "firstPublishedAt": "2026-12-22T16:54:26.564276+00:00"
+    },
     {
       "id": "aagag-1661180-0",
       "url": "https://aagag.com/issue/?idx=1661180",
