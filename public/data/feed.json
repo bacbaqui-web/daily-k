@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-24",
-  "collectedAt": "2026-12-24T01:55:41.235402+09:00",
-  "windowEnd": "2026-12-24T01:55:15.491087+09:00",
+  "collectedAt": "2026-12-23T16:57:01.080974+00:00",
+  "windowEnd": "2026-12-24T01:57:00.623485+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -6221,56 +6221,6 @@
       "firstPublishedAt": "2026-12-23T07:08:12.397119+00:00"
     },
     {
-      "id": "aagag-1679203-0",
-      "url": "https://aagag.com/issue/?idx=1679203",
-      "source": "애객",
-      "title": "후방 ㅡ 맥심 요요미 인스타",
-      "publishedAt": "2026-12-23T01:34:29+09:00",
-      "content": [
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LC1Df.webp",
-          "alt": ""
-        },
-        {
-          "type": "text",
-          "text": "ㅎㅎ"
-        }
-      ],
-      "images": [
-        "https://i.aagag.com/o/LC1Df.webp"
-      ],
-      "videos": [],
-      "excerpt": "ㅎㅎ",
-      "reportedCommentCount": 1,
-      "commentsPartial": false,
-      "kCount": 0,
-      "commentCount": 1,
-      "laughingComments": 0,
-      "score": 0,
-      "kPerComment": 0.0,
-      "portalLinks": [],
-      "comments": [
-        {
-          "id": "9143853",
-          "text": "https://youtu.be/q1Azk4eRdJA 혜은이 메들리 들어보세요 매력있음"
-        }
-      ],
-      "commentsFetchedAt": "2026-12-23T01:56:08.840753+09:00",
-      "sourceTitles": [
-        "후방 ㅡ 맥심 요요미 인스타",
-        "ㅇㅎ) 맥심코리아 2027년 신년호 커버",
-        "후방 ㅡ 맥심 요요미 인스타",
-        "MAXIM 2027 1월호 + NEW MISS MAXIM",
-        "맥심 모델 요요미"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 5,
-      "sourceTitlesFetchedAt": "2026-12-22T16:56:22.024308+00:00",
-      "collectedAt": "2026-12-23T01:56:22.024325+09:00",
-      "firstPublishedAt": "2026-12-22T16:56:22.160957+00:00"
-    },
-    {
       "id": "aagag-1679434-0",
       "url": "https://aagag.com/issue/?idx=1679434",
       "source": "애객",
@@ -6320,9 +6270,9 @@
     }
   ],
   "partialCommentPosts": 2,
-  "candidateCount": 288,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
@@ -6343,8 +6293,7 @@
     "refreshCachedComments": false,
     "collectOnce": true,
     "collectionMinAgeHours": 0,
-    "collectionMaxAgeHours": 24,
-    "useIssueApi": true
+    "collectionMaxAgeHours": 24
   },
   "mode": "snapshot",
   "comicPosts": [
