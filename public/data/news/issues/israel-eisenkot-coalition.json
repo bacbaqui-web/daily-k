@@ -204,10 +204,63 @@
       "supersededBy": [],
       "title": "네타냐후 전 총리, 반정부 시위에서 화상 연설",
       "uncertainty": "후속 발표를 확인할 필요가 있습니다."
+    },
+    {
+      "briefingPath": "2026-12-23/am.json",
+      "category": "국제",
+      "change": "트럼프 미국 대통령과 가디 아이젠코트 이스라엘 총리가 22일 플로리다에서 취임 후 첫 정상회담을 열었습니다.",
+      "correctionOf": null,
+      "coveredAt": "2026-12-23T09:00:14.380966+09:00",
+      "coveredOn": "2026-12-23",
+      "edition": "am",
+      "editionDate": "2026-12-23",
+      "editionId": "2026-12-23-am",
+      "eventAt": null,
+      "eventDate": "2026-12-22",
+      "eventEndDate": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "eventTimezone": "America/New_York",
+      "followUp": {
+        "delta": "트럼프 미국 대통령과 가디 아이젠코트 이스라엘 총리가 22일 플로리다에서 취임 후 첫 정상회담을 열었습니다.",
+        "editionId": "2026-12-20-am",
+        "storyId": "netanyahu-opposition-protest-20261220"
+      },
+      "id": "2026-12-23-am/trump-eisenkot-first-summit-20261223",
+      "keyFacts": {
+        "detail": "백악관은 이란 핵무기 획득 저지와 가자지구 평화 구상 이행 등을 주요 의제로 제시했습니다.",
+        "result": "트럼프 미국 대통령과 가디 아이젠코트 이스라엘 총리가 22일 플로리다에서 취임 후 첫 정상회담을 열었습니다."
+      },
+      "previous": {
+        "editionId": "2026-12-20-am",
+        "storyId": "netanyahu-opposition-protest-20261220"
+      },
+      "publishedAt": "2026-12-23T08:14:38+09:00",
+      "sources": [
+        {
+          "imageUrl": "https://img5.yna.co.kr/photo/reuters/2026/12/23/PRU20261223062201009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-23T08:14:38+09:00",
+          "title": "트럼프, 이스라엘 신임 총리와 첫 회담…이란전 향배 주목 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261223022800071",
+          "verifiedAt": "2026-12-23T09:00:14.044275+09:00"
+        }
+      ],
+      "stage": "보도",
+      "status": "보도",
+      "storyId": "trump-eisenkot-first-summit-20261223",
+      "summary": [
+        "트럼프 미국 대통령과 가디 아이젠코트 이스라엘 총리가 22일 플로리다에서 취임 후 첫 정상회담을 열었습니다.",
+        "백악관은 이란 핵무기 획득 저지와 가자지구 평화 구상 이행 등을 주요 의제로 제시했습니다."
+      ],
+      "supersededBy": [],
+      "title": "트럼프·이스라엘 신임 총리 아이젠코트 첫 정상회담",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다."
     }
   ],
   "id": "israel-eisenkot-coalition",
   "schemaVersion": 1,
   "title": "아이젠코트, 이스라엘 소수정부 구성 통보",
-  "updatedAt": "2026-12-22T21:00:10.210558+09:00"
+  "updatedAt": "2026-12-23T09:00:14.380966+09:00"
 }

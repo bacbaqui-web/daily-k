@@ -1,26 +1,177 @@
 {
-  "editionCount": 193,
+  "editionCount": 194,
   "issues": [
     {
       "categories": [
+        "경제"
+      ],
+      "eventCount": 1,
+      "firstCoveredAt": "2026-12-23T09:00:14.380966+09:00",
+      "firstCoveredDate": "2026-12-23",
+      "id": "us-consumer-confidence-december-20261223",
+      "lastCoveredAt": "2026-12-23T09:00:14.380966+09:00",
+      "lastCoveredDate": "2026-12-23",
+      "latest": {
+        "archive": false,
+        "change": "미국 콘퍼런스보드는 22일 12월 소비자신뢰지수가 전월보다 10.2포인트 낮은 92.2라고 발표했습니다.",
+        "editionId": "2026-12-23-am",
+        "stage": "보도",
+        "storyId": "us-consumer-confidence-december-20261223",
+        "title": "미국 12월 소비자신뢰지수 92.2로 급락"
+      },
+      "path": "us-consumer-confidence-december-20261223.json",
+      "title": "미국 12월 소비자신뢰지수 92.2로 급락"
+    },
+    {
+      "categories": [
+        "과학기술"
+      ],
+      "eventCount": 1,
+      "firstCoveredAt": "2026-12-23T09:00:14.380966+09:00",
+      "firstCoveredDate": "2026-12-23",
+      "id": "us-cia-ai-information-sharing-20261223",
+      "lastCoveredAt": "2026-12-23T09:00:14.380966+09:00",
+      "lastCoveredDate": "2026-12-23",
+      "latest": {
+        "archive": false,
+        "change": "블룸버그는 미국 중앙정보국이 중국의 AI 프로그램 관련 기밀 경제정보 등을 오픈AI·앤트로픽과 같은 기업에 제공하고 있다고 익명 소식통을 인용해 보도했습니다.",
+        "editionId": "2026-12-23-am",
+        "stage": "보도",
+        "storyId": "us-cia-ai-information-sharing-20261223",
+        "title": "미 정보기관, 중국 AI 관련 정보 자국 AI 기업과 공유 보도"
+      },
+      "path": "us-cia-ai-information-sharing-20261223.json",
+      "title": "미 정보기관, 중국 AI 관련 정보 자국 AI 기업과 공유 보도"
+    },
+    {
+      "categories": [
+        "경제",
         "산업"
       ],
-      "eventCount": 3,
+      "eventCount": 4,
       "firstCoveredAt": "2026-12-21T21:06:07.309800+09:00",
       "firstCoveredDate": "2026-12-21",
       "id": "us-chip-export-package-20261221",
-      "lastCoveredAt": "2026-12-22T21:00:10.210558+09:00",
-      "lastCoveredDate": "2026-12-22",
+      "lastCoveredAt": "2026-12-23T09:00:14.380966+09:00",
+      "lastCoveredDate": "2026-12-23",
       "latest": {
         "archive": false,
-        "change": "유럽연합은 미국 의회에서 통과된 매치법이 유럽 기업에 피해를 줄 수 있다며 다자간 수출통제 협의를 촉구했습니다.",
-        "editionId": "2026-12-22-pm",
+        "change": "미국의 대중 반도체 수출통제 강화법 통과 여파로 22일 필라델피아 반도체지수가 4.57% 하락했습니다.",
+        "editionId": "2026-12-23-am",
         "stage": "보도",
-        "storyId": "eu-match-act-response-20261222",
-        "title": "EU·ASML, 미국 반도체 장비 수출통제 강화에 반발"
+        "storyId": "us-semiconductor-selloff-20261223",
+        "title": "미국 반도체주 급락…필라델피아 반도체지수 4.57% 하락"
       },
       "path": "us-chip-export-package-20261221.json",
       "title": "미 상원, 대중 반도체 수출통제 강화 법안 통과"
+    },
+    {
+      "categories": [
+        "과학기술"
+      ],
+      "eventCount": 1,
+      "firstCoveredAt": "2026-12-23T09:00:14.380966+09:00",
+      "firstCoveredDate": "2026-12-23",
+      "id": "spacex-starship-double-catch-20261223",
+      "lastCoveredAt": "2026-12-23T09:00:14.380966+09:00",
+      "lastCoveredDate": "2026-12-23",
+      "latest": {
+        "archive": false,
+        "change": "스페이스X가 22일 스타십 상단부를 발사대로 돌아오게 해 기계 팔로 포획했습니다.",
+        "editionId": "2026-12-23-am",
+        "stage": "보도",
+        "storyId": "spacex-starship-double-catch-20261223",
+        "title": "스페이스X, 스타십 1·2단 모두 회수 성공"
+      },
+      "path": "spacex-starship-double-catch-20261223.json",
+      "title": "스페이스X, 스타십 1·2단 모두 회수 성공"
+    },
+    {
+      "categories": [
+        "사회"
+      ],
+      "eventCount": 1,
+      "firstCoveredAt": "2026-12-23T09:00:14.380966+09:00",
+      "firstCoveredDate": "2026-12-23",
+      "id": "seocheon-earthquake-20261223",
+      "lastCoveredAt": "2026-12-23T09:00:14.380966+09:00",
+      "lastCoveredDate": "2026-12-23",
+      "latest": {
+        "archive": false,
+        "change": "22일 밤 11시 58분 충남 서천군 동쪽 9km에서 규모 3.6의 지진이 발생했습니다.",
+        "editionId": "2026-12-23-am",
+        "stage": "보도",
+        "storyId": "seocheon-earthquake-20261223",
+        "title": "충남 서천 규모 3.6 지진 발생"
+      },
+      "path": "seocheon-earthquake-20261223.json",
+      "title": "충남 서천 규모 3.6 지진 발생"
+    },
+    {
+      "categories": [
+        "국제"
+      ],
+      "eventCount": 5,
+      "firstCoveredAt": "2026-12-07T09:04:32.009798+09:00",
+      "firstCoveredDate": "2026-12-07",
+      "id": "israel-eisenkot-coalition",
+      "lastCoveredAt": "2026-12-23T09:00:14.380966+09:00",
+      "lastCoveredDate": "2026-12-23",
+      "latest": {
+        "archive": false,
+        "change": "트럼프 미국 대통령과 가디 아이젠코트 이스라엘 총리가 22일 플로리다에서 취임 후 첫 정상회담을 열었습니다.",
+        "editionId": "2026-12-23-am",
+        "stage": "보도",
+        "storyId": "trump-eisenkot-first-summit-20261223",
+        "title": "트럼프·이스라엘 신임 총리 아이젠코트 첫 정상회담"
+      },
+      "path": "israel-eisenkot-coalition.json",
+      "title": "아이젠코트, 이스라엘 소수정부 구성 통보"
+    },
+    {
+      "categories": [
+        "사법",
+        "사회",
+        "정치",
+        "정치·사법"
+      ],
+      "eventCount": 27,
+      "firstCoveredAt": "2026-11-20T09:16:07.810668+09:00",
+      "firstCoveredDate": "2026-11-20",
+      "id": "cho-hee-dae-impeachment-2026",
+      "lastCoveredAt": "2026-12-23T09:00:14.380966+09:00",
+      "lastCoveredDate": "2026-12-23",
+      "latest": {
+        "archive": false,
+        "change": "서울대 학생총회에서 23일 새벽 조희대 대법원장 탄핵소추를 규탄하는 결의안이 참석자 2410명 중 2310명의 찬성으로 가결됐습니다.",
+        "editionId": "2026-12-23-am",
+        "stage": "보도",
+        "storyId": "snu-student-resolution-20261223",
+        "title": "서울대 학생총회, 대법원장 탄핵소추 규탄 결의 가결"
+      },
+      "path": "cho-hee-dae-impeachment-2026.json",
+      "title": "조희대 대법원장 탄핵 추진"
+    },
+    {
+      "categories": [
+        "사회"
+      ],
+      "eventCount": 1,
+      "firstCoveredAt": "2026-12-23T09:00:14.380966+09:00",
+      "firstCoveredDate": "2026-12-23",
+      "id": "busan-rail-underground-20261223",
+      "lastCoveredAt": "2026-12-23T09:00:14.380966+09:00",
+      "lastCoveredDate": "2026-12-23",
+      "latest": {
+        "archive": false,
+        "change": "부산시는 국토교통부 철도 지하화 통합개발 종합계획에 경부선 구포부터 가야차량기지까지 8.9km 구간이 포함됐다고 밝혔습니다.",
+        "editionId": "2026-12-23-am",
+        "stage": "보도",
+        "storyId": "busan-rail-underground-20261223",
+        "title": "부산 경부선 구포~가야차량기지 철도 지하화 계획 확정"
+      },
+      "path": "busan-rail-underground-20261223.json",
+      "title": "부산 경부선 구포~가야차량기지 철도 지하화 계획 확정"
     },
     {
       "categories": [
@@ -126,30 +277,6 @@
       },
       "path": "constitutional-appeal-first-ruling-20261222.json",
       "title": "헌재, 23일 재판소원 제도 도입 후 첫 선고"
-    },
-    {
-      "categories": [
-        "사법",
-        "사회",
-        "정치",
-        "정치·사법"
-      ],
-      "eventCount": 26,
-      "firstCoveredAt": "2026-11-20T09:16:07.810668+09:00",
-      "firstCoveredDate": "2026-11-20",
-      "id": "cho-hee-dae-impeachment-2026",
-      "lastCoveredAt": "2026-12-22T21:00:10.210558+09:00",
-      "lastCoveredDate": "2026-12-22",
-      "latest": {
-        "archive": false,
-        "change": "국회 탄핵소추단이 22일 헌법재판소에 전·현직 대법관과 이재명 대통령의 선거법 사건 파기환송심 판사 등 30여 명을 증인으로 신청했습니다.",
-        "editionId": "2026-12-22-pm",
-        "stage": "보도",
-        "storyId": "chief-justice-witness-request-20261222",
-        "title": "국회 소추단, 대법원장 탄핵심판 증인 30여 명 신청"
-      },
-      "path": "cho-hee-dae-impeachment-2026.json",
-      "title": "조희대 대법원장 탄핵 추진"
     },
     {
       "categories": [
@@ -823,27 +950,6 @@
       },
       "path": "micron-hbm-packaging-20261220.json",
       "title": "마이크론, 미국에 첫 HBM 패키징 공장 추진"
-    },
-    {
-      "categories": [
-        "국제"
-      ],
-      "eventCount": 4,
-      "firstCoveredAt": "2026-12-07T09:04:32.009798+09:00",
-      "firstCoveredDate": "2026-12-07",
-      "id": "israel-eisenkot-coalition",
-      "lastCoveredAt": "2026-12-20T21:00:18.839134+09:00",
-      "lastCoveredDate": "2026-12-20",
-      "latest": {
-        "archive": false,
-        "change": "베냐민 네타냐후 전 이스라엘 총리가 현지시간 19일 텔아비브 반정부 집회에서 화상 연설을 했습니다.",
-        "editionId": "2026-12-20-am",
-        "stage": "보도",
-        "storyId": "netanyahu-opposition-protest-20261220",
-        "title": "네타냐후 전 총리, 반정부 시위에서 화상 연설"
-      },
-      "path": "israel-eisenkot-coalition.json",
-      "title": "아이젠코트, 이스라엘 소수정부 구성 통보"
     },
     {
       "categories": [
@@ -19276,7 +19382,7 @@
     }
   ],
   "schemaVersion": 1,
-  "storyCount": 1447,
+  "storyCount": 1455,
   "unlinkedStoryCount": 0,
-  "updatedAt": "2026-12-22T21:00:10.210558+09:00"
+  "updatedAt": "2026-12-23T09:00:14.380966+09:00"
 }

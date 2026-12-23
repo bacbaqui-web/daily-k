@@ -1,0 +1,575 @@
+{
+  "command": "publish-news",
+  "payload": {
+    "brief": {
+      "cutoffAt": "2026-12-23T09:00:00+09:00",
+      "date": "2026-12-23",
+      "edition": "am",
+      "events": [],
+      "generatedAt": "2026-12-23T09:00:14.380966+09:00",
+      "generationMode": "codex-cli",
+      "id": "2026-12-23-am",
+      "intro": "12월 23일 아침 주요 뉴스입니다.",
+      "keywords": [
+        "스타십",
+        "이스라엘",
+        "반도체",
+        "서울대",
+        "지진"
+      ],
+      "overview": [
+        "스페이스X는 스타십의 1·2단 회수에 성공했고 미국과 이스라엘 신임 총리가 첫 정상회담을 열었습니다. 미국 반도체주는 수출통제 강화 여파로 급락했습니다.",
+        "서울대 학생총회가 대법원장 탄핵소추 규탄을 결의했습니다. 충남 서천에서는 규모 3.6 지진이 발생했습니다."
+      ],
+      "schemaVersion": 1,
+      "stories": [
+        {
+          "category": "과학기술",
+          "emphasis": [
+            "22시간 동안"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "spacex-starship-double-catch-20261223",
+          "keyFacts": {
+            "detail": "전날 1단 추진체에 이어 상단부도 회수했습니다. 스타십은 22시간 동안 지구를 14바퀴 돌며 위성 24개를 배치했습니다.",
+            "result": "스페이스X가 22일 스타십 상단부를 발사대로 돌아오게 해 기계 팔로 포획했습니다."
+          },
+          "publishedAt": "2026-12-23T06:54:13+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/etc/up/2026/12/23/PUP20261223002301009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-23T06:54:13+09:00",
+              "title": "스페이스X, 사상 첫 '더블캐치'…우주선 완전 재사용 길열어(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261223006051075",
+              "verifiedAt": "2026-12-23T09:00:14.155141+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261223006051075",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 100,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "전날 1단 추진체에 이어 상단부도 회수했습니다. 스타십은 22시간 동안 지구를 14바퀴 돌며 위성 24개를 배치했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/etc/up/2026/12/23/PUP20261223002301009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-23T06:54:13+09:00",
+              "title": "스페이스X, 사상 첫 '더블캐치'…우주선 완전 재사용 길열어(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261223006051075",
+              "verifiedAt": "2026-12-23T09:00:14.155141+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "스페이스X가 22일 스타십 상단부를 발사대로 돌아오게 해 기계 팔로 포획했습니다.",
+            "전날 1단 추진체에 이어 상단부도 회수했습니다. 스타십은 22시간 동안 지구를 14바퀴 돌며 위성 24개를 배치했습니다."
+          ],
+          "timeline": {
+            "change": "스페이스X가 22일 스타십 상단부를 발사대로 돌아오게 해 기계 팔로 포획했습니다.",
+            "eventDate": "2026-12-22",
+            "eventEndDate": null,
+            "eventTimezone": "America/Chicago",
+            "issueId": "spacex-starship-double-catch-20261223",
+            "issueTitle": "스페이스X, 스타십 1·2단 모두 회수 성공",
+            "stage": "보도"
+          },
+          "title": "스페이스X, 스타십 1·2단 모두 회수 성공",
+          "topicKey": "spacex-starship-double-catch-20261223",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "스페이스X가 22일 스타십 상단부를 발사대로 돌아오게 해 기계 팔로 포획했습니다.",
+          "whyItMatters": "전날 1단 추진체에 이어 상단부도 회수했습니다. 스타십은 22시간 동안 지구를 14바퀴 돌며 위성 24개를 배치했습니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "첫 정상회담"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "트럼프 미국 대통령과 가디 아이젠코트 이스라엘 총리가 22일 플로리다에서 취임 후 첫 정상회담을 열었습니다.",
+            "editionId": "2026-12-20-am",
+            "storyId": "netanyahu-opposition-protest-20261220"
+          },
+          "id": "trump-eisenkot-first-summit-20261223",
+          "keyFacts": {
+            "detail": "백악관은 이란 핵무기 획득 저지와 가자지구 평화 구상 이행 등을 주요 의제로 제시했습니다.",
+            "result": "트럼프 미국 대통령과 가디 아이젠코트 이스라엘 총리가 22일 플로리다에서 취임 후 첫 정상회담을 열었습니다."
+          },
+          "publishedAt": "2026-12-23T08:14:38+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/reuters/2026/12/23/PRU20261223062201009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-23T08:14:38+09:00",
+              "title": "트럼프, 이스라엘 신임 총리와 첫 회담…이란전 향배 주목 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261223022800071",
+              "verifiedAt": "2026-12-23T09:00:14.044275+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261223022800071",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 99,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "백악관은 이란 핵무기 획득 저지와 가자지구 평화 구상 이행 등을 주요 의제로 제시했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/reuters/2026/12/23/PRU20261223062201009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-23T08:14:38+09:00",
+              "title": "트럼프, 이스라엘 신임 총리와 첫 회담…이란전 향배 주목 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261223022800071",
+              "verifiedAt": "2026-12-23T09:00:14.044275+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "트럼프 미국 대통령과 가디 아이젠코트 이스라엘 총리가 22일 플로리다에서 취임 후 첫 정상회담을 열었습니다.",
+            "백악관은 이란 핵무기 획득 저지와 가자지구 평화 구상 이행 등을 주요 의제로 제시했습니다."
+          ],
+          "timeline": {
+            "change": "트럼프 미국 대통령과 가디 아이젠코트 이스라엘 총리가 22일 플로리다에서 취임 후 첫 정상회담을 열었습니다.",
+            "eventDate": "2026-12-22",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "israel-eisenkot-coalition",
+            "issueTitle": "아이젠코트, 이스라엘 소수정부 구성 통보",
+            "stage": "보도"
+          },
+          "title": "트럼프·이스라엘 신임 총리 아이젠코트 첫 정상회담",
+          "topicKey": "israel-eisenkot-coalition",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "트럼프 미국 대통령과 가디 아이젠코트 이스라엘 총리가 22일 플로리다에서 취임 후 첫 정상회담을 열었습니다.",
+          "whyItMatters": "백악관은 이란 핵무기 획득 저지와 가자지구 평화 구상 이행 등을 주요 의제로 제시했습니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "4.57% 하락"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "미국의 대중 반도체 수출통제 강화법 통과 여파로 22일 필라델피아 반도체지수가 4.57% 하락했습니다.",
+            "editionId": "2026-12-22-pm",
+            "storyId": "eu-match-act-response-20261222"
+          },
+          "id": "us-semiconductor-selloff-20261223",
+          "keyFacts": {
+            "detail": "엔비디아는 신용등급이 AA에서 AA-로 한 단계 내려간 악재까지 겹쳐 주가가 4.60% 떨어졌습니다.",
+            "result": "미국의 대중 반도체 수출통제 강화법 통과 여파로 22일 필라델피아 반도체지수가 4.57% 하락했습니다."
+          },
+          "publishedAt": "2026-12-23T08:17:00+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img7.yna.co.kr/photo/reuters/2026/12/12/PRU20261212180501009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-23T08:17:00+09:00",
+              "title": "美 수출통제 강화에 기술주 휘청…반도체지수 장중 6%대↓(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261223006851072",
+              "verifiedAt": "2026-12-23T09:00:13.914540+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261223006851072",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 98,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "엔비디아는 신용등급이 AA에서 AA-로 한 단계 내려간 악재까지 겹쳐 주가가 4.60% 떨어졌습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img7.yna.co.kr/photo/reuters/2026/12/12/PRU20261212180501009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-23T08:17:00+09:00",
+              "title": "美 수출통제 강화에 기술주 휘청…반도체지수 장중 6%대↓(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261223006851072",
+              "verifiedAt": "2026-12-23T09:00:13.914540+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "미국의 대중 반도체 수출통제 강화법 통과 여파로 22일 필라델피아 반도체지수가 4.57% 하락했습니다.",
+            "엔비디아는 신용등급이 AA에서 AA-로 한 단계 내려간 악재까지 겹쳐 주가가 4.60% 떨어졌습니다."
+          ],
+          "timeline": {
+            "change": "미국의 대중 반도체 수출통제 강화법 통과 여파로 22일 필라델피아 반도체지수가 4.57% 하락했습니다.",
+            "eventDate": "2026-12-22",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "us-chip-export-package-20261221",
+            "issueTitle": "미 상원, 대중 반도체 수출통제 강화 법안 통과",
+            "stage": "보도"
+          },
+          "title": "미국 반도체주 급락…필라델피아 반도체지수 4.57% 하락",
+          "topicKey": "us-chip-export-package-20261221",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "미국의 대중 반도체 수출통제 강화법 통과 여파로 22일 필라델피아 반도체지수가 4.57% 하락했습니다.",
+          "whyItMatters": "엔비디아는 신용등급이 AA에서 AA-로 한 단계 내려간 악재까지 겹쳐 주가가 4.60% 떨어졌습니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "2310명의 찬성"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "서울대 학생총회에서 23일 새벽 조희대 대법원장 탄핵소추를 규탄하는 결의안이 참석자 2410명 중 2310명의 찬성으로 가결됐습니다.",
+            "editionId": "2026-12-22-pm",
+            "storyId": "chief-justice-witness-request-20261222"
+          },
+          "id": "snu-student-resolution-20261223",
+          "keyFacts": {
+            "detail": "헌법재판소의 공정하고 신속한 심리 촉구안과 후속 행동 위임안도 통과됐습니다.",
+            "result": "서울대 학생총회에서 23일 새벽 조희대 대법원장 탄핵소추를 규탄하는 결의안이 참석자 2410명 중 2310명의 찬성으로 가결됐습니다."
+          },
+          "publishedAt": "2026-12-23T04:14:23+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img1.newsis.com/2026/12/23/NISI20261223_0021577731_web.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "뉴시스",
+              "publishedAt": "2026-12-23T04:14:23+09:00",
+              "title": "서울대 학생총회, '曺 대법원장 탄핵 규탄' 가결…'공동행동' 참여할 듯(종합2보)",
+              "url": "https://mobile.newsis.com/view/NISX20261223_0003920217",
+              "verifiedAt": "2026-12-23T09:00:14.380035+09:00"
+            }
+          ],
+          "representativeUrl": "https://mobile.newsis.com/view/NISX20261223_0003920217",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 97,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "헌법재판소의 공정하고 신속한 심리 촉구안과 후속 행동 위임안도 통과됐습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img1.newsis.com/2026/12/23/NISI20261223_0021577731_web.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "뉴시스",
+              "publishedAt": "2026-12-23T04:14:23+09:00",
+              "title": "서울대 학생총회, '曺 대법원장 탄핵 규탄' 가결…'공동행동' 참여할 듯(종합2보)",
+              "url": "https://mobile.newsis.com/view/NISX20261223_0003920217",
+              "verifiedAt": "2026-12-23T09:00:14.380035+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "서울대 학생총회에서 23일 새벽 조희대 대법원장 탄핵소추를 규탄하는 결의안이 참석자 2410명 중 2310명의 찬성으로 가결됐습니다.",
+            "헌법재판소의 공정하고 신속한 심리 촉구안과 후속 행동 위임안도 통과됐습니다."
+          ],
+          "timeline": {
+            "change": "서울대 학생총회에서 23일 새벽 조희대 대법원장 탄핵소추를 규탄하는 결의안이 참석자 2410명 중 2310명의 찬성으로 가결됐습니다.",
+            "eventDate": "2026-12-23",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "cho-hee-dae-impeachment-2026",
+            "issueTitle": "조희대 대법원장 탄핵 추진",
+            "stage": "보도"
+          },
+          "title": "서울대 학생총회, 대법원장 탄핵소추 규탄 결의 가결",
+          "topicKey": "cho-hee-dae-impeachment",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "서울대 학생총회에서 23일 새벽 조희대 대법원장 탄핵소추를 규탄하는 결의안이 참석자 2410명 중 2310명의 찬성으로 가결됐습니다.",
+          "whyItMatters": "헌법재판소의 공정하고 신속한 심리 촉구안과 후속 행동 위임안도 통과됐습니다."
+        },
+        {
+          "category": "과학기술",
+          "emphasis": [
+            "기밀 경제정보"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "us-cia-ai-information-sharing-20261223",
+          "keyFacts": {
+            "detail": "미국 정보기관과 민간 AI 기업의 협력이 확대되는 가운데 중국 외교부는 관련 움직임에 우려를 표명했습니다.",
+            "result": "블룸버그는 미국 중앙정보국이 중국의 AI 프로그램 관련 기밀 경제정보 등을 오픈AI·앤트로픽과 같은 기업에 제공하고 있다고 익명 소식통을 인용해 보도했습니다."
+          },
+          "publishedAt": "2026-12-23T08:32:17+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/photo/reuters/2026/11/25/PRU20261125141901009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-23T08:32:17+09:00",
+              "title": "미국 정보기관들, 중국 견제 위해 주요 AI 기업들과 정보 공유 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261223022900009",
+              "verifiedAt": "2026-12-23T09:00:14.043130+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261223022900009",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 96,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "미국 정보기관과 민간 AI 기업의 협력이 확대되는 가운데 중국 외교부는 관련 움직임에 우려를 표명했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/photo/reuters/2026/11/25/PRU20261125141901009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-23T08:32:17+09:00",
+              "title": "미국 정보기관들, 중국 견제 위해 주요 AI 기업들과 정보 공유 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261223022900009",
+              "verifiedAt": "2026-12-23T09:00:14.043130+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "블룸버그는 미국 중앙정보국이 중국의 AI 프로그램 관련 기밀 경제정보 등을 오픈AI·앤트로픽과 같은 기업에 제공하고 있다고 익명 소식통을 인용해 보도했습니다.",
+            "미국 정보기관과 민간 AI 기업의 협력이 확대되는 가운데 중국 외교부는 관련 움직임에 우려를 표명했습니다."
+          ],
+          "timeline": {
+            "change": "블룸버그는 미국 중앙정보국이 중국의 AI 프로그램 관련 기밀 경제정보 등을 오픈AI·앤트로픽과 같은 기업에 제공하고 있다고 익명 소식통을 인용해 보도했습니다.",
+            "eventDate": "2026-12-22",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "us-cia-ai-information-sharing-20261223",
+            "issueTitle": "미 정보기관, 중국 AI 관련 정보 자국 AI 기업과 공유 보도",
+            "stage": "보도"
+          },
+          "title": "미 정보기관, 중국 AI 관련 정보 자국 AI 기업과 공유 보도",
+          "topicKey": "us-cia-ai-information-sharing-20261223",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "블룸버그는 미국 중앙정보국이 중국의 AI 프로그램 관련 기밀 경제정보 등을 오픈AI·앤트로픽과 같은 기업에 제공하고 있다고 익명 소식통을 인용해 보도했습니다.",
+          "whyItMatters": "미국 정보기관과 민간 AI 기업의 협력이 확대되는 가운데 중국 외교부는 관련 움직임에 우려를 표명했습니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "규모 3.6"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "seocheon-earthquake-20261223",
+          "keyFacts": {
+            "detail": "기상청은 최초 추정 규모 4.2를 정밀 분석 뒤 조정했고, 소방당국에 진동 신고가 접수됐으나 보도 시점까지 피해 신고는 없었습니다.",
+            "result": "22일 밤 11시 58분 충남 서천군 동쪽 9km에서 규모 3.6의 지진이 발생했습니다."
+          },
+          "publishedAt": "2026-12-23T00:26:41+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/cms/2026/12/23/02/PCM20261223000002990_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-23T00:26:41+09:00",
+              "title": "충남 서천서 밤중 규모 3.6 지진…'거의 모든 사람이 느낄 진동'(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261222186952530",
+              "verifiedAt": "2026-12-23T09:00:14.046670+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261222186952530",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 95,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "기상청은 최초 추정 규모 4.2를 정밀 분석 뒤 조정했고, 소방당국에 진동 신고가 접수됐으나 보도 시점까지 피해 신고는 없었습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/cms/2026/12/23/02/PCM20261223000002990_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-23T00:26:41+09:00",
+              "title": "충남 서천서 밤중 규모 3.6 지진…'거의 모든 사람이 느낄 진동'(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261222186952530",
+              "verifiedAt": "2026-12-23T09:00:14.046670+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "22일 밤 11시 58분 충남 서천군 동쪽 9km에서 규모 3.6의 지진이 발생했습니다.",
+            "기상청은 최초 추정 규모 4.2를 정밀 분석 뒤 조정했고, 소방당국에 진동 신고가 접수됐으나 보도 시점까지 피해 신고는 없었습니다."
+          ],
+          "timeline": {
+            "change": "22일 밤 11시 58분 충남 서천군 동쪽 9km에서 규모 3.6의 지진이 발생했습니다.",
+            "eventDate": "2026-12-22",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "seocheon-earthquake-20261223",
+            "issueTitle": "충남 서천 규모 3.6 지진 발생",
+            "stage": "보도"
+          },
+          "title": "충남 서천 규모 3.6 지진 발생",
+          "topicKey": "seocheon-earthquake-20261223",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "22일 밤 11시 58분 충남 서천군 동쪽 9km에서 규모 3.6의 지진이 발생했습니다.",
+          "whyItMatters": "기상청은 최초 추정 규모 4.2를 정밀 분석 뒤 조정했고, 소방당국에 진동 신고가 접수됐으나 보도 시점까지 피해 신고는 없었습니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "92.2"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "us-consumer-confidence-december-20261223",
+          "keyFacts": {
+            "detail": "고물가와 고금리 우려 속에 소비 심리가 약화했으며 시장 전망치 103.3도 밑돌았습니다.",
+            "result": "미국 콘퍼런스보드는 22일 12월 소비자신뢰지수가 전월보다 10.2포인트 낮은 92.2라고 발표했습니다."
+          },
+          "publishedAt": "2026-12-23T05:33:06+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/photo/etc/epa/2025/08/13/PEP20250813097401009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-23T05:33:06+09:00",
+              "title": "美 12월 소비자신뢰지수 92.2로 급락…중간선거 후 상승분 반납 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261223007000072",
+              "verifiedAt": "2026-12-23T09:00:13.925763+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261223007000072",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 94,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "고물가와 고금리 우려 속에 소비 심리가 약화했으며 시장 전망치 103.3도 밑돌았습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/photo/etc/epa/2025/08/13/PEP20250813097401009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-23T05:33:06+09:00",
+              "title": "美 12월 소비자신뢰지수 92.2로 급락…중간선거 후 상승분 반납 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261223007000072",
+              "verifiedAt": "2026-12-23T09:00:13.925763+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "미국 콘퍼런스보드는 22일 12월 소비자신뢰지수가 전월보다 10.2포인트 낮은 92.2라고 발표했습니다.",
+            "고물가와 고금리 우려 속에 소비 심리가 약화했으며 시장 전망치 103.3도 밑돌았습니다."
+          ],
+          "timeline": {
+            "change": "미국 콘퍼런스보드는 22일 12월 소비자신뢰지수가 전월보다 10.2포인트 낮은 92.2라고 발표했습니다.",
+            "eventDate": "2026-12-22",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "us-consumer-confidence-december-20261223",
+            "issueTitle": "미국 12월 소비자신뢰지수 92.2로 급락",
+            "stage": "보도"
+          },
+          "title": "미국 12월 소비자신뢰지수 92.2로 급락",
+          "topicKey": "us-consumer-confidence-december-20261223",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "미국 콘퍼런스보드는 22일 12월 소비자신뢰지수가 전월보다 10.2포인트 낮은 92.2라고 발표했습니다.",
+          "whyItMatters": "고물가와 고금리 우려 속에 소비 심리가 약화했으며 시장 전망치 103.3도 밑돌았습니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "8.9km"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "busan-rail-underground-20261223",
+          "keyFacts": {
+            "detail": "지상 철도 부지는 4개 지구로 나눠 개발할 계획이며 내년 사전 타당성 조사와 2028년 기본계획 수립을 추진합니다.",
+            "result": "부산시는 국토교통부 철도 지하화 통합개발 종합계획에 경부선 구포부터 가야차량기지까지 8.9km 구간이 포함됐다고 밝혔습니다."
+          },
+          "publishedAt": "2026-12-23T08:02:13+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/etc/inner/KR/2026/12/23/AKR20261223021100051_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-23T08:02:13+09:00",
+              "title": "부산 경부선 구포∼가야차량기지 8.9㎞ 구간 철도 지하화 확정 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261223021100051",
+              "verifiedAt": "2026-12-23T09:00:14.045566+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261223021100051",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 93,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "지상 철도 부지는 4개 지구로 나눠 개발할 계획이며 내년 사전 타당성 조사와 2028년 기본계획 수립을 추진합니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/etc/inner/KR/2026/12/23/AKR20261223021100051_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-23T08:02:13+09:00",
+              "title": "부산 경부선 구포∼가야차량기지 8.9㎞ 구간 철도 지하화 확정 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261223021100051",
+              "verifiedAt": "2026-12-23T09:00:14.045566+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "부산시는 국토교통부 철도 지하화 통합개발 종합계획에 경부선 구포부터 가야차량기지까지 8.9km 구간이 포함됐다고 밝혔습니다.",
+            "지상 철도 부지는 4개 지구로 나눠 개발할 계획이며 내년 사전 타당성 조사와 2028년 기본계획 수립을 추진합니다."
+          ],
+          "timeline": {
+            "change": "부산시는 국토교통부 철도 지하화 통합개발 종합계획에 경부선 구포부터 가야차량기지까지 8.9km 구간이 포함됐다고 밝혔습니다.",
+            "eventDate": "2026-12-23",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "busan-rail-underground-20261223",
+            "issueTitle": "부산 경부선 구포~가야차량기지 철도 지하화 계획 확정",
+            "stage": "보도"
+          },
+          "title": "부산 경부선 구포~가야차량기지 철도 지하화 계획 확정",
+          "topicKey": "busan-rail-underground-20261223",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "부산시는 국토교통부 철도 지하화 통합개발 종합계획에 경부선 구포부터 가야차량기지까지 8.9km 구간이 포함됐다고 밝혔습니다.",
+          "whyItMatters": "지상 철도 부지는 4개 지구로 나눠 개발할 계획이며 내년 사전 타당성 조사와 2028년 기본계획 수립을 추진합니다."
+        }
+      ],
+      "timezone": "Asia/Seoul"
+    },
+    "operationId": "publish-news-2026-12-23-am",
+    "schemaVersion": 1
+  },
+  "recordedAt": "2026-12-23T09:02:18.782379+09:00",
+  "result": {
+    "id": "2026-12-23-am",
+    "operationId": "publish-news-2026-12-23-am",
+    "recordedAt": "2026-12-23T09:02:18.782379+09:00",
+    "sha256": "341cf864c2145d70d307a996027fd38aa7803ac909db95398b7e47e7fb22d3f4",
+    "windowId": "2026-12-23-am"
+  }
+}
