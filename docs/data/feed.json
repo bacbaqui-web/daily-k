@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-24",
-  "collectedAt": "2026-12-23T15:03:17.611117+00:00",
+  "collectedAt": "2026-12-24T00:03:41.002485+09:00",
   "windowEnd": "2026-12-24T00:03:17.274090+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -2368,72 +2368,6 @@
       "sourceTitlesFetchedAt": "2026-12-23T04:36:35.393092+00:00",
       "collectedAt": "2026-12-23T13:36:35.393115+09:00",
       "firstPublishedAt": "2026-12-23T04:36:35.571878+00:00"
-    },
-    {
-      "id": "aagag-1679213-0",
-      "url": "https://aagag.com/issue/?idx=1679213",
-      "source": "애객",
-      "title": "아이폰 듀오쓰는 유연석을 본 유재석 ㅋㅋㅋㅋ",
-      "publishedAt": "2026-12-22T23:46:09+09:00",
-      "content": [
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/LC5NS.mp4",
-          "poster": ""
-        },
-        {
-          "type": "text",
-          "text": "유재석 한테도 종이접기 한번에 300만원은 사치야 ㅋㅋㅋㅋㅋㅋㅋ"
-        }
-      ],
-      "images": [],
-      "videos": [
-        {
-          "src": "https://i.aagag.com/LC5NS.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        }
-      ],
-      "excerpt": "유재석 한테도 종이접기 한번에 300만원은 사치야 ㅋㅋㅋㅋㅋㅋㅋ",
-      "reportedCommentCount": 4,
-      "commentsPartial": false,
-      "kCount": 24,
-      "commentCount": 4,
-      "laughingComments": 4,
-      "score": 24,
-      "kPerComment": 6.0,
-      "portalLinks": [],
-      "comments": [
-        {
-          "id": "9143656",
-          "text": "삼성 샤라웃 ㅋㅋㅋㅋ"
-        },
-        {
-          "id": "9143664",
-          "text": "ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ"
-        },
-        {
-          "id": "9143681",
-          "text": "ㅋㅋㅋ"
-        },
-        {
-          "id": "9143682",
-          "text": "삼성 광고급이네 ㅋㅋㅋㅋ"
-        }
-      ],
-      "commentsFetchedAt": "2026-12-23T00:03:24.223194+09:00",
-      "sourceTitles": [
-        "아이폰 듀오쓰는 유연석을 본 유재석 ㅋㅋㅋㅋ",
-        "아이폰 듀오쓰는 유연석을 본 유재석 ㅋㅋㅋㅋ",
-        "아이폰 듀오를 보는 유느님.mp4",
-        "아이폰 듀오를 보는 유느님.mp4",
-        "아이폰 듀오쓰는 유연석을 본 유느.mp4"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 5,
-      "sourceTitlesFetchedAt": "2026-12-22T15:03:39.148305+00:00",
-      "collectedAt": "2026-12-23T00:03:39.148323+09:00",
-      "firstPublishedAt": "2026-12-22T15:03:39.280402+00:00"
     },
     {
       "id": "aagag-1397890-1",
@@ -6805,9 +6739,9 @@
     }
   ],
   "partialCommentPosts": 2,
-  "candidateCount": 0,
-  "collectionStatus": "partial",
-  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
+  "candidateCount": 299,
+  "collectionStatus": "complete",
+  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
   "sources": [
     {
       "name": "애객",
@@ -6828,7 +6762,8 @@
     "refreshCachedComments": false,
     "collectOnce": true,
     "collectionMinAgeHours": 0,
-    "collectionMaxAgeHours": 24
+    "collectionMaxAgeHours": 24,
+    "useIssueApi": true
   },
   "mode": "snapshot",
   "comicPosts": [
