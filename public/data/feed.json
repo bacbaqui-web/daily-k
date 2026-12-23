@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-23",
-  "collectedAt": "2026-12-23T11:33:17.791196+00:00",
+  "collectedAt": "2026-12-23T11:34:16.563672+00:00",
   "windowEnd": "2026-12-23T20:33:17.486119+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -7014,6 +7014,59 @@
       "firstPublishedAt": "2026-12-23T07:04:32.192873+00:00"
     },
     {
+      "id": "aagag-1679431-0",
+      "url": "https://aagag.com/issue/?idx=1679431",
+      "source": "애객",
+      "title": "산타카리나 vs 블랙카리나",
+      "publishedAt": "2026-12-23T20:32:35+09:00",
+      "content": [
+        {
+          "type": "video",
+          "src": "https://i.aagag.com/LC97i.mp4",
+          "poster": ""
+        }
+      ],
+      "images": [],
+      "videos": [
+        {
+          "src": "https://i.aagag.com/LC97i.mp4",
+          "poster": "",
+          "type": "video/mp4"
+        }
+      ],
+      "excerpt": "",
+      "reportedCommentCount": 2,
+      "commentsPartial": false,
+      "kCount": 0,
+      "commentCount": 2,
+      "laughingComments": 0,
+      "score": 0,
+      "kPerComment": 0.0,
+      "portalLinks": [],
+      "comments": [
+        {
+          "id": "9147981",
+          "text": "어쨌든 카리나면 좋은거 아니겠습니까?"
+        },
+        {
+          "id": "9147982",
+          "text": "이런들 어떠하리 저런들 어떠하리"
+        }
+      ],
+      "commentsFetchedAt": "2026-12-23T20:34:07.635104+09:00",
+      "sourceTitles": [
+        "ㅇㅎ?) 2026 카리나 4분할",
+        "산타카리나 vs 블랙카리나",
+        "산타 카리나보다 더 좋은 것은",
+        "산타카리나 vs 블랙카리나"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 4,
+      "sourceTitlesFetchedAt": "2026-12-23T11:34:16.498693+00:00",
+      "collectedAt": "2026-12-23T20:34:16.498709+09:00",
+      "firstPublishedAt": "2026-12-23T11:34:16.736445+00:00"
+    },
+    {
       "id": "aagag-1679375-0",
       "url": "https://aagag.com/issue/?idx=1679375",
       "source": "애객",
@@ -7121,7 +7174,7 @@
     }
   ],
   "partialCommentPosts": 3,
-  "candidateCount": 0,
+  "candidateCount": 300,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
