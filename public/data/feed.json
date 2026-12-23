@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-23",
-  "collectedAt": "2026-12-23T07:07:14.707421+00:00",
+  "collectedAt": "2026-12-23T07:08:12.227623+00:00",
   "windowEnd": "2026-12-23T16:07:14.318004+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -7156,6 +7156,62 @@
       "firstPublishedAt": "2026-12-22T08:22:05.832051+00:00"
     },
     {
+      "id": "aagag-1679375-0",
+      "url": "https://aagag.com/issue/?idx=1679375",
+      "source": "애객",
+      "title": "ㅇㅎ) 일본 출발드림팀",
+      "publishedAt": "2026-12-23T16:04:13+09:00",
+      "content": [
+        {
+          "type": "video",
+          "src": "https://i.aagag.com/LBy42.mp4",
+          "poster": ""
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "images": [],
+      "videos": [
+        {
+          "src": "https://i.aagag.com/LBy42.mp4",
+          "poster": "",
+          "type": "video/mp4"
+        }
+      ],
+      "excerpt": ".",
+      "reportedCommentCount": 2,
+      "commentsPartial": false,
+      "kCount": 0,
+      "commentCount": 2,
+      "laughingComments": 0,
+      "score": 0,
+      "kPerComment": 0.0,
+      "portalLinks": [],
+      "comments": [
+        {
+          "id": "9146901",
+          "text": "풀발! 드림팀!"
+        },
+        {
+          "id": "9146912",
+          "text": "역시는 역시군"
+        }
+      ],
+      "commentsFetchedAt": "2026-12-23T16:08:02.546593+09:00",
+      "sourceTitles": [
+        "ㅇㅎ 일본의 출발드림팀 클라스",
+        "일본판 출발드림팀",
+        "ㅇㅎ) 일본 출발드림팀"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 3,
+      "sourceTitlesFetchedAt": "2026-12-23T07:08:12.135950+00:00",
+      "collectedAt": "2026-12-23T16:08:12.135968+09:00",
+      "firstPublishedAt": "2026-12-23T07:08:12.397119+00:00"
+    },
+    {
       "id": "aagag-1679203-0",
       "url": "https://aagag.com/issue/?idx=1679203",
       "source": "애객",
@@ -7207,7 +7263,7 @@
     }
   ],
   "partialCommentPosts": 3,
-  "candidateCount": 0,
+  "candidateCount": 324,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
