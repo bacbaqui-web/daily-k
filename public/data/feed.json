@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-23",
-  "collectedAt": "2026-12-23T17:18:59.000495+09:00",
-  "windowEnd": "2026-12-23T17:18:22.932769+09:00",
+  "collectedAt": "2026-12-23T08:20:15.315910+00:00",
+  "windowEnd": "2026-12-23T17:20:15.098119+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -7630,112 +7630,6 @@
       "firstPublishedAt": "2026-12-23T00:27:56.773876+00:00"
     },
     {
-      "id": "aagag-1679103-0",
-      "url": "https://aagag.com/issue/?idx=1679103",
-      "source": "애객",
-      "title": "ㅇㅎ) 대만 여 치과의사",
-      "publishedAt": "2026-12-22T17:13:30+09:00",
-      "content": [
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LByXx.webp",
-          "alt": ""
-        },
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/KvrvM.webp",
-          "alt": ""
-        },
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/KvlUX.webp",
-          "alt": ""
-        },
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LByY6.webp",
-          "alt": ""
-        },
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LByY7.webp",
-          "alt": ""
-        },
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LByY8.webp",
-          "alt": ""
-        },
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LByY9.webp",
-          "alt": ""
-        },
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LByYB.webp",
-          "alt": ""
-        }
-      ],
-      "images": [
-        "https://i.aagag.com/o/LByXx.webp",
-        "https://i.aagag.com/o/KvrvM.webp",
-        "https://i.aagag.com/o/KvlUX.webp",
-        "https://i.aagag.com/o/LByY6.webp",
-        "https://i.aagag.com/o/LByY7.webp",
-        "https://i.aagag.com/o/LByY8.webp",
-        "https://i.aagag.com/o/LByY9.webp",
-        "https://i.aagag.com/o/LByYB.webp"
-      ],
-      "videos": [],
-      "excerpt": "",
-      "reportedCommentCount": 5,
-      "commentsPartial": false,
-      "kCount": 0,
-      "commentCount": 5,
-      "laughingComments": 0,
-      "score": 0,
-      "kPerComment": 0.0,
-      "portalLinks": [],
-      "comments": [
-        {
-          "id": "9142186",
-          "text": "타..."
-        },
-        {
-          "id": "9142188",
-          "text": "이완..."
-        },
-        {
-          "id": "9142214",
-          "text": "남..."
-        },
-        {
-          "id": "9142218",
-          "text": "바..."
-        },
-        {
-          "id": "9142196",
-          "text": "발..치 하는 그녀"
-        }
-      ],
-      "commentsFetchedAt": "2026-12-22T17:19:07.232090+09:00",
-      "sourceTitles": [
-        "ㅇㅎㅂ)대만 치과 의사",
-        "ㅇㅎ) 대만 여 치과의사",
-        "ㅗㅜㅑ. 대만 치과 의사[약후]",
-        "대만 미모의 치과의사",
-        "대만 치과 여의사",
-        "ㅇㅇㅎ)타이완의 치과의사 눈나",
-        "타이완 치과 여의사"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 7,
-      "sourceTitlesFetchedAt": "2026-12-22T08:19:17.766648+00:00",
-      "collectedAt": "2026-12-22T17:19:17.766665+09:00",
-      "firstPublishedAt": "2026-12-22T08:19:18.090603+00:00"
-    },
-    {
       "id": "aagag-1679170-0",
       "url": "https://aagag.com/issue/?idx=1679170",
       "source": "애객",
@@ -8040,9 +7934,9 @@
     }
   ],
   "partialCommentPosts": 3,
-  "candidateCount": 314,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
@@ -8063,8 +7957,7 @@
     "refreshCachedComments": false,
     "collectOnce": true,
     "collectionMinAgeHours": 0,
-    "collectionMaxAgeHours": 24,
-    "useIssueApi": true
+    "collectionMaxAgeHours": 24
   },
   "mode": "snapshot",
   "comicPosts": [
