@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-23",
-  "collectedAt": "2026-12-23T02:16:42.734893+00:00",
+  "collectedAt": "2026-12-23T02:17:45.910363+00:00",
   "windowEnd": "2026-12-23T11:16:42.312898+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -7594,7 +7594,7 @@
     }
   ],
   "partialCommentPosts": 2,
-  "candidateCount": 0,
+  "candidateCount": 22,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
@@ -7621,6 +7621,93 @@
   },
   "mode": "snapshot",
   "comicPosts": [
+    {
+      "id": "aagag-1679307-0",
+      "url": "https://aagag.com/issue/?idx=1679307",
+      "source": "애객",
+      "title": "공주 구출",
+      "publishedAt": "2026-12-23T11:12:22+09:00",
+      "content": [
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/LC6oa.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/LC6og.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/LC6oh.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/LC6oj.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/LC6ol.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/LC6om.webp",
+          "alt": ""
+        }
+      ],
+      "images": [
+        "https://i.aagag.com/o/LC6oa.webp",
+        "https://i.aagag.com/o/LC6og.webp",
+        "https://i.aagag.com/o/LC6oh.webp",
+        "https://i.aagag.com/o/LC6oj.webp",
+        "https://i.aagag.com/o/LC6ol.webp",
+        "https://i.aagag.com/o/LC6om.webp"
+      ],
+      "videos": [],
+      "excerpt": "",
+      "reportedCommentCount": 4,
+      "commentsPartial": false,
+      "kCount": 0,
+      "commentCount": 4,
+      "laughingComments": 0,
+      "score": 0,
+      "kPerComment": 0.0,
+      "portalLinks": [],
+      "comments": [
+        {
+          "id": "9145330",
+          "text": "공주가 외탁이네 ~"
+        },
+        {
+          "id": "9145334",
+          "text": "피는 못속여"
+        },
+        {
+          "id": "9145338",
+          "text": "이건 퍼리도 아니고 뭐라고 해야되냐..."
+        },
+        {
+          "id": "9145339",
+          "text": "이젠 용박이도 봐야해?"
+        }
+      ],
+      "commentsFetchedAt": "2026-12-23T11:17:36.003584+09:00",
+      "sourceTitles": [
+        "폐하! 당신의 딸을 구해왔습니다.manhwa",
+        "폐하! 당신의 딸을 구해왔습니다.",
+        "공주 구출",
+        "공주 구출"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 4,
+      "sourceTitlesFetchedAt": "2026-12-23T02:17:45.839544+00:00",
+      "collectedAt": "2026-12-23T11:17:45.839562+09:00",
+      "firstPublishedAt": "2026-12-23T02:17:46.086137+00:00"
+    },
     {
       "id": "aagag-1679298-0",
       "url": "https://aagag.com/issue/?idx=1679298",
