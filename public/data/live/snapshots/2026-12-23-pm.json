@@ -1,0 +1,604 @@
+{
+  "activatedAt": "2026-10-09T12:20:40.979182+09:00",
+  "channel": "news",
+  "checks": [],
+  "empty": false,
+  "finalizedAt": "2026-12-23T21:01:57.384508+09:00",
+  "id": "2026-12-23-pm",
+  "items": [],
+  "news": {
+    "brief": {
+      "cutoffAt": "2026-12-23T21:00:00+09:00",
+      "date": "2026-12-23",
+      "edition": "pm",
+      "events": [],
+      "generatedAt": "2026-12-23T21:00:14.944836+09:00",
+      "generationMode": "codex-cli",
+      "id": "2026-12-23-pm",
+      "intro": "12월 23일 저녁 주요 뉴스입니다.",
+      "keywords": [
+        "공공기관 이전",
+        "재판소원",
+        "대학생 집회",
+        "출생아",
+        "국가신용등급"
+      ],
+      "overview": [
+        "정부가 공공기관 174곳의 지방 이전 계획을 발표했습니다. 헌재는 재판소원 첫 인용 결정을 내렸고 대학생과 시민들이 신촌에서 국회로 행진했습니다.",
+        "올해 출생아 수는 7년 만의 최대치를 기록했습니다. 피치는 한국 국가신용등급을 유지했고 IMF는 우크라이나의 추가 자금 지원을 승인했습니다."
+      ],
+      "schemaVersion": 1,
+      "stories": [
+        {
+          "category": "정치",
+          "emphasis": [
+            "174곳"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "d1f87e4ec57c04105353d007d528ca14cee9a2f1a7dd95e78094ed54718f8c5e",
+          "followUp": {
+            "delta": "정부가 23일 수도권 340개 기관 중 174곳을 이전 대상으로 선정한 제2차 지방 이전 계획을 발표했습니다.",
+            "editionId": "2026-12-20-am",
+            "storyId": "bok-president-relocation-20261220"
+          },
+          "id": "public-agencies-relocation-plan-20261223",
+          "keyFacts": {
+            "detail": "한국은행은 행정수도 완성과 연계해 세종으로 이전을 추진하고 농협중앙회는 전북, 코트라는 부산으로 배치됩니다. 3대 국책은행과 금융감독원은 서울에 남습니다.",
+            "result": "정부가 23일 수도권 340개 기관 중 174곳을 이전 대상으로 선정한 제2차 지방 이전 계획을 발표했습니다."
+          },
+          "publishedAt": "2026-12-23T11:55:31+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/photo/cms/2026/12/23/19/PCM20261223000019990_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-23T11:55:31+09:00",
+              "title": "한은→세종, 농협→전북, 코트라→부산…공공기관 174개 지방 이전(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261223050651001",
+              "verifiedAt": "2026-12-23T21:00:14.837560+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261223050651001",
+          "score": 92.5,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 100,
+            "interest": 85,
+            "recency": 85,
+            "reliability": 95
+          },
+          "scoreReason": "한국은행은 행정수도 완성과 연계해 세종으로 이전을 추진하고 농협중앙회는 전북, 코트라는 부산으로 배치됩니다. 3대 국책은행과 금융감독원은 서울에 남습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/photo/cms/2026/12/23/19/PCM20261223000019990_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-23T11:55:31+09:00",
+              "title": "한은→세종, 농협→전북, 코트라→부산…공공기관 174개 지방 이전(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261223050651001",
+              "verifiedAt": "2026-12-23T21:00:14.837560+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "정부가 23일 수도권 340개 기관 중 174곳을 이전 대상으로 선정한 제2차 지방 이전 계획을 발표했습니다.",
+            "한국은행은 행정수도 완성과 연계해 세종으로 이전을 추진하고 농협중앙회는 전북, 코트라는 부산으로 배치됩니다. 3대 국책은행과 금융감독원은 서울에 남습니다."
+          ],
+          "timeline": {
+            "change": "정부가 23일 수도권 340개 기관 중 174곳을 이전 대상으로 선정한 제2차 지방 이전 계획을 발표했습니다.",
+            "eventDate": "2026-12-23",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "bok-relocation-opposition-20261216",
+            "issueTitle": "한은 총재, 본점 이전에 반대",
+            "stage": "보도"
+          },
+          "title": "공공기관 174곳 지방 이전 확정…한국은행은 세종으로",
+          "topicKey": "bok-relocation-opposition-20261216",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "정부가 23일 수도권 340개 기관 중 174곳을 이전 대상으로 선정한 제2차 지방 이전 계획을 발표했습니다.",
+          "whyItMatters": "한국은행은 행정수도 완성과 연계해 세종으로 이전을 추진하고 농협중앙회는 전북, 코트라는 부산으로 배치됩니다. 3대 국책은행과 금융감독원은 서울에 남습니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "첫 인용 결정"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "a65c270f95313b68359be8ac95fc30fc0318e30d2dea42e9a96b04bbff919913",
+          "followUp": {
+            "delta": "헌법재판소는 23일 녹십자의 입찰담합 과징금 소송에서 대법원이 심리불속행으로 상고를 기각한 판결을 재판관 전원일치로 취소했습니다.",
+            "editionId": "2026-12-22-pm",
+            "storyId": "constitutional-appeal-first-ruling-20261222"
+          },
+          "id": "constitutional-appeal-first-granted-20261223",
+          "keyFacts": {
+            "detail": "재판소원 도입 이후 첫 인용 결정으로 대법원은 헌재의 결정 취지에 따라 다시 재판해야 합니다.",
+            "result": "헌법재판소는 23일 녹십자의 입찰담합 과징금 소송에서 대법원이 심리불속행으로 상고를 기각한 판결을 재판관 전원일치로 취소했습니다."
+          },
+          "publishedAt": "2026-12-23T17:01:41+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122314160001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-23T17:01:41+09:00",
+              "title": "헌재 재판소원 첫 인용…'녹십자 입찰담합' 대법 판결 취소 결정(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261223133952004",
+              "verifiedAt": "2026-12-23T21:00:14.514572+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261223133952004",
+          "score": 95.15,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 99,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "재판소원 도입 이후 첫 인용 결정으로 대법원은 헌재의 결정 취지에 따라 다시 재판해야 합니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122314160001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-23T17:01:41+09:00",
+              "title": "헌재 재판소원 첫 인용…'녹십자 입찰담합' 대법 판결 취소 결정(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261223133952004",
+              "verifiedAt": "2026-12-23T21:00:14.514572+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "헌법재판소는 23일 녹십자의 입찰담합 과징금 소송에서 대법원이 심리불속행으로 상고를 기각한 판결을 재판관 전원일치로 취소했습니다.",
+            "재판소원 도입 이후 첫 인용 결정으로 대법원은 헌재의 결정 취지에 따라 다시 재판해야 합니다."
+          ],
+          "timeline": {
+            "change": "헌법재판소는 23일 녹십자의 입찰담합 과징금 소송에서 대법원이 심리불속행으로 상고를 기각한 판결을 재판관 전원일치로 취소했습니다.",
+            "eventDate": "2026-12-23",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "constitutional-appeal-first-ruling-20261222",
+            "issueTitle": "헌재, 23일 재판소원 제도 도입 후 첫 선고",
+            "stage": "보도"
+          },
+          "title": "헌재, 재판소원 첫 인용…녹십자 대법원 판결 취소",
+          "topicKey": "constitutional-appeal-first-ruling-20261222",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "헌법재판소는 23일 녹십자의 입찰담합 과징금 소송에서 대법원이 심리불속행으로 상고를 기각한 판결을 재판관 전원일치로 취소했습니다.",
+          "whyItMatters": "재판소원 도입 이후 첫 인용 결정으로 대법원은 헌재의 결정 취지에 따라 다시 재판해야 합니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "약 5천 명"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "5cd8bf565809e89af10898f00bd2235d7bd3e1c8538526de1cd88ebba7e40ee9",
+          "followUp": {
+            "delta": "대학생과 시민들이 23일 저녁 서울 신촌에서 대법원장 탄핵소추를 규탄하는 집회를 열고 오후 8시 5분께 국회를 향해 행진을 시작했습니다.",
+            "editionId": "2026-12-23-am",
+            "storyId": "snu-student-resolution-20261223"
+          },
+          "id": "student-march-national-assembly-20261223",
+          "keyFacts": {
+            "detail": "주최 측은 오후 8시 기준 참가자를 약 5천 명으로 집계했으며 전국 24개 대학이 참여 의사를 밝혔습니다.",
+            "result": "대학생과 시민들이 23일 저녁 서울 신촌에서 대법원장 탄핵소추를 규탄하는 집회를 열고 오후 8시 5분께 국회를 향해 행진을 시작했습니다."
+          },
+          "publishedAt": "2026-12-23T20:27:32+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/etc/inner/KR/2026/12/23/AKR20261223177100004_02_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-23T20:27:32+09:00",
+              "title": "'조희대 탄핵규탄' 대학생 등 시민 5천명, 국회로 행진 시작 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261223177100004",
+              "verifiedAt": "2026-12-23T21:00:14.943991+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261223177100004",
+          "score": 94.8,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 98,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "주최 측은 오후 8시 기준 참가자를 약 5천 명으로 집계했으며 전국 24개 대학이 참여 의사를 밝혔습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/etc/inner/KR/2026/12/23/AKR20261223177100004_02_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-23T20:27:32+09:00",
+              "title": "'조희대 탄핵규탄' 대학생 등 시민 5천명, 국회로 행진 시작 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261223177100004",
+              "verifiedAt": "2026-12-23T21:00:14.943991+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "대학생과 시민들이 23일 저녁 서울 신촌에서 대법원장 탄핵소추를 규탄하는 집회를 열고 오후 8시 5분께 국회를 향해 행진을 시작했습니다.",
+            "주최 측은 오후 8시 기준 참가자를 약 5천 명으로 집계했으며 전국 24개 대학이 참여 의사를 밝혔습니다."
+          ],
+          "timeline": {
+            "change": "대학생과 시민들이 23일 저녁 서울 신촌에서 대법원장 탄핵소추를 규탄하는 집회를 열고 오후 8시 5분께 국회를 향해 행진을 시작했습니다.",
+            "eventDate": "2026-12-23",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "cho-hee-dae-impeachment-2026",
+            "issueTitle": "조희대 대법원장 탄핵 추진",
+            "stage": "보도"
+          },
+          "title": "대법원장 탄핵소추 규탄 집회, 대학생·시민 국회로 행진",
+          "topicKey": "cho-hee-dae-impeachment",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "대학생과 시민들이 23일 저녁 서울 신촌에서 대법원장 탄핵소추를 규탄하는 집회를 열고 오후 8시 5분께 국회를 향해 행진을 시작했습니다.",
+          "whyItMatters": "주최 측은 오후 8시 기준 참가자를 약 5천 명으로 집계했으며 전국 24개 대학이 참여 의사를 밝혔습니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "13.9% 증가"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "b3e7bc05df77e0e8c46d38275fdcc5f993d819893187e75dd37990ab379146ba",
+          "id": "korea-births-october-20261223",
+          "keyFacts": {
+            "detail": "10월 합계출산율은 0.90명으로 올랐지만 사망자가 출생아보다 많아 인구의 자연 감소는 계속되고 있습니다.",
+            "result": "국가데이터처에 따르면 올해 1~10월 누적 출생아는 24만3312명으로 전년 같은 기간보다 13.9% 증가했습니다."
+          },
+          "publishedAt": "2026-12-23T12:00:07+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122315810001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-23T12:00:07+09:00",
+              "title": "출생아 1∼10월 24만3천명, 7년 만에 최다…증가율 역대 최고 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261223067800002",
+              "verifiedAt": "2026-12-23T21:00:14.765656+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261223067800002",
+          "score": 94.45,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 97,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "10월 합계출산율은 0.90명으로 올랐지만 사망자가 출생아보다 많아 인구의 자연 감소는 계속되고 있습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122315810001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-23T12:00:07+09:00",
+              "title": "출생아 1∼10월 24만3천명, 7년 만에 최다…증가율 역대 최고 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261223067800002",
+              "verifiedAt": "2026-12-23T21:00:14.765656+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "국가데이터처에 따르면 올해 1~10월 누적 출생아는 24만3312명으로 전년 같은 기간보다 13.9% 증가했습니다.",
+            "10월 합계출산율은 0.90명으로 올랐지만 사망자가 출생아보다 많아 인구의 자연 감소는 계속되고 있습니다."
+          ],
+          "timeline": {
+            "change": "국가데이터처에 따르면 올해 1~10월 누적 출생아는 24만3312명으로 전년 같은 기간보다 13.9% 증가했습니다.",
+            "eventDate": "2026-12-23",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "korea-births-october-20261223",
+            "issueTitle": "1~10월 출생아 24만3312명…7년 만에 최다",
+            "stage": "보도"
+          },
+          "title": "1~10월 출생아 24만3312명…7년 만에 최다",
+          "topicKey": "korea-births-october-20261223",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "국가데이터처에 따르면 올해 1~10월 누적 출생아는 24만3312명으로 전년 같은 기간보다 13.9% 증가했습니다.",
+          "whyItMatters": "10월 합계출산율은 0.90명으로 올랐지만 사망자가 출생아보다 많아 인구의 자연 감소는 계속되고 있습니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "AA-"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "63bb32645d26e776ceda4b93374177c47811182436b0c5ae2d1bbd9a4865ed24",
+          "id": "fitch-korea-rating-20261223",
+          "keyFacts": {
+            "detail": "AI 관련 수출 호조와 대외건전성을 긍정적으로 평가했고 내년 경제성장률은 3.7%로 전망했습니다.",
+            "result": "국제 신용평가사 피치가 23일 한국의 장기 외화표시 국가신용등급을 AA-, 전망을 안정적으로 유지했습니다."
+          },
+          "publishedAt": "2026-12-23T20:25:21+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/cms/2021/07/27/22/PCM20210727000022990_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-23T20:25:21+09:00",
+              "title": "피치, 한국 국가신용등급 'AA-' 유지…전망 '안정적' | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261223177000008",
+              "verifiedAt": "2026-12-23T21:00:14.773131+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261223177000008",
+          "score": 94.1,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 96,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "AI 관련 수출 호조와 대외건전성을 긍정적으로 평가했고 내년 경제성장률은 3.7%로 전망했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/cms/2021/07/27/22/PCM20210727000022990_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-23T20:25:21+09:00",
+              "title": "피치, 한국 국가신용등급 'AA-' 유지…전망 '안정적' | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261223177000008",
+              "verifiedAt": "2026-12-23T21:00:14.773131+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "국제 신용평가사 피치가 23일 한국의 장기 외화표시 국가신용등급을 AA-, 전망을 안정적으로 유지했습니다.",
+            "AI 관련 수출 호조와 대외건전성을 긍정적으로 평가했고 내년 경제성장률은 3.7%로 전망했습니다."
+          ],
+          "timeline": {
+            "change": "국제 신용평가사 피치가 23일 한국의 장기 외화표시 국가신용등급을 AA-, 전망을 안정적으로 유지했습니다.",
+            "eventDate": "2026-12-23",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "fitch-korea-rating-20261223",
+            "issueTitle": "피치, 한국 국가신용등급 AA- 유지",
+            "stage": "보도"
+          },
+          "title": "피치, 한국 국가신용등급 AA- 유지",
+          "topicKey": "fitch-korea-rating-20261223",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "국제 신용평가사 피치가 23일 한국의 장기 외화표시 국가신용등급을 AA-, 전망을 안정적으로 유지했습니다.",
+          "whyItMatters": "AI 관련 수출 호조와 대외건전성을 긍정적으로 평가했고 내년 경제성장률은 3.7%로 전망했습니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "16억 달러"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "196e19a59b23e2d20486929b2ef32d454e774551389298ba133428471df9a340",
+          "id": "imf-ukraine-financing-20261223",
+          "keyFacts": {
+            "detail": "전쟁 장기화로 공공부채를 감당하기 어려운 수준이라고 지적하며 내년 GDP 대비 공공부채 비율을 127.2%로 전망했습니다.",
+            "result": "국제통화기금(IMF)은 23일 우크라이나에 신규 자금 16억 달러 지원을 승인했습니다."
+          },
+          "publishedAt": "2026-12-23T18:52:57+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/photo/reuters/2026/12/23/PRU20261223034801009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-23T18:52:57+09:00",
+              "title": "길어진 전쟁에 우크라 빚더미…IMF \"부채 지속불가능 수준\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261223169500109",
+              "verifiedAt": "2026-12-23T21:00:14.809497+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261223169500109",
+          "score": 93.75,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 95,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "전쟁 장기화로 공공부채를 감당하기 어려운 수준이라고 지적하며 내년 GDP 대비 공공부채 비율을 127.2%로 전망했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/photo/reuters/2026/12/23/PRU20261223034801009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-23T18:52:57+09:00",
+              "title": "길어진 전쟁에 우크라 빚더미…IMF \"부채 지속불가능 수준\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261223169500109",
+              "verifiedAt": "2026-12-23T21:00:14.809497+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "국제통화기금(IMF)은 23일 우크라이나에 신규 자금 16억 달러 지원을 승인했습니다.",
+            "전쟁 장기화로 공공부채를 감당하기 어려운 수준이라고 지적하며 내년 GDP 대비 공공부채 비율을 127.2%로 전망했습니다."
+          ],
+          "timeline": {
+            "change": "국제통화기금(IMF)은 23일 우크라이나에 신규 자금 16억 달러 지원을 승인했습니다.",
+            "eventDate": "2026-12-23",
+            "eventEndDate": null,
+            "eventTimezone": "Europe/Kyiv",
+            "issueId": "imf-ukraine-financing-20261223",
+            "issueTitle": "IMF, 우크라이나에 16억 달러 자금 지원 승인",
+            "stage": "보도"
+          },
+          "title": "IMF, 우크라이나에 16억 달러 자금 지원 승인",
+          "topicKey": "imf-ukraine-financing-20261223",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "국제통화기금(IMF)은 23일 우크라이나에 신규 자금 16억 달러 지원을 승인했습니다.",
+          "whyItMatters": "전쟁 장기화로 공공부채를 감당하기 어려운 수준이라고 지적하며 내년 GDP 대비 공공부채 비율을 127.2%로 전망했습니다."
+        },
+        {
+          "category": "과학기술",
+          "emphasis": [
+            "지분 51%"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "f6268006e627d9c556782337cad418276fe1a13741abbe0fe7f85587f6524e92",
+          "id": "eu-tiktok-business-proposal-20261223",
+          "keyFacts": {
+            "detail": "내년 1분기 중 협상 의사를 확인하길 기대한다고 말했으며 틱톡 측은 반발하고 있습니다.",
+            "result": "독일 문화장관은 23일 유럽 투자자들이 지분 51%를 보유하는 합작회사 형태로 틱톡의 유럽 사업권을 확보하는 방안을 논의하고 있다고 밝혔습니다."
+          },
+          "publishedAt": "2026-12-23T17:35:16+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/etc/epa/2026/12/08/PEP20261208129201009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-23T17:35:16+09:00",
+              "title": "유럽도 틱톡 사업권 인수 추진…\"협상 안하면 정치적 대응\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261223158900082",
+              "verifiedAt": "2026-12-23T21:00:14.915344+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261223158900082",
+          "score": 93.4,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 94,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "내년 1분기 중 협상 의사를 확인하길 기대한다고 말했으며 틱톡 측은 반발하고 있습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/etc/epa/2026/12/08/PEP20261208129201009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-23T17:35:16+09:00",
+              "title": "유럽도 틱톡 사업권 인수 추진…\"협상 안하면 정치적 대응\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261223158900082",
+              "verifiedAt": "2026-12-23T21:00:14.915344+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "독일 문화장관은 23일 유럽 투자자들이 지분 51%를 보유하는 합작회사 형태로 틱톡의 유럽 사업권을 확보하는 방안을 논의하고 있다고 밝혔습니다.",
+            "내년 1분기 중 협상 의사를 확인하길 기대한다고 말했으며 틱톡 측은 반발하고 있습니다."
+          ],
+          "timeline": {
+            "change": "독일 문화장관은 23일 유럽 투자자들이 지분 51%를 보유하는 합작회사 형태로 틱톡의 유럽 사업권을 확보하는 방안을 논의하고 있다고 밝혔습니다.",
+            "eventDate": "2026-12-23",
+            "eventEndDate": null,
+            "eventTimezone": "Europe/Berlin",
+            "issueId": "eu-tiktok-business-proposal-20261223",
+            "issueTitle": "독일 문화장관, 유럽 틱톡 사업권 인수 방안 공개",
+            "stage": "보도"
+          },
+          "title": "독일 문화장관, 유럽 틱톡 사업권 인수 방안 공개",
+          "topicKey": "eu-tiktok-business-proposal-20261223",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "독일 문화장관은 23일 유럽 투자자들이 지분 51%를 보유하는 합작회사 형태로 틱톡의 유럽 사업권을 확보하는 방안을 논의하고 있다고 밝혔습니다.",
+          "whyItMatters": "내년 1분기 중 협상 의사를 확인하길 기대한다고 말했으며 틱톡 측은 반발하고 있습니다."
+        },
+        {
+          "category": "과학기술",
+          "emphasis": [
+            "3만5천 명"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "95c8c95c39bd9f09ae4a52bd158a80a622a2e57d22424f5c8b91325a69e62f84",
+          "id": "france-journalist-data-breach-20261223",
+          "keyFacts": {
+            "detail": "이름·주소·연락처 등이 유출됐으며 파리 검찰이 수사에 착수했습니다. 현지 대형 유통업체들도 잇따라 공격을 받았습니다.",
+            "result": "프랑스 직업기자증위원회는 22일 사이버 공격으로 등록 기자 3만5천 명의 개인정보가 유출됐다고 밝혔습니다."
+          },
+          "publishedAt": "2026-12-23T18:52:16+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img7.yna.co.kr/photo/etc/af/2026/12/22/PAF20261222006401009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-23T18:52:16+09:00",
+              "title": "프랑스서 기자 3만5천명 정보 유출…유통업체도 잇단 해킹 피해 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261223170300081",
+              "verifiedAt": "2026-12-23T21:00:14.566880+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261223170300081",
+          "score": 93.05,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 93,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "이름·주소·연락처 등이 유출됐으며 파리 검찰이 수사에 착수했습니다. 현지 대형 유통업체들도 잇따라 공격을 받았습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img7.yna.co.kr/photo/etc/af/2026/12/22/PAF20261222006401009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-23T18:52:16+09:00",
+              "title": "프랑스서 기자 3만5천명 정보 유출…유통업체도 잇단 해킹 피해 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261223170300081",
+              "verifiedAt": "2026-12-23T21:00:14.566880+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "프랑스 직업기자증위원회는 22일 사이버 공격으로 등록 기자 3만5천 명의 개인정보가 유출됐다고 밝혔습니다.",
+            "이름·주소·연락처 등이 유출됐으며 파리 검찰이 수사에 착수했습니다. 현지 대형 유통업체들도 잇따라 공격을 받았습니다."
+          ],
+          "timeline": {
+            "change": "프랑스 직업기자증위원회는 22일 사이버 공격으로 등록 기자 3만5천 명의 개인정보가 유출됐다고 밝혔습니다.",
+            "eventDate": "2026-12-22",
+            "eventEndDate": null,
+            "eventTimezone": "Europe/Paris",
+            "issueId": "france-journalist-data-breach-20261223",
+            "issueTitle": "프랑스 기자 3만5천 명 개인정보 유출",
+            "stage": "보도"
+          },
+          "title": "프랑스 기자 3만5천 명 개인정보 유출",
+          "topicKey": "france-journalist-data-breach-20261223",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "프랑스 직업기자증위원회는 22일 사이버 공격으로 등록 기자 3만5천 명의 개인정보가 유출됐다고 밝혔습니다.",
+          "whyItMatters": "이름·주소·연락처 등이 유출됐으며 파리 검찰이 수사에 착수했습니다. 현지 대형 유통업체들도 잇따라 공격을 받았습니다."
+        }
+      ],
+      "timezone": "Asia/Seoul"
+    },
+    "recordedAt": "2026-12-23T21:01:57.384508+09:00",
+    "revision": 1
+  },
+  "newsInputSha256": "d5c732c5d5325a19bb24b3ad1d5703ffd7c128b125d392758e76436940386e32",
+  "opensAt": "2026-12-23T09:00:00+09:00",
+  "publicationMode": "single-run",
+  "scheduledFor": "2026-12-23T21:00:00+09:00",
+  "schemaVersion": 1,
+  "status": "finalized",
+  "timezone": "Asia/Seoul"
+}
