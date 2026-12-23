@@ -1,0 +1,651 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-23",
+  "itemCount": 20,
+  "capturedAt": "2026-12-23T09:00:01.182204+09:00",
+  "recommendations": [
+    {
+      "repo": "zen-browser/desktop",
+      "title": "작업별로 탭을 정리하는 브라우저",
+      "reason": "작업별 공간을 만들고 여러 웹페이지를 나눠서 볼 수 있어요. · 누적 별 46,517개",
+      "imageUrl": "https://avatars.githubusercontent.com/u/165225155?v=4"
+    },
+    {
+      "repo": "siyuan-note/siyuan",
+      "title": "메모 내용을 서로 연결하기",
+      "reason": "마크다운으로 글을 쓰고 메모의 일부를 다른 글에서 연결해 참고할 수 있어요. · 누적 별 47,799개",
+      "imageUrl": "https://avatars.githubusercontent.com/u/70468694?v=4"
+    },
+    {
+      "repo": "FFmpeg/FFmpeg",
+      "title": "영상과 음성 파일 변환하기",
+      "reason": "영상이나 음성 파일의 형식을 바꾸고 자르거나 합치는 작업을 명령으로 처리할 수 있어요. · 누적 별 70,182개",
+      "imageUrl": "https://avatars.githubusercontent.com/u/729418?v=4"
+    }
+  ],
+  "publishedAt": "2026-12-23T09:00:59.031005+09:00",
+  "rankingUrl": "https://github.com/trending?since=daily",
+  "intro": "GitHub가 공개한 일간 트렌딩 전체 목록입니다.",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "NVIDIA/NOCA",
+      "title": "AI 컴퓨터 조작 안전성 연구하기",
+      "summary": "AI가 컴퓨터 화면이나 웹브라우저를 조작할 때 어떤 범위까지 허용할지 시험하는 연구 도구입니다.",
+      "explanation": [
+        "AI에 허용한 작업 범위와 실행 결과를 연구할 수 있습니다."
+      ],
+      "useCase": "AI의 작업 범위 통제 방식에 관한 연구에 참고할 수 있습니다.",
+      "requirements": "격리된 실행 환경과 모델 연결이 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/NVIDIA/NOCA/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "어떤 범위까지 허용할지"
+      ],
+      "url": "https://github.com/NVIDIA/NOCA",
+      "starsToday": 2518,
+      "starsTotal": 8675,
+      "forks": 775,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-23/01.png",
+        "alt": "NVIDIA/NOCA 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://opengraph.githubassets.com/6f0067a8edbc0142861fa792a7371a125cf8735eb3d46fcf788934387da51008/NVIDIA/NOCA"
+      }
+    },
+    {
+      "rank": 2,
+      "repo": "google/GNM",
+      "title": "사진으로 3D 얼굴 만들기",
+      "summary": "사람 얼굴 사진이나 영상을 입력해 표정과 머리 방향을 바꿀 수 있는 3D 얼굴 모델을 만드는 연구 도구입니다.",
+      "explanation": [
+        "얼굴의 형태와 표정을 조절하는 기능을 제공합니다."
+      ],
+      "useCase": "사진에서 3D 머리 모델을 만드는 연구에 참고할 수 있습니다.",
+      "requirements": "Python 3.12 이상이 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/google/GNM/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "3D 얼굴 모델"
+      ],
+      "url": "https://github.com/google/GNM",
+      "starsToday": 2312,
+      "starsTotal": 8187,
+      "forks": 736,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-23/02.png",
+        "alt": "google/GNM 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/google/GNM/main/assets/readme/gnm_logo.png"
+      }
+    },
+    {
+      "rank": 3,
+      "repo": "deepseek-ai/3FS",
+      "title": "여러 서버에서 파일 함께 읽기",
+      "summary": "여러 서버의 SSD를 하나의 공유 저장 공간처럼 사용해 대량의 AI 학습 자료를 읽고 쓰도록 돕습니다.",
+      "explanation": [
+        "여러 컴퓨터가 같은 저장 공간에서 데이터를 읽고 씁니다."
+      ],
+      "useCase": "여러 장비에서 AI 학습 데이터를 공유하는 서버를 구축할 때 참고할 수 있습니다.",
+      "requirements": "서버 환경과 호환 네트워크 장비 및 저장 장치 설정이 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/deepseek-ai/3FS/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "하나의 공유 저장 공간처럼"
+      ],
+      "url": "https://github.com/deepseek-ai/3FS",
+      "starsToday": 568,
+      "starsTotal": 12117,
+      "forks": 1291,
+      "language": "C++",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-23/03.png",
+        "alt": "deepseek-ai/3FS 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://opengraph.githubassets.com/bec38cb0ac33b4ebd40b7dfd0b67c3f67ba5d4444f7b0fabea6b5eb7be753750/deepseek-ai/3FS"
+      }
+    },
+    {
+      "rank": 4,
+      "repo": "kalil0321/reverse-api-engineer",
+      "title": "웹사이트 데이터 연결 분석하기",
+      "summary": "웹사이트에서 데이터를 주고받는 방식을 분석하고 허가된 서비스와 연결할 코드를 만드는 개발 도구입니다.",
+      "explanation": [
+        "웹사이트의 데이터 연결 구조를 개발자가 분석하는 도구입니다."
+      ],
+      "useCase": "자신이 관리하는 웹 서비스의 데이터 연결을 조사할 때 참고할 수 있습니다.",
+      "requirements": "Python 3.11 이상이 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "데이터를 주고받는 방식"
+      ],
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "starsToday": 324,
+      "starsTotal": 7766,
+      "forks": 784,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-23/04.png",
+        "alt": "kalil0321/reverse-api-engineer 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/assets/reverse-api-banner.png"
+      }
+    },
+    {
+      "rank": 5,
+      "repo": "google/skills",
+      "title": "AI에 구글 서비스 개발법 알려주기",
+      "summary": "코딩 AI가 Google Cloud 등 구글 서비스의 기능을 앱에 연결할 때 참고하는 작업 지침 모음입니다.",
+      "explanation": [
+        "구글 기술별 개발 절차를 제공합니다."
+      ],
+      "useCase": "구글 클라우드에 개발한 앱을 배포할 때 참고할 수 있습니다.",
+      "requirements": "지원하는 코딩 AI와 이용할 구글 서비스 설정이 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/google/skills/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "구글 서비스의 기능을 앱에 연결"
+      ],
+      "url": "https://github.com/google/skills",
+      "starsToday": 117,
+      "starsTotal": 26712,
+      "forks": 2230,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-23/05.png",
+        "alt": "google/skills 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://opengraph.githubassets.com/6ba775fd078f12a11b714ffb80f81e4e3a799a9e9fe54ec726adb10e568783bf/google/skills"
+      }
+    },
+    {
+      "rank": 6,
+      "repo": "HKUDS/Vibe-Trading",
+      "title": "AI 금융 자료 조사 도구",
+      "summary": "금융시장 자료를 모아 투자 전략을 살펴보고 과거 데이터로 시험하는 연구 도구입니다.",
+      "explanation": [
+        "금융 데이터 분석과 전략 연구에 쓰이는 프로젝트입니다."
+      ],
+      "useCase": "과거 시장 데이터로 연구용 분석을 수행할 수 있습니다.",
+      "requirements": "Python 3.11 이상이 필요합니다. 과거 성과가 미래 수익을 보장하지 않습니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/HKUDS/Vibe-Trading/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "과거 데이터로 시험"
+      ],
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "starsToday": 838,
+      "starsTotal": 42397,
+      "forks": 6749,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-23/06.png",
+        "alt": "HKUDS/Vibe-Trading 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/HKUDS/Vibe-Trading/main/assets/icon.png"
+      }
+    },
+    {
+      "rank": 7,
+      "repo": "NVIDIA/garak",
+      "title": "AI 앱의 문제점 검사하기",
+      "summary": "AI 앱을 시험해 잘못된 답변이나 정보 노출 등 원하지 않는 동작이 나오는지 검사하는 연구 도구입니다.",
+      "explanation": [
+        "AI 앱의 다양한 실패 가능성을 확인하는 검사 도구입니다."
+      ],
+      "useCase": "개발팀이 자체 AI 앱의 응답 품질을 검토하는 데 참고할 수 있습니다.",
+      "requirements": "검사할 AI 앱 또는 모델에 연결해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/NVIDIA/garak/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "원하지 않는 동작"
+      ],
+      "url": "https://github.com/NVIDIA/garak",
+      "starsToday": 1025,
+      "starsTotal": 12505,
+      "forks": 1877,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-23/07.png",
+        "alt": "NVIDIA/garak 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://opengraph.githubassets.com/69d712f0602489bbe8600cb5d900175d926018bfb9f44ea4a8ea89de9e6ae1e4/NVIDIA/garak"
+      }
+    },
+    {
+      "rank": 8,
+      "repo": "google-research/harness2",
+      "title": "AI 작업 수행 방식 연구하기",
+      "summary": "AI에 어떤 지침과 도구를 연결하느냐에 따라 작업 결과가 어떻게 달라지는지 비교하는 연구용 코드입니다.",
+      "explanation": [
+        "AI 작업 방식의 성능을 비교하는 실험을 제공합니다."
+      ],
+      "useCase": "같은 작업에서 서로 다른 AI 설정의 결과를 비교할 수 있습니다.",
+      "requirements": "실험마다 필요한 개발 환경과 모델 연결 조건이 다릅니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/google-research/harness2/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "작업 결과가 어떻게 달라지는지"
+      ],
+      "url": "https://github.com/google-research/harness2",
+      "starsToday": 510,
+      "starsTotal": 32403,
+      "forks": 3200,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-23/08.png",
+        "alt": "google-research/harness2 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/google-research/harness2/main/assets/Harness2-wordmark.png"
+      }
+    },
+    {
+      "rank": 9,
+      "repo": "alibaba/open-code-review",
+      "title": "AI로 코드 변경 검토하기",
+      "summary": "프로젝트의 코드 변경 내용을 AI가 읽고 검토할 부분을 정리해 주는 개발 도구입니다.",
+      "explanation": [
+        "변경 사항을 검토하는 작업을 지원합니다."
+      ],
+      "useCase": "새 코드를 합치기 전에 검토할 사항을 찾는 데 쓸 수 있습니다.",
+      "requirements": "프로젝트에 연결하고 사용할 AI 모델을 설정해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/alibaba/open-code-review/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "검토할 부분을 정리"
+      ],
+      "url": "https://github.com/alibaba/open-code-review",
+      "starsToday": 63,
+      "starsTotal": 59976,
+      "forks": 4652,
+      "language": "Go",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-23/09.png",
+        "alt": "alibaba/open-code-review 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://repository-images.githubusercontent.com/1241960226/27bf01cb-17df-44d5-9b7b-bcf17c970c6d"
+      }
+    },
+    {
+      "rank": 10,
+      "repo": "openhackai/OpenHack",
+      "title": "코드의 보안 문제 점검하기",
+      "summary": "소스 코드와 허가된 웹앱을 검사하고 확인된 보안 문제를 화면에서 검토하는 도구입니다.",
+      "explanation": [
+        "보안 검토 기록을 로컬 작업 공간에 저장합니다."
+      ],
+      "useCase": "개발팀이 코드 검토 결과를 확인할 때 참고할 수 있습니다.",
+      "requirements": "맥과 리눅스용 설치판이 있고 AI 모델 연결이 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/openhackai/OpenHack/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "확인된 보안 문제를 화면에서 검토"
+      ],
+      "url": "https://github.com/openhackai/OpenHack",
+      "starsToday": 1089,
+      "starsTotal": 4963,
+      "forks": 774,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-23/10.png",
+        "alt": "openhackai/OpenHack 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://opengraph.githubassets.com/ee76f3704eeb437e6ccde7c3b301b20c7848dc31a3971096106c754ef97884f8/openhackai/OpenHack"
+      }
+    },
+    {
+      "rank": 11,
+      "repo": "MengTo/Skills",
+      "title": "웹 화면과 게임 만드는 지침",
+      "summary": "코딩 AI가 웹사이트나 3D 장면, 게임 등을 만들 때 참고할 디자인과 구현 작업 지침을 모았습니다.",
+      "explanation": [
+        "웹 화면과 영상 제작 사례에 쓰인 지침을 공개했습니다."
+      ],
+      "useCase": "웹페이지에 움직이는 그래픽을 넣을 때 참고할 수 있습니다.",
+      "requirements": "지원하는 코딩 AI에서 지침을 불러와 사용합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/MengTo/Skills/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "웹사이트나 3D 장면, 게임"
+      ],
+      "url": "https://github.com/MengTo/Skills",
+      "starsToday": 920,
+      "starsTotal": 13142,
+      "forks": 1398,
+      "language": "HTML",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-23/11.png",
+        "alt": "MengTo/Skills 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/MengTo/Skills/main/assets/landing-page-skills.gif"
+      }
+    },
+    {
+      "rank": 12,
+      "repo": "1jehuang/jcode",
+      "title": "터미널에서 AI에 코딩 맡기기",
+      "summary": "프로젝트를 읽고 코드를 고치거나 검사하도록 AI에 요청할 수 있는 터미널용 프로그램입니다.",
+      "explanation": [
+        "코딩 요청을 보내고 도구 실행 결과를 확인할 수 있습니다."
+      ],
+      "useCase": "프로젝트의 오류를 찾아 수정하도록 요청할 수 있습니다.",
+      "requirements": "설치 후 지원하는 AI 모델이나 계정을 연결해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/1jehuang/jcode/master/README.md"
+        }
+      ],
+      "emphasis": [
+        "코드를 고치거나 검사"
+      ],
+      "url": "https://github.com/1jehuang/jcode",
+      "starsToday": 338,
+      "starsTotal": 23735,
+      "forks": 2778,
+      "language": "Rust",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-23/12.png",
+        "alt": "1jehuang/jcode 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/1jehuang/jcode/master/assets/brand/jcode-mark.png"
+      }
+    },
+    {
+      "rank": 13,
+      "repo": "twbs/bootstrap",
+      "title": "웹사이트 버튼과 화면 쉽게 만들기",
+      "summary": "버튼, 입력창, 메뉴 등 준비된 화면 구성 요소를 이용해 웹사이트를 만들 수 있습니다.",
+      "explanation": [
+        "웹페이지의 배치와 화면 스타일을 만드는 기능을 제공합니다."
+      ],
+      "useCase": "여러 크기의 화면에 맞는 웹 양식을 만들 수 있습니다.",
+      "requirements": "웹 개발 환경에서 사용합니다. 기본 브랜치는 개발 중인 버전 6입니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/twbs/bootstrap/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "준비된 화면 구성 요소"
+      ],
+      "url": "https://github.com/twbs/bootstrap",
+      "starsToday": 22,
+      "starsTotal": 175382,
+      "forks": 78581,
+      "language": "JavaScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-23/13.png",
+        "alt": "twbs/bootstrap 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://repository-images.githubusercontent.com/2126244/e4760ecf-91fe-4225-b714-4672676f8b92"
+      }
+    },
+    {
+      "rank": 14,
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "title": "AI에 웹 디자인 기준 알려주기",
+      "summary": "앱의 용도에 맞춰 색상, 글꼴, 화면 구성 등을 고르도록 코딩 AI에 디자인 지침을 더합니다.",
+      "explanation": [
+        "디자인 방식과 화면 구성의 예제를 제공합니다."
+      ],
+      "useCase": "새 사이트의 공통 색상과 글꼴을 정할 때 참고할 수 있습니다.",
+      "requirements": "지원 코딩 AI에 지침을 추가해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "색상, 글꼴, 화면 구성"
+      ],
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "starsToday": 432,
+      "starsTotal": 167296,
+      "forks": 17499,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-23/14.png",
+        "alt": "nextlevelbuilder/ui-ux-pro-max-skill 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://repository-images.githubusercontent.com/1106996539/d7c84c2d-e797-405f-a868-87fb194e8432"
+      }
+    },
+    {
+      "rank": 15,
+      "repo": "fastrepl/anarlog",
+      "title": "회의 내용 받아쓰고 정리하기",
+      "summary": "컴퓨터에서 재생되는 회의 소리를 받아쓰고 회의 내용을 요약해 저장할 수 있습니다.",
+      "explanation": [
+        "회의 내용을 글로 옮기고 기록을 저장합니다."
+      ],
+      "useCase": "온라인 회의에서 나온 할 일을 다시 찾아볼 수 있습니다.",
+      "requirements": "맥 15 이상을 지원하며 윈도우와 리눅스판은 베타입니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/fastrepl/anarlog/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "회의 내용을 요약해 저장"
+      ],
+      "url": "https://github.com/fastrepl/anarlog",
+      "starsToday": 802,
+      "starsTotal": 13248,
+      "forks": 1005,
+      "language": "Rust",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-23/15.png",
+        "alt": "fastrepl/anarlog 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/fastrepl/anarlog/main/assets/readme/anarlog-2.0-demo.gif"
+      }
+    },
+    {
+      "rank": 16,
+      "repo": "earendil-works/pi",
+      "title": "내 방식으로 AI 코딩 도구 꾸미기",
+      "summary": "터미널에서 AI에 코딩을 요청하고 필요한 기능을 확장해 자신의 작업 방식에 맞게 구성할 수 있습니다.",
+      "explanation": [
+        "코딩 AI와 대화하고 추가 기능을 연결하는 프로그램입니다."
+      ],
+      "useCase": "자주 하는 개발 작업에 필요한 기능을 추가할 수 있습니다.",
+      "requirements": "지원 모델이나 계정에 연결해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/earendil-works/pi/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "자신의 작업 방식에 맞게"
+      ],
+      "url": "https://github.com/earendil-works/pi",
+      "starsToday": 321,
+      "starsTotal": 128515,
+      "forks": 16715,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-23/16.png",
+        "alt": "earendil-works/pi 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://opengraph.githubassets.com/517d27fe83e519c1c31ec397a9ad163eae6967eb133bce1205b9630ec3d35b91/earendil-works/pi"
+      }
+    },
+    {
+      "rank": 17,
+      "repo": "Jakubantalik/transitions.dev",
+      "title": "웹페이지 움직임 효과 모음",
+      "summary": "버튼이나 화면이 나타나고 사라질 때 쓸 움직임 효과를 미리 보고 CSS 코드를 가져올 수 있습니다.",
+      "explanation": [
+        "웹 화면에서 사용할 CSS 전환 효과를 모았습니다."
+      ],
+      "useCase": "메뉴를 열 때 자연스럽게 움직이도록 만들 수 있습니다.",
+      "requirements": "웹 개발에 사용합니다. 일부 별도 Pro 자료가 있습니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/Jakubantalik/transitions.dev/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "움직임 효과를 미리 보고"
+      ],
+      "url": "https://github.com/Jakubantalik/transitions.dev",
+      "starsToday": 127,
+      "starsTotal": 7444,
+      "forks": 355,
+      "language": "HTML",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-23/17.png",
+        "alt": "Jakubantalik/transitions.dev 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://opengraph.githubassets.com/0f94efd1c08637b668b6cae3758327be6338024aa302f04f97306bd46a14d88e/Jakubantalik/transitions.dev"
+      }
+    },
+    {
+      "rank": 18,
+      "repo": "vitejs/vite",
+      "title": "웹 개발 화면 바로 확인하기",
+      "summary": "웹사이트 코드를 바꾸면 개발 중인 화면에서 변경 내용을 빠르게 확인하고 배포할 파일을 만들 수 있습니다.",
+      "explanation": [
+        "웹 프로젝트를 실행하고 배포용 파일로 묶는 개발 도구입니다."
+      ],
+      "useCase": "웹페이지 코드를 고칠 때 브라우저에서 결과를 확인할 수 있습니다.",
+      "requirements": "지원하는 Node.js 개발 환경이 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/vitejs/vite/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "변경 내용을 빠르게 확인"
+      ],
+      "url": "https://github.com/vitejs/vite",
+      "starsToday": 42,
+      "starsTotal": 84777,
+      "forks": 9338,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-23/18.png",
+        "alt": "vitejs/vite 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://opengraph.githubassets.com/6b3e7737b1a64f87d2ebb94cfbcbbb148b1e691a7429201cd5aa940ca4b07eee/vitejs/vite"
+      }
+    },
+    {
+      "rank": 19,
+      "repo": "Leonxlnx/cinetic",
+      "title": "AI에 영상 연출 방법 알려주기",
+      "summary": "코딩 AI가 영상의 대본을 쓰고 장면에 움직임을 더하며 음악에 맞춰 편집할 때 참고하는 지침입니다.",
+      "explanation": [
+        "영상 연출과 제작 과정에 쓰는 자료를 묶었습니다."
+      ],
+      "useCase": "제품 소개 영상의 장면 구성을 만들 때 참고할 수 있습니다.",
+      "requirements": "지원하는 코딩 AI가 필요합니다. 로컬 영상 제작 도구는 Python 3.10 이상과 FFmpeg가 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/Leonxlnx/cinetic/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "장면에 움직임을 더하며"
+      ],
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "starsToday": 1949,
+      "starsTotal": 10414,
+      "forks": 644,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-23/19.png",
+        "alt": "Leonxlnx/cinetic 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3-launch.gif"
+      }
+    },
+    {
+      "rank": 20,
+      "repo": "hacksider/Deep-Live-Cam",
+      "title": "AI 얼굴 합성 영상 제작 도구",
+      "summary": "영상 제작에 쓰이는 AI 얼굴 합성 프로젝트입니다.",
+      "explanation": [
+        "영상의 얼굴 이미지를 합성하는 기능을 다룹니다."
+      ],
+      "useCase": "동의한 배우를 활용하는 영상 제작 연구에 참고할 수 있습니다.",
+      "requirements": "지원하는 실행 환경이 필요하며 실제 인물의 얼굴을 사용할 때는 당사자의 동의가 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/hacksider/Deep-Live-Cam/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "AI 얼굴 합성"
+      ],
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "starsToday": 417,
+      "starsTotal": 100629,
+      "forks": 14733,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-23/20.png",
+        "alt": "hacksider/Deep-Live-Cam 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://opengraph.githubassets.com/f163be5c8fdfe2fd2d6119d0a669387deae03806f80d713d1972876db92c9dec/hacksider/Deep-Live-Cam"
+      }
+    }
+  ]
+}
