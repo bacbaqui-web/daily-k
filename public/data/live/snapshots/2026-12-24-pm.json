@@ -1,0 +1,594 @@
+{
+  "activatedAt": "2026-10-09T12:20:40.979182+09:00",
+  "channel": "news",
+  "checks": [],
+  "empty": false,
+  "finalizedAt": "2026-12-25T01:10:24.086317+09:00",
+  "id": "2026-12-24-pm",
+  "items": [],
+  "news": {
+    "brief": {
+      "cutoffAt": "2026-12-24T21:00:00+09:00",
+      "date": "2026-12-24",
+      "edition": "pm",
+      "events": [],
+      "generatedAt": "2026-12-25T01:08:52.328473+09:00",
+      "generationMode": "codex-cli",
+      "id": "2026-12-24-pm",
+      "intro": "12월 24일 저녁 주요 뉴스입니다.",
+      "keywords": [
+        "합참",
+        "서울 아파트",
+        "탄핵소추",
+        "대법원",
+        "코스피"
+      ],
+      "overview": [
+        "김명수 전 합참의장이 1심에서 무죄를 받았습니다. 서울 아파트값은 4주 연속 하락했습니다.",
+        "조희대 대법원장 탄핵소추 규탄 결의에 참여한 대학이 20곳으로 늘었습니다. 대법원은 최태원 회장과 노소영 관장의 재산분할 사건을 마무리했습니다."
+      ],
+      "schemaVersion": 1,
+      "stories": [
+        {
+          "category": "사회",
+          "emphasis": [
+            "1심 무죄"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "25bc6a03ddb4f522d0f2966b5194764df20c954302d3f5876270b03764023e7d",
+          "id": "kim-jcs-verdict-20261224",
+          "keyFacts": {
+            "detail": "함께 기소된 군 간부 세 명도 무죄를 받았습니다. 특검은 항소하겠다고 밝혔습니다.",
+            "result": "서울중앙지법이 비상계엄 당시 계엄사령부 구성에 협조한 혐의로 기소된 김명수 전 합참의장에게 1심 무죄를 선고했습니다."
+          },
+          "publishedAt": "2026-12-24T15:33:12+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122412480001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-24T15:33:12+09:00",
+              "title": "'내란가담' 김명수 前합참의장 1심 무죄…특검 \"납득안돼 항소\"(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261224115051004",
+              "verifiedAt": "2026-12-25T01:08:51.877723+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261224115051004",
+          "score": 95.5,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 100,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "함께 기소된 군 간부 세 명도 무죄를 받았습니다. 특검은 항소하겠다고 밝혔습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122412480001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-24T15:33:12+09:00",
+              "title": "'내란가담' 김명수 前합참의장 1심 무죄…특검 \"납득안돼 항소\"(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261224115051004",
+              "verifiedAt": "2026-12-25T01:08:51.877723+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "서울중앙지법이 비상계엄 당시 계엄사령부 구성에 협조한 혐의로 기소된 김명수 전 합참의장에게 1심 무죄를 선고했습니다.",
+            "함께 기소된 군 간부 세 명도 무죄를 받았습니다. 특검은 항소하겠다고 밝혔습니다."
+          ],
+          "timeline": {
+            "change": "서울중앙지법이 비상계엄 당시 계엄사령부 구성에 협조한 혐의로 기소된 김명수 전 합참의장에게 1심 무죄를 선고했습니다.",
+            "eventDate": "2026-12-24",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "kim-jcs-verdict-20261224",
+            "issueTitle": "김명수 전 합참의장, 내란 혐의 1심 무죄",
+            "stage": "보도"
+          },
+          "title": "김명수 전 합참의장, 내란 혐의 1심 무죄",
+          "topicKey": "kim-jcs-verdict-20261224",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "서울중앙지법이 비상계엄 당시 계엄사령부 구성에 협조한 혐의로 기소된 김명수 전 합참의장에게 1심 무죄를 선고했습니다.",
+          "whyItMatters": "함께 기소된 군 간부 세 명도 무죄를 받았습니다. 특검은 항소하겠다고 밝혔습니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "0.11% 떨어졌습니다"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "50ae16d8bd65c40ca19c0e8f2e96b9911dd28dd32ffffd77c47780c74c6e734f",
+          "id": "seoul-weekly-home-20261224",
+          "keyFacts": {
+            "detail": "강남 3구와 한강 주변에 이어 중하위 가격대 아파트까지 매수세가 약해졌습니다.",
+            "result": "한국부동산원 조사에서 21일 기준 서울 아파트 매매가격은 한 주 전보다 0.11% 떨어졌습니다."
+          },
+          "publishedAt": "2026-12-24T14:00:08+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122411120003400_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-24T14:00:08+09:00",
+              "title": "서울 아파트 주간 매매가격 0.11%↓…3년8개월만에 최대폭 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261224076100003",
+              "verifiedAt": "2026-12-25T01:08:51.945357+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261224076100003",
+          "score": 95.15,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 99,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "강남 3구와 한강 주변에 이어 중하위 가격대 아파트까지 매수세가 약해졌습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122411120003400_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-24T14:00:08+09:00",
+              "title": "서울 아파트 주간 매매가격 0.11%↓…3년8개월만에 최대폭 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261224076100003",
+              "verifiedAt": "2026-12-25T01:08:51.945357+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "한국부동산원 조사에서 21일 기준 서울 아파트 매매가격은 한 주 전보다 0.11% 떨어졌습니다.",
+            "강남 3구와 한강 주변에 이어 중하위 가격대 아파트까지 매수세가 약해졌습니다."
+          ],
+          "timeline": {
+            "change": "한국부동산원 조사에서 21일 기준 서울 아파트 매매가격은 한 주 전보다 0.11% 떨어졌습니다.",
+            "eventDate": "2026-12-24",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "seoul-weekly-home-20261224",
+            "issueTitle": "서울 아파트값 4주째 하락…3년 8개월 만에 최대 낙폭",
+            "stage": "보도"
+          },
+          "title": "서울 아파트값 4주째 하락…3년 8개월 만에 최대 낙폭",
+          "topicKey": "seoul-weekly-home-20261224",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "한국부동산원 조사에서 21일 기준 서울 아파트 매매가격은 한 주 전보다 0.11% 떨어졌습니다.",
+          "whyItMatters": "강남 3구와 한강 주변에 이어 중하위 가격대 아파트까지 매수세가 약해졌습니다."
+        },
+        {
+          "category": "정치",
+          "emphasis": [
+            "20곳"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "6957ce77408b5861c5d64158c19449fa7ddf0d28b1dca3bb31627f9297e42626",
+          "followUp": {
+            "delta": "전남대를 비롯해 조희대 대법원장 탄핵소추를 규탄하는 결의안을 가결한 대학이 20곳으로 늘었습니다.",
+            "editionId": "2026-12-23-pm",
+            "storyId": "student-march-national-assembly-20261223"
+          },
+          "id": "cho-resolutions-20261224",
+          "keyFacts": {
+            "detail": "민주당 지도부는 학생들에게 대화를 제안했고 당내에서는 탄핵소추 철회 요구도 나왔습니다.",
+            "result": "전남대를 비롯해 조희대 대법원장 탄핵소추를 규탄하는 결의안을 가결한 대학이 20곳으로 늘었습니다."
+          },
+          "publishedAt": "2026-12-24T16:23:45+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122316790001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-24T16:23:45+09:00",
+              "title": "출구 못 찾는 與…대학생엔 거듭 대화 손짓·曺 공세수위는 높여(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261224072251001",
+              "verifiedAt": "2026-12-25T01:08:51.988145+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261224072251001",
+          "score": 94.45,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 97,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "민주당 지도부는 학생들에게 대화를 제안했고 당내에서는 탄핵소추 철회 요구도 나왔습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122316790001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-24T16:23:45+09:00",
+              "title": "출구 못 찾는 與…대학생엔 거듭 대화 손짓·曺 공세수위는 높여(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261224072251001",
+              "verifiedAt": "2026-12-25T01:08:51.988145+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "전남대를 비롯해 조희대 대법원장 탄핵소추를 규탄하는 결의안을 가결한 대학이 20곳으로 늘었습니다.",
+            "민주당 지도부는 학생들에게 대화를 제안했고 당내에서는 탄핵소추 철회 요구도 나왔습니다."
+          ],
+          "timeline": {
+            "change": "전남대를 비롯해 조희대 대법원장 탄핵소추를 규탄하는 결의안을 가결한 대학이 20곳으로 늘었습니다.",
+            "eventDate": "2026-12-24",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "cho-hee-dae-impeachment-2026",
+            "issueTitle": "조희대 대법원장 탄핵 추진",
+            "stage": "보도"
+          },
+          "title": "대법원장 탄핵소추 규탄 결의 대학 20곳으로 늘어",
+          "topicKey": "cho-hee-dae-impeachment",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "전남대를 비롯해 조희대 대법원장 탄핵소추를 규탄하는 결의안을 가결한 대학이 20곳으로 늘었습니다.",
+          "whyItMatters": "민주당 지도부는 학생들에게 대화를 제안했고 당내에서는 탄핵소추 철회 요구도 나왔습니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "현금 9,440억 원"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "50bb6212f9c85fd4d8b7e927e37023237a476e8314b5611fc9e5281307615708",
+          "id": "sk-division-20261224",
+          "keyFacts": {
+            "detail": "25일부터 지급을 마칠 때까지 연 5%의 지연이자가 붙습니다.",
+            "result": "대법원이 최태원 SK그룹 회장의 재상고를 기각해 노소영 관장에게 현금 9,440억 원을 지급하라는 판결이 확정됐습니다."
+          },
+          "publishedAt": "2026-12-24T10:28:25+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/yna/YH/2026/07/24/PYH2026072410120001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-24T10:28:25+09:00",
+              "title": "[2보] 대법 \"최태원, 노소영에 9천440억원 현금 지급\" 최종확정 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261224058300004",
+              "verifiedAt": "2026-12-25T01:08:52.031986+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261224058300004",
+          "score": 91.1,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 96,
+            "interest": 85,
+            "recency": 85,
+            "reliability": 95
+          },
+          "scoreReason": "25일부터 지급을 마칠 때까지 연 5%의 지연이자가 붙습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/yna/YH/2026/07/24/PYH2026072410120001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-24T10:28:25+09:00",
+              "title": "[2보] 대법 \"최태원, 노소영에 9천440억원 현금 지급\" 최종확정 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261224058300004",
+              "verifiedAt": "2026-12-25T01:08:52.031986+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "대법원이 최태원 SK그룹 회장의 재상고를 기각해 노소영 관장에게 현금 9,440억 원을 지급하라는 판결이 확정됐습니다.",
+            "25일부터 지급을 마칠 때까지 연 5%의 지연이자가 붙습니다."
+          ],
+          "timeline": {
+            "change": "대법원이 최태원 SK그룹 회장의 재상고를 기각해 노소영 관장에게 현금 9,440억 원을 지급하라는 판결이 확정됐습니다.",
+            "eventDate": "2026-12-24",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "sk-division-20261224",
+            "issueTitle": "대법원, 최태원·노소영 재산분할 9,440억 원 확정",
+            "stage": "보도"
+          },
+          "title": "대법원, 최태원·노소영 재산분할 9,440억 원 확정",
+          "topicKey": "sk-division-20261224",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "대법원이 최태원 SK그룹 회장의 재상고를 기각해 노소영 관장에게 현금 9,440억 원을 지급하라는 판결이 확정됐습니다.",
+          "whyItMatters": "25일부터 지급을 마칠 때까지 연 5%의 지연이자가 붙습니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "드론 분야로 협력을 확대"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "910c389d71d0ec8f5d74d2b4fa6f4c6cc99aa0db6da65f47066ec73d96de31bf",
+          "id": "korea-japan-drone-20261224",
+          "keyFacts": {
+            "detail": "연합뉴스 서면 인터뷰에서 북러 군사 협력이 한반도와 일본 주변 안보에 미칠 영향을 우려했습니다.",
+            "result": "고이즈미 신지로 일본 방위상은 한국 국방 당국과 드론 분야로 협력을 확대하기로 했다고 밝혔습니다."
+          },
+          "publishedAt": "2026-12-24T15:09:38+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/etc/inner/KR/2026/12/24/AKR20261224104500073_03_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-24T15:09:38+09:00",
+              "title": "[인터뷰] 고이즈미 日방위상 \"북러협력 심각한 우려…韓과 드론 등 협력\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261224104500073",
+              "verifiedAt": "2026-12-25T01:08:51.986173+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261224104500073",
+          "score": 93.75,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 95,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "연합뉴스 서면 인터뷰에서 북러 군사 협력이 한반도와 일본 주변 안보에 미칠 영향을 우려했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/etc/inner/KR/2026/12/24/AKR20261224104500073_03_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-24T15:09:38+09:00",
+              "title": "[인터뷰] 고이즈미 日방위상 \"북러협력 심각한 우려…韓과 드론 등 협력\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261224104500073",
+              "verifiedAt": "2026-12-25T01:08:51.986173+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "고이즈미 신지로 일본 방위상은 한국 국방 당국과 드론 분야로 협력을 확대하기로 했다고 밝혔습니다.",
+            "연합뉴스 서면 인터뷰에서 북러 군사 협력이 한반도와 일본 주변 안보에 미칠 영향을 우려했습니다."
+          ],
+          "timeline": {
+            "change": "고이즈미 신지로 일본 방위상은 한국 국방 당국과 드론 분야로 협력을 확대하기로 했다고 밝혔습니다.",
+            "eventDate": "2026-12-24",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "korea-japan-drone-20261224",
+            "issueTitle": "일본 방위상 “한국과 드론 분야 방위 협력 확대”",
+            "stage": "보도"
+          },
+          "title": "일본 방위상 “한국과 드론 분야 방위 협력 확대”",
+          "topicKey": "korea-japan-drone-20261224",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "고이즈미 신지로 일본 방위상은 한국 국방 당국과 드론 분야로 협력을 확대하기로 했다고 밝혔습니다.",
+          "whyItMatters": "연합뉴스 서면 인터뷰에서 북러 군사 협력이 한반도와 일본 주변 안보에 미칠 영향을 우려했습니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "무죄를 선고했습니다"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "63226349cc3ab9326200a293bf76ae32fe0ed2832576bfe69ec8afa7972842c1",
+          "id": "yangpyeong-trial-20261224",
+          "keyFacts": {
+            "detail": "재판부는 김건희 여사 일가에 이익을 주려고 노선을 바꿨다는 공소사실을 뒷받침할 증거가 부족하다고 판단했습니다.",
+            "result": "서울중앙지법은 서울~양평고속도로 노선 변경에 부당하게 개입한 혐의로 기소된 국토부 서기관에게 무죄를 선고했습니다."
+          },
+          "publishedAt": "2026-12-24T15:04:46+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/yna/YH/2025/05/16/PYH2025051605820001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-24T15:04:46+09:00",
+              "title": "'양평고속도 노선변경' 국토부 서기관 1심 무죄…외압 인정 안돼(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261224107251004",
+              "verifiedAt": "2026-12-25T01:08:52.021826+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261224107251004",
+          "score": 93.4,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 94,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "재판부는 김건희 여사 일가에 이익을 주려고 노선을 바꿨다는 공소사실을 뒷받침할 증거가 부족하다고 판단했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/yna/YH/2025/05/16/PYH2025051605820001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-24T15:04:46+09:00",
+              "title": "'양평고속도 노선변경' 국토부 서기관 1심 무죄…외압 인정 안돼(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261224107251004",
+              "verifiedAt": "2026-12-25T01:08:52.021826+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "서울중앙지법은 서울~양평고속도로 노선 변경에 부당하게 개입한 혐의로 기소된 국토부 서기관에게 무죄를 선고했습니다.",
+            "재판부는 김건희 여사 일가에 이익을 주려고 노선을 바꿨다는 공소사실을 뒷받침할 증거가 부족하다고 판단했습니다."
+          ],
+          "timeline": {
+            "change": "서울중앙지법은 서울~양평고속도로 노선 변경에 부당하게 개입한 혐의로 기소된 국토부 서기관에게 무죄를 선고했습니다.",
+            "eventDate": "2026-12-24",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "yangpyeong-trial-20261224",
+            "issueTitle": "서울~양평고속도로 노선 변경 사건, 국토부 서기관 1심 무죄",
+            "stage": "보도"
+          },
+          "title": "서울~양평고속도로 노선 변경 사건, 국토부 서기관 1심 무죄",
+          "topicKey": "yangpyeong-trial-20261224",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "서울중앙지법은 서울~양평고속도로 노선 변경에 부당하게 개입한 혐의로 기소된 국토부 서기관에게 무죄를 선고했습니다.",
+          "whyItMatters": "재판부는 김건희 여사 일가에 이익을 주려고 노선을 바꿨다는 공소사실을 뒷받침할 증거가 부족하다고 판단했습니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "0.44% 오른"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "edb8a60d04b67569a7187c7d58918ebd94509d206c2e190e67c01162f7327b4c",
+          "id": "kospi-holiday-20261224",
+          "keyFacts": {
+            "detail": "장 초반 5,293.32로 출발한 뒤 상승 폭을 줄였습니다. 코스닥은 0.45% 내린 737.23으로 거래를 마쳤습니다.",
+            "result": "미·중 무역 휴전 연장 소식에 코스피가 전 거래일보다 0.44% 오른 5,246.43으로 마감했습니다."
+          },
+          "publishedAt": "2026-12-24T15:35:37+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413610001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-24T15:35:37+09:00",
+              "title": "코스피, 성탄연휴 앞두고 0.4% 상승 마감…코스닥은 하락 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261224123200008",
+              "verifiedAt": "2026-12-25T01:08:51.785712+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261224123200008",
+          "score": 93.05,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 93,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "장 초반 5,293.32로 출발한 뒤 상승 폭을 줄였습니다. 코스닥은 0.45% 내린 737.23으로 거래를 마쳤습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413610001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-24T15:35:37+09:00",
+              "title": "코스피, 성탄연휴 앞두고 0.4% 상승 마감…코스닥은 하락 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261224123200008",
+              "verifiedAt": "2026-12-25T01:08:51.785712+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "미·중 무역 휴전 연장 소식에 코스피가 전 거래일보다 0.44% 오른 5,246.43으로 마감했습니다.",
+            "장 초반 5,293.32로 출발한 뒤 상승 폭을 줄였습니다. 코스닥은 0.45% 내린 737.23으로 거래를 마쳤습니다."
+          ],
+          "timeline": {
+            "change": "미·중 무역 휴전 연장 소식에 코스피가 전 거래일보다 0.44% 오른 5,246.43으로 마감했습니다.",
+            "eventDate": "2026-12-24",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "kospi-holiday-20261224",
+            "issueTitle": "코스피 5,246.43 마감…코스닥은 하락",
+            "stage": "보도"
+          },
+          "title": "코스피 5,246.43 마감…코스닥은 하락",
+          "topicKey": "kospi-holiday-20261224",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "미·중 무역 휴전 연장 소식에 코스피가 전 거래일보다 0.44% 오른 5,246.43으로 마감했습니다.",
+          "whyItMatters": "장 초반 5,293.32로 출발한 뒤 상승 폭을 줄였습니다. 코스닥은 0.45% 내린 737.23으로 거래를 마쳤습니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "영하 10도 안팎"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "9d5a086a84b79a3c7eb75ff712ca099809b56077f648cf9c791f85a497e0264f",
+          "id": "winter-agriculture-20261224",
+          "keyFacts": {
+            "detail": "26일에는 제주를 제외한 전국에서 영하 10도 안팎의 추위가 예상돼 축사와 비닐하우스 난방 설비를 확인했습니다.",
+            "result": "농림축산식품부가 성탄 연휴 충청·전라 지역에 눈비가 예보되자 9개 시도와 농업시설 안전 대책을 점검했습니다."
+          },
+          "publishedAt": "2026-12-24T14:45:54+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/etc/inner/KR/2026/12/24/AKR20261224108200030_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-24T14:45:54+09:00",
+              "title": "농식품부, 성탄절 한파·강설 대비 농업재해 대응 점검 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261224108200030",
+              "verifiedAt": "2026-12-25T01:08:52.327580+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261224108200030",
+          "score": 92.7,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 92,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "26일에는 제주를 제외한 전국에서 영하 10도 안팎의 추위가 예상돼 축사와 비닐하우스 난방 설비를 확인했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/etc/inner/KR/2026/12/24/AKR20261224108200030_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-24T14:45:54+09:00",
+              "title": "농식품부, 성탄절 한파·강설 대비 농업재해 대응 점검 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261224108200030",
+              "verifiedAt": "2026-12-25T01:08:52.327580+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "농림축산식품부가 성탄 연휴 충청·전라 지역에 눈비가 예보되자 9개 시도와 농업시설 안전 대책을 점검했습니다.",
+            "26일에는 제주를 제외한 전국에서 영하 10도 안팎의 추위가 예상돼 축사와 비닐하우스 난방 설비를 확인했습니다."
+          ],
+          "timeline": {
+            "change": "농림축산식품부가 성탄 연휴 충청·전라 지역에 눈비가 예보되자 9개 시도와 농업시설 안전 대책을 점검했습니다.",
+            "eventDate": "2026-12-24",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "winter-agriculture-20261224",
+            "issueTitle": "성탄 연휴 충청·전라 눈비 예보…농식품부 비상 대응",
+            "stage": "보도"
+          },
+          "title": "성탄 연휴 충청·전라 눈비 예보…농식품부 비상 대응",
+          "topicKey": "winter-agriculture-20261224",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "농림축산식품부가 성탄 연휴 충청·전라 지역에 눈비가 예보되자 9개 시도와 농업시설 안전 대책을 점검했습니다.",
+          "whyItMatters": "26일에는 제주를 제외한 전국에서 영하 10도 안팎의 추위가 예상돼 축사와 비닐하우스 난방 설비를 확인했습니다."
+        }
+      ],
+      "timezone": "Asia/Seoul"
+    },
+    "recordedAt": "2026-12-25T01:10:24.086317+09:00",
+    "revision": 1
+  },
+  "newsInputSha256": "6302431fcb47ecc93df78ed9df21c6d875dee003ae86c99276802e846691c037",
+  "opensAt": "2026-12-24T09:00:00+09:00",
+  "publicationMode": "single-run",
+  "scheduledFor": "2026-12-24T21:00:00+09:00",
+  "schemaVersion": 1,
+  "status": "finalized",
+  "timezone": "Asia/Seoul"
+}
