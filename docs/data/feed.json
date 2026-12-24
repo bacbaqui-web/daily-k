@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-24",
-  "collectedAt": "2026-12-24T09:50:34.827251+00:00",
+  "collectedAt": "2026-12-24T09:51:39.184466+00:00",
   "windowEnd": "2026-12-24T18:50:34.381287+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -6667,6 +6667,55 @@
       "firstPublishedAt": "2026-12-23T11:34:16.736445+00:00"
     },
     {
+      "id": "aagag-1679630-0",
+      "url": "https://aagag.com/issue/?idx=1679630",
+      "source": "애객",
+      "title": "산타가 왔어요",
+      "publishedAt": "2026-12-24T18:49:19+09:00",
+      "content": [
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/LCM9s.webp",
+          "alt": ""
+        },
+        {
+          "type": "text",
+          "text": "저는 아직 산타를 믿어요"
+        }
+      ],
+      "images": [
+        "https://i.aagag.com/o/LCM9s.webp"
+      ],
+      "videos": [],
+      "excerpt": "저는 아직 산타를 믿어요",
+      "reportedCommentCount": 1,
+      "commentsPartial": false,
+      "kCount": 0,
+      "commentCount": 1,
+      "laughingComments": 0,
+      "score": 0,
+      "kPerComment": 0.0,
+      "portalLinks": [],
+      "comments": [
+        {
+          "id": "9152565",
+          "text": "어휴 요즘 신세 많이 지고 있습니다."
+        }
+      ],
+      "commentsFetchedAt": "2026-12-24T18:51:26.689645+09:00",
+      "sourceTitles": [
+        "산타가 왔어요",
+        "(ㅇㅎ?) 산타 세토 칸나",
+        "대한민국에 산타 카리나가 있다면",
+        "산타 세토칸나.jpg"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 4,
+      "sourceTitlesFetchedAt": "2026-12-24T09:51:39.094746+00:00",
+      "collectedAt": "2026-12-24T18:51:39.094762+09:00",
+      "firstPublishedAt": "2026-12-24T09:51:39.227957+00:00"
+    },
+    {
       "id": "aagag-1679587-0",
       "url": "https://aagag.com/issue/?idx=1679587",
       "source": "애객",
@@ -6939,7 +6988,7 @@
     }
   ],
   "partialCommentPosts": 4,
-  "candidateCount": 0,
+  "candidateCount": 281,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
