@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-24",
-  "collectedAt": "2026-12-24T15:37:44.853450+09:00",
-  "windowEnd": "2026-12-24T15:36:31.541411+09:00",
+  "collectedAt": "2026-12-24T06:39:03.279033+00:00",
+  "windowEnd": "2026-12-24T15:39:03.064533+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -7320,92 +7320,6 @@
       "firstPublishedAt": "2026-12-23T07:39:45.305237+00:00"
     },
     {
-      "id": "aagag-1679362-0",
-      "url": "https://aagag.com/issue/?idx=1679362",
-      "source": "애객",
-      "title": "06년생 왁싱샵 사장님의 성탄 축하.jpg",
-      "publishedAt": "2026-12-23T15:28:28+09:00",
-      "content": [
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LBdpR.webp",
-          "alt": ""
-        },
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LBdpW.webp",
-          "alt": ""
-        }
-      ],
-      "images": [
-        "https://i.aagag.com/o/LBdpR.webp",
-        "https://i.aagag.com/o/LBdpW.webp"
-      ],
-      "videos": [],
-      "excerpt": "",
-      "reportedCommentCount": 9,
-      "commentsPartial": false,
-      "kCount": 0,
-      "commentCount": 9,
-      "laughingComments": 0,
-      "score": 0,
-      "kPerComment": 0.0,
-      "portalLinks": [
-        "https://www.instagram.com/beauty_sujung",
-        "https://youtube.com/channel/UCVuZkshoPfQsmEK0nAF4VcQ?si=WHKOGs4sY38EydOp"
-      ],
-      "comments": [
-        {
-          "id": "9146723",
-          "text": "어흐 사장님 ㅠ"
-        },
-        {
-          "id": "9146733",
-          "text": "강호의 도리로 가는 포탈 인스타 https://www.instagram.com/beauty_sujung 유튜브 https://youtube.com/channel/UCVuZkshoPfQsmEK0nAF4VcQ?si=WHKOGs4sY38EydOp"
-        },
-        {
-          "id": "9146730",
-          "text": "어흐~ 개좋긴 한데 왁싱샵 사장님 아니고 왁싱샵 사장 컨셉 영상이라네요 저런거 보고 다른 왁싱샵 가서 껄떡대는 틀니들 있을거같아 걱정"
-        },
-        {
-          "id": "9146736",
-          "text": "도리업뎃알림"
-        },
-        {
-          "id": "9146738",
-          "text": "자네가 궁예인가?!"
-        },
-        {
-          "id": "9146740",
-          "text": "수도권에 유명한 곳이 있죠.. 수원과 평택에.. 잘 뽑아주시는.."
-        },
-        {
-          "id": "9146759",
-          "text": "이미 그런 진상들 많대요"
-        },
-        {
-          "id": "9146732",
-          "text": "대충 \"거기가 어딥니까!\" 짤...."
-        },
-        {
-          "id": "9146737",
-          "text": "도리업뎃알림2"
-        }
-      ],
-      "commentsFetchedAt": "2026-12-23T15:38:21.803195+09:00",
-      "sourceTitles": [
-        "ㅇㅎ?)06년생 왁싱샵 사장님의 성탄 축하",
-        "06년생 왁싱샵 사장님의 성탄 축하",
-        "ㅇㅎ) 06년생 왁싱샵 사장님의 성탄 축하.jpg",
-        "06년생 왁싱샵 사장님의 성탄 축하.jpg"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 4,
-      "sourceTitlesFetchedAt": "2026-12-23T06:38:34.523216+00:00",
-      "collectedAt": "2026-12-23T15:38:34.523233+09:00",
-      "firstPublishedAt": "2026-12-23T06:38:34.632704+00:00"
-    },
-    {
       "id": "aagag-1679373-0",
       "url": "https://aagag.com/issue/?idx=1679373",
       "source": "애객",
@@ -7729,9 +7643,9 @@
     }
   ],
   "partialCommentPosts": 3,
-  "candidateCount": 287,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
@@ -7752,8 +7666,7 @@
     "refreshCachedComments": false,
     "collectOnce": true,
     "collectionMinAgeHours": 0,
-    "collectionMaxAgeHours": 24,
-    "useIssueApi": true
+    "collectionMaxAgeHours": 24
   },
   "mode": "snapshot",
   "comicPosts": [
