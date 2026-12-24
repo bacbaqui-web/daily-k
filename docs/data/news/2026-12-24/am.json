@@ -1,0 +1,588 @@
+{
+  "cutoffAt": "2026-12-24T09:00:00+09:00",
+  "date": "2026-12-24",
+  "edition": "am",
+  "events": [],
+  "finalizedAt": "2026-12-24T09:05:15.723919+09:00",
+  "generatedAt": "2026-12-24T09:03:36.858818+09:00",
+  "generationMode": "codex-cli",
+  "id": "2026-12-24-am",
+  "intro": "12월 24일 아침 주요 뉴스입니다.",
+  "keywords": [
+    "미중 무역",
+    "미국 물가",
+    "우크라이나",
+    "소비심리",
+    "유엔"
+  ],
+  "overview": [
+    "미국과 중국이 무역 휴전을 연장했습니다. 미국 물가 상승률은 시장 전망을 웃돌았고 러시아는 성탄 휴전 직전 키이우를 공습했습니다.",
+    "한국 소비심리는 석 달째 하락했고 유엔총회는 첫 여성 임시 사무총장을 임명했습니다."
+  ],
+  "recordId": "2026-12-24-am",
+  "scheduledFor": "2026-12-24T09:00:00+09:00",
+  "schemaVersion": 1,
+  "stories": [
+    {
+      "category": "국제",
+      "emphasis": [
+        "7월 10일까지"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "7ea70527507f777dbbd262ba5dbb5fdea8e85a0377df523eae1921f0eddb8cf5",
+      "id": "us-china-truce-extension-20261224",
+      "keyFacts": {
+        "detail": "미국 의회의 대중 반도체 수출통제 강화로 무역 갈등 재개 우려가 커진 가운데 양국이 휴전 연장에 합의했습니다.",
+        "result": "미국과 중국이 내년 1월 10일 만료 예정이던 무역 휴전을 7월 10일까지 연장하기로 합의했습니다."
+      },
+      "publishedAt": "2026-12-24T06:12:42+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img1.yna.co.kr/photo/ap/2026/12/16/PAP20261216106201009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-24T06:12:42+09:00",
+          "title": "美재무 \"중국과 무역휴전 내년 7월10일까지 6개월 연장 합의\" | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261224007500071",
+          "verifiedAt": "2026-12-24T09:03:36.857907+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261224007500071",
+      "score": 95.5,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 100,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "미국 의회의 대중 반도체 수출통제 강화로 무역 갈등 재개 우려가 커진 가운데 양국이 휴전 연장에 합의했습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img1.yna.co.kr/photo/ap/2026/12/16/PAP20261216106201009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-24T06:12:42+09:00",
+          "title": "美재무 \"중국과 무역휴전 내년 7월10일까지 6개월 연장 합의\" | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261224007500071",
+          "verifiedAt": "2026-12-24T09:03:36.857907+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "미국과 중국이 내년 1월 10일 만료 예정이던 무역 휴전을 7월 10일까지 연장하기로 합의했습니다.",
+        "미국 의회의 대중 반도체 수출통제 강화로 무역 갈등 재개 우려가 커진 가운데 양국이 휴전 연장에 합의했습니다."
+      ],
+      "timeline": {
+        "change": "미국과 중국이 내년 1월 10일 만료 예정이던 무역 휴전을 7월 10일까지 연장하기로 합의했습니다.",
+        "eventDate": "2026-12-23",
+        "eventEndDate": null,
+        "eventTimezone": "America/New_York",
+        "issueId": "us-china-truce-extension-20261224",
+        "issueTitle": "미·중 무역 휴전 6개월 연장",
+        "stage": "보도"
+      },
+      "title": "미·중 무역 휴전 6개월 연장",
+      "topicKey": "us-china-truce-extension-20261224",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "미국과 중국이 내년 1월 10일 만료 예정이던 무역 휴전을 7월 10일까지 연장하기로 합의했습니다.",
+      "whyItMatters": "미국 의회의 대중 반도체 수출통제 강화로 무역 갈등 재개 우려가 커진 가운데 양국이 휴전 연장에 합의했습니다."
+    },
+    {
+      "category": "경제",
+      "emphasis": [
+        "3.8% 상승"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "3d7cdb6c98e651fa81dba6593f261158bed3e2afbd57b44edc3ff0fa0544da16",
+      "fallbackNote": "직전 회차에 포함되지 않은 주요 소식입니다.",
+      "id": "us-pce-november-20261224",
+      "keyFacts": {
+        "detail": "근원 물가도 3.4% 올라 약 3년 만에 최고치를 기록했습니다. 3분기 경제성장률 확정치는 연율 4.3%였습니다.",
+        "result": "미국 11월 개인소비지출 물가지수가 지난해 같은 달보다 3.8% 상승했습니다."
+      },
+      "publishedAt": "2026-12-23T23:52:06+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img8.yna.co.kr/photo/etc/gt/2026/05/12/PGT20260512000101009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-23T23:52:06+09:00",
+          "title": "美 11월 PCE 물가 3.8%↑…근원물가 3년만에 최고(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261223183551072",
+          "verifiedAt": "2026-12-24T09:03:36.753854+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261223183551072",
+      "score": 91.55,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 99,
+        "interest": 85,
+        "recency": 82,
+        "reliability": 95
+      },
+      "scoreReason": "근원 물가도 3.4% 올라 약 3년 만에 최고치를 기록했습니다. 3분기 경제성장률 확정치는 연율 4.3%였습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img8.yna.co.kr/photo/etc/gt/2026/05/12/PGT20260512000101009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-23T23:52:06+09:00",
+          "title": "美 11월 PCE 물가 3.8%↑…근원물가 3년만에 최고(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261223183551072",
+          "verifiedAt": "2026-12-24T09:03:36.753854+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "미국 11월 개인소비지출 물가지수가 지난해 같은 달보다 3.8% 상승했습니다.",
+        "근원 물가도 3.4% 올라 약 3년 만에 최고치를 기록했습니다. 3분기 경제성장률 확정치는 연율 4.3%였습니다."
+      ],
+      "timeline": {
+        "change": "미국 11월 개인소비지출 물가지수가 지난해 같은 달보다 3.8% 상승했습니다.",
+        "eventDate": "2026-12-23",
+        "eventEndDate": null,
+        "eventTimezone": "America/New_York",
+        "issueId": "us-pce-november-20261224",
+        "issueTitle": "미국 11월 물가 3.8% 상승…금리 인상 압력",
+        "stage": "보도"
+      },
+      "title": "미국 11월 물가 3.8% 상승…금리 인상 압력",
+      "topicKey": "us-pce-november-20261224",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "미국 11월 개인소비지출 물가지수가 지난해 같은 달보다 3.8% 상승했습니다.",
+      "whyItMatters": "근원 물가도 3.4% 올라 약 3년 만에 최고치를 기록했습니다. 3분기 경제성장률 확정치는 연율 4.3%였습니다."
+    },
+    {
+      "category": "국제",
+      "emphasis": [
+        "최소 17명"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "6e1fb1925b3eb3d8447d97295ca52e2221f53911854e3efe22694f208e2000ea",
+      "followUp": {
+        "delta": "러시아가 22일 밤부터 23일까지 키이우를 공습해 최소 17명이 숨졌습니다.",
+        "editionId": "2026-12-22-pm",
+        "storyId": "kremlin-holiday-truce-20261222"
+      },
+      "id": "ukraine-kyiv-attack-20261224",
+      "keyFacts": {
+        "detail": "우크라이나는 자체 개발한 탄도미사일로 러시아군 기지를 타격했다고 밝혔습니다. 양측의 첫 48시간 휴전은 모스크바 시간 24일 0시 1분부터 예정됐습니다.",
+        "result": "러시아가 22일 밤부터 23일까지 키이우를 공습해 최소 17명이 숨졌습니다."
+      },
+      "publishedAt": "2026-12-24T02:00:04+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img0.yna.co.kr/photo/reuters/2026/12/23/PRU20261223011701009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-24T02:00:04+09:00",
+          "title": "우크라-러시아, 성탄 휴전 직전까지 난타전…우크라서 17명 숨져(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261223035751009",
+          "verifiedAt": "2026-12-24T09:03:36.701788+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261223035751009",
+      "score": 94.8,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 98,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "우크라이나는 자체 개발한 탄도미사일로 러시아군 기지를 타격했다고 밝혔습니다. 양측의 첫 48시간 휴전은 모스크바 시간 24일 0시 1분부터 예정됐습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img0.yna.co.kr/photo/reuters/2026/12/23/PRU20261223011701009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-24T02:00:04+09:00",
+          "title": "우크라-러시아, 성탄 휴전 직전까지 난타전…우크라서 17명 숨져(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261223035751009",
+          "verifiedAt": "2026-12-24T09:03:36.701788+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "러시아가 22일 밤부터 23일까지 키이우를 공습해 최소 17명이 숨졌습니다.",
+        "우크라이나는 자체 개발한 탄도미사일로 러시아군 기지를 타격했다고 밝혔습니다. 양측의 첫 48시간 휴전은 모스크바 시간 24일 0시 1분부터 예정됐습니다."
+      ],
+      "timeline": {
+        "change": "러시아가 22일 밤부터 23일까지 키이우를 공습해 최소 17명이 숨졌습니다.",
+        "eventDate": "2026-12-23",
+        "eventEndDate": null,
+        "eventTimezone": "Europe/Kyiv",
+        "issueId": "ukraine-holiday-truce-20261212",
+        "issueTitle": "젤렌스키, 미국 제안 성탄·새해 휴전 지지",
+        "stage": "보도"
+      },
+      "title": "성탄 휴전 직전 키이우 공습으로 최소 17명 사망",
+      "topicKey": "ukraine-holiday-truce-20261212",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "러시아가 22일 밤부터 23일까지 키이우를 공습해 최소 17명이 숨졌습니다.",
+      "whyItMatters": "우크라이나는 자체 개발한 탄도미사일로 러시아군 기지를 타격했다고 밝혔습니다. 양측의 첫 48시간 휴전은 모스크바 시간 24일 0시 1분부터 예정됐습니다."
+    },
+    {
+      "category": "경제",
+      "emphasis": [
+        "102.0"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "732b0223ed73ddc164df3fc28e3130f43ad9813149b5716947d8f80978864c78",
+      "id": "korea-consumer-sentiment-20261224",
+      "keyFacts": {
+        "detail": "주택가격전망지수는 118에서 106으로 내려가며 9개월 만에 가장 큰 하락 폭을 기록했습니다.",
+        "result": "한국은행의 12월 소비자심리지수는 102.0으로 전월보다 1.1포인트 하락했습니다."
+      },
+      "publishedAt": "2026-12-24T06:00:04+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img6.yna.co.kr/photo/yna/YH/2026/05/22/PYH2026052206690001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-24T06:00:04+09:00",
+          "title": "소비심리 석달째 후퇴…집값 상승 기대 9개월만에 최대폭 하락 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261223156900002",
+          "verifiedAt": "2026-12-24T09:03:36.812274+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261223156900002",
+      "score": 94.45,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 97,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "주택가격전망지수는 118에서 106으로 내려가며 9개월 만에 가장 큰 하락 폭을 기록했습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img6.yna.co.kr/photo/yna/YH/2026/05/22/PYH2026052206690001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-24T06:00:04+09:00",
+          "title": "소비심리 석달째 후퇴…집값 상승 기대 9개월만에 최대폭 하락 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261223156900002",
+          "verifiedAt": "2026-12-24T09:03:36.812274+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "한국은행의 12월 소비자심리지수는 102.0으로 전월보다 1.1포인트 하락했습니다.",
+        "주택가격전망지수는 118에서 106으로 내려가며 9개월 만에 가장 큰 하락 폭을 기록했습니다."
+      ],
+      "timeline": {
+        "change": "한국은행의 12월 소비자심리지수는 102.0으로 전월보다 1.1포인트 하락했습니다.",
+        "eventDate": "2026-12-24",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "korea-consumer-sentiment-20261224",
+        "issueTitle": "소비심리 석 달 연속 하락…집값 상승 기대 약화",
+        "stage": "보도"
+      },
+      "title": "소비심리 석 달 연속 하락…집값 상승 기대 약화",
+      "topicKey": "korea-consumer-sentiment-20261224",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "한국은행의 12월 소비자심리지수는 102.0으로 전월보다 1.1포인트 하락했습니다.",
+      "whyItMatters": "주택가격전망지수는 118에서 106으로 내려가며 9개월 만에 가장 큰 하락 폭을 기록했습니다."
+    },
+    {
+      "category": "국제",
+      "emphasis": [
+        "임시 사무총장"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "d989debcced22642b8bad3a6336ca2cf14a72600a6202db6912baedcf7d3299f",
+      "followUp": {
+        "delta": "유엔총회가 23일 가이아나 출신 캐서린 폴라드를 임시 사무총장으로 임명하는 결의안을 채택했습니다.",
+        "editionId": "2026-12-22-am",
+        "storyId": "un-pollard-interim-20261222"
+      },
+      "id": "un-pollard-general-assembly-20261224",
+      "keyFacts": {
+        "detail": "차기 정식 사무총장 선출이 상임이사국 간 이견으로 지연돼 임시 임기는 두 달입니다.",
+        "result": "유엔총회가 23일 가이아나 출신 캐서린 폴라드를 임시 사무총장으로 임명하는 결의안을 채택했습니다."
+      },
+      "publishedAt": "2026-12-24T06:18:23+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img9.yna.co.kr/photo/etc/af/2026/12/24/PAF20261224042001009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-24T06:18:23+09:00",
+          "title": "유엔 \"첫 여성 수장\" 내세웠지만…두달짜리 임시 체제 한계 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261224008100072",
+          "verifiedAt": "2026-12-24T09:03:36.577075+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261224008100072",
+      "score": 94.1,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 96,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "차기 정식 사무총장 선출이 상임이사국 간 이견으로 지연돼 임시 임기는 두 달입니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img9.yna.co.kr/photo/etc/af/2026/12/24/PAF20261224042001009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-24T06:18:23+09:00",
+          "title": "유엔 \"첫 여성 수장\" 내세웠지만…두달짜리 임시 체제 한계 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261224008100072",
+          "verifiedAt": "2026-12-24T09:03:36.577075+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "유엔총회가 23일 가이아나 출신 캐서린 폴라드를 임시 사무총장으로 임명하는 결의안을 채택했습니다.",
+        "차기 정식 사무총장 선출이 상임이사국 간 이견으로 지연돼 임시 임기는 두 달입니다."
+      ],
+      "timeline": {
+        "change": "유엔총회가 23일 가이아나 출신 캐서린 폴라드를 임시 사무총장으로 임명하는 결의안을 채택했습니다.",
+        "eventDate": "2026-12-23",
+        "eventEndDate": null,
+        "eventTimezone": "America/New_York",
+        "issueId": "un-secretary-term-20261202",
+        "issueTitle": "구테흐스, 후임 공백에도 유엔 사무총장 임기 연장 거부",
+        "stage": "보도"
+      },
+      "title": "유엔총회, 첫 여성 임시 사무총장 임명",
+      "topicKey": "un-secretary-term-20261202",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "유엔총회가 23일 가이아나 출신 캐서린 폴라드를 임시 사무총장으로 임명하는 결의안을 채택했습니다.",
+      "whyItMatters": "차기 정식 사무총장 선출이 상임이사국 간 이견으로 지연돼 임시 임기는 두 달입니다."
+    },
+    {
+      "category": "국제",
+      "emphasis": [
+        "1만5000개의 취업비자"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "90bcc27caeb2d937c03e9dca91d7aac925625dd04897054a362f1c8eebde2864",
+      "id": "us-korea-visa-legislation-20261224",
+      "keyFacts": {
+        "detail": "북한 위장취업 차단법과 해외 입양인 시민권 구제법도 이번 회기에서 입법되지 못했습니다.",
+        "result": "미국 제119대 의회 회기가 사실상 끝나며 한국인 전문직에게 연간 최대 1만5000개의 취업비자를 신설하는 법안이 폐기 수순에 들어갔습니다."
+      },
+      "publishedAt": "2026-12-24T04:22:14+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img9.yna.co.kr/photo/etc/gt/2026/12/22/PGT20261222022801009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-24T04:22:14+09:00",
+          "title": "韓 전문직비자 신설·北위장취업 차단…美의회서 폐기수순(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261224001251071",
+          "verifiedAt": "2026-12-24T09:03:36.742267+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261224001251071",
+      "score": 93.75,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 95,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "북한 위장취업 차단법과 해외 입양인 시민권 구제법도 이번 회기에서 입법되지 못했습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img9.yna.co.kr/photo/etc/gt/2026/12/22/PGT20261222022801009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-24T04:22:14+09:00",
+          "title": "韓 전문직비자 신설·北위장취업 차단…美의회서 폐기수순(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261224001251071",
+          "verifiedAt": "2026-12-24T09:03:36.742267+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "미국 제119대 의회 회기가 사실상 끝나며 한국인 전문직에게 연간 최대 1만5000개의 취업비자를 신설하는 법안이 폐기 수순에 들어갔습니다.",
+        "북한 위장취업 차단법과 해외 입양인 시민권 구제법도 이번 회기에서 입법되지 못했습니다."
+      ],
+      "timeline": {
+        "change": "미국 제119대 의회 회기가 사실상 끝나며 한국인 전문직에게 연간 최대 1만5000개의 취업비자를 신설하는 법안이 폐기 수순에 들어갔습니다.",
+        "eventDate": "2026-12-23",
+        "eventEndDate": null,
+        "eventTimezone": "America/New_York",
+        "issueId": "us-korea-visa-legislation-20261224",
+        "issueTitle": "미 의회, 한국인 전문직 비자 신설법 폐기 수순",
+        "stage": "보도"
+      },
+      "title": "미 의회, 한국인 전문직 비자 신설법 폐기 수순",
+      "topicKey": "us-korea-visa-legislation-20261224",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "미국 제119대 의회 회기가 사실상 끝나며 한국인 전문직에게 연간 최대 1만5000개의 취업비자를 신설하는 법안이 폐기 수순에 들어갔습니다.",
+      "whyItMatters": "북한 위장취업 차단법과 해외 입양인 시민권 구제법도 이번 회기에서 입법되지 못했습니다."
+    },
+    {
+      "category": "경제",
+      "emphasis": [
+        "3.46% 하락"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "b3d6e0edd41372bced6bc47719f8c480dde4ab94f0d3f225f55f5193b6bf2a94",
+      "followUp": {
+        "delta": "브렌트유 2월 인도분은 23일 전장보다 3.46% 하락한 배럴당 90.65달러로 거래를 마쳤습니다. 트럼프 대통령의 이란 추가 공격 관련 발언과 원유 공급 차질 우려 완화가 영향을 미쳤습니다.",
+        "editionId": "2026-11-24-am",
+        "storyId": "international-oil-three-percent-drop-20261124"
+      },
+      "id": "oil-price-slide-20261224",
+      "keyFacts": {
+        "detail": "트럼프 대통령의 이란 추가 공격 관련 발언과 원유 공급 차질 우려 완화가 영향을 미쳤습니다.",
+        "result": "브렌트유 2월 인도분은 23일 전장보다 3.46% 하락한 배럴당 90.65달러로 거래를 마쳤습니다."
+      },
+      "publishedAt": "2026-12-24T06:35:44+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://image.fnnews.com/resource/media/image/2026/12/24/202612240457460838_e.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "파이낸셜뉴스",
+          "publishedAt": "2026-12-24T06:35:44+09:00",
+          "title": "[국제유가] 3%대 급락…트럼프 \"당장은 이란 공격 안 해\"",
+          "url": "https://www.fnnews.com/news/202612240632587311",
+          "verifiedAt": "2026-12-24T09:03:36.400584+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.fnnews.com/news/202612240632587311",
+      "score": 93.4,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 94,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "트럼프 대통령의 이란 추가 공격 관련 발언과 원유 공급 차질 우려 완화가 영향을 미쳤습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://image.fnnews.com/resource/media/image/2026/12/24/202612240457460838_e.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "파이낸셜뉴스",
+          "publishedAt": "2026-12-24T06:35:44+09:00",
+          "title": "[국제유가] 3%대 급락…트럼프 \"당장은 이란 공격 안 해\"",
+          "url": "https://www.fnnews.com/news/202612240632587311",
+          "verifiedAt": "2026-12-24T09:03:36.400584+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "브렌트유 2월 인도분은 23일 전장보다 3.46% 하락한 배럴당 90.65달러로 거래를 마쳤습니다.",
+        "트럼프 대통령의 이란 추가 공격 관련 발언과 원유 공급 차질 우려 완화가 영향을 미쳤습니다."
+      ],
+      "timeline": {
+        "change": "브렌트유 2월 인도분은 23일 전장보다 3.46% 하락한 배럴당 90.65달러로 거래를 마쳤습니다.",
+        "eventDate": "2026-12-23",
+        "eventEndDate": null,
+        "eventTimezone": "America/New_York",
+        "issueId": "middle-east-oil-supply",
+        "issueTitle": "중동 원유 공급과 국제유가",
+        "stage": "보도"
+      },
+      "title": "국제유가 3%대 하락…브렌트유 90.65달러",
+      "topicKey": "international-oil-prices-november-2026",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "브렌트유 2월 인도분은 23일 전장보다 3.46% 하락한 배럴당 90.65달러로 거래를 마쳤습니다.",
+      "whyItMatters": "트럼프 대통령의 이란 추가 공격 관련 발언과 원유 공급 차질 우려 완화가 영향을 미쳤습니다."
+    },
+    {
+      "category": "사회",
+      "emphasis": [
+        "약 7600억 원"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "ad3c19b5f521993127a6ba544eebc62db4939f924356043962578667be49b002",
+      "id": "ajou-hospital-fair-trade-20261224",
+      "keyFacts": {
+        "detail": "공정위는 다른 병원보다 구매 가격이 약 10% 높았다고 파악했습니다. 위법 여부와 제재 수위는 전원회의에서 결정됩니다.",
+        "result": "공정거래위원회는 아주대의료원이 관계 납품업체에 약 7600억 원 규모의 의약품 거래를 몰아줬다는 혐의를 조사하고 제재 절차에 들어갔습니다."
+      },
+      "publishedAt": "2026-12-24T06:54:35+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img.sbs.co.kr/newimg/news/20261224/202253072_1280.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "SBS",
+          "publishedAt": "2026-12-24T06:54:35+09:00",
+          "title": "간판도 없는데 7,600억 몰아주기…아주대병원 조사",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907646",
+          "verifiedAt": "2026-12-24T09:03:36.667702+09:00"
+        }
+      ],
+      "representativeUrl": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907646",
+      "score": 93.05,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 93,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "공정위는 다른 병원보다 구매 가격이 약 10% 높았다고 파악했습니다. 위법 여부와 제재 수위는 전원회의에서 결정됩니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img.sbs.co.kr/newimg/news/20261224/202253072_1280.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "SBS",
+          "publishedAt": "2026-12-24T06:54:35+09:00",
+          "title": "간판도 없는데 7,600억 몰아주기…아주대병원 조사",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907646",
+          "verifiedAt": "2026-12-24T09:03:36.667702+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "공정거래위원회는 아주대의료원이 관계 납품업체에 약 7600억 원 규모의 의약품 거래를 몰아줬다는 혐의를 조사하고 제재 절차에 들어갔습니다.",
+        "공정위는 다른 병원보다 구매 가격이 약 10% 높았다고 파악했습니다. 위법 여부와 제재 수위는 전원회의에서 결정됩니다."
+      ],
+      "timeline": {
+        "change": "공정거래위원회는 아주대의료원이 관계 납품업체에 약 7600억 원 규모의 의약품 거래를 몰아줬다는 혐의를 조사하고 제재 절차에 들어갔습니다.",
+        "eventDate": "2026-12-24",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "ajou-hospital-fair-trade-20261224",
+        "issueTitle": "공정위, 아주대병원 의약품 거래 제재 절차 착수",
+        "stage": "보도"
+      },
+      "title": "공정위, 아주대병원 의약품 거래 제재 절차 착수",
+      "topicKey": "ajou-hospital-fair-trade-20261224",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "공정거래위원회는 아주대의료원이 관계 납품업체에 약 7600억 원 규모의 의약품 거래를 몰아줬다는 혐의를 조사하고 제재 절차에 들어갔습니다.",
+      "whyItMatters": "공정위는 다른 병원보다 구매 가격이 약 10% 높았다고 파악했습니다. 위법 여부와 제재 수위는 전원회의에서 결정됩니다."
+    }
+  ],
+  "timezone": "Asia/Seoul"
+}

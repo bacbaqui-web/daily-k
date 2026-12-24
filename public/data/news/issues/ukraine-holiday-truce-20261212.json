@@ -151,10 +151,63 @@
       "supersededBy": [],
       "title": "러시아, 크름대교 공격에도 성탄·새해 휴전 유지 방침",
       "uncertainty": "후속 발표를 확인할 필요가 있습니다."
+    },
+    {
+      "briefingPath": "2026-12-24/am.json",
+      "category": "국제",
+      "change": "러시아가 22일 밤부터 23일까지 키이우를 공습해 최소 17명이 숨졌습니다.",
+      "correctionOf": null,
+      "coveredAt": "2026-12-24T09:03:36.858818+09:00",
+      "coveredOn": "2026-12-24",
+      "edition": "am",
+      "editionDate": "2026-12-24",
+      "editionId": "2026-12-24-am",
+      "eventAt": null,
+      "eventDate": "2026-12-23",
+      "eventEndDate": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "eventTimezone": "Europe/Kyiv",
+      "followUp": {
+        "delta": "러시아가 22일 밤부터 23일까지 키이우를 공습해 최소 17명이 숨졌습니다.",
+        "editionId": "2026-12-22-pm",
+        "storyId": "kremlin-holiday-truce-20261222"
+      },
+      "id": "2026-12-24-am/ukraine-kyiv-attack-20261224",
+      "keyFacts": {
+        "detail": "우크라이나는 자체 개발한 탄도미사일로 러시아군 기지를 타격했다고 밝혔습니다. 양측의 첫 48시간 휴전은 모스크바 시간 24일 0시 1분부터 예정됐습니다.",
+        "result": "러시아가 22일 밤부터 23일까지 키이우를 공습해 최소 17명이 숨졌습니다."
+      },
+      "previous": {
+        "editionId": "2026-12-22-pm",
+        "storyId": "kremlin-holiday-truce-20261222"
+      },
+      "publishedAt": "2026-12-24T02:00:04+09:00",
+      "sources": [
+        {
+          "imageUrl": "https://img0.yna.co.kr/photo/reuters/2026/12/23/PRU20261223011701009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-24T02:00:04+09:00",
+          "title": "우크라-러시아, 성탄 휴전 직전까지 난타전…우크라서 17명 숨져(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261223035751009",
+          "verifiedAt": "2026-12-24T09:03:36.701788+09:00"
+        }
+      ],
+      "stage": "보도",
+      "status": "보도",
+      "storyId": "ukraine-kyiv-attack-20261224",
+      "summary": [
+        "러시아가 22일 밤부터 23일까지 키이우를 공습해 최소 17명이 숨졌습니다.",
+        "우크라이나는 자체 개발한 탄도미사일로 러시아군 기지를 타격했다고 밝혔습니다. 양측의 첫 48시간 휴전은 모스크바 시간 24일 0시 1분부터 예정됐습니다."
+      ],
+      "supersededBy": [],
+      "title": "성탄 휴전 직전 키이우 공습으로 최소 17명 사망",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다."
     }
   ],
   "id": "ukraine-holiday-truce-20261212",
   "schemaVersion": 1,
   "title": "젤렌스키, 미국 제안 성탄·새해 휴전 지지",
-  "updatedAt": "2026-12-23T21:00:14.944836+09:00"
+  "updatedAt": "2026-12-24T09:03:36.858818+09:00"
 }
