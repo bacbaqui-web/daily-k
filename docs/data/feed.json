@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-24",
-  "collectedAt": "2026-12-24T11:50:21.846347+09:00",
-  "windowEnd": "2026-12-24T11:49:05.689063+09:00",
+  "collectedAt": "2026-12-24T02:51:40.649046+00:00",
+  "windowEnd": "2026-12-24T11:51:40.313655+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -3541,83 +3541,6 @@
       "firstPublishedAt": "2026-12-23T23:41:14.590100+00:00"
     },
     {
-      "id": "aagag-1679310-0",
-      "url": "https://aagag.com/issue/?idx=1679310",
-      "source": "애객",
-      "title": "한국에서 가장 비싸다는 고급 아파트.jpg",
-      "publishedAt": "2026-12-23T11:36:17+09:00",
-      "content": [
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LC1yR.webp",
-          "alt": ""
-        }
-      ],
-      "images": [
-        "https://i.aagag.com/o/LC1yR.webp"
-      ],
-      "videos": [],
-      "excerpt": "",
-      "reportedCommentCount": 9,
-      "commentsPartial": false,
-      "kCount": 15,
-      "commentCount": 9,
-      "laughingComments": 2,
-      "score": 15,
-      "kPerComment": 1.6666666666666667,
-      "portalLinks": [],
-      "comments": [
-        {
-          "id": "9145471",
-          "text": "아이유 검소하네"
-        },
-        {
-          "id": "9145475",
-          "text": "저거 층고 높아서 냉난방 어쩌냐 라고 잠시 생각하다가 층고도 낮은데 냉난방비 걱정하는 내가 누굴 걱정하나 싶어서 현타옴..."
-        },
-        {
-          "id": "9145487",
-          "text": "ㅋㅋㅋㅋ 그사세라 우리가 걱정할게아니긴 함"
-        },
-        {
-          "id": "9145484",
-          "text": "저기 조롱받던 그건데 ㅋㅋㅋㅋㅋ 시행사가 성공했네 ㅋㅋㅋ 설계사는 손절쳤던데 ㅋㅋㅋ"
-        },
-        {
-          "id": "9145490",
-          "text": "음..그런데 가격에 비해서 외관이나 인테리어는(제가 살 형편이 안되서 질투일 수 있음 유의"
-        },
-        {
-          "id": "9145502",
-          "text": "돈많고싶다"
-        },
-        {
-          "id": "9145510",
-          "text": "아정당대표도 저정도구나...여기저기 광고 오지게 주던데 잘벌긴 했나보네"
-        },
-        {
-          "id": "9145515",
-          "text": "전 아정당 대표는 엑시트했죠"
-        },
-        {
-          "id": "9145513",
-          "text": "부자되고싶다"
-        }
-      ],
-      "commentsFetchedAt": "2026-12-23T11:50:08.421632+09:00",
-      "sourceTitles": [
-        "한국에서 가장 비싸다는 고급 아파트",
-        "한국에서 가장 비싸다는 고급 아파트.jpg",
-        "한국에서 가장 비싸다는 고급 아파트",
-        "한국에서 가장 비싸다는 고급 아파트"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 4,
-      "sourceTitlesFetchedAt": "2026-12-23T02:50:22.287150+00:00",
-      "collectedAt": "2026-12-23T11:50:22.287167+09:00",
-      "firstPublishedAt": "2026-12-23T02:50:22.584253+00:00"
-    },
-    {
       "id": "aagag-958765-1",
       "url": "https://aagag.com/issue/?idx=958765_1",
       "source": "애객",
@@ -6704,9 +6627,9 @@
     }
   ],
   "partialCommentPosts": 3,
-  "candidateCount": 282,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
@@ -6727,8 +6650,7 @@
     "refreshCachedComments": false,
     "collectOnce": true,
     "collectionMinAgeHours": 0,
-    "collectionMaxAgeHours": 24,
-    "useIssueApi": true
+    "collectionMaxAgeHours": 24
   },
   "mode": "snapshot",
   "comicPosts": [
