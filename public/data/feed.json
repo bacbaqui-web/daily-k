@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-24",
-  "collectedAt": "2026-12-24T12:25:07.630432+09:00",
-  "windowEnd": "2026-12-24T12:23:30.148431+09:00",
+  "collectedAt": "2026-12-24T03:26:25.266227+00:00",
+  "windowEnd": "2026-12-24T12:26:25.114021+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -4866,72 +4866,6 @@
       "sourceTitlesFetchedAt": "2026-12-23T23:59:00.256037+00:00",
       "collectedAt": "2026-12-24T08:59:00.256068+09:00",
       "firstPublishedAt": "2026-12-23T23:59:00.506389+00:00"
-    },
-    {
-      "id": "aagag-1679318-0",
-      "url": "https://aagag.com/issue/?idx=1679318",
-      "source": "애객",
-      "title": "중고 장터에 사제 방탄 헬멧이 올라온 이유.jpg",
-      "publishedAt": "2026-12-23T12:16:45+09:00",
-      "content": [
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LA9hz.webp",
-          "alt": ""
-        }
-      ],
-      "images": [
-        "https://i.aagag.com/o/LA9hz.webp"
-      ],
-      "videos": [],
-      "excerpt": "",
-      "reportedCommentCount": 6,
-      "commentsPartial": false,
-      "kCount": 11,
-      "commentCount": 6,
-      "laughingComments": 2,
-      "score": 11,
-      "kPerComment": 1.8333333333333333,
-      "portalLinks": [],
-      "comments": [
-        {
-          "id": "9145618",
-          "text": "쯧..."
-        },
-        {
-          "id": "9145632",
-          "text": "ㅋㅋㅋㅋㅋㅋㅋㅋ 실제로 쓸려고 산거야?"
-        },
-        {
-          "id": "9145638",
-          "text": "우리 원사님은 사제가 싫다고 하셨어"
-        },
-        {
-          "id": "9145639",
-          "text": "???: 너 장기해라"
-        },
-        {
-          "id": "9145640",
-          "text": "원사가 저런 표정으로 갈구면 안 팔 수가 없겠다 ㅋㅋㅋ"
-        },
-        {
-          "id": "9145664",
-          "text": "아직도 사제 싫어하는 양반들 많구나"
-        }
-      ],
-      "commentsFetchedAt": "2026-12-23T12:25:03.117039+09:00",
-      "sourceTitles": [
-        "중고 장터에 사제 방탄 헬멧이 올라온 이유.jpg",
-        "중고 장터에 사제 방탄 헬멧이 올라온 이유.jpg",
-        "중고 장터에 사제 방탄 헬멧이 올라온 이유",
-        "중고 장터에 사제 방탄 헬멧이 올라온 이유.jpg",
-        "중고 장터에 사제 방탄 헬멧이 올라온 이유.jpg"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 5,
-      "sourceTitlesFetchedAt": "2026-12-23T03:25:12.644334+00:00",
-      "collectedAt": "2026-12-23T12:25:12.644353+09:00",
-      "firstPublishedAt": "2026-12-23T03:25:12.933573+00:00"
     }
   ],
   "taggedPosts": [
@@ -6178,9 +6112,9 @@
     }
   ],
   "partialCommentPosts": 2,
-  "candidateCount": 276,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
@@ -6201,8 +6135,7 @@
     "refreshCachedComments": false,
     "collectOnce": true,
     "collectionMinAgeHours": 0,
-    "collectionMaxAgeHours": 24,
-    "useIssueApi": true
+    "collectionMaxAgeHours": 24
   },
   "mode": "snapshot",
   "comicPosts": [
