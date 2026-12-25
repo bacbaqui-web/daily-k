@@ -1,0 +1,615 @@
+{
+  "activatedAt": "2026-10-09T12:20:40.979182+09:00",
+  "channel": "news",
+  "checks": [],
+  "empty": false,
+  "finalizedAt": "2026-12-25T09:04:33.872843+09:00",
+  "id": "2026-12-25-am",
+  "items": [],
+  "news": {
+    "brief": {
+      "cutoffAt": "2026-12-25T09:00:00+09:00",
+      "date": "2026-12-25",
+      "edition": "am",
+      "events": [],
+      "generatedAt": "2026-12-25T09:02:43.476770+09:00",
+      "generationMode": "codex-cli",
+      "id": "2026-12-25-am",
+      "intro": "12월 25일 아침 주요 뉴스입니다.",
+      "keywords": [
+        "반도체",
+        "대설",
+        "성탄 휴전",
+        "쿠바",
+        "뉴욕증시"
+      ],
+      "overview": [
+        "트럼프 대통령이 대중 반도체 수출통제 강화법에 서명하겠다고 밝히자 중국이 반발했습니다. 러시아와 우크라이나는 성탄 휴전 첫날부터 위반 공방을 벌였습니다.",
+        "성탄절 오후부터 서해안과 제주 산지에 많은 눈이 예보됐습니다. 뉴욕증시는 3대 지수가 모두 올랐습니다."
+      ],
+      "schemaVersion": 1,
+      "stories": [
+        {
+          "category": "국제",
+          "emphasis": [
+            "거부권을 쓰지 않고 서명"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "c3784cf216e3310ab1d2ce9c47e46420955ad5a272842a4da87dea9a84658b94",
+          "followUp": {
+            "delta": "미 의회를 통과한 반도체 수출통제 강화 법안에 트럼프 대통령이 거부권을 쓰지 않고 서명하겠다고 밝혔습니다.",
+            "editionId": "2026-12-23-am",
+            "storyId": "us-semiconductor-selloff-20261223"
+          },
+          "id": "chip-signing-20261225",
+          "keyFacts": {
+            "detail": "주미 중국대사관은 기술을 무기로 쓰지 말라며 단호한 대응을 예고했습니다. 양국이 무역 휴전을 연장한 지 하루 만입니다.",
+            "result": "미 의회를 통과한 반도체 수출통제 강화 법안에 트럼프 대통령이 거부권을 쓰지 않고 서명하겠다고 밝혔습니다."
+          },
+          "publishedAt": "2026-12-25T07:02:13+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/etc/inner/KR/2026/12/25/AKR20261225003651071_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-25T07:02:13+09:00",
+              "title": "트럼프 \"칩통제법 서명\" 中 \"단호대응\"…휴전연장 하루만에 갈등(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261225003651071",
+              "verifiedAt": "2026-12-25T09:02:43.475512+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261225003651071",
+          "score": 95.5,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 100,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "주미 중국대사관은 기술을 무기로 쓰지 말라며 단호한 대응을 예고했습니다. 양국이 무역 휴전을 연장한 지 하루 만입니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/etc/inner/KR/2026/12/25/AKR20261225003651071_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-25T07:02:13+09:00",
+              "title": "트럼프 \"칩통제법 서명\" 中 \"단호대응\"…휴전연장 하루만에 갈등(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261225003651071",
+              "verifiedAt": "2026-12-25T09:02:43.475512+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "미 의회를 통과한 반도체 수출통제 강화 법안에 트럼프 대통령이 거부권을 쓰지 않고 서명하겠다고 밝혔습니다.",
+            "주미 중국대사관은 기술을 무기로 쓰지 말라며 단호한 대응을 예고했습니다. 양국이 무역 휴전을 연장한 지 하루 만입니다."
+          ],
+          "timeline": {
+            "change": "미 의회를 통과한 반도체 수출통제 강화 법안에 트럼프 대통령이 거부권을 쓰지 않고 서명하겠다고 밝혔습니다.",
+            "eventDate": "2026-12-24",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "us-chip-export-package-20261221",
+            "issueTitle": "미 상원, 대중 반도체 수출통제 강화 법안 통과",
+            "stage": "보도"
+          },
+          "title": "트럼프, 대중 반도체 수출통제 강화법 서명 예고…중국 반발",
+          "topicKey": "us-chip-export-package-20261221",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "미 의회를 통과한 반도체 수출통제 강화 법안에 트럼프 대통령이 거부권을 쓰지 않고 서명하겠다고 밝혔습니다.",
+          "whyItMatters": "주미 중국대사관은 기술을 무기로 쓰지 말라며 단호한 대응을 예고했습니다. 양국이 무역 휴전을 연장한 지 하루 만입니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "30㎝ 이상"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "b655c0f65f07af184440555d0fce22b7d20e6d01c27855bd0c45ae492eed152d",
+          "id": "christmas-snow-20261225",
+          "keyFacts": {
+            "detail": "충남 서해안은 3~8㎝, 충남 남부 서해안은 많은 곳에서 10㎝ 이상이 예상됩니다. 연휴 이동 때 빙판길에 주의해야 합니다.",
+            "result": "기상청은 25일 오후부터 26일까지 전라 서해안과 제주 산지 일부에 30㎝ 이상 눈이 쌓일 수 있다고 예보했습니다."
+          },
+          "publishedAt": "2026-12-25T05:28:50+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122110400005600_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-25T05:28:50+09:00",
+              "title": "성탄절 전국 흐리고 충남·전라·제주 눈…강풍·너울 유의 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261225005600034",
+              "verifiedAt": "2026-12-25T09:02:43.366919+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261225005600034",
+          "score": 95.15,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 99,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "충남 서해안은 3~8㎝, 충남 남부 서해안은 많은 곳에서 10㎝ 이상이 예상됩니다. 연휴 이동 때 빙판길에 주의해야 합니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122110400005600_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-25T05:28:50+09:00",
+              "title": "성탄절 전국 흐리고 충남·전라·제주 눈…강풍·너울 유의 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261225005600034",
+              "verifiedAt": "2026-12-25T09:02:43.366919+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "기상청은 25일 오후부터 26일까지 전라 서해안과 제주 산지 일부에 30㎝ 이상 눈이 쌓일 수 있다고 예보했습니다.",
+            "충남 서해안은 3~8㎝, 충남 남부 서해안은 많은 곳에서 10㎝ 이상이 예상됩니다. 연휴 이동 때 빙판길에 주의해야 합니다."
+          ],
+          "timeline": {
+            "change": "기상청은 25일 오후부터 26일까지 전라 서해안과 제주 산지 일부에 30㎝ 이상 눈이 쌓일 수 있다고 예보했습니다.",
+            "eventDate": "2026-12-25",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "christmas-snow-20261225",
+            "issueTitle": "성탄절 오후부터 눈…전라 서해안·제주 산지 최대 30㎝ 이상 예보",
+            "stage": "보도"
+          },
+          "title": "성탄절 오후부터 눈…전라 서해안·제주 산지 최대 30㎝ 이상 예보",
+          "topicKey": "christmas-snow-20261225",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "기상청은 25일 오후부터 26일까지 전라 서해안과 제주 산지 일부에 30㎝ 이상 눈이 쌓일 수 있다고 예보했습니다.",
+          "whyItMatters": "충남 서해안은 3~8㎝, 충남 남부 서해안은 많은 곳에서 10㎝ 이상이 예상됩니다. 연휴 이동 때 빙판길에 주의해야 합니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "전사자 시신도 교환했습니다"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "5a39ec70c0cfe69247f32b622eaa029b5ae700ceaac4de1374cc0a53c649d68e",
+          "fallbackNote": "직전 회차에 포함되지 않은 주요 소식입니다.",
+          "followUp": {
+            "delta": "러시아와 우크라이나가 48시간 성탄 휴전에 들어간 뒤 양측 모두 상대가 합의를 어겼다고 주장했습니다.",
+            "editionId": "2026-12-24-am",
+            "storyId": "ukraine-kyiv-attack-20261224"
+          },
+          "id": "holiday-violations-20261225",
+          "keyFacts": {
+            "detail": "젤렌스키 대통령은 전선 부근에서 포격과 드론 공격으로 사상자가 발생했다고 밝혔습니다. 양국은 전사자 시신도 교환했습니다.",
+            "result": "러시아와 우크라이나가 48시간 성탄 휴전에 들어간 뒤 양측 모두 상대가 합의를 어겼다고 주장했습니다."
+          },
+          "publishedAt": "2026-12-24T21:42:26+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/etc/af/2026/12/24/PAF20261224084301009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-24T21:42:26+09:00",
+              "title": "불안한 성탄 휴전…러·우크라, 서로 합의 위반 주장(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261224162451109",
+              "verifiedAt": "2026-12-25T09:02:43.367924+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261224162451109",
+          "score": 91.2,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 98,
+            "interest": 85,
+            "recency": 82,
+            "reliability": 95
+          },
+          "scoreReason": "젤렌스키 대통령은 전선 부근에서 포격과 드론 공격으로 사상자가 발생했다고 밝혔습니다. 양국은 전사자 시신도 교환했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/etc/af/2026/12/24/PAF20261224084301009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-24T21:42:26+09:00",
+              "title": "불안한 성탄 휴전…러·우크라, 서로 합의 위반 주장(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261224162451109",
+              "verifiedAt": "2026-12-25T09:02:43.367924+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "러시아와 우크라이나가 48시간 성탄 휴전에 들어간 뒤 양측 모두 상대가 합의를 어겼다고 주장했습니다.",
+            "젤렌스키 대통령은 전선 부근에서 포격과 드론 공격으로 사상자가 발생했다고 밝혔습니다. 양국은 전사자 시신도 교환했습니다."
+          ],
+          "timeline": {
+            "change": "러시아와 우크라이나가 48시간 성탄 휴전에 들어간 뒤 양측 모두 상대가 합의를 어겼다고 주장했습니다.",
+            "eventDate": "2026-12-24",
+            "eventEndDate": null,
+            "eventTimezone": "Europe/Kyiv",
+            "issueId": "ukraine-holiday-truce-20261212",
+            "issueTitle": "젤렌스키, 미국 제안 성탄·새해 휴전 지지",
+            "stage": "보도"
+          },
+          "title": "러시아·우크라이나, 성탄 휴전 첫날 서로 위반 주장",
+          "topicKey": "ukraine-holiday-truce-20261212",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "러시아와 우크라이나가 48시간 성탄 휴전에 들어간 뒤 양측 모두 상대가 합의를 어겼다고 주장했습니다.",
+          "whyItMatters": "젤렌스키 대통령은 전선 부근에서 포격과 드론 공격으로 사상자가 발생했다고 밝혔습니다. 양국은 전사자 시신도 교환했습니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "몇 주 안에 결정"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "00918d11193547e20c31145b9bb9b89e8862efde2e69243d374f2873658a5b8a",
+          "followUp": {
+            "delta": "트럼프 미국 대통령은 NBC 인터뷰에서 쿠바에 군사력을 사용할지 몇 주 안에 결정하겠다고 밝혔습니다.",
+            "editionId": "2026-12-19-am",
+            "storyId": "cuba-us-military-options-20261219"
+          },
+          "id": "cuba-review-20261225",
+          "keyFacts": {
+            "detail": "쿠바가 무기를 생산하는지 확인하겠다며 정권 교체가 작전의 필수 목표는 아니라고 말했습니다.",
+            "result": "트럼프 미국 대통령은 NBC 인터뷰에서 쿠바에 군사력을 사용할지 몇 주 안에 결정하겠다고 밝혔습니다."
+          },
+          "publishedAt": "2026-12-25T05:28:32+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/ap/2026/12/24/PAP20261224048801009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-25T05:28:32+09:00",
+              "title": "트럼프, 쿠바 공격 여부에 \"몇주 안에 판단 내리겠다\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261225005500071",
+              "verifiedAt": "2026-12-25T09:02:43.367604+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261225005500071",
+          "score": 94.45,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 97,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "쿠바가 무기를 생산하는지 확인하겠다며 정권 교체가 작전의 필수 목표는 아니라고 말했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/ap/2026/12/24/PAP20261224048801009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-25T05:28:32+09:00",
+              "title": "트럼프, 쿠바 공격 여부에 \"몇주 안에 판단 내리겠다\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261225005500071",
+              "verifiedAt": "2026-12-25T09:02:43.367604+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "트럼프 미국 대통령은 NBC 인터뷰에서 쿠바에 군사력을 사용할지 몇 주 안에 결정하겠다고 밝혔습니다.",
+            "쿠바가 무기를 생산하는지 확인하겠다며 정권 교체가 작전의 필수 목표는 아니라고 말했습니다."
+          ],
+          "timeline": {
+            "change": "트럼프 미국 대통령은 NBC 인터뷰에서 쿠바에 군사력을 사용할지 몇 주 안에 결정하겠다고 밝혔습니다.",
+            "eventDate": "2026-12-24",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "cuba-us-military-options-20261219",
+            "issueTitle": "미 국방부, 쿠바 군사 작전 검토 보도",
+            "stage": "보도"
+          },
+          "title": "트럼프 “쿠바 군사작전 여부 몇 주 안에 결정”",
+          "topicKey": "cuba-us-military-options-20261219",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "트럼프 미국 대통령은 NBC 인터뷰에서 쿠바에 군사력을 사용할지 몇 주 안에 결정하겠다고 밝혔습니다.",
+          "whyItMatters": "쿠바가 무기를 생산하는지 확인하겠다며 정권 교체가 작전의 필수 목표는 아니라고 말했습니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "0.86% 오른"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "3ec42d00342997b16e1348172ef8c4420d6f7018c55603b3f5c7398226fe3d75",
+          "followUp": {
+            "delta": "성탄 전날 조기 폐장한 뉴욕증시에서 다우지수가 0.86% 오른 50,539.15로 거래를 마쳤습니다.",
+            "editionId": "2026-12-19-am",
+            "storyId": "wall-street-third-rise-20261219"
+          },
+          "id": "ny-christmas-20261225",
+          "keyFacts": {
+            "detail": "S&P 500은 0.71%, 나스닥은 0.63% 올랐습니다. 반도체주는 대중 수출 규제 강화 우려로 약세를 보였습니다.",
+            "result": "성탄 전날 조기 폐장한 뉴욕증시에서 다우지수가 0.86% 오른 50,539.15로 거래를 마쳤습니다."
+          },
+          "publishedAt": "2026-12-25T04:29:27+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/etc/up/2026/12/22/PUP20261222004001009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-25T04:29:27+09:00",
+              "title": "뉴욕증시, 일제히 상승 마감…'산타랠리' 기대감(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261225004151072",
+              "verifiedAt": "2026-12-25T09:02:43.167721+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261225004151072",
+          "score": 94.1,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 96,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "S&P 500은 0.71%, 나스닥은 0.63% 올랐습니다. 반도체주는 대중 수출 규제 강화 우려로 약세를 보였습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/etc/up/2026/12/22/PUP20261222004001009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-25T04:29:27+09:00",
+              "title": "뉴욕증시, 일제히 상승 마감…'산타랠리' 기대감(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261225004151072",
+              "verifiedAt": "2026-12-25T09:02:43.167721+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "성탄 전날 조기 폐장한 뉴욕증시에서 다우지수가 0.86% 오른 50,539.15로 거래를 마쳤습니다.",
+            "S&P 500은 0.71%, 나스닥은 0.63% 올랐습니다. 반도체주는 대중 수출 규제 강화 우려로 약세를 보였습니다."
+          ],
+          "timeline": {
+            "change": "성탄 전날 조기 폐장한 뉴욕증시에서 다우지수가 0.86% 오른 50,539.15로 거래를 마쳤습니다.",
+            "eventDate": "2026-12-24",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "wall-street-selloff-20261211",
+            "issueTitle": "뉴욕증시 급락…다우 3.13% 하락",
+            "stage": "보도"
+          },
+          "title": "뉴욕증시 3대 지수 상승…다우 0.86% 올라",
+          "topicKey": "wall-street-selloff-20261211",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "성탄 전날 조기 폐장한 뉴욕증시에서 다우지수가 0.86% 오른 50,539.15로 거래를 마쳤습니다.",
+          "whyItMatters": "S&P 500은 0.71%, 나스닥은 0.63% 올랐습니다. 반도체주는 대중 수출 규제 강화 우려로 약세를 보였습니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "7명을 체포"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "bc62e46a77100d65be210970f8ff125b04a8e5c66423236046d9825086d94294",
+          "followUp": {
+            "delta": "이스라엘 예루살렘에서 아이젠코트 총리의 새 정부에 반대하는 우익 시위대가 도로를 점거하고 경찰과 충돌했습니다.",
+            "editionId": "2026-12-23-am",
+            "storyId": "trump-eisenkot-first-summit-20261223"
+          },
+          "id": "jerusalem-protest-20261225",
+          "keyFacts": {
+            "detail": "경찰은 경찰관 폭행 등으로 시위 참가자 7명을 체포했다고 밝혔습니다.",
+            "result": "이스라엘 예루살렘에서 아이젠코트 총리의 새 정부에 반대하는 우익 시위대가 도로를 점거하고 경찰과 충돌했습니다."
+          },
+          "publishedAt": "2026-12-25T06:02:27+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/etc/inner/KR/2026/12/25/AKR20261225006400079_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-25T06:02:27+09:00",
+              "title": "성탄 전야 이스라엘서 반정부 시위 격화…예루살렘서 7명 체포 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261225006400079",
+              "verifiedAt": "2026-12-25T09:02:43.367283+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261225006400079",
+          "score": 93.75,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 95,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "경찰은 경찰관 폭행 등으로 시위 참가자 7명을 체포했다고 밝혔습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/etc/inner/KR/2026/12/25/AKR20261225006400079_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-25T06:02:27+09:00",
+              "title": "성탄 전야 이스라엘서 반정부 시위 격화…예루살렘서 7명 체포 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261225006400079",
+              "verifiedAt": "2026-12-25T09:02:43.367283+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "이스라엘 예루살렘에서 아이젠코트 총리의 새 정부에 반대하는 우익 시위대가 도로를 점거하고 경찰과 충돌했습니다.",
+            "경찰은 경찰관 폭행 등으로 시위 참가자 7명을 체포했다고 밝혔습니다."
+          ],
+          "timeline": {
+            "change": "이스라엘 예루살렘에서 아이젠코트 총리의 새 정부에 반대하는 우익 시위대가 도로를 점거하고 경찰과 충돌했습니다.",
+            "eventDate": "2026-12-24",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Jerusalem",
+            "issueId": "israel-eisenkot-coalition",
+            "issueTitle": "아이젠코트, 이스라엘 소수정부 구성 통보",
+            "stage": "보도"
+          },
+          "title": "예루살렘서 새 정부 반대 시위대와 경찰 충돌…7명 체포",
+          "topicKey": "israel-eisenkot-coalition",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "이스라엘 예루살렘에서 아이젠코트 총리의 새 정부에 반대하는 우익 시위대가 도로를 점거하고 경찰과 충돌했습니다.",
+          "whyItMatters": "경찰은 경찰관 폭행 등으로 시위 참가자 7명을 체포했다고 밝혔습니다."
+        },
+        {
+          "category": "과학기술",
+          "emphasis": [
+            "AI 학습용이 17.5%"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "604325f07bfa8de93aebdbed6e67001f9970ad55d3998dc6cc1499e3dc3adf4b",
+          "id": "ai-training-bots-20261225",
+          "keyFacts": {
+            "detail": "웹페이지를 자동으로 읽는 프로그램의 활동만 집계한 수치로, 두 용도의 비중 차이는 1%포인트였습니다.",
+            "result": "클라우드플레어가 지난달 확인한 봇 트래픽 가운데 AI 학습용이 17.5%, 검색용이 18.5%를 차지했습니다."
+          },
+          "publishedAt": "2026-12-25T06:00:00+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/etc/inner/KR/2026/12/24/AKR20261224133400017_03_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-25T06:00:00+09:00",
+              "title": "[AI프리즘] 인터넷 누비는 'AI 학습용 봇'…검색 봇에 1%P차 추격 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261224133400017",
+              "verifiedAt": "2026-12-25T09:02:42.981339+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261224133400017",
+          "score": 93.4,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 94,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "웹페이지를 자동으로 읽는 프로그램의 활동만 집계한 수치로, 두 용도의 비중 차이는 1%포인트였습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/etc/inner/KR/2026/12/24/AKR20261224133400017_03_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-25T06:00:00+09:00",
+              "title": "[AI프리즘] 인터넷 누비는 'AI 학습용 봇'…검색 봇에 1%P차 추격 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261224133400017",
+              "verifiedAt": "2026-12-25T09:02:42.981339+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "클라우드플레어가 지난달 확인한 봇 트래픽 가운데 AI 학습용이 17.5%, 검색용이 18.5%를 차지했습니다.",
+            "웹페이지를 자동으로 읽는 프로그램의 활동만 집계한 수치로, 두 용도의 비중 차이는 1%포인트였습니다."
+          ],
+          "timeline": {
+            "change": "클라우드플레어가 지난달 확인한 봇 트래픽 가운데 AI 학습용이 17.5%, 검색용이 18.5%를 차지했습니다.",
+            "eventDate": "2026-12-24",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "ai-training-bots-20261225",
+            "issueTitle": "AI 학습용 봇 트래픽, 검색용과 격차 1%포인트로 좁혀져",
+            "stage": "보도"
+          },
+          "title": "AI 학습용 봇 트래픽, 검색용과 격차 1%포인트로 좁혀져",
+          "topicKey": "ai-training-bots-20261225",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "클라우드플레어가 지난달 확인한 봇 트래픽 가운데 AI 학습용이 17.5%, 검색용이 18.5%를 차지했습니다.",
+          "whyItMatters": "웹페이지를 자동으로 읽는 프로그램의 활동만 집계한 수치로, 두 용도의 비중 차이는 1%포인트였습니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "테러 지원 혐의"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "520cd684bea660b0c98959a9e04296b66c86c5e8d88195b81c0dd2f2cd6b2e3c",
+          "id": "wallace-case-20261225",
+          "keyFacts": {
+            "detail": "지난해 월리스가 우크라이나의 크림반도 연결 다리 공격을 위해 장거리 무기를 지원하자고 제안한 연설이 발단으로 알려졌습니다.",
+            "result": "영국 언론은 러시아 검찰이 벤 월리스 전 영국 국방장관을 테러 지원 혐의로 기소했다고 보도했습니다."
+          },
+          "publishedAt": "2026-12-25T01:17:24+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/photo/ap/2023/08/31/PAP20230831241101009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-25T01:17:24+09:00",
+              "title": "월리스 전 영국 국방, 러 군사법원서 '테러 혐의' 기소 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261225001700085",
+              "verifiedAt": "2026-12-25T09:02:43.366553+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261225001700085",
+          "score": 93.05,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 93,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "지난해 월리스가 우크라이나의 크림반도 연결 다리 공격을 위해 장거리 무기를 지원하자고 제안한 연설이 발단으로 알려졌습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/photo/ap/2023/08/31/PAP20230831241101009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-25T01:17:24+09:00",
+              "title": "월리스 전 영국 국방, 러 군사법원서 '테러 혐의' 기소 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261225001700085",
+              "verifiedAt": "2026-12-25T09:02:43.366553+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "영국 언론은 러시아 검찰이 벤 월리스 전 영국 국방장관을 테러 지원 혐의로 기소했다고 보도했습니다.",
+            "지난해 월리스가 우크라이나의 크림반도 연결 다리 공격을 위해 장거리 무기를 지원하자고 제안한 연설이 발단으로 알려졌습니다."
+          ],
+          "timeline": {
+            "change": "영국 언론은 러시아 검찰이 벤 월리스 전 영국 국방장관을 테러 지원 혐의로 기소했다고 보도했습니다.",
+            "eventDate": "2026-12-24",
+            "eventEndDate": null,
+            "eventTimezone": "Europe/London",
+            "issueId": "wallace-case-20261225",
+            "issueTitle": "러시아 군사법원에 벤 월리스 전 영국 국방장관 기소",
+            "stage": "보도"
+          },
+          "title": "러시아 군사법원에 벤 월리스 전 영국 국방장관 기소",
+          "topicKey": "wallace-case-20261225",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "영국 언론은 러시아 검찰이 벤 월리스 전 영국 국방장관을 테러 지원 혐의로 기소했다고 보도했습니다.",
+          "whyItMatters": "지난해 월리스가 우크라이나의 크림반도 연결 다리 공격을 위해 장거리 무기를 지원하자고 제안한 연설이 발단으로 알려졌습니다."
+        }
+      ],
+      "timezone": "Asia/Seoul"
+    },
+    "recordedAt": "2026-12-25T09:04:33.872843+09:00",
+    "revision": 1
+  },
+  "newsInputSha256": "4d4ae3ad7f327d1d5af9d537e8b5a64d774806eae437f2deabd4278750dae986",
+  "opensAt": "2026-12-24T21:00:00+09:00",
+  "publicationMode": "single-run",
+  "scheduledFor": "2026-12-25T09:00:00+09:00",
+  "schemaVersion": 1,
+  "status": "finalized",
+  "timezone": "Asia/Seoul"
+}

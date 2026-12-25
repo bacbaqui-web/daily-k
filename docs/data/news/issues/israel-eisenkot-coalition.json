@@ -257,10 +257,63 @@
       "supersededBy": [],
       "title": "트럼프·이스라엘 신임 총리 아이젠코트 첫 정상회담",
       "uncertainty": "후속 발표를 확인할 필요가 있습니다."
+    },
+    {
+      "briefingPath": "2026-12-25/am.json",
+      "category": "국제",
+      "change": "이스라엘 예루살렘에서 아이젠코트 총리의 새 정부에 반대하는 우익 시위대가 도로를 점거하고 경찰과 충돌했습니다.",
+      "correctionOf": null,
+      "coveredAt": "2026-12-25T09:02:43.476770+09:00",
+      "coveredOn": "2026-12-25",
+      "edition": "am",
+      "editionDate": "2026-12-25",
+      "editionId": "2026-12-25-am",
+      "eventAt": null,
+      "eventDate": "2026-12-24",
+      "eventEndDate": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "eventTimezone": "Asia/Jerusalem",
+      "followUp": {
+        "delta": "이스라엘 예루살렘에서 아이젠코트 총리의 새 정부에 반대하는 우익 시위대가 도로를 점거하고 경찰과 충돌했습니다.",
+        "editionId": "2026-12-23-am",
+        "storyId": "trump-eisenkot-first-summit-20261223"
+      },
+      "id": "2026-12-25-am/jerusalem-protest-20261225",
+      "keyFacts": {
+        "detail": "경찰은 경찰관 폭행 등으로 시위 참가자 7명을 체포했다고 밝혔습니다.",
+        "result": "이스라엘 예루살렘에서 아이젠코트 총리의 새 정부에 반대하는 우익 시위대가 도로를 점거하고 경찰과 충돌했습니다."
+      },
+      "previous": {
+        "editionId": "2026-12-23-am",
+        "storyId": "trump-eisenkot-first-summit-20261223"
+      },
+      "publishedAt": "2026-12-25T06:02:27+09:00",
+      "sources": [
+        {
+          "imageUrl": "https://img6.yna.co.kr/etc/inner/KR/2026/12/25/AKR20261225006400079_01_i_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-25T06:02:27+09:00",
+          "title": "성탄 전야 이스라엘서 반정부 시위 격화…예루살렘서 7명 체포 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261225006400079",
+          "verifiedAt": "2026-12-25T09:02:43.367283+09:00"
+        }
+      ],
+      "stage": "보도",
+      "status": "보도",
+      "storyId": "jerusalem-protest-20261225",
+      "summary": [
+        "이스라엘 예루살렘에서 아이젠코트 총리의 새 정부에 반대하는 우익 시위대가 도로를 점거하고 경찰과 충돌했습니다.",
+        "경찰은 경찰관 폭행 등으로 시위 참가자 7명을 체포했다고 밝혔습니다."
+      ],
+      "supersededBy": [],
+      "title": "예루살렘서 새 정부 반대 시위대와 경찰 충돌…7명 체포",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다."
     }
   ],
   "id": "israel-eisenkot-coalition",
   "schemaVersion": 1,
   "title": "아이젠코트, 이스라엘 소수정부 구성 통보",
-  "updatedAt": "2026-12-25T01:08:52.328473+09:00"
+  "updatedAt": "2026-12-25T09:02:43.476770+09:00"
 }

@@ -45,10 +45,63 @@
       "supersededBy": [],
       "title": "미 국방부, 쿠바 군사 작전 검토 보도",
       "uncertainty": "후속 발표를 확인할 필요가 있습니다."
+    },
+    {
+      "briefingPath": "2026-12-25/am.json",
+      "category": "국제",
+      "change": "트럼프 미국 대통령은 NBC 인터뷰에서 쿠바에 군사력을 사용할지 몇 주 안에 결정하겠다고 밝혔습니다.",
+      "correctionOf": null,
+      "coveredAt": "2026-12-25T09:02:43.476770+09:00",
+      "coveredOn": "2026-12-25",
+      "edition": "am",
+      "editionDate": "2026-12-25",
+      "editionId": "2026-12-25-am",
+      "eventAt": null,
+      "eventDate": "2026-12-24",
+      "eventEndDate": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "eventTimezone": "America/New_York",
+      "followUp": {
+        "delta": "트럼프 미국 대통령은 NBC 인터뷰에서 쿠바에 군사력을 사용할지 몇 주 안에 결정하겠다고 밝혔습니다.",
+        "editionId": "2026-12-19-am",
+        "storyId": "cuba-us-military-options-20261219"
+      },
+      "id": "2026-12-25-am/cuba-review-20261225",
+      "keyFacts": {
+        "detail": "쿠바가 무기를 생산하는지 확인하겠다며 정권 교체가 작전의 필수 목표는 아니라고 말했습니다.",
+        "result": "트럼프 미국 대통령은 NBC 인터뷰에서 쿠바에 군사력을 사용할지 몇 주 안에 결정하겠다고 밝혔습니다."
+      },
+      "previous": {
+        "editionId": "2026-12-19-am",
+        "storyId": "cuba-us-military-options-20261219"
+      },
+      "publishedAt": "2026-12-25T05:28:32+09:00",
+      "sources": [
+        {
+          "imageUrl": "https://img2.yna.co.kr/photo/ap/2026/12/24/PAP20261224048801009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-25T05:28:32+09:00",
+          "title": "트럼프, 쿠바 공격 여부에 \"몇주 안에 판단 내리겠다\" | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261225005500071",
+          "verifiedAt": "2026-12-25T09:02:43.367604+09:00"
+        }
+      ],
+      "stage": "보도",
+      "status": "보도",
+      "storyId": "cuba-review-20261225",
+      "summary": [
+        "트럼프 미국 대통령은 NBC 인터뷰에서 쿠바에 군사력을 사용할지 몇 주 안에 결정하겠다고 밝혔습니다.",
+        "쿠바가 무기를 생산하는지 확인하겠다며 정권 교체가 작전의 필수 목표는 아니라고 말했습니다."
+      ],
+      "supersededBy": [],
+      "title": "트럼프 “쿠바 군사작전 여부 몇 주 안에 결정”",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다."
     }
   ],
   "id": "cuba-us-military-options-20261219",
   "schemaVersion": 1,
   "title": "미 국방부, 쿠바 군사 작전 검토 보도",
-  "updatedAt": "2026-12-25T01:08:52.328473+09:00"
+  "updatedAt": "2026-12-25T09:02:43.476770+09:00"
 }
