@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-25",
-  "collectedAt": "2026-12-25T18:52:47.368609+09:00",
-  "windowEnd": "2026-12-25T18:52:11.890674+09:00",
+  "collectedAt": "2026-12-25T09:54:06.361260+00:00",
+  "windowEnd": "2026-12-25T18:54:06.041172+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -6370,86 +6370,12 @@
       "sourceTitlesFetchedAt": "2026-12-24T10:35:43.419784+00:00",
       "collectedAt": "2026-12-24T19:35:43.419838+09:00",
       "firstPublishedAt": "2026-12-24T10:35:43.531052+00:00"
-    },
-    {
-      "id": "aagag-1679631-0",
-      "url": "https://aagag.com/issue/?idx=1679631",
-      "source": "애객",
-      "title": "ㅇㅎ?) 산타걸 염세빈 치어리더.mp4",
-      "publishedAt": "2026-12-24T18:52:47+09:00",
-      "content": [
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/LCIQR.mp4",
-          "poster": ""
-        },
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/LCIQh.mp4",
-          "poster": ""
-        },
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/LCIR1.mp4",
-          "poster": ""
-        },
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/LCIRK.mp4",
-          "poster": ""
-        }
-      ],
-      "images": [],
-      "videos": [
-        {
-          "src": "https://i.aagag.com/LCIQR.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        },
-        {
-          "src": "https://i.aagag.com/LCIQh.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        },
-        {
-          "src": "https://i.aagag.com/LCIR1.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        },
-        {
-          "src": "https://i.aagag.com/LCIRK.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        }
-      ],
-      "excerpt": "",
-      "reportedCommentCount": 0,
-      "commentsPartial": false,
-      "kCount": 0,
-      "commentCount": 0,
-      "laughingComments": 0,
-      "score": 0,
-      "kPerComment": 0.0,
-      "portalLinks": [],
-      "comments": [],
-      "commentsFetchedAt": "2026-12-24T18:53:49.626649+09:00",
-      "sourceTitles": [
-        "(ㅇㅎ?) 오늘 하루 고생하셨습니다 여러분!!",
-        "오늘 저녁엔 웃대 못들어오겠군여",
-        "ㅇㅎ?) 산타걸 염세빈 치어리더.mp4",
-        "ㅇㅎ?) 산타걸 염세빈 치어리더.mp4"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 4,
-      "sourceTitlesFetchedAt": "2026-12-24T09:54:04.532030+00:00",
-      "collectedAt": "2026-12-24T18:54:04.532049+09:00",
-      "firstPublishedAt": "2026-12-24T09:54:04.654451+00:00"
     }
   ],
   "partialCommentPosts": 4,
-  "candidateCount": 256,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
@@ -6470,8 +6396,7 @@
     "refreshCachedComments": false,
     "collectOnce": true,
     "collectionMinAgeHours": 0,
-    "collectionMaxAgeHours": 24,
-    "useIssueApi": true
+    "collectionMaxAgeHours": 24
   },
   "mode": "snapshot",
   "comicPosts": [
