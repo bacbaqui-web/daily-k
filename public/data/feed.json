@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-25",
-  "collectedAt": "2026-12-25T18:50:52.467372+09:00",
-  "windowEnd": "2026-12-25T18:50:21.876154+09:00",
+  "collectedAt": "2026-12-25T09:52:12.224427+00:00",
+  "windowEnd": "2026-12-25T18:52:11.890674+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -5462,55 +5462,6 @@
       "firstPublishedAt": "2026-12-24T22:01:56.806443+00:00"
     },
     {
-      "id": "aagag-1679630-0",
-      "url": "https://aagag.com/issue/?idx=1679630",
-      "source": "애객",
-      "title": "산타가 왔어요",
-      "publishedAt": "2026-12-24T18:49:19+09:00",
-      "content": [
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LCM9s.webp",
-          "alt": ""
-        },
-        {
-          "type": "text",
-          "text": "저는 아직 산타를 믿어요"
-        }
-      ],
-      "images": [
-        "https://i.aagag.com/o/LCM9s.webp"
-      ],
-      "videos": [],
-      "excerpt": "저는 아직 산타를 믿어요",
-      "reportedCommentCount": 1,
-      "commentsPartial": false,
-      "kCount": 0,
-      "commentCount": 1,
-      "laughingComments": 0,
-      "score": 0,
-      "kPerComment": 0.0,
-      "portalLinks": [],
-      "comments": [
-        {
-          "id": "9152565",
-          "text": "어휴 요즘 신세 많이 지고 있습니다."
-        }
-      ],
-      "commentsFetchedAt": "2026-12-24T18:51:26.689645+09:00",
-      "sourceTitles": [
-        "산타가 왔어요",
-        "(ㅇㅎ?) 산타 세토 칸나",
-        "대한민국에 산타 카리나가 있다면",
-        "산타 세토칸나.jpg"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 4,
-      "sourceTitlesFetchedAt": "2026-12-24T09:51:39.094746+00:00",
-      "collectedAt": "2026-12-24T18:51:39.094762+09:00",
-      "firstPublishedAt": "2026-12-24T09:51:39.227957+00:00"
-    },
-    {
       "id": "aagag-1679838-0",
       "url": "https://aagag.com/issue/?idx=1679838",
       "source": "애객",
@@ -6496,9 +6447,9 @@
     }
   ],
   "partialCommentPosts": 4,
-  "candidateCount": 256,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
@@ -6519,8 +6470,7 @@
     "refreshCachedComments": false,
     "collectOnce": true,
     "collectionMinAgeHours": 0,
-    "collectionMaxAgeHours": 24,
-    "useIssueApi": true
+    "collectionMaxAgeHours": 24
   },
   "mode": "snapshot",
   "comicPosts": [
