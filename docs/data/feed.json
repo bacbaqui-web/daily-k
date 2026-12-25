@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-26",
-  "collectedAt": "2026-12-26T06:31:36.719297+09:00",
-  "windowEnd": "2026-12-26T06:31:08.007757+09:00",
+  "collectedAt": "2026-12-25T21:32:52.486729+00:00",
+  "windowEnd": "2026-12-26T06:32:52.393347+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -7585,57 +7585,12 @@
       "sourceTitlesFetchedAt": "2026-12-25T00:08:06.657960+00:00",
       "collectedAt": "2026-12-25T09:08:06.657976+09:00",
       "firstPublishedAt": "2026-12-25T00:08:06.903929+00:00"
-    },
-    {
-      "id": "aagag-1679707-0",
-      "url": "https://aagag.com/issue/?idx=1679707",
-      "source": "애객",
-      "title": "묵직한 공항 카리나",
-      "publishedAt": "2026-12-25T06:30:38+09:00",
-      "content": [
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/L4wDL.mp4",
-          "poster": ""
-        }
-      ],
-      "images": [],
-      "videos": [
-        {
-          "src": "https://i.aagag.com/L4wDL.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        }
-      ],
-      "excerpt": "",
-      "reportedCommentCount": 0,
-      "commentsPartial": false,
-      "kCount": 0,
-      "commentCount": 0,
-      "laughingComments": 0,
-      "score": 0,
-      "kPerComment": 0.0,
-      "portalLinks": [],
-      "comments": [],
-      "commentsFetchedAt": "2026-12-25T06:31:40.469831+09:00",
-      "sourceTitles": [
-        "공항 카리나 .GIF",
-        "공항에서 본 카리나 모음.gif",
-        "(ㅇㅎ?) 2026 카리나 분할",
-        "묵직한 공항 카리나",
-        "공항에서의 카리나"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 5,
-      "sourceTitlesFetchedAt": "2026-12-24T21:31:50.614380+00:00",
-      "collectedAt": "2026-12-25T06:31:50.614396+09:00",
-      "firstPublishedAt": "2026-12-24T21:31:50.750252+00:00"
     }
   ],
   "partialCommentPosts": 7,
-  "candidateCount": 287,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
@@ -7656,8 +7611,7 @@
     "refreshCachedComments": false,
     "collectOnce": true,
     "collectionMinAgeHours": 0,
-    "collectionMaxAgeHours": 24,
-    "useIssueApi": true
+    "collectionMaxAgeHours": 24
   },
   "mode": "snapshot",
   "comicPosts": [
