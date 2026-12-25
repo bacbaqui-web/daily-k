@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-26",
-  "collectedAt": "2026-12-26T04:50:29.580043+09:00",
-  "windowEnd": "2026-12-26T04:48:55.844970+09:00",
+  "collectedAt": "2026-12-25T19:51:48.812906+00:00",
+  "windowEnd": "2026-12-26T04:51:48.701462+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -3819,98 +3819,6 @@
       "sourceTitlesFetchedAt": "2026-12-25T17:04:04.687545+00:00",
       "collectedAt": "2026-12-26T02:04:04.687570+09:00",
       "firstPublishedAt": "2026-12-25T17:04:04.814818+00:00"
-    },
-    {
-      "id": "aagag-1568194-0",
-      "url": "https://aagag.com/issue/?idx=1568194",
-      "source": "애객",
-      "title": "부장님한테 콘돔 사달라 했어.jpg",
-      "publishedAt": "2026-12-25T04:50:23+09:00",
-      "content": [
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/JhuB3.webp",
-          "alt": ""
-        }
-      ],
-      "images": [
-        "https://i.aagag.com/o/JhuB3.webp"
-      ],
-      "videos": [],
-      "excerpt": "",
-      "reportedCommentCount": 11,
-      "commentsPartial": false,
-      "kCount": 19,
-      "commentCount": 11,
-      "laughingComments": 2,
-      "score": 19,
-      "kPerComment": 1.7272727272727273,
-      "portalLinks": [],
-      "comments": [
-        {
-          "id": "7143322",
-          "text": "음.. 생활 필수품 ㅋㄷ..."
-        },
-        {
-          "id": "7143326",
-          "text": "보통 카운터 안쪽에 따로 있던데 약같은거"
-        },
-        {
-          "id": "7143582",
-          "text": "편의점마다 진열방식이 다르긴 하지만 일반적으로 상비약들은 한군데 몰아 놓는 편이고 예시의 사진처럼 바로 아레에 콘돔이 있는 경우도..."
-        },
-        {
-          "id": "7143373",
-          "text": "난 없어도 되지롱!"
-        },
-        {
-          "id": "7143375",
-          "text": "관장 하셨어도 쓰셔야 해요 ㄷㄷㄷ"
-        },
-        {
-          "id": "7143930",
-          "text": "ㅝㅜ 초코퐁듀 ㄷㄷ"
-        },
-        {
-          "id": "7147189",
-          "text": "ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ"
-        },
-        {
-          "id": "7143493",
-          "text": "몸이 어떻길래 타이레놀을 달고 사는건지"
-        },
-        {
-          "id": "7143500",
-          "text": "많음.."
-        },
-        {
-          "id": "7143554",
-          "text": "거북목..."
-        },
-        {
-          "id": "7143562",
-          "text": "아 이건 공감, 저는 뭔가 붙이고 바르고 물리치료 받기만 하고 진통제까진 먹을 생각은 안했는데요 마동석이 어깨죽지를 잡고 뜯어내려는 느낌이랄까"
-        }
-      ],
-      "commentsFetchedAt": "2026-12-25T04:51:01.069627+09:00",
-      "sourceTitles": [
-        "부장님한테 콘돔 사달라 했어",
-        "부장님한테 콘돔 사달라 했어",
-        "부장님한테 콘돔 사달라 했어",
-        "부장님한테 콘돔 사달라 했어",
-        "부장님한테 콘돔 사달라 했어.jpg",
-        "아침부터 이걸 사?",
-        "부장님한테 콘돔 사달라 했어.",
-        "부장님한테 콘돔 사달라 했어.jpg",
-        "부장님한테 콘돔 사달라 했어",
-        "부장님한테 콘돔 사달라 했어",
-        "부장님한테 콘돔 사달라 했어.jpg"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 11,
-      "sourceTitlesFetchedAt": "2026-12-24T19:51:15.700477+00:00",
-      "collectedAt": "2026-12-25T04:51:15.700495+09:00",
-      "firstPublishedAt": "2026-12-24T19:51:15.984162+00:00"
     },
     {
       "id": "aagag-1046251-0",
@@ -8710,9 +8618,9 @@
     }
   ],
   "partialCommentPosts": 7,
-  "candidateCount": 285,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
@@ -8733,8 +8641,7 @@
     "refreshCachedComments": false,
     "collectOnce": true,
     "collectionMinAgeHours": 0,
-    "collectionMaxAgeHours": 24,
-    "useIssueApi": true
+    "collectionMaxAgeHours": 24
   },
   "mode": "snapshot",
   "comicPosts": [
