@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-26",
-  "collectedAt": "2026-12-26T04:33:36.366353+09:00",
-  "windowEnd": "2026-12-26T04:32:59.465530+09:00",
+  "collectedAt": "2026-12-25T19:34:55.363072+00:00",
+  "windowEnd": "2026-12-26T04:34:54.958176+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -7623,63 +7623,12 @@
       "sourceTitlesFetchedAt": "2026-12-24T21:31:50.614380+00:00",
       "collectedAt": "2026-12-25T06:31:50.614396+09:00",
       "firstPublishedAt": "2026-12-24T21:31:50.750252+00:00"
-    },
-    {
-      "id": "aagag-1679678-0",
-      "url": "https://aagag.com/issue/?idx=1679678",
-      "source": "애객",
-      "title": "GTA6 MANDY 코스어 누나",
-      "publishedAt": "2026-12-25T04:32:03+09:00",
-      "content": [
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LBaHJ.webp",
-          "alt": ""
-        },
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LBaHK.webp",
-          "alt": ""
-        },
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LBaHL.webp",
-          "alt": ""
-        }
-      ],
-      "images": [
-        "https://i.aagag.com/o/LBaHJ.webp",
-        "https://i.aagag.com/o/LBaHK.webp",
-        "https://i.aagag.com/o/LBaHL.webp"
-      ],
-      "videos": [],
-      "excerpt": "",
-      "reportedCommentCount": 0,
-      "commentsPartial": false,
-      "kCount": 0,
-      "commentCount": 0,
-      "laughingComments": 0,
-      "score": 0,
-      "kPerComment": 0.0,
-      "portalLinks": [],
-      "comments": [],
-      "commentsFetchedAt": "2026-12-25T04:34:37.388151+09:00",
-      "sourceTitles": [
-        "GTA6 MANDY 코스어 누나",
-        "ㅇㅎ) 코스어누나",
-        "GTA6 MANDY 코스어 누나"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 3,
-      "sourceTitlesFetchedAt": "2026-12-24T19:34:42.843493+00:00",
-      "collectedAt": "2026-12-25T04:34:42.843510+09:00",
-      "firstPublishedAt": "2026-12-24T19:34:42.942748+00:00"
     }
   ],
   "partialCommentPosts": 6,
-  "candidateCount": 277,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
@@ -7700,8 +7649,7 @@
     "refreshCachedComments": false,
     "collectOnce": true,
     "collectionMinAgeHours": 0,
-    "collectionMaxAgeHours": 24,
-    "useIssueApi": true
+    "collectionMaxAgeHours": 24
   },
   "mode": "snapshot",
   "comicPosts": [
