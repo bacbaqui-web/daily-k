@@ -1532,6 +1532,16 @@
         "windowId": "2026-12-25-am"
       }
     },
+    "publish-news-2026-12-25-pm": {
+      "hash": "47b32c5b24b4d6ca74c1f3a3c184cb1c8d6afae712b90ccdcf260b4898a361af",
+      "result": {
+        "id": "2026-12-25-pm",
+        "operationId": "publish-news-2026-12-25-pm",
+        "recordedAt": "2026-12-25T21:07:33.591581+09:00",
+        "sha256": "0648f317c25bd581a11ba027c5f461d7f43e202d7022e96a965d5775838867c2",
+        "windowId": "2026-12-25-pm"
+      }
+    },
     "topics-20261009-1315-community-check-v1": {
       "hash": "7903fc12d7243bb4d08f5e75f08daf32b04bc0f26c9e36df4ca6fa7b830cb274",
       "result": {
@@ -2351,6 +2361,17 @@
   },
   "schemaVersion": 1,
   "snapshots": [
+    {
+      "empty": false,
+      "finalizedAt": "2026-12-25T21:07:33.591581+09:00",
+      "hasNews": true,
+      "id": "2026-12-25-pm",
+      "itemCount": 0,
+      "opensAt": "2026-12-25T09:00:00+09:00",
+      "path": "snapshots/2026-12-25-pm.json",
+      "scheduledFor": "2026-12-25T21:00:00+09:00",
+      "sha256": "0648f317c25bd581a11ba027c5f461d7f43e202d7022e96a965d5775838867c2"
+    },
     {
       "empty": false,
       "finalizedAt": "2026-12-25T09:04:33.872843+09:00",
@@ -3981,7 +4002,7 @@
     }
   ],
   "timezone": "Asia/Seoul",
-  "updatedAt": "2026-12-25T09:04:33.872843+09:00",
+  "updatedAt": "2026-12-25T21:07:33.591581+09:00",
   "windows": [
     {
       "checks": [

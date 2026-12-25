@@ -1,0 +1,565 @@
+{
+  "command": "publish-news",
+  "payload": {
+    "brief": {
+      "cutoffAt": "2026-12-25T21:00:00+09:00",
+      "date": "2026-12-25",
+      "edition": "pm",
+      "events": [],
+      "generatedAt": "2026-12-25T21:06:28.838290+09:00",
+      "generationMode": "codex-cli",
+      "id": "2026-12-25-pm",
+      "intro": "12월 25일 저녁 주요 뉴스입니다.",
+      "keywords": [
+        "한파",
+        "주일미군",
+        "탄핵심판",
+        "진도",
+        "패트리엇"
+      ],
+      "overview": [
+        "전국 대부분 지역에 한파특보가 내려졌습니다. 진도 앞바다에서는 선박 두 척이 충돌해 기름이 유출됐습니다.",
+        "일본은 주일미군 주둔비 분담금을 늘리기로 했습니다. 국회 탄핵소추단은 조희대 대법원장 사건의 집중심리를 요청할 계획입니다."
+      ],
+      "schemaVersion": 1,
+      "stories": [
+        {
+          "category": "사회",
+          "emphasis": [
+            "220곳에 한파특보"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "cold-alert-20261225",
+          "keyFacts": {
+            "detail": "서울 전역에도 한파주의보가 내려졌습니다. 행안부는 장시간 야외 활동을 피하고 야간에도 추위를 피할 수 있도록 쉼터 운영을 늘려 달라고 당부했습니다.",
+            "result": "행정안전부가 오후 1시 한파 위기경보를 관심에서 주의로 올렸습니다. 밤 9시부터 전국 235개 특보 구역 중 220곳에 한파특보가 적용됩니다."
+          },
+          "publishedAt": "2026-12-25T13:00:00+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122501990001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-25T13:00:00+09:00",
+              "title": "한파 위기경보 '관심→주의' 격상…\"장시간 야외활동 자제\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261225031000530",
+              "verifiedAt": "2026-12-25T21:06:28.833638+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261225031000530",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 100,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "서울 전역에도 한파주의보가 내려졌습니다. 행안부는 장시간 야외 활동을 피하고 야간에도 추위를 피할 수 있도록 쉼터 운영을 늘려 달라고 당부했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122501990001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-25T13:00:00+09:00",
+              "title": "한파 위기경보 '관심→주의' 격상…\"장시간 야외활동 자제\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261225031000530",
+              "verifiedAt": "2026-12-25T21:06:28.833638+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "행정안전부가 오후 1시 한파 위기경보를 관심에서 주의로 올렸습니다. 밤 9시부터 전국 235개 특보 구역 중 220곳에 한파특보가 적용됩니다.",
+            "서울 전역에도 한파주의보가 내려졌습니다. 행안부는 장시간 야외 활동을 피하고 야간에도 추위를 피할 수 있도록 쉼터 운영을 늘려 달라고 당부했습니다."
+          ],
+          "timeline": {
+            "change": "행정안전부가 오후 1시 한파 위기경보를 관심에서 주의로 올렸습니다. 밤 9시부터 전국 235개 특보 구역 중 220곳에 한파특보가 적용됩니다.",
+            "eventDate": "2026-12-25",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "cold-alert-20261225",
+            "issueTitle": "밤 9시 전국 220개 구역 한파특보…위기경보 ‘주의’",
+            "stage": "보도"
+          },
+          "title": "밤 9시 전국 220개 구역 한파특보…위기경보 ‘주의’",
+          "topicKey": "cold-alert-20261225",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "행정안전부가 오후 1시 한파 위기경보를 관심에서 주의로 올렸습니다. 밤 9시부터 전국 235개 특보 구역 중 220곳에 한파특보가 적용됩니다.",
+          "whyItMatters": "서울 전역에도 한파주의보가 내려졌습니다. 행안부는 장시간 야외 활동을 피하고 야간에도 추위를 피할 수 있도록 쉼터 운영을 늘려 달라고 당부했습니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "최대 약 1조6,600억 엔"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "us-japan-cost-20261225",
+          "keyFacts": {
+            "detail": "현재 5년 협정 총액보다 약 57% 늘어난 규모입니다. 연평균 분담금은 약 3,320억 엔입니다.",
+            "result": "미국과 일본이 내년부터 5년간 일본이 부담할 주일미군 주둔비를 최대 약 1조6,600억 엔으로 정했습니다."
+          },
+          "publishedAt": "2026-12-25T12:11:55+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/etc/inner/KR/2026/12/25/AKR20261225029800073_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-25T12:11:55+09:00",
+              "title": "美日, 5년간 주일미군 분담금 1조6천600억엔 합의…57% 증가 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261225029800073",
+              "verifiedAt": "2026-12-25T21:06:28.576144+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261225029800073",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 99,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "현재 5년 협정 총액보다 약 57% 늘어난 규모입니다. 연평균 분담금은 약 3,320억 엔입니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/etc/inner/KR/2026/12/25/AKR20261225029800073_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-25T12:11:55+09:00",
+              "title": "美日, 5년간 주일미군 분담금 1조6천600억엔 합의…57% 증가 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261225029800073",
+              "verifiedAt": "2026-12-25T21:06:28.576144+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "미국과 일본이 내년부터 5년간 일본이 부담할 주일미군 주둔비를 최대 약 1조6,600억 엔으로 정했습니다.",
+            "현재 5년 협정 총액보다 약 57% 늘어난 규모입니다. 연평균 분담금은 약 3,320억 엔입니다."
+          ],
+          "timeline": {
+            "change": "미국과 일본이 내년부터 5년간 일본이 부담할 주일미군 주둔비를 최대 약 1조6,600억 엔으로 정했습니다.",
+            "eventDate": "2026-12-25",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Tokyo",
+            "issueId": "us-japan-cost-20261225",
+            "issueTitle": "일본, 주일미군 주둔비 5년간 최대 1조6,600억 엔 부담",
+            "stage": "보도"
+          },
+          "title": "일본, 주일미군 주둔비 5년간 최대 1조6,600억 엔 부담",
+          "topicKey": "us-japan-cost-20261225",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "미국과 일본이 내년부터 5년간 일본이 부담할 주일미군 주둔비를 최대 약 1조6,600억 엔으로 정했습니다.",
+          "whyItMatters": "현재 5년 협정 총액보다 약 57% 늘어난 규모입니다. 연평균 분담금은 약 3,320억 엔입니다."
+        },
+        {
+          "category": "정치",
+          "emphasis": [
+            "주 2~3회 집중 심리"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "국회 탄핵소추위원단은 조희대 대법원장 탄핵심판을 주 2~3회 집중 심리해 달라고 헌법재판소에 요청할 계획입니다.",
+            "editionId": "2026-12-24-pm",
+            "storyId": "cho-resolutions-20261224"
+          },
+          "id": "cho-hearings-20261225",
+          "keyFacts": {
+            "detail": "소추단은 증인 신청으로 시간을 끈다는 비판에 소추 사유를 입증하려면 집중심리가 필요하다고 밝혔습니다.",
+            "result": "국회 탄핵소추위원단은 조희대 대법원장 탄핵심판을 주 2~3회 집중 심리해 달라고 헌법재판소에 요청할 계획입니다."
+          },
+          "publishedAt": "2026-12-25T15:57:40+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122405710001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-25T15:57:40+09:00",
+              "title": "'범여' 曺탄핵소추단, 헌재에 '주 2~3회 집중심리' 요청키로(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261225026051001",
+              "verifiedAt": "2026-12-25T21:06:28.731015+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261225026051001",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 98,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "소추단은 증인 신청으로 시간을 끈다는 비판에 소추 사유를 입증하려면 집중심리가 필요하다고 밝혔습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122405710001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-25T15:57:40+09:00",
+              "title": "'범여' 曺탄핵소추단, 헌재에 '주 2~3회 집중심리' 요청키로(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261225026051001",
+              "verifiedAt": "2026-12-25T21:06:28.731015+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "국회 탄핵소추위원단은 조희대 대법원장 탄핵심판을 주 2~3회 집중 심리해 달라고 헌법재판소에 요청할 계획입니다.",
+            "소추단은 증인 신청으로 시간을 끈다는 비판에 소추 사유를 입증하려면 집중심리가 필요하다고 밝혔습니다."
+          ],
+          "timeline": {
+            "change": "국회 탄핵소추위원단은 조희대 대법원장 탄핵심판을 주 2~3회 집중 심리해 달라고 헌법재판소에 요청할 계획입니다.",
+            "eventDate": "2026-12-25",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "cho-hee-dae-impeachment-2026",
+            "issueTitle": "조희대 대법원장 탄핵 추진",
+            "stage": "보도"
+          },
+          "title": "국회 소추단, 조희대 탄핵심판 주 2~3회 심리 요청 방침",
+          "topicKey": "cho-hee-dae-impeachment",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "국회 탄핵소추위원단은 조희대 대법원장 탄핵심판을 주 2~3회 집중 심리해 달라고 헌법재판소에 요청할 계획입니다.",
+          "whyItMatters": "소추단은 증인 신청으로 시간을 끈다는 비판에 소추 사유를 입증하려면 집중심리가 필요하다고 밝혔습니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "승선원 35명은 모두 무사"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "jindo-spill-20261225",
+          "keyFacts": {
+            "detail": "승선원 35명은 모두 무사했습니다. 해경은 오일펜스를 설치했고, 오후 1시 기준 유막 길이는 500~600m로 파악됐습니다.",
+            "result": "새벽 4시 20분쯤 진도 동거차도 남쪽 3.7㎞ 해상에서 운반선 두 척이 충돌해 벙커C유가 유출됐습니다."
+          },
+          "publishedAt": "2026-12-25T13:49:00+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122501280005400_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-25T13:49:00+09:00",
+              "title": "진도 해상사고, 대규모 해양오염 없을듯…\"유막 형태로 퍼져\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261225008653054",
+              "verifiedAt": "2026-12-25T21:06:28.836732+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261225008653054",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 97,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "승선원 35명은 모두 무사했습니다. 해경은 오일펜스를 설치했고, 오후 1시 기준 유막 길이는 500~600m로 파악됐습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122501280005400_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-25T13:49:00+09:00",
+              "title": "진도 해상사고, 대규모 해양오염 없을듯…\"유막 형태로 퍼져\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261225008653054",
+              "verifiedAt": "2026-12-25T21:06:28.836732+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "새벽 4시 20분쯤 진도 동거차도 남쪽 3.7㎞ 해상에서 운반선 두 척이 충돌해 벙커C유가 유출됐습니다.",
+            "승선원 35명은 모두 무사했습니다. 해경은 오일펜스를 설치했고, 오후 1시 기준 유막 길이는 500~600m로 파악됐습니다."
+          ],
+          "timeline": {
+            "change": "새벽 4시 20분쯤 진도 동거차도 남쪽 3.7㎞ 해상에서 운반선 두 척이 충돌해 벙커C유가 유출됐습니다.",
+            "eventDate": "2026-12-25",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "jindo-spill-20261225",
+            "issueTitle": "진도 앞바다 운반선 두 척 충돌…벙커C유 유출",
+            "stage": "보도"
+          },
+          "title": "진도 앞바다 운반선 두 척 충돌…벙커C유 유출",
+          "topicKey": "jindo-spill-20261225",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "새벽 4시 20분쯤 진도 동거차도 남쪽 3.7㎞ 해상에서 운반선 두 척이 충돌해 벙커C유가 유출됐습니다.",
+          "whyItMatters": "승선원 35명은 모두 무사했습니다. 해경은 오일펜스를 설치했고, 오후 1시 기준 유막 길이는 500~600m로 파악됐습니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "패트리엇 방공미사일"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "patriot-nato-20261225",
+          "keyFacts": {
+            "detail": "나토가 비용을 부담하고 미국이 유럽으로 미사일을 보내는 방식입니다. 구체적인 인도 시점은 밝히지 않았습니다.",
+            "result": "트럼프 미국 대통령은 나토 동맹국에 패트리엇 방공미사일을 판매해 우크라이나에 공급하겠다고 밝혔습니다."
+          },
+          "publishedAt": "2026-12-25T10:36:42+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/etc/inner/KR/2026/12/25/AKR20261225022200009_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-25T10:36:42+09:00",
+              "title": "트럼프 \"패트리엇 미사일, 나토 거쳐 우크라에 곧 지원\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261225022200009",
+              "verifiedAt": "2026-12-25T21:06:28.696869+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261225022200009",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 96,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "나토가 비용을 부담하고 미국이 유럽으로 미사일을 보내는 방식입니다. 구체적인 인도 시점은 밝히지 않았습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/etc/inner/KR/2026/12/25/AKR20261225022200009_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-25T10:36:42+09:00",
+              "title": "트럼프 \"패트리엇 미사일, 나토 거쳐 우크라에 곧 지원\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261225022200009",
+              "verifiedAt": "2026-12-25T21:06:28.696869+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "트럼프 미국 대통령은 나토 동맹국에 패트리엇 방공미사일을 판매해 우크라이나에 공급하겠다고 밝혔습니다.",
+            "나토가 비용을 부담하고 미국이 유럽으로 미사일을 보내는 방식입니다. 구체적인 인도 시점은 밝히지 않았습니다."
+          ],
+          "timeline": {
+            "change": "트럼프 미국 대통령은 나토 동맹국에 패트리엇 방공미사일을 판매해 우크라이나에 공급하겠다고 밝혔습니다.",
+            "eventDate": "2026-12-24",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "patriot-nato-20261225",
+            "issueTitle": "트럼프, 나토 통해 우크라이나에 패트리엇 지원 예고",
+            "stage": "보도"
+          },
+          "title": "트럼프, 나토 통해 우크라이나에 패트리엇 지원 예고",
+          "topicKey": "patriot-nato-20261225",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "트럼프 미국 대통령은 나토 동맹국에 패트리엇 방공미사일을 판매해 우크라이나에 공급하겠다고 밝혔습니다.",
+          "whyItMatters": "나토가 비용을 부담하고 미국이 유럽으로 미사일을 보내는 방식입니다. 구체적인 인도 시점은 밝히지 않았습니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "어린이 삼남매"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "jangheung-fire-20261225",
+          "keyFacts": {
+            "detail": "소방대원들이 집 안에서 세 아이를 발견해 병원으로 옮겼지만 모두 숨졌습니다. 소방 당국은 오후 1시 2분쯤 큰 불길을 잡았습니다.",
+            "result": "낮 12시 30분쯤 장흥군 장흥읍 주택에서 불이 나 어린이 삼남매가 숨졌습니다."
+          },
+          "publishedAt": "2026-12-25T14:35:03+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502490005400_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-25T14:35:03+09:00",
+              "title": "'성탄절 비극' 장흥서 주택 화재로 남매 어린이 3명 숨져(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261225034151054",
+              "verifiedAt": "2026-12-25T21:06:28.837319+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261225034151054",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 95,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "소방대원들이 집 안에서 세 아이를 발견해 병원으로 옮겼지만 모두 숨졌습니다. 소방 당국은 오후 1시 2분쯤 큰 불길을 잡았습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122502490005400_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-25T14:35:03+09:00",
+              "title": "'성탄절 비극' 장흥서 주택 화재로 남매 어린이 3명 숨져(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261225034151054",
+              "verifiedAt": "2026-12-25T21:06:28.837319+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "낮 12시 30분쯤 장흥군 장흥읍 주택에서 불이 나 어린이 삼남매가 숨졌습니다.",
+            "소방대원들이 집 안에서 세 아이를 발견해 병원으로 옮겼지만 모두 숨졌습니다. 소방 당국은 오후 1시 2분쯤 큰 불길을 잡았습니다."
+          ],
+          "timeline": {
+            "change": "낮 12시 30분쯤 장흥군 장흥읍 주택에서 불이 나 어린이 삼남매가 숨졌습니다.",
+            "eventDate": "2026-12-25",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "jangheung-fire-20261225",
+            "issueTitle": "장흥 주택 화재로 어린이 삼남매 숨져",
+            "stage": "보도"
+          },
+          "title": "장흥 주택 화재로 어린이 삼남매 숨져",
+          "topicKey": "jangheung-fire-20261225",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "낮 12시 30분쯤 장흥군 장흥읍 주택에서 불이 나 어린이 삼남매가 숨졌습니다.",
+          "whyItMatters": "소방대원들이 집 안에서 세 아이를 발견해 병원으로 옮겼지만 모두 숨졌습니다. 소방 당국은 오후 1시 2분쯤 큰 불길을 잡았습니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "전투기 20대"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "bangladesh-j10-20261225",
+          "keyFacts": {
+            "detail": "방글라데시 군은 영공 방어 능력이 강화될 것으로 기대했습니다. 계약 금액과 인도 일정은 공개하지 않았습니다.",
+            "result": "방글라데시 공군이 24일 다카에서 중국항공기술수출입유한회사와 J-10CE 전투기 20대 도입 계약을 맺었습니다."
+          },
+          "publishedAt": "2026-12-25T13:07:00+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/photo/etc/epa/2026/12/07/PEP20261207152201009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-25T13:07:00+09:00",
+              "title": "방글라데시, 중국산 전투기 J-10 20대 도입 계약 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261225033200084",
+              "verifiedAt": "2026-12-25T21:06:28.477017+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261225033200084",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 94,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "방글라데시 군은 영공 방어 능력이 강화될 것으로 기대했습니다. 계약 금액과 인도 일정은 공개하지 않았습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/photo/etc/epa/2026/12/07/PEP20261207152201009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-25T13:07:00+09:00",
+              "title": "방글라데시, 중국산 전투기 J-10 20대 도입 계약 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261225033200084",
+              "verifiedAt": "2026-12-25T21:06:28.477017+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "방글라데시 공군이 24일 다카에서 중국항공기술수출입유한회사와 J-10CE 전투기 20대 도입 계약을 맺었습니다.",
+            "방글라데시 군은 영공 방어 능력이 강화될 것으로 기대했습니다. 계약 금액과 인도 일정은 공개하지 않았습니다."
+          ],
+          "timeline": {
+            "change": "방글라데시 공군이 24일 다카에서 중국항공기술수출입유한회사와 J-10CE 전투기 20대 도입 계약을 맺었습니다.",
+            "eventDate": "2026-12-24",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Dhaka",
+            "issueId": "bangladesh-j10-20261225",
+            "issueTitle": "방글라데시, 중국산 전투기 J-10CE 20대 구매 계약",
+            "stage": "보도"
+          },
+          "title": "방글라데시, 중국산 전투기 J-10CE 20대 구매 계약",
+          "topicKey": "bangladesh-j10-20261225",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "방글라데시 공군이 24일 다카에서 중국항공기술수출입유한회사와 J-10CE 전투기 20대 도입 계약을 맺었습니다.",
+          "whyItMatters": "방글라데시 군은 영공 방어 능력이 강화될 것으로 기대했습니다. 계약 금액과 인도 일정은 공개하지 않았습니다."
+        },
+        {
+          "category": "정치",
+          "emphasis": [
+            "한 계급 강등"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "lee-rank-20261225",
+          "keyFacts": {
+            "detail": "최근 상장 계급장을 달았던 만큼 한 계급 강등됐을 가능성이 있습니다. 북한은 인사 배경을 공개하지 않았습니다.",
+            "result": "조선중앙통신이 러시아 쿠르스크 참전 기념비 제막식에 참석한 리창호 정찰정보총국장을 중장으로 소개했습니다."
+          },
+          "publishedAt": "2026-12-25T11:46:48+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122306610004200_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-25T11:46:48+09:00",
+              "title": "'상장 계급장' 리창호 北정찰정보총국장 며칠만 '중장'으로 보도 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261225029000504",
+              "verifiedAt": "2026-12-25T21:06:28.382754+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261225029000504",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 93,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "최근 상장 계급장을 달았던 만큼 한 계급 강등됐을 가능성이 있습니다. 북한은 인사 배경을 공개하지 않았습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122306610004200_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-25T11:46:48+09:00",
+              "title": "'상장 계급장' 리창호 北정찰정보총국장 며칠만 '중장'으로 보도 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261225029000504",
+              "verifiedAt": "2026-12-25T21:06:28.382754+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "조선중앙통신이 러시아 쿠르스크 참전 기념비 제막식에 참석한 리창호 정찰정보총국장을 중장으로 소개했습니다.",
+            "최근 상장 계급장을 달았던 만큼 한 계급 강등됐을 가능성이 있습니다. 북한은 인사 배경을 공개하지 않았습니다."
+          ],
+          "timeline": {
+            "change": "조선중앙통신이 러시아 쿠르스크 참전 기념비 제막식에 참석한 리창호 정찰정보총국장을 중장으로 소개했습니다.",
+            "eventDate": "2026-12-25",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Pyongyang",
+            "issueId": "lee-rank-20261225",
+            "issueTitle": "북한 매체, 정찰정보총국장 리창호를 상장에서 중장으로 표기",
+            "stage": "보도"
+          },
+          "title": "북한 매체, 정찰정보총국장 리창호를 상장에서 중장으로 표기",
+          "topicKey": "lee-rank-20261225",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "조선중앙통신이 러시아 쿠르스크 참전 기념비 제막식에 참석한 리창호 정찰정보총국장을 중장으로 소개했습니다.",
+          "whyItMatters": "최근 상장 계급장을 달았던 만큼 한 계급 강등됐을 가능성이 있습니다. 북한은 인사 배경을 공개하지 않았습니다."
+        }
+      ],
+      "timezone": "Asia/Seoul"
+    },
+    "operationId": "publish-news-2026-12-25-pm",
+    "schemaVersion": 1
+  },
+  "recordedAt": "2026-12-25T21:07:33.591581+09:00",
+  "result": {
+    "id": "2026-12-25-pm",
+    "operationId": "publish-news-2026-12-25-pm",
+    "recordedAt": "2026-12-25T21:07:33.591581+09:00",
+    "sha256": "0648f317c25bd581a11ba027c5f461d7f43e202d7022e96a965d5775838867c2",
+    "windowId": "2026-12-25-pm"
+  }
+}
