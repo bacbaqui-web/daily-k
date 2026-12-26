@@ -45,10 +45,63 @@
       "supersededBy": [],
       "title": "쿠웨이트 전역 공습경보…드론·미사일 요격 발표",
       "uncertainty": "후속 발표를 확인할 필요가 있습니다."
+    },
+    {
+      "briefingPath": "2026-12-26/am.json",
+      "category": "국제",
+      "change": "쿠웨이트 외무부는 24일 이라크에서 날아온 드론의 공격을 받았다며 이라크 정부에 재발 방지를 요구했습니다.",
+      "correctionOf": null,
+      "coveredAt": "2026-12-26T09:02:52.741713+09:00",
+      "coveredOn": "2026-12-26",
+      "edition": "am",
+      "editionDate": "2026-12-26",
+      "editionId": "2026-12-26-am",
+      "eventAt": null,
+      "eventDate": "2026-12-25",
+      "eventEndDate": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "eventTimezone": "Asia/Kuwait",
+      "followUp": {
+        "delta": "쿠웨이트 외무부는 24일 이라크에서 날아온 드론의 공격을 받았다며 이라크 정부에 재발 방지를 요구했습니다.",
+        "editionId": "2026-12-22-am",
+        "storyId": "kuwait-air-defence-20261222"
+      },
+      "id": "2026-12-26-am/kuwait-drone-claim-20261226",
+      "keyFacts": {
+        "detail": "이라크 무장단체 카타이브 헤즈볼라는 쿠웨이트 내 미군 기지를 겨냥했다고 주장했습니다. 쿠웨이트 정부는 공격 주체를 특정하지 않았습니다.",
+        "result": "쿠웨이트 외무부는 24일 이라크에서 날아온 드론의 공격을 받았다며 이라크 정부에 재발 방지를 요구했습니다."
+      },
+      "previous": {
+        "editionId": "2026-12-22-am",
+        "storyId": "kuwait-air-defence-20261222"
+      },
+      "publishedAt": "2026-12-26T06:14:22+09:00",
+      "sources": [
+        {
+          "imageUrl": "https://img5.yna.co.kr/photo/reuters/2026/12/23/PRU20261223200201009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-26T06:14:22+09:00",
+          "title": "쿠웨이트 \"이라크 무장단체 드론 공격 받아\"(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261226001951099",
+          "verifiedAt": "2026-12-26T09:02:52.600745+09:00"
+        }
+      ],
+      "stage": "보도",
+      "status": "보도",
+      "storyId": "kuwait-drone-claim-20261226",
+      "summary": [
+        "쿠웨이트 외무부는 24일 이라크에서 날아온 드론의 공격을 받았다며 이라크 정부에 재발 방지를 요구했습니다.",
+        "이라크 무장단체 카타이브 헤즈볼라는 쿠웨이트 내 미군 기지를 겨냥했다고 주장했습니다. 쿠웨이트 정부는 공격 주체를 특정하지 않았습니다."
+      ],
+      "supersededBy": [],
+      "title": "쿠웨이트, 이라크발 드론 공격에 재발 방지 요구",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다."
     }
   ],
   "id": "kuwait-air-defence-20261222",
   "schemaVersion": 1,
   "title": "쿠웨이트 전역 공습경보…드론·미사일 요격 발표",
-  "updatedAt": "2026-12-25T21:06:28.838290+09:00"
+  "updatedAt": "2026-12-26T09:02:52.741713+09:00"
 }
