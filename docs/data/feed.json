@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-26",
-  "collectedAt": "2026-12-26T18:54:33.113935+09:00",
-  "windowEnd": "2026-12-26T18:53:22.644685+09:00",
+  "collectedAt": "2026-12-26T09:55:51.344625+00:00",
+  "windowEnd": "2026-12-26T18:55:50.889295+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -6798,96 +6798,6 @@
       "firstPublishedAt": "2026-12-25T12:14:50.477998+00:00"
     },
     {
-      "id": "aagag-1607779-0",
-      "url": "https://aagag.com/issue/?idx=1607779",
-      "source": "애객",
-      "title": "산타가 매년 찾아와서 선물 주는 manhwa",
-      "publishedAt": "2026-12-25T18:52:38+09:00",
-      "content": [
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/KEPiS.webp",
-          "alt": ""
-        },
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/KEPia.webp",
-          "alt": ""
-        },
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/KEPik.webp",
-          "alt": ""
-        },
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/KEPiq.webp",
-          "alt": ""
-        },
-        {
-          "type": "text",
-          "text": "집으로 밀고 들어가서 선물 배달했다던가 말하란 말야"
-        }
-      ],
-      "images": [
-        "https://i.aagag.com/o/KEPiS.webp",
-        "https://i.aagag.com/o/KEPia.webp",
-        "https://i.aagag.com/o/KEPik.webp",
-        "https://i.aagag.com/o/KEPiq.webp"
-      ],
-      "videos": [],
-      "excerpt": "집으로 밀고 들어가서 선물 배달했다던가 말하란 말야",
-      "reportedCommentCount": 5,
-      "commentsPartial": true,
-      "kCount": 0,
-      "commentCount": 3,
-      "laughingComments": 0,
-      "score": 0,
-      "kPerComment": 0.0,
-      "portalLinks": [],
-      "comments": [
-        {
-          "id": "7850545",
-          "text": "점점 성숙해지는 산타 ㅎ"
-        },
-        {
-          "id": "7851017",
-          "text": "숫자코드는?"
-        },
-        {
-          "id": "7854192",
-          "text": "이정도면 그냥 여자가 싫은거 아니냐"
-        }
-      ],
-      "commentsFetchedAt": "2026-12-25T18:54:59.737590+09:00",
-      "sourceTitles": [
-        "크리스마스 선물이 점점 줄어드는 manhwa",
-        "크리스마스 선물이 줄어드는 만화",
-        "산타가 선물 주는 만화.manhwa",
-        "산타가 선물 주는 만화.manhwa",
-        "산타가 선물 주는 만화.manhwa",
-        "매년 찾아오는 여자산타.manhwa",
-        "매년 찾아오는 여자산타.manhwa",
-        "산타가 매년 찾아와서 선물 주는 manhwa",
-        "여자 산타가 자꾸만 찾아오는데 자꾸 커진다.manga",
-        "산타왔다~",
-        "눈 앞에 보이는 건 뭐든 가져가라는 산타 만와.manga",
-        "눈앞에 보이는 거 아무거나 주겠다는 산타",
-        "산타가 선물주는 Manhwa",
-        "ㅇㅎ,ㅆㄷ) 왕뿌빠 모음",
-        "산타가 선물 주는 만화",
-        "산타걸이 주는 크리스마스 선물 고르는 만화",
-        "점점 줄어드는 크리스마스 선물",
-        "점점 줄어드는 크리스마스 선물",
-        "산타가 선물 주는 만화.manhwa"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 19,
-      "sourceTitlesFetchedAt": "2026-12-25T09:55:06.782396+00:00",
-      "collectedAt": "2026-12-25T18:55:06.782417+09:00",
-      "firstPublishedAt": "2026-12-25T09:55:06.891420+00:00"
-    },
-    {
       "id": "aagag-1680062-0",
       "url": "https://aagag.com/issue/?idx=1680062",
       "source": "애객",
@@ -7487,9 +7397,9 @@
     }
   ],
   "partialCommentPosts": 4,
-  "candidateCount": 276,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
@@ -7510,8 +7420,7 @@
     "refreshCachedComments": false,
     "collectOnce": true,
     "collectionMinAgeHours": 0,
-    "collectionMaxAgeHours": 24,
-    "useIssueApi": true
+    "collectionMaxAgeHours": 24
   },
   "mode": "snapshot",
   "comicPosts": [
