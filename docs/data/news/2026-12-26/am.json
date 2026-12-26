@@ -1,0 +1,587 @@
+{
+  "cutoffAt": "2026-12-26T09:00:00+09:00",
+  "date": "2026-12-26",
+  "edition": "am",
+  "events": [],
+  "finalizedAt": "2026-12-26T09:06:16.066594+09:00",
+  "generatedAt": "2026-12-26T09:02:52.741713+09:00",
+  "generationMode": "codex-cli",
+  "id": "2026-12-26-am",
+  "intro": "12월 26일 아침 주요 뉴스입니다.",
+  "keywords": [
+    "대설",
+    "키이우",
+    "대한항공",
+    "핀란드",
+    "쿠웨이트"
+  ],
+  "overview": [
+    "광주 서부에 대설경보가 내려졌고 지리산에서는 눈길에 고립된 10명이 구조됐습니다. 대한항공은 미국 7개 노선에 저렴한 예약 등급을 추가했습니다.",
+    "성탄 휴전이 끝나자 키이우에서 폭발음이 들렸습니다. 핀란드는 자국 영공에서 격추한 비행체가 러시아 순항미사일일 가능성이 높다고 밝혔습니다."
+  ],
+  "recordId": "2026-12-26-am",
+  "scheduledFor": "2026-12-26T09:00:00+09:00",
+  "schemaVersion": 1,
+  "stories": [
+    {
+      "category": "사회",
+      "emphasis": [
+        "광주 서부에는 대설경보"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "0b2ab7cb8adcc0fbc0cea4c83177e94daf2b9b82e19266a3c262755dc80c07ad",
+      "id": "gwangju-snow-20261226",
+      "keyFacts": {
+        "detail": "기상청은 전라 서해안과 중부 내륙에 5~15㎝, 많은 곳은 20㎝ 이상 더 내릴 것으로 예보했습니다.",
+        "result": "오전 6시 30분 기준 광주 광산구에 눈이 18.1㎝ 쌓였습니다. 광주 서부에는 대설경보가 내려졌습니다."
+      },
+      "publishedAt": "2026-12-26T07:16:18+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2026/11/20/PYH2026112008980005400_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-26T07:16:18+09:00",
+          "title": "전남광주 일부 20㎝ 이상 더 온다 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261226008200054",
+          "verifiedAt": "2026-12-26T09:02:52.671570+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261226008200054",
+      "score": 95.5,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 100,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "기상청은 전라 서해안과 중부 내륙에 5~15㎝, 많은 곳은 20㎝ 이상 더 내릴 것으로 예보했습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2026/11/20/PYH2026112008980005400_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-26T07:16:18+09:00",
+          "title": "전남광주 일부 20㎝ 이상 더 온다 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261226008200054",
+          "verifiedAt": "2026-12-26T09:02:52.671570+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "오전 6시 30분 기준 광주 광산구에 눈이 18.1㎝ 쌓였습니다. 광주 서부에는 대설경보가 내려졌습니다.",
+        "기상청은 전라 서해안과 중부 내륙에 5~15㎝, 많은 곳은 20㎝ 이상 더 내릴 것으로 예보했습니다."
+      ],
+      "timeline": {
+        "change": "오전 6시 30분 기준 광주 광산구에 눈이 18.1㎝ 쌓였습니다. 광주 서부에는 대설경보가 내려졌습니다.",
+        "eventDate": "2026-12-26",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "gwangju-snow-20261226",
+        "issueTitle": "광주 광산구에 눈 18.1㎝…전라 서해안 일부 20㎝ 이상 더 올 듯",
+        "stage": "보도"
+      },
+      "title": "광주 광산구 적설 18.1㎝…전라 서해안 일부 20㎝ 이상 추가 예보",
+      "topicKey": "gwangju-snow-20261226",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "오전 6시 30분 기준 광주 광산구에 눈이 18.1㎝ 쌓였습니다. 광주 서부에는 대설경보가 내려졌습니다.",
+      "whyItMatters": "기상청은 전라 서해안과 중부 내륙에 5~15㎝, 많은 곳은 20㎝ 이상 더 내릴 것으로 예보했습니다."
+    },
+    {
+      "category": "국제",
+      "emphasis": [
+        "최소 두 차례 폭발음"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "0eb3123582dd535b48a4ec85f690866316fc5f73aa42bdf4b13f713e8c3bdd1e",
+      "followUp": {
+        "delta": "러시아와 우크라이나의 48시간 휴전이 끝난 지 약 한 시간 뒤 키이우에서 미사일 경보가 울렸습니다.",
+        "editionId": "2026-12-25-am",
+        "storyId": "holiday-violations-20261225"
+      },
+      "id": "kyiv-after-truce-20261226",
+      "keyFacts": {
+        "detail": "현지 시각 26일 0시 무렵 최소 두 차례 폭발음이 들렸다고 AFP가 전했습니다. 휴전은 전날 밤 11시 1분에 끝났습니다.",
+        "result": "러시아와 우크라이나의 48시간 휴전이 끝난 지 약 한 시간 뒤 키이우에서 미사일 경보가 울렸습니다."
+      },
+      "publishedAt": "2026-12-26T07:53:32+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img7.yna.co.kr/photo/reuters/2026/12/26/PRU20261226025901009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-26T07:53:32+09:00",
+          "title": "러, 성탄절 48시간 휴전 끝나자마자 키이우 미사일 공격 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261226009600009",
+          "verifiedAt": "2026-12-26T09:02:52.700921+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261226009600009",
+      "score": 95.15,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 99,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "현지 시각 26일 0시 무렵 최소 두 차례 폭발음이 들렸다고 AFP가 전했습니다. 휴전은 전날 밤 11시 1분에 끝났습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img7.yna.co.kr/photo/reuters/2026/12/26/PRU20261226025901009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-26T07:53:32+09:00",
+          "title": "러, 성탄절 48시간 휴전 끝나자마자 키이우 미사일 공격 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261226009600009",
+          "verifiedAt": "2026-12-26T09:02:52.700921+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "러시아와 우크라이나의 48시간 휴전이 끝난 지 약 한 시간 뒤 키이우에서 미사일 경보가 울렸습니다.",
+        "현지 시각 26일 0시 무렵 최소 두 차례 폭발음이 들렸다고 AFP가 전했습니다. 휴전은 전날 밤 11시 1분에 끝났습니다."
+      ],
+      "timeline": {
+        "change": "러시아와 우크라이나의 48시간 휴전이 끝난 지 약 한 시간 뒤 키이우에서 미사일 경보가 울렸습니다.",
+        "eventDate": "2026-12-26",
+        "eventEndDate": null,
+        "eventTimezone": "Europe/Kyiv",
+        "issueId": "ukraine-holiday-truce-20261212",
+        "issueTitle": "젤렌스키, 미국 제안 성탄·새해 휴전 지지",
+        "stage": "보도"
+      },
+      "title": "성탄 휴전 끝난 지 한 시간 만에 키이우 미사일 경보",
+      "topicKey": "ukraine-holiday-truce-20261212",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "러시아와 우크라이나의 48시간 휴전이 끝난 지 약 한 시간 뒤 키이우에서 미사일 경보가 울렸습니다.",
+      "whyItMatters": "현지 시각 26일 0시 무렵 최소 두 차례 폭발음이 들렸다고 AFP가 전했습니다. 휴전은 전날 밤 11시 1분에 끝났습니다."
+    },
+    {
+      "category": "경제",
+      "emphasis": [
+        "평균 29.3%"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "91d18861c1bb2f2c56b72c6963063ee2d86536c53421b5915ad91f5e5668ba5e",
+      "followUp": {
+        "delta": "통합 대한항공이 뉴욕과 로스앤젤레스 등 미국 7개 노선에 상시 판매하는 최저 운임 등급을 추가했습니다.",
+        "editionId": "2026-12-17-am",
+        "storyId": "korean-air-integrated-launch-20261217"
+      },
+      "id": "korean-air-us-fares-20261226",
+      "keyFacts": {
+        "detail": "기존 최저가보다 평균 29.3%, 왕복 기준 30만~60만 원 저렴합니다. 반면 일부 예약 등급의 운임은 9.1~13.9% 올랐습니다.",
+        "result": "통합 대한항공이 뉴욕과 로스앤젤레스 등 미국 7개 노선에 상시 판매하는 최저 운임 등급을 추가했습니다."
+      },
+      "publishedAt": "2026-12-26T07:01:01+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121711450001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-26T07:01:01+09:00",
+          "title": "대한항공, 29% 낮춘 운임등급 신설…중복 스케줄↓·주요노선↑ | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261224171500003",
+          "verifiedAt": "2026-12-26T09:02:52.740913+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261224171500003",
+      "score": 94.8,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 98,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "기존 최저가보다 평균 29.3%, 왕복 기준 30만~60만 원 저렴합니다. 반면 일부 예약 등급의 운임은 9.1~13.9% 올랐습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121711450001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-26T07:01:01+09:00",
+          "title": "대한항공, 29% 낮춘 운임등급 신설…중복 스케줄↓·주요노선↑ | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261224171500003",
+          "verifiedAt": "2026-12-26T09:02:52.740913+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "통합 대한항공이 뉴욕과 로스앤젤레스 등 미국 7개 노선에 상시 판매하는 최저 운임 등급을 추가했습니다.",
+        "기존 최저가보다 평균 29.3%, 왕복 기준 30만~60만 원 저렴합니다. 반면 일부 예약 등급의 운임은 9.1~13.9% 올랐습니다."
+      ],
+      "timeline": {
+        "change": "통합 대한항공이 뉴욕과 로스앤젤레스 등 미국 7개 노선에 상시 판매하는 최저 운임 등급을 추가했습니다.",
+        "eventDate": "2026-12-17",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "korean-air-integrated-launch-20261217",
+        "issueTitle": "통합 대한항공 출범…아시아나와 운항체계 일원화",
+        "stage": "보도"
+      },
+      "title": "대한항공, 미국 7개 노선에 새 최저 운임…기존보다 평균 29.3% 낮아",
+      "topicKey": "korean-air-integrated-launch-20261217",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "통합 대한항공이 뉴욕과 로스앤젤레스 등 미국 7개 노선에 상시 판매하는 최저 운임 등급을 추가했습니다.",
+      "whyItMatters": "기존 최저가보다 평균 29.3%, 왕복 기준 30만~60만 원 저렴합니다. 반면 일부 예약 등급의 운임은 9.1~13.9% 올랐습니다."
+    },
+    {
+      "category": "국제",
+      "emphasis": [
+        "러시아의 Kh-101 순항미사일"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "376c3b80a7e86fab02bbae6bb9f33c6a632f1d9215fb89960013c417e961d735",
+      "id": "finland-debris-20261226",
+      "keyFacts": {
+        "detail": "스투브 대통령은 러시아의 Kh-101 순항미사일일 가능성이 매우 높지만 의도적으로 영공을 침범했다는 근거는 없다고 밝혔습니다.",
+        "result": "핀란드가 23일 자국 영공에서 격추한 비행체의 잔해를 조사한 결과 폭발물이 실려 있던 것으로 드러났습니다."
+      },
+      "publishedAt": "2026-12-26T00:31:50+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img6.yna.co.kr/etc/inner/KR/2026/12/25/AKR20261225064651098_02_i_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-26T00:31:50+09:00",
+          "title": "핀란드 \"영공서 격추한 비행체, 폭발물 탑재 러 미사일인 듯\"(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261225064651098",
+          "verifiedAt": "2026-12-26T09:02:52.739368+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261225064651098",
+      "score": 94.45,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 97,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "스투브 대통령은 러시아의 Kh-101 순항미사일일 가능성이 매우 높지만 의도적으로 영공을 침범했다는 근거는 없다고 밝혔습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img6.yna.co.kr/etc/inner/KR/2026/12/25/AKR20261225064651098_02_i_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-26T00:31:50+09:00",
+          "title": "핀란드 \"영공서 격추한 비행체, 폭발물 탑재 러 미사일인 듯\"(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261225064651098",
+          "verifiedAt": "2026-12-26T09:02:52.739368+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "핀란드가 23일 자국 영공에서 격추한 비행체의 잔해를 조사한 결과 폭발물이 실려 있던 것으로 드러났습니다.",
+        "스투브 대통령은 러시아의 Kh-101 순항미사일일 가능성이 매우 높지만 의도적으로 영공을 침범했다는 근거는 없다고 밝혔습니다."
+      ],
+      "timeline": {
+        "change": "핀란드가 23일 자국 영공에서 격추한 비행체의 잔해를 조사한 결과 폭발물이 실려 있던 것으로 드러났습니다.",
+        "eventDate": "2026-12-25",
+        "eventEndDate": null,
+        "eventTimezone": "Europe/Helsinki",
+        "issueId": "finland-debris-20261226",
+        "issueTitle": "핀란드 대통령 “영공 침범 비행체, 러시아 순항미사일 가능성 커”",
+        "stage": "보도"
+      },
+      "title": "핀란드 대통령 “영공 침범 비행체, 러시아 순항미사일 가능성 커”",
+      "topicKey": "finland-debris-20261226",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "핀란드가 23일 자국 영공에서 격추한 비행체의 잔해를 조사한 결과 폭발물이 실려 있던 것으로 드러났습니다.",
+      "whyItMatters": "스투브 대통령은 러시아의 Kh-101 순항미사일일 가능성이 매우 높지만 의도적으로 영공을 침범했다는 근거는 없다고 밝혔습니다."
+    },
+    {
+      "category": "국제",
+      "emphasis": [
+        "재발 방지를 요구했습니다"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "52869eb96788b9464c84c48276858d0599576a4761ea2a7b26520bdf04f456d4",
+      "followUp": {
+        "delta": "쿠웨이트 외무부는 24일 이라크에서 날아온 드론의 공격을 받았다며 이라크 정부에 재발 방지를 요구했습니다.",
+        "editionId": "2026-12-22-am",
+        "storyId": "kuwait-air-defence-20261222"
+      },
+      "id": "kuwait-drone-claim-20261226",
+      "keyFacts": {
+        "detail": "이라크 무장단체 카타이브 헤즈볼라는 쿠웨이트 내 미군 기지를 겨냥했다고 주장했습니다. 쿠웨이트 정부는 공격 주체를 특정하지 않았습니다.",
+        "result": "쿠웨이트 외무부는 24일 이라크에서 날아온 드론의 공격을 받았다며 이라크 정부에 재발 방지를 요구했습니다."
+      },
+      "publishedAt": "2026-12-26T06:14:22+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img5.yna.co.kr/photo/reuters/2026/12/23/PRU20261223200201009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-26T06:14:22+09:00",
+          "title": "쿠웨이트 \"이라크 무장단체 드론 공격 받아\"(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261226001951099",
+          "verifiedAt": "2026-12-26T09:02:52.600745+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261226001951099",
+      "score": 94.1,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 96,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "이라크 무장단체 카타이브 헤즈볼라는 쿠웨이트 내 미군 기지를 겨냥했다고 주장했습니다. 쿠웨이트 정부는 공격 주체를 특정하지 않았습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img5.yna.co.kr/photo/reuters/2026/12/23/PRU20261223200201009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-26T06:14:22+09:00",
+          "title": "쿠웨이트 \"이라크 무장단체 드론 공격 받아\"(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261226001951099",
+          "verifiedAt": "2026-12-26T09:02:52.600745+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "쿠웨이트 외무부는 24일 이라크에서 날아온 드론의 공격을 받았다며 이라크 정부에 재발 방지를 요구했습니다.",
+        "이라크 무장단체 카타이브 헤즈볼라는 쿠웨이트 내 미군 기지를 겨냥했다고 주장했습니다. 쿠웨이트 정부는 공격 주체를 특정하지 않았습니다."
+      ],
+      "timeline": {
+        "change": "쿠웨이트 외무부는 24일 이라크에서 날아온 드론의 공격을 받았다며 이라크 정부에 재발 방지를 요구했습니다.",
+        "eventDate": "2026-12-25",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Kuwait",
+        "issueId": "kuwait-air-defence-20261222",
+        "issueTitle": "쿠웨이트 전역 공습경보…드론·미사일 요격 발표",
+        "stage": "보도"
+      },
+      "title": "쿠웨이트, 이라크발 드론 공격에 재발 방지 요구",
+      "topicKey": "kuwait-air-defence-20261222",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "쿠웨이트 외무부는 24일 이라크에서 날아온 드론의 공격을 받았다며 이라크 정부에 재발 방지를 요구했습니다.",
+      "whyItMatters": "이라크 무장단체 카타이브 헤즈볼라는 쿠웨이트 내 미군 기지를 겨냥했다고 주장했습니다. 쿠웨이트 정부는 공격 주체를 특정하지 않았습니다."
+    },
+    {
+      "category": "정치",
+      "emphasis": [
+        "스키관광단지를 완공"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "934baa2510bad8c1093a6310c07463be6730ad90aca05543d822e4db2b32cf63",
+      "id": "samjiyon-opening-20261226",
+      "keyFacts": {
+        "detail": "김정은 국무위원장은 24일 준공식에서 테이프를 자르고 시설을 둘러봤습니다. 딸 주애가 스키를 타는 모습도 공개됐습니다.",
+        "result": "조선중앙통신은 26일 북한이 백두산 인근 삼지연에 스키관광단지를 완공했다고 전했습니다."
+      },
+      "publishedAt": "2026-12-26T07:34:32+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img7.yna.co.kr/photo/yna/YH/2026/12/26/PYH2026122600610004201_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-26T07:34:32+09:00",
+          "title": "김정은, 삼지연 스키휴양지 준공식 참석…주애, 코트차림 활강 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261226008400504",
+          "verifiedAt": "2026-12-26T09:02:52.081448+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261226008400504",
+      "score": 93.75,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 95,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "김정은 국무위원장은 24일 준공식에서 테이프를 자르고 시설을 둘러봤습니다. 딸 주애가 스키를 타는 모습도 공개됐습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img7.yna.co.kr/photo/yna/YH/2026/12/26/PYH2026122600610004201_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-26T07:34:32+09:00",
+          "title": "김정은, 삼지연 스키휴양지 준공식 참석…주애, 코트차림 활강 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261226008400504",
+          "verifiedAt": "2026-12-26T09:02:52.081448+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "조선중앙통신은 26일 북한이 백두산 인근 삼지연에 스키관광단지를 완공했다고 전했습니다.",
+        "김정은 국무위원장은 24일 준공식에서 테이프를 자르고 시설을 둘러봤습니다. 딸 주애가 스키를 타는 모습도 공개됐습니다."
+      ],
+      "timeline": {
+        "change": "조선중앙통신은 26일 북한이 백두산 인근 삼지연에 스키관광단지를 완공했다고 전했습니다.",
+        "eventDate": "2026-12-24",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Pyongyang",
+        "issueId": "samjiyon-opening-20261226",
+        "issueTitle": "북한 삼지연 스키관광단지 준공…김정은·주애 참석",
+        "stage": "보도"
+      },
+      "title": "북한 삼지연 스키관광단지 준공…김정은·주애 참석",
+      "topicKey": "samjiyon-opening-20261226",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "조선중앙통신은 26일 북한이 백두산 인근 삼지연에 스키관광단지를 완공했다고 전했습니다.",
+      "whyItMatters": "김정은 국무위원장은 24일 준공식에서 테이프를 자르고 시설을 둘러봤습니다. 딸 주애가 스키를 타는 모습도 공개됐습니다."
+    },
+    {
+      "category": "국제",
+      "emphasis": [
+        "체감온도는 44도"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "8e4990f39d8333926dd3b2c2f44229da26136638824718e0168cae6046f4c972",
+      "id": "rio-heat-20261226",
+      "keyFacts": {
+        "detail": "리우시는 2024년 폭염 경보 체계를 도입한 뒤 처음으로 최고 단계인 5단계를 발령했습니다. 아르헨티나 투쿠만주에서도 체감온도가 40도를 넘었습니다.",
+        "result": "브라질 리우데자네이루에서 24일 낮 기온이 40.5도까지 올랐고 체감온도는 44도에 이르렀습니다."
+      },
+      "publishedAt": "2026-12-26T01:51:31+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img7.yna.co.kr/photo/etc/epa/2026/11/23/PEP20261123024501009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-26T01:51:31+09:00",
+          "title": "남반구 브라질·아르헨, 체감온도 40도 넘는 폭염 속 성탄절 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261226001200009",
+          "verifiedAt": "2026-12-26T09:02:52.636603+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261226001200009",
+      "score": 93.4,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 94,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "리우시는 2024년 폭염 경보 체계를 도입한 뒤 처음으로 최고 단계인 5단계를 발령했습니다. 아르헨티나 투쿠만주에서도 체감온도가 40도를 넘었습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img7.yna.co.kr/photo/etc/epa/2026/11/23/PEP20261123024501009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-26T01:51:31+09:00",
+          "title": "남반구 브라질·아르헨, 체감온도 40도 넘는 폭염 속 성탄절 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261226001200009",
+          "verifiedAt": "2026-12-26T09:02:52.636603+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "브라질 리우데자네이루에서 24일 낮 기온이 40.5도까지 올랐고 체감온도는 44도에 이르렀습니다.",
+        "리우시는 2024년 폭염 경보 체계를 도입한 뒤 처음으로 최고 단계인 5단계를 발령했습니다. 아르헨티나 투쿠만주에서도 체감온도가 40도를 넘었습니다."
+      ],
+      "timeline": {
+        "change": "브라질 리우데자네이루에서 24일 낮 기온이 40.5도까지 올랐고 체감온도는 44도에 이르렀습니다.",
+        "eventDate": "2026-12-24",
+        "eventEndDate": null,
+        "eventTimezone": "America/Sao_Paulo",
+        "issueId": "rio-heat-20261226",
+        "issueTitle": "브라질 리우, 폭염 경보 첫 최고 단계…체감온도 44도",
+        "stage": "보도"
+      },
+      "title": "브라질 리우, 폭염 경보 첫 최고 단계…체감온도 44도",
+      "topicKey": "rio-heat-20261226",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "브라질 리우데자네이루에서 24일 낮 기온이 40.5도까지 올랐고 체감온도는 44도에 이르렀습니다.",
+      "whyItMatters": "리우시는 2024년 폭염 경보 체계를 도입한 뒤 처음으로 최고 단계인 5단계를 발령했습니다. 아르헨티나 투쿠만주에서도 체감온도가 40도를 넘었습니다."
+    },
+    {
+      "category": "사회",
+      "emphasis": [
+        "탑승자 10명을 모두 구조"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "b510839440b41c679dbc1e94048c566bf769bb762c14ff620f17fbf94df07c69",
+      "id": "jirisan-rescue-20261226",
+      "keyFacts": {
+        "detail": "소방 당국은 구례군과 남원시의 제설차 지원을 받아 신고 4시간 47분 만에 탑승자 10명을 모두 구조했습니다.",
+        "result": "25일 오후 구례군 지리산 성삼재 인근 도로에 눈이 5~10㎝ 쌓이면서 차량 5대가 고립됐습니다."
+      },
+      "publishedAt": "2026-12-26T00:07:12+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img0.yna.co.kr/etc/inner/KR/2026/12/26/AKR20261226000500054_01_i_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-26T00:07:12+09:00",
+          "title": "지리산 성삼재 인근서 눈길에 차량 5대 한때 고립…10명 구조 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261226000500054",
+          "verifiedAt": "2026-12-26T09:02:52.700504+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261226000500054",
+      "score": 93.05,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 93,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "소방 당국은 구례군과 남원시의 제설차 지원을 받아 신고 4시간 47분 만에 탑승자 10명을 모두 구조했습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img0.yna.co.kr/etc/inner/KR/2026/12/26/AKR20261226000500054_01_i_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-26T00:07:12+09:00",
+          "title": "지리산 성삼재 인근서 눈길에 차량 5대 한때 고립…10명 구조 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261226000500054",
+          "verifiedAt": "2026-12-26T09:02:52.700504+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "25일 오후 구례군 지리산 성삼재 인근 도로에 눈이 5~10㎝ 쌓이면서 차량 5대가 고립됐습니다.",
+        "소방 당국은 구례군과 남원시의 제설차 지원을 받아 신고 4시간 47분 만에 탑승자 10명을 모두 구조했습니다."
+      ],
+      "timeline": {
+        "change": "25일 오후 구례군 지리산 성삼재 인근 도로에 눈이 5~10㎝ 쌓이면서 차량 5대가 고립됐습니다.",
+        "eventDate": "2026-12-25",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "jirisan-rescue-20261226",
+        "issueTitle": "지리산 성삼재 눈길에 차량 5대 고립…10명 구조",
+        "stage": "보도"
+      },
+      "title": "지리산 성삼재 눈길에 차량 5대 고립…10명 구조",
+      "topicKey": "jirisan-rescue-20261226",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "25일 오후 구례군 지리산 성삼재 인근 도로에 눈이 5~10㎝ 쌓이면서 차량 5대가 고립됐습니다.",
+      "whyItMatters": "소방 당국은 구례군과 남원시의 제설차 지원을 받아 신고 4시간 47분 만에 탑승자 10명을 모두 구조했습니다."
+    }
+  ],
+  "timezone": "Asia/Seoul"
+}
