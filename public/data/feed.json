@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-26",
-  "collectedAt": "2026-12-26T11:17:37.357330+09:00",
-  "windowEnd": "2026-12-26T11:16:27.547946+09:00",
+  "collectedAt": "2026-12-26T02:18:55.794852+00:00",
+  "windowEnd": "2026-12-26T11:18:55.416389+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -6579,61 +6579,6 @@
       "firstPublishedAt": "2026-12-25T07:02:58.322347+00:00"
     },
     {
-      "id": "aagag-1679733-0",
-      "url": "https://aagag.com/issue/?idx=1679733",
-      "source": "애객",
-      "title": "카리나 : 어 메리크리스마스야~",
-      "publishedAt": "2026-12-25T11:16:40+09:00",
-      "content": [
-        {
-          "type": "text",
-          "text": "소리 온"
-        },
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/IxEhN.mp4",
-          "poster": ""
-        }
-      ],
-      "images": [],
-      "videos": [
-        {
-          "src": "https://i.aagag.com/IxEhN.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        }
-      ],
-      "excerpt": "소리 온",
-      "reportedCommentCount": 1,
-      "commentsPartial": false,
-      "kCount": 0,
-      "commentCount": 1,
-      "laughingComments": 0,
-      "score": 0,
-      "kPerComment": 0.0,
-      "portalLinks": [],
-      "comments": [
-        {
-          "id": "9154495",
-          "text": "정말 사랑스럽다"
-        }
-      ],
-      "commentsFetchedAt": "2026-12-25T11:17:54.861720+09:00",
-      "sourceTitles": [
-        "카리나 : 어 메리크리스마스야~",
-        "카리나 : 어 메리크리스마스야~",
-        "ㅇㅎ?)산타 카리나",
-        "카리나: \"어 메리 크리스마스야\"",
-        "카리나 \"어 메리 크리스마스야\"",
-        "카리나 산타 코스프레"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 6,
-      "sourceTitlesFetchedAt": "2026-12-25T02:18:05.352713+00:00",
-      "collectedAt": "2026-12-25T11:18:05.352730+09:00",
-      "firstPublishedAt": "2026-12-25T02:18:05.480874+00:00"
-    },
-    {
       "id": "aagag-1679962-0",
       "url": "https://aagag.com/issue/?idx=1679962",
       "source": "애객",
@@ -7333,9 +7278,9 @@
     }
   ],
   "partialCommentPosts": 7,
-  "candidateCount": 278,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
@@ -7356,8 +7301,7 @@
     "refreshCachedComments": false,
     "collectOnce": true,
     "collectionMinAgeHours": 0,
-    "collectionMaxAgeHours": 24,
-    "useIssueApi": true
+    "collectionMaxAgeHours": 24
   },
   "mode": "snapshot",
   "comicPosts": [
