@@ -1,0 +1,570 @@
+{
+  "command": "publish-news",
+  "payload": {
+    "brief": {
+      "cutoffAt": "2026-12-26T21:00:00+09:00",
+      "date": "2026-12-26",
+      "edition": "pm",
+      "events": [],
+      "generatedAt": "2026-12-26T21:01:07.469617+09:00",
+      "generationMode": "codex-cli",
+      "id": "2026-12-26-pm",
+      "intro": "12월 26일 저녁 주요 뉴스입니다.",
+      "keywords": [
+        "제주",
+        "한국은행",
+        "노로바이러스",
+        "한미",
+        "코스피"
+      ],
+      "overview": [
+        "제주 산지에 폭설이 내려 주요 도로 통행이 제한됐습니다. 부산 기장에서는 강풍 속에 농막 화재가 잇따랐습니다.",
+        "이재명 대통령이 한국은행 세종 이전 반대 이유를 물었습니다. 노로바이러스 환자는 7주째 늘었습니다."
+      ],
+      "schemaVersion": 1,
+      "stories": [
+        {
+          "category": "사회",
+          "emphasis": [
+            "모든 차량의 통행이 제한"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "제주 산지에 대설경보가 내려지면서 오후 들어 1100도로 일부 구간과 516도로에서 모든 차량의 통행이 제한됐습니다.",
+            "editionId": "2026-12-25-am",
+            "storyId": "christmas-snow-20261225"
+          },
+          "id": "jeju-road-20261226",
+          "keyFacts": {
+            "detail": "제1산록도로 일부 구간도 통제됐습니다. 비자림로 등에서는 소형차에 체인 등 월동장비가 필요했습니다.",
+            "result": "제주 산지에 대설경보가 내려지면서 오후 들어 1100도로 일부 구간과 516도로에서 모든 차량의 통행이 제한됐습니다."
+          },
+          "publishedAt": "2026-12-26T14:48:24+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122101740001301_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-26T14:48:24+09:00",
+              "title": "한낮에도 영하권…최강한파·대설특보에 통행 차질·교통사고도 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261226035300052",
+              "verifiedAt": "2026-12-26T21:01:07.468671+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261226035300052",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 100,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "제1산록도로 일부 구간도 통제됐습니다. 비자림로 등에서는 소형차에 체인 등 월동장비가 필요했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122101740001301_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-26T14:48:24+09:00",
+              "title": "한낮에도 영하권…최강한파·대설특보에 통행 차질·교통사고도 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261226035300052",
+              "verifiedAt": "2026-12-26T21:01:07.468671+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "제주 산지에 대설경보가 내려지면서 오후 들어 1100도로 일부 구간과 516도로에서 모든 차량의 통행이 제한됐습니다.",
+            "제1산록도로 일부 구간도 통제됐습니다. 비자림로 등에서는 소형차에 체인 등 월동장비가 필요했습니다."
+          ],
+          "timeline": {
+            "change": "제주 산지에 대설경보가 내려지면서 오후 들어 1100도로 일부 구간과 516도로에서 모든 차량의 통행이 제한됐습니다.",
+            "eventDate": "2026-12-26",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "christmas-snow-20261225",
+            "issueTitle": "성탄절 오후부터 눈…전라 서해안·제주 산지 최대 30㎝ 이상 예보",
+            "stage": "보도"
+          },
+          "title": "폭설에 제주 1100도로·516도로 차량 통제",
+          "topicKey": "christmas-snow-20261225",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "제주 산지에 대설경보가 내려지면서 오후 들어 1100도로 일부 구간과 516도로에서 모든 차량의 통행이 제한됐습니다.",
+          "whyItMatters": "제1산록도로 일부 구간도 통제됐습니다. 비자림로 등에서는 소형차에 체인 등 월동장비가 필요했습니다."
+        },
+        {
+          "category": "정치",
+          "emphasis": [
+            "이전 계획을 재검토"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "이재명 대통령은 국민의힘이 과거 한국은행 춘천 이전을 공약했다며 세종 이전에 반대하는 이유를 설명해 달라고 요청했습니다.",
+            "editionId": "2026-12-23-pm",
+            "storyId": "public-agencies-relocation-plan-20261223"
+          },
+          "id": "bok-response-20261226",
+          "keyFacts": {
+            "detail": "납득할 만한 설명을 내놓으면 이전 계획을 재검토할 수 있다고 밝혔습니다.",
+            "result": "이재명 대통령은 국민의힘이 과거 한국은행 춘천 이전을 공약했다며 세종 이전에 반대하는 이유를 설명해 달라고 요청했습니다."
+          },
+          "publishedAt": "2026-12-26T16:02:56+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122410990001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-26T16:02:56+09:00",
+              "title": "李대통령 \"'한은 춘천 이전 공약' 국힘, 세종은 반대…왜 안되나\"(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261226028451001",
+              "verifiedAt": "2026-12-26T21:01:07.268106+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261226028451001",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 99,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "납득할 만한 설명을 내놓으면 이전 계획을 재검토할 수 있다고 밝혔습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122410990001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-26T16:02:56+09:00",
+              "title": "李대통령 \"'한은 춘천 이전 공약' 국힘, 세종은 반대…왜 안되나\"(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261226028451001",
+              "verifiedAt": "2026-12-26T21:01:07.268106+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "이재명 대통령은 국민의힘이 과거 한국은행 춘천 이전을 공약했다며 세종 이전에 반대하는 이유를 설명해 달라고 요청했습니다.",
+            "납득할 만한 설명을 내놓으면 이전 계획을 재검토할 수 있다고 밝혔습니다."
+          ],
+          "timeline": {
+            "change": "이재명 대통령은 국민의힘이 과거 한국은행 춘천 이전을 공약했다며 세종 이전에 반대하는 이유를 설명해 달라고 요청했습니다.",
+            "eventDate": "2026-12-26",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "bok-relocation-opposition-20261216",
+            "issueTitle": "한은 총재, 본점 이전에 반대",
+            "stage": "보도"
+          },
+          "title": "이 대통령, 한국은행 세종 이전 반대 이유 설명 요청",
+          "topicKey": "bok-relocation-opposition-20261216",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "이재명 대통령은 국민의힘이 과거 한국은행 춘천 이전을 공약했다며 세종 이전에 반대하는 이유를 설명해 달라고 요청했습니다.",
+          "whyItMatters": "납득할 만한 설명을 내놓으면 이전 계획을 재검토할 수 있다고 밝혔습니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "7주 연속 늘었습니다"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "norovirus-watch-20261226",
+          "keyFacts": {
+            "detail": "44주차 82명과 비교하면 3.5배입니다. 예방을 위해 비누로 30초 이상 손을 씻고 음식을 충분히 익혀 먹는 게 좋습니다.",
+            "result": "질병관리청이 전국 210개 의료기관에서 집계한 12월 13~19일 노로바이러스 환자는 289명으로 7주 연속 늘었습니다."
+          },
+          "publishedAt": "2026-12-26T06:01:01+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2024/01/22/PYH2024012219180005400_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-26T06:01:01+09:00",
+              "title": "노로바이러스 감염 환자 7주째 증가세…봄까지 유행 전망 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261224174000530",
+              "verifiedAt": "2026-12-26T21:01:07.338539+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261224174000530",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 98,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "44주차 82명과 비교하면 3.5배입니다. 예방을 위해 비누로 30초 이상 손을 씻고 음식을 충분히 익혀 먹는 게 좋습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2024/01/22/PYH2024012219180005400_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-26T06:01:01+09:00",
+              "title": "노로바이러스 감염 환자 7주째 증가세…봄까지 유행 전망 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261224174000530",
+              "verifiedAt": "2026-12-26T21:01:07.338539+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "질병관리청이 전국 210개 의료기관에서 집계한 12월 13~19일 노로바이러스 환자는 289명으로 7주 연속 늘었습니다.",
+            "44주차 82명과 비교하면 3.5배입니다. 예방을 위해 비누로 30초 이상 손을 씻고 음식을 충분히 익혀 먹는 게 좋습니다."
+          ],
+          "timeline": {
+            "change": "질병관리청이 전국 210개 의료기관에서 집계한 12월 13~19일 노로바이러스 환자는 289명으로 7주 연속 늘었습니다.",
+            "eventDate": "2026-12-19",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "norovirus-watch-20261226",
+            "issueTitle": "노로바이러스 환자 7주 연속 증가…표본병원 289명",
+            "stage": "보도"
+          },
+          "title": "노로바이러스 환자 7주 연속 증가…표본병원 289명",
+          "topicKey": "norovirus-watch-20261226",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "질병관리청이 전국 210개 의료기관에서 집계한 12월 13~19일 노로바이러스 환자는 289명으로 7주 연속 늘었습니다.",
+          "whyItMatters": "44주차 82명과 비교하면 3.5배입니다. 예방을 위해 비누로 30초 이상 손을 씻고 음식을 충분히 익혀 먹는 게 좋습니다."
+        },
+        {
+          "category": "정치",
+          "emphasis": [
+            "미국 발표문에는 해당 내용이 빠졌습니다"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "jfs-call-20261226",
+          "keyFacts": {
+            "detail": "외교부는 양국이 각각 관심사를 강조했다며 정상회담 공동 설명자료 이행에 대한 공감대는 유지된다고 설명했습니다.",
+            "result": "한국 외교부는 한미 외교장관의 24일 통화 결과를 설명하면서 정상회담 공동 설명자료 이행을 논의했다고 밝혔지만 미국 발표문에는 해당 내용이 빠졌습니다."
+          },
+          "publishedAt": "2026-12-26T09:50:43+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122402700001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-26T09:50:43+09:00",
+              "title": "JFS이행 공감대, 한미 이견 없다지만…발표 차에 협의향방 주목 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261226017900504",
+              "verifiedAt": "2026-12-26T21:01:07.176964+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261226017900504",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 97,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "외교부는 양국이 각각 관심사를 강조했다며 정상회담 공동 설명자료 이행에 대한 공감대는 유지된다고 설명했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122402700001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-26T09:50:43+09:00",
+              "title": "JFS이행 공감대, 한미 이견 없다지만…발표 차에 협의향방 주목 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261226017900504",
+              "verifiedAt": "2026-12-26T21:01:07.176964+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "한국 외교부는 한미 외교장관의 24일 통화 결과를 설명하면서 정상회담 공동 설명자료 이행을 논의했다고 밝혔지만 미국 발표문에는 해당 내용이 빠졌습니다.",
+            "외교부는 양국이 각각 관심사를 강조했다며 정상회담 공동 설명자료 이행에 대한 공감대는 유지된다고 설명했습니다."
+          ],
+          "timeline": {
+            "change": "한국 외교부는 한미 외교장관의 24일 통화 결과를 설명하면서 정상회담 공동 설명자료 이행을 논의했다고 밝혔지만 미국 발표문에는 해당 내용이 빠졌습니다.",
+            "eventDate": "2026-12-26",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "jfs-call-20261226",
+            "issueTitle": "한미 외교장관 통화 발표에 정상회담 공동 설명자료 언급 차이",
+            "stage": "보도"
+          },
+          "title": "한미 외교장관 통화 발표에 정상회담 공동 설명자료 언급 차이",
+          "topicKey": "jfs-call-20261226",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "한국 외교부는 한미 외교장관의 24일 통화 결과를 설명하면서 정상회담 공동 설명자료 이행을 논의했다고 밝혔지만 미국 발표문에는 해당 내용이 빠졌습니다.",
+          "whyItMatters": "외교부는 양국이 각각 관심사를 강조했다며 정상회담 공동 설명자료 이행에 대한 공감대는 유지된다고 설명했습니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "37.27%"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "kospi-foreign-share-20261226",
+          "keyFacts": {
+            "detail": "지난 4월 9일 37.19%를 기록한 이후 가장 낮습니다. 이달 들어 외국인 투자자의 매도세가 이어졌습니다.",
+            "result": "한국거래소에 따르면 23일 코스피 시가총액에서 외국인 보유 주식이 차지한 비중은 37.27%였습니다."
+          },
+          "publishedAt": "2026-12-26T07:05:03+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122302660001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-26T07:05:03+09:00",
+              "title": "코스피 외국인 비중 8개월만에 최저…새해 다시 돌아올까 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261225019100008",
+              "verifiedAt": "2026-12-26T21:01:07.307994+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261225019100008",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 96,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "지난 4월 9일 37.19%를 기록한 이후 가장 낮습니다. 이달 들어 외국인 투자자의 매도세가 이어졌습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122302660001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-26T07:05:03+09:00",
+              "title": "코스피 외국인 비중 8개월만에 최저…새해 다시 돌아올까 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261225019100008",
+              "verifiedAt": "2026-12-26T21:01:07.307994+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "한국거래소에 따르면 23일 코스피 시가총액에서 외국인 보유 주식이 차지한 비중은 37.27%였습니다.",
+            "지난 4월 9일 37.19%를 기록한 이후 가장 낮습니다. 이달 들어 외국인 투자자의 매도세가 이어졌습니다."
+          ],
+          "timeline": {
+            "change": "한국거래소에 따르면 23일 코스피 시가총액에서 외국인 보유 주식이 차지한 비중은 37.27%였습니다.",
+            "eventDate": "2026-12-23",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "kospi-foreign-share-20261226",
+            "issueTitle": "코스피 외국인 보유 비중 37.27%…8개월 만에 최저",
+            "stage": "보도"
+          },
+          "title": "코스피 외국인 보유 비중 37.27%…8개월 만에 최저",
+          "topicKey": "kospi-foreign-share-20261226",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "한국거래소에 따르면 23일 코스피 시가총액에서 외국인 보유 주식이 차지한 비중은 37.27%였습니다.",
+          "whyItMatters": "지난 4월 9일 37.19%를 기록한 이후 가장 낮습니다. 이달 들어 외국인 투자자의 매도세가 이어졌습니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "파견검사 모집에는 지원자가 없었던"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "special-staff-20261226",
+          "keyFacts": {
+            "detail": "공소청의 파견검사 모집에는 지원자가 없었던 것으로 전해졌습니다. 특검팀은 현재 파견 인원을 공개하지 않았습니다.",
+            "result": "이임성 특별검사팀에 인력을 보낼 기관들이 지원자를 확보하는 데 어려움을 겪고 있다고 연합뉴스가 보도했습니다."
+          },
+          "publishedAt": "2026-12-26T05:55:01+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122110150001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-26T05:55:01+09:00",
+              "title": "조작기소특검 '구인난' 현실화…지원자 부족·강제차출 잡음 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261225053700004",
+              "verifiedAt": "2026-12-26T21:01:07.394959+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261225053700004",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 95,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "공소청의 파견검사 모집에는 지원자가 없었던 것으로 전해졌습니다. 특검팀은 현재 파견 인원을 공개하지 않았습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122110150001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-26T05:55:01+09:00",
+              "title": "조작기소특검 '구인난' 현실화…지원자 부족·강제차출 잡음 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261225053700004",
+              "verifiedAt": "2026-12-26T21:01:07.394959+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "이임성 특별검사팀에 인력을 보낼 기관들이 지원자를 확보하는 데 어려움을 겪고 있다고 연합뉴스가 보도했습니다.",
+            "공소청의 파견검사 모집에는 지원자가 없었던 것으로 전해졌습니다. 특검팀은 현재 파견 인원을 공개하지 않았습니다."
+          ],
+          "timeline": {
+            "change": "이임성 특별검사팀에 인력을 보낼 기관들이 지원자를 확보하는 데 어려움을 겪고 있다고 연합뉴스가 보도했습니다.",
+            "eventDate": "2026-12-26",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "special-staff-20261226",
+            "issueTitle": "조작기소 의혹 특검, 파견 인력 확보 난항",
+            "stage": "보도"
+          },
+          "title": "조작기소 의혹 특검, 파견 인력 확보 난항",
+          "topicKey": "special-staff-20261226",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "이임성 특별검사팀에 인력을 보낼 기관들이 지원자를 확보하는 데 어려움을 겪고 있다고 연합뉴스가 보도했습니다.",
+          "whyItMatters": "공소청의 파견검사 모집에는 지원자가 없었던 것으로 전해졌습니다. 특검팀은 현재 파견 인원을 공개하지 않았습니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "올해의 약 3.5배"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "japan-pr-20261226",
+          "keyFacts": {
+            "detail": "올해의 약 3.5배 규모로, 내각부 정부홍보실에 237억6천만 엔을 배정했습니다.",
+            "result": "일본 정부가 2027년도 예산안에 홍보 비용으로 약 298억4천만 엔을 반영했습니다."
+          },
+          "publishedAt": "2026-12-26T14:05:45+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/reuters/2026/12/23/PRU20261223165001009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-26T14:05:45+09:00",
+              "title": "日정부, 내년도 홍보예산 올해 3.5배로…동영상 제작 주력 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261226034800073",
+              "verifiedAt": "2026-12-26T21:01:07.422900+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261226034800073",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 94,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "올해의 약 3.5배 규모로, 내각부 정부홍보실에 237억6천만 엔을 배정했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/reuters/2026/12/23/PRU20261223165001009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-26T14:05:45+09:00",
+              "title": "日정부, 내년도 홍보예산 올해 3.5배로…동영상 제작 주력 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261226034800073",
+              "verifiedAt": "2026-12-26T21:01:07.422900+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "일본 정부가 2027년도 예산안에 홍보 비용으로 약 298억4천만 엔을 반영했습니다.",
+            "올해의 약 3.5배 규모로, 내각부 정부홍보실에 237억6천만 엔을 배정했습니다."
+          ],
+          "timeline": {
+            "change": "일본 정부가 2027년도 예산안에 홍보 비용으로 약 298억4천만 엔을 반영했습니다.",
+            "eventDate": "2026-12-25",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Tokyo",
+            "issueId": "japan-pr-20261226",
+            "issueTitle": "일본 정부, 내년 홍보 예산 올해의 3.5배로 편성",
+            "stage": "보도"
+          },
+          "title": "일본 정부, 내년 홍보 예산 올해의 3.5배로 편성",
+          "topicKey": "japan-pr-20261226",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "일본 정부가 2027년도 예산안에 홍보 비용으로 약 298억4천만 엔을 반영했습니다.",
+          "whyItMatters": "올해의 약 3.5배 규모로, 내각부 정부홍보실에 237억6천만 엔을 배정했습니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "헬기 4대"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "gijang-fires-20261226",
+          "keyFacts": {
+            "detail": "소방 당국은 철마면 화재에 헬기 4대를 투입해 약 한 시간 만에 불을 껐습니다.",
+            "result": "부산 기장군 장안읍과 철마면에서 잇따라 농막에 불이 나 철마면에서는 산림 0.06㏊가 탔습니다."
+          },
+          "publishedAt": "2026-12-26T17:21:36+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/etc/inner/KR/2026/12/26/AKR20261226030401051_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-26T17:21:36+09:00",
+              "title": "강풍 속 부산 기장서 농막 화재 잇따라(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261226030401051",
+              "verifiedAt": "2026-12-26T21:01:07.337794+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261226030401051",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 93,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "소방 당국은 철마면 화재에 헬기 4대를 투입해 약 한 시간 만에 불을 껐습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/etc/inner/KR/2026/12/26/AKR20261226030401051_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-26T17:21:36+09:00",
+              "title": "강풍 속 부산 기장서 농막 화재 잇따라(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261226030401051",
+              "verifiedAt": "2026-12-26T21:01:07.337794+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "부산 기장군 장안읍과 철마면에서 잇따라 농막에 불이 나 철마면에서는 산림 0.06㏊가 탔습니다.",
+            "소방 당국은 철마면 화재에 헬기 4대를 투입해 약 한 시간 만에 불을 껐습니다."
+          ],
+          "timeline": {
+            "change": "부산 기장군 장안읍과 철마면에서 잇따라 농막에 불이 나 철마면에서는 산림 0.06㏊가 탔습니다.",
+            "eventDate": "2026-12-26",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "gijang-fires-20261226",
+            "issueTitle": "강풍 속 부산 기장 농막 두 곳 화재…산림까지 번져",
+            "stage": "보도"
+          },
+          "title": "강풍 속 부산 기장 농막 두 곳 화재…산림까지 번져",
+          "topicKey": "gijang-fires-20261226",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "부산 기장군 장안읍과 철마면에서 잇따라 농막에 불이 나 철마면에서는 산림 0.06㏊가 탔습니다.",
+          "whyItMatters": "소방 당국은 철마면 화재에 헬기 4대를 투입해 약 한 시간 만에 불을 껐습니다."
+        }
+      ],
+      "timezone": "Asia/Seoul"
+    },
+    "operationId": "publish-news-2026-12-26-pm",
+    "schemaVersion": 1
+  },
+  "recordedAt": "2026-12-26T21:02:31.217636+09:00",
+  "result": {
+    "id": "2026-12-26-pm",
+    "operationId": "publish-news-2026-12-26-pm",
+    "recordedAt": "2026-12-26T21:02:31.217636+09:00",
+    "sha256": "63ece4541925d5306f19b2b472d6f023cdafe687e062b2fd42359240fa3b5cad",
+    "windowId": "2026-12-26-pm"
+  }
+}
