@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-26",
-  "collectedAt": "2026-12-26T09:48:14.011233+09:00",
-  "windowEnd": "2026-12-26T09:47:38.994013+09:00",
+  "collectedAt": "2026-12-26T00:49:33.442406+00:00",
+  "windowEnd": "2026-12-26T09:49:33.065125+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -6971,65 +6971,12 @@
       "sourceTitlesFetchedAt": "2026-12-25T01:02:15.622725+00:00",
       "collectedAt": "2026-12-25T10:02:15.622743+09:00",
       "firstPublishedAt": "2026-12-25T01:02:15.772017+00:00"
-    },
-    {
-      "id": "aagag-1679737-0",
-      "url": "https://aagag.com/issue/?idx=1679737",
-      "source": "애객",
-      "title": "비키니 대충 입은 처자",
-      "publishedAt": "2026-12-25T09:48:06+09:00",
-      "content": [
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/Kkvoe.mp4",
-          "poster": ""
-        },
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/LCGcN.mp4",
-          "poster": ""
-        }
-      ],
-      "images": [],
-      "videos": [
-        {
-          "src": "https://i.aagag.com/Kkvoe.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        },
-        {
-          "src": "https://i.aagag.com/LCGcN.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        }
-      ],
-      "excerpt": "",
-      "reportedCommentCount": 0,
-      "commentsPartial": false,
-      "kCount": 0,
-      "commentCount": 0,
-      "laughingComments": 0,
-      "score": 0,
-      "kPerComment": 0.0,
-      "portalLinks": [],
-      "comments": [],
-      "commentsFetchedAt": "2026-12-25T09:49:13.883433+09:00",
-      "sourceTitles": [
-        "ㅇㅎ 웃대인 여자친구",
-        "비키니 대충 입은 처자",
-        "약후) 이쁘장한 인플루언서"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 3,
-      "sourceTitlesFetchedAt": "2026-12-25T00:49:28.567210+00:00",
-      "collectedAt": "2026-12-25T09:49:28.567228+09:00",
-      "firstPublishedAt": "2026-12-25T00:49:28.696206+00:00"
     }
   ],
   "partialCommentPosts": 7,
-  "candidateCount": 283,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
@@ -7050,8 +6997,7 @@
     "refreshCachedComments": false,
     "collectOnce": true,
     "collectionMinAgeHours": 0,
-    "collectionMaxAgeHours": 24,
-    "useIssueApi": true
+    "collectionMaxAgeHours": 24
   },
   "mode": "snapshot",
   "comicPosts": [
