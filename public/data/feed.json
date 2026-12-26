@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-27",
-  "collectedAt": "2026-12-27T08:46:05.703578+09:00",
-  "windowEnd": "2026-12-27T08:45:33.889953+09:00",
+  "collectedAt": "2026-12-26T23:47:25.375587+00:00",
+  "windowEnd": "2026-12-27T08:47:24.840593+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -4924,56 +4924,12 @@
       "sourceTitlesFetchedAt": "2026-12-26T00:20:11.001857+00:00",
       "collectedAt": "2026-12-26T09:20:11.001875+09:00",
       "firstPublishedAt": "2026-12-26T00:20:11.153374+00:00"
-    },
-    {
-      "id": "aagag-1679955-0",
-      "url": "https://aagag.com/issue/?idx=1679955",
-      "source": "애객",
-      "title": "타이완 누나 산타 루돌프 가슴",
-      "publishedAt": "2026-12-26T08:46:10+09:00",
-      "content": [
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/LCXFq.mp4",
-          "poster": ""
-        }
-      ],
-      "images": [],
-      "videos": [
-        {
-          "src": "https://i.aagag.com/LCXFq.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        }
-      ],
-      "excerpt": "",
-      "reportedCommentCount": 0,
-      "commentsPartial": false,
-      "kCount": 0,
-      "commentCount": 0,
-      "laughingComments": 0,
-      "score": 0,
-      "kPerComment": 0.0,
-      "portalLinks": [],
-      "comments": [],
-      "commentsFetchedAt": "2026-12-26T08:46:33.339162+09:00",
-      "sourceTitles": [
-        "ㅎㅂ 대만 누나의 산타 루돌프",
-        "ㅎㅂ] 타이완 눈나 산타 루돌프 코스프레",
-        "타이완 루돌프눈나",
-        "타이완 누나 산타 루돌프 가슴"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 4,
-      "sourceTitlesFetchedAt": "2026-12-25T23:46:43.819616+00:00",
-      "collectedAt": "2026-12-26T08:46:43.819633+09:00",
-      "firstPublishedAt": "2026-12-25T23:46:44.054543+00:00"
     }
   ],
   "partialCommentPosts": 1,
-  "candidateCount": 282,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
@@ -4994,8 +4950,7 @@
     "refreshCachedComments": false,
     "collectOnce": true,
     "collectionMinAgeHours": 0,
-    "collectionMaxAgeHours": 24,
-    "useIssueApi": true
+    "collectionMaxAgeHours": 24
   },
   "mode": "snapshot",
   "comicPosts": [
