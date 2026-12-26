@@ -1,0 +1,496 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-26",
+  "itemCount": 15,
+  "capturedAt": "2026-12-26T09:04:22.192131+09:00",
+  "recommendations": [
+    {
+      "repo": "actualbudget/actual",
+      "title": "개인 가계부와 예산 관리",
+      "reason": "수입과 지출을 기록하고 기기 사이에서 가계부를 동기화할 수 있어요. · 누적 별 31,054개",
+      "imageUrl": "https://avatars.githubusercontent.com/u/37879538?v=4"
+    },
+    {
+      "repo": "dbeaver/dbeaver",
+      "title": "데이터베이스를 표로 살펴보기",
+      "reason": "여러 종류의 데이터베이스를 연결해 표를 편집하고 데이터를 내보낼 수 있어요. · 누적 별 52,815개",
+      "imageUrl": "https://avatars.githubusercontent.com/u/34743864?v=4"
+    },
+    {
+      "repo": "gitbutlerapp/gitbutler",
+      "title": "코드 변경 내역 관리하기",
+      "reason": "프로젝트의 여러 작업을 나눠 관리하고 AI가 고친 코드도 검토할 수 있어요. · 누적 별 22,151개",
+      "imageUrl": "https://avatars.githubusercontent.com/u/123460877?v=4"
+    }
+  ],
+  "publishedAt": "2026-12-26T09:05:32.315969+09:00",
+  "rankingUrl": "https://github.com/trending?since=daily",
+  "intro": "GitHub가 공개한 일간 트렌딩 전체 목록입니다.",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "Thysrael/Horizon",
+      "title": "관심 뉴스를 매일 모아 읽기",
+      "summary": "여러 뉴스와 커뮤니티에서 글을 모으고 중복을 걸러 AI가 일간 요약을 만들어 줍니다.",
+      "explanation": [
+        "여러 뉴스와 커뮤니티에서 글을 모으고 중복을 걸러 AI가 일간 요약을 만들어 줍니다."
+      ],
+      "useCase": "관심 분야의 새 글을 매일 한 번에 훑어볼 수 있습니다.",
+      "requirements": "뉴스 출처와 AI 모델을 설정해야 합니다. 공식 기본 요약 언어는 영어와 중국어입니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/Thysrael/Horizon/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "중복을 걸러"
+      ],
+      "url": "https://github.com/Thysrael/Horizon",
+      "starsToday": 950,
+      "starsTotal": 18015,
+      "forks": 2558,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-26/01.png",
+        "alt": "Thysrael/Horizon 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/Thysrael/Horizon/main/docs/assets/overview_en.png"
+      }
+    },
+    {
+      "rank": 2,
+      "repo": "ccch1mneyyy/dsh-Go",
+      "title": "휴대전화에서 코딩 AI 관리하기",
+      "summary": "휴대전화와 컴퓨터의 코딩 AI를 한 화면에 모아 작업을 나누고 진행 상황을 확인할 수 있습니다.",
+      "explanation": [
+        "휴대전화와 컴퓨터의 코딩 AI를 한 화면에 모아 작업을 나누고 진행 상황을 확인할 수 있습니다."
+      ],
+      "useCase": "컴퓨터 두 대에서 진행 중인 코드 수정을 휴대전화로 확인할 수 있습니다.",
+      "requirements": "사용할 AI 서비스나 원격 컴퓨터를 연결해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-Go/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "작업을 나누고 진행 상황을 확인"
+      ],
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "starsToday": 2375,
+      "starsTotal": 77593,
+      "forks": 3221,
+      "language": "Dart",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-26/02.png",
+        "alt": "ccch1mneyyy/dsh-Go 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-Go/main/docs/assets/hero-en-light.webp"
+      }
+    },
+    {
+      "rank": 3,
+      "repo": "google-gemini/demolab",
+      "title": "AI로 웹 시연 화면 만들기",
+      "summary": "Gemini 팀이 앱이나 움직이는 웹 화면을 만들 때 코딩 AI에 주는 디자인 지침을 모았습니다.",
+      "explanation": [
+        "Gemini 팀이 앱이나 움직이는 웹 화면을 만들 때 코딩 AI에 주는 디자인 지침을 모았습니다."
+      ],
+      "useCase": "제품 기능을 직접 눌러 볼 수 있는 소개 페이지를 만들 때 참고할 수 있습니다.",
+      "requirements": "작업 지침을 읽을 수 있는 코딩 AI가 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/google-gemini/demolab/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "움직이는 웹 화면"
+      ],
+      "url": "https://github.com/google-gemini/demolab",
+      "starsToday": 870,
+      "starsTotal": 10175,
+      "forks": 637,
+      "language": "JavaScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-26/03.png",
+        "alt": "google-gemini/demolab 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://opengraph.githubassets.com/139acde3db2bf056d882114df91a9ed970ae3d157f0c23c36bb47c74f360e9b9/google-gemini/demolab"
+      }
+    },
+    {
+      "rank": 4,
+      "repo": "alibaba/open-code-review",
+      "title": "AI로 코드 변경 검토하기",
+      "summary": "프로젝트의 코드 변경 내용을 AI가 읽고 검토할 부분을 정리해 주는 개발 도구입니다.",
+      "explanation": [
+        "변경 사항을 검토하는 작업을 지원합니다."
+      ],
+      "useCase": "새 코드를 합치기 전에 검토할 사항을 찾는 데 쓸 수 있습니다.",
+      "requirements": "프로젝트에 연결하고 사용할 AI 모델을 설정해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/alibaba/open-code-review/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "검토할 부분을 정리"
+      ],
+      "url": "https://github.com/alibaba/open-code-review",
+      "starsToday": 469,
+      "starsTotal": 61264,
+      "forks": 4735,
+      "language": "Go",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-26/04.png",
+        "alt": "alibaba/open-code-review 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://repository-images.githubusercontent.com/1241960226/27bf01cb-17df-44d5-9b7b-bcf17c970c6d"
+      }
+    },
+    {
+      "rank": 5,
+      "repo": "mlflow/mlflow",
+      "title": "AI 개발 실험 기록하기",
+      "summary": "AI 모델이나 앱을 시험할 때 응답, 평가 결과, 설정을 기록하고 비교할 수 있습니다.",
+      "explanation": [
+        "AI 모델이나 앱을 시험할 때 응답, 평가 결과, 설정을 기록하고 비교할 수 있습니다."
+      ],
+      "useCase": "AI 모델의 여러 실험 결과를 비교할 때 쓸 수 있습니다.",
+      "requirements": "설치와 모델 연결 설정이 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/mlflow/mlflow/master/README.md"
+        }
+      ],
+      "emphasis": [
+        "평가 결과, 설정"
+      ],
+      "url": "https://github.com/mlflow/mlflow",
+      "starsToday": 69,
+      "starsTotal": 30303,
+      "forks": 6845,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-26/05.png",
+        "alt": "mlflow/mlflow 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://repository-images.githubusercontent.com/136202695/beb114fb-3a2d-42bc-b7e0-cc7825d5be22"
+      }
+    },
+    {
+      "rank": 6,
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "title": "AI에 웹 디자인 기준 알려주기",
+      "summary": "앱의 용도에 맞춰 색상, 글꼴, 화면 구성 등을 고르도록 코딩 AI에 디자인 지침을 더합니다.",
+      "explanation": [
+        "디자인 방식과 화면 구성의 예제를 제공합니다."
+      ],
+      "useCase": "새 사이트의 공통 색상과 글꼴을 정할 때 참고할 수 있습니다.",
+      "requirements": "지원 코딩 AI에 지침을 추가해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "색상, 글꼴, 화면 구성"
+      ],
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "starsToday": 1962,
+      "starsTotal": 171737,
+      "forks": 17865,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-26/06.png",
+        "alt": "nextlevelbuilder/ui-ux-pro-max-skill 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://repository-images.githubusercontent.com/1106996539/d7c84c2d-e797-405f-a868-87fb194e8432"
+      }
+    },
+    {
+      "rank": 7,
+      "repo": "kalil0321/reverse-api-engineer",
+      "title": "웹사이트 데이터 연결 분석하기",
+      "summary": "웹사이트에서 데이터를 주고받는 방식을 분석하고 허가된 서비스와 연결할 코드를 만드는 개발 도구입니다.",
+      "explanation": [
+        "웹사이트의 데이터 연결 구조를 개발자가 분석하는 도구입니다."
+      ],
+      "useCase": "자신이 관리하는 웹 서비스의 데이터 연결을 조사할 때 참고할 수 있습니다.",
+      "requirements": "Python 3.11 이상이 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "데이터를 주고받는 방식"
+      ],
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "starsToday": 1504,
+      "starsTotal": 11492,
+      "forks": 1067,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-26/07.png",
+        "alt": "kalil0321/reverse-api-engineer 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/assets/reverse-api-banner.png"
+      }
+    },
+    {
+      "rank": 8,
+      "repo": "Gamer92000/echo-dot-assist",
+      "title": "에코 스피커로 집안 기기 제어하기",
+      "summary": "구형 아마존 에코를 Home Assistant에 연결해 음성으로 집안 기기를 제어하는 프로젝트입니다.",
+      "explanation": [
+        "구형 아마존 에코를 Home Assistant에 연결해 음성으로 집안 기기를 제어하는 프로젝트입니다."
+      ],
+      "useCase": "기존 스피커를 스마트 조명의 음성 제어에 쓰는 사례를 볼 수 있습니다.",
+      "requirements": "호환 기종과 Home Assistant가 필요합니다. 설치 중 기기가 작동을 멈출 위험이 있습니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/Gamer92000/echo-dot-assist/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "음성으로 집안 기기를 제어"
+      ],
+      "url": "https://github.com/Gamer92000/echo-dot-assist",
+      "starsToday": 281,
+      "starsTotal": 3755,
+      "forks": 342,
+      "language": "C",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-26/08.png",
+        "alt": "Gamer92000/echo-dot-assist 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://opengraph.githubassets.com/45cdce441913840fb7c2beb262344346a7c3fc2b5db3d077901315ec870b128a/Gamer92000/echo-dot-assist"
+      }
+    },
+    {
+      "rank": 9,
+      "repo": "ccch1mneyyy/dsh-TUI",
+      "title": "터미널에서 AI 코드 수정 보기",
+      "summary": "명령을 입력하는 터미널에서 AI의 작업 진행 상황과 코드가 바뀐 부분을 나란히 보여 줍니다.",
+      "explanation": [
+        "명령을 입력하는 터미널에서 AI의 작업 진행 상황과 코드가 바뀐 부분을 나란히 보여 줍니다."
+      ],
+      "useCase": "AI가 어느 파일을 어떻게 고쳤는지 살펴볼 수 있습니다.",
+      "requirements": "지원하는 코딩 AI를 연결해야 합니다. 윈도우 기본 설정은 실행 권한이 넓어 권한 확인이 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-TUI/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "코드가 바뀐 부분"
+      ],
+      "url": "https://github.com/ccch1mneyyy/dsh-TUI",
+      "starsToday": 83,
+      "starsTotal": 9657,
+      "forks": 466,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-26/09.png",
+        "alt": "ccch1mneyyy/dsh-TUI 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-TUI/main/docs/assets/readme/hero-en-light.webp"
+      }
+    },
+    {
+      "rank": 10,
+      "repo": "pydantic/monty",
+      "title": "AI가 쓴 파이썬 코드 실행하기",
+      "summary": "AI가 작성한 파이썬 코드를 별도 공간에서 실행하고 앱이 허용한 기능만 연결할 수 있습니다.",
+      "explanation": [
+        "AI가 작성한 파이썬 코드를 별도 공간에서 실행하고 앱이 허용한 기능만 연결할 수 있습니다."
+      ],
+      "useCase": "AI가 만든 계산식을 앱 안에서 실행할 때 쓸 수 있습니다.",
+      "requirements": "지원하는 파이썬 문법에 제한이 있습니다. 직접 설치하거나 호스팅 서비스를 이용합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/pydantic/monty/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "별도 공간에서 실행"
+      ],
+      "url": "https://github.com/pydantic/monty",
+      "starsToday": 294,
+      "starsTotal": 10203,
+      "forks": 604,
+      "language": "Rust",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-26/10.png",
+        "alt": "pydantic/monty 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://opengraph.githubassets.com/629abebdbca26fe14269fe76dae117bcdefb439a42d3ec376ff809ff68605b73/pydantic/monty"
+      }
+    },
+    {
+      "rank": 11,
+      "repo": "armanlife/arman-vpn-client",
+      "title": "파이어폭스 계정으로 VPN 연결하기",
+      "summary": "휴대전화나 컴퓨터의 인터넷 통신을 모질라 서버를 거쳐 보내는 비공식 VPN 앱입니다.",
+      "explanation": [
+        "휴대전화나 컴퓨터의 인터넷 통신을 모질라 서버를 거쳐 보내는 비공식 VPN 앱입니다."
+      ],
+      "useCase": "여러 운영체제에서 VPN 연결 상태를 확인할 수 있습니다.",
+      "requirements": "모질라 계정이 필요합니다. 개발자가 안내한 무료 한도는 계정당 월 50GB이며 실제 한도는 모질라 정책에 따릅니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/armanlife/arman-vpn-client/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "모질라 서버를 거쳐"
+      ],
+      "url": "https://github.com/armanlife/arman-vpn-client",
+      "starsToday": 340,
+      "starsTotal": 2472,
+      "forks": 156,
+      "language": "Go",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-26/11.png",
+        "alt": "armanlife/arman-vpn-client 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/armanlife/arman-vpn-client/main/docs/images/logo.png"
+      }
+    },
+    {
+      "rank": 12,
+      "repo": "thesysdev/openui",
+      "title": "AI 답변을 표와 차트로 보여 주기",
+      "summary": "개발자가 AI의 답변을 앱 안에서 표, 차트, 입력 양식 등으로 보여 줄 수 있게 해 줍니다.",
+      "explanation": [
+        "개발자가 AI의 답변을 앱 안에서 표, 차트, 입력 양식 등으로 보여 줄 수 있게 해 줍니다."
+      ],
+      "useCase": "월별 판매량을 물으면 앱이 차트로 보여 주도록 만들 수 있습니다.",
+      "requirements": "앱에 화면 요소와 AI 모델을 연결하는 개발 작업이 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/thesysdev/openui/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "표, 차트, 입력 양식"
+      ],
+      "url": "https://github.com/thesysdev/openui",
+      "starsToday": 354,
+      "starsTotal": 25984,
+      "forks": 1704,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-26/12.png",
+        "alt": "thesysdev/openui 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/thesysdev/openui/main/assets/banner.png"
+      }
+    },
+    {
+      "rank": 13,
+      "repo": "BerriAI/litellm",
+      "title": "여러 AI를 같은 방식으로 연결하기",
+      "summary": "개발자가 여러 회사의 AI에 같은 형식으로 요청을 보내고 사용량을 관리할 수 있게 해 줍니다.",
+      "explanation": [
+        "개발자가 여러 회사의 AI에 같은 형식으로 요청을 보내고 사용량을 관리할 수 있게 해 줍니다."
+      ],
+      "useCase": "하나의 앱에서 여러 AI 모델을 선택할 수 있게 만들 때 씁니다.",
+      "requirements": "모델 연결 설정이 필요합니다. 제공사에 따라 이용료가 발생합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "같은 형식으로 요청"
+      ],
+      "url": "https://github.com/BerriAI/litellm",
+      "starsToday": 271,
+      "starsTotal": 66046,
+      "forks": 14421,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-26/13.png",
+        "alt": "BerriAI/litellm 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://github.com/user-attachments/assets/c5ee0412-6fb5-4fb6-ab5b-bafae4209ca6"
+      }
+    },
+    {
+      "rank": 14,
+      "repo": "0x0funky/agent-sprite-forge",
+      "title": "게임 캐릭터 동작 그림 만들기",
+      "summary": "캐릭터 그림 한 장을 바탕으로 걷기나 공격 같은 동작을 연속 그림으로 만드는 코딩 AI용 지침입니다.",
+      "explanation": [
+        "캐릭터 그림 한 장을 바탕으로 걷기나 공격 같은 동작을 연속 그림으로 만드는 코딩 AI용 지침입니다."
+      ],
+      "useCase": "게임에 넣을 캐릭터의 걷기 동작을 여러 프레임으로 준비할 때 쓸 수 있습니다.",
+      "requirements": "지원하는 코딩 AI와 이미지 생성 도구가 필요합니다. 제작 방식에 따라 영상 생성 비용이 들 수 있습니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "동작을 연속 그림으로"
+      ],
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "starsToday": 142,
+      "starsTotal": 7396,
+      "forks": 729,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-26/14.png",
+        "alt": "0x0funky/agent-sprite-forge 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/main/src/banner.png"
+      }
+    },
+    {
+      "rank": 15,
+      "repo": "pingdotgg/t3code",
+      "title": "휴대전화로 코딩 작업 승인하기",
+      "summary": "컴퓨터에서 여러 코딩 AI에 작업을 맡기고 휴대전화에서 다음 단계의 실행을 승인할 수 있습니다.",
+      "explanation": [
+        "컴퓨터에서 여러 코딩 AI에 작업을 맡기고 휴대전화에서 다음 단계의 실행을 승인할 수 있습니다."
+      ],
+      "useCase": "자리에서 일어난 뒤에도 진행 중인 개발 작업을 확인할 수 있습니다.",
+      "requirements": "컴퓨터에 사용할 코딩 AI를 설정하고 휴대전화와 연결해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/pingdotgg/t3code/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "다음 단계의 실행을 승인"
+      ],
+      "url": "https://github.com/pingdotgg/t3code",
+      "starsToday": 1281,
+      "starsTotal": 112231,
+      "forks": 18494,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-26/15.png",
+        "alt": "pingdotgg/t3code 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://opengraph.githubassets.com/b00026c22f9f22ed4d9c007ed6f5b621ab5ad9e9bba5cb21ac7ea9634058a2de/pingdotgg/t3code"
+      }
+    }
+  ]
+}
