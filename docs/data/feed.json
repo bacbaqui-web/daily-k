@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-27",
-  "collectedAt": "2026-12-27T04:56:47.966739+09:00",
-  "windowEnd": "2026-12-27T04:54:22.630909+09:00",
+  "collectedAt": "2026-12-26T19:58:06.330310+00:00",
+  "windowEnd": "2026-12-27T04:58:06.003122+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -4512,56 +4512,6 @@
       "firstPublishedAt": "2026-12-26T09:43:58.563045+00:00"
     },
     {
-      "id": "aagag-1679922-0",
-      "url": "https://aagag.com/issue/?idx=1679922",
-      "source": "애객",
-      "title": "ㅇㅎ) 엄마가 젊었을 때 입던 셔츠 물려받은 딸",
-      "publishedAt": "2026-12-26T04:51:58+09:00",
-      "content": [
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/KtCKQ.webp",
-          "alt": ""
-        },
-        {
-          "type": "text",
-          "text": "와.."
-        }
-      ],
-      "images": [
-        "https://i.aagag.com/o/KtCKQ.webp"
-      ],
-      "videos": [],
-      "excerpt": "와..",
-      "reportedCommentCount": 1,
-      "commentsPartial": false,
-      "kCount": 0,
-      "commentCount": 1,
-      "laughingComments": 0,
-      "score": 0,
-      "kPerComment": 0.0,
-      "portalLinks": [],
-      "comments": [
-        {
-          "id": "9157175",
-          "text": "띠용 OoO"
-        }
-      ],
-      "commentsFetchedAt": "2026-12-26T04:57:33.050430+09:00",
-      "sourceTitles": [
-        "엄마가 젊었을 때 입던 셔츠 물려받은 딸",
-        "ㅇㅎ) 엄마가 젊었을 때 입던 셔츠 물려받은 딸",
-        "ㅇㅎ) 엄마가 젊었을 때 입던 셔츠 물려받은 딸",
-        "ㅇㅎ) 엄마가 젊었을 때 입던 셔츠 물려받은 딸",
-        "엄마가 젊었을때 입던 셔츠 물려받은 딸.jpg"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 5,
-      "sourceTitlesFetchedAt": "2026-12-25T19:57:38.315670+00:00",
-      "collectedAt": "2026-12-26T04:57:38.315688+09:00",
-      "firstPublishedAt": "2026-12-25T19:57:38.430912+00:00"
-    },
-    {
       "id": "aagag-1680143-0",
       "url": "https://aagag.com/issue/?idx=1680143",
       "source": "애객",
@@ -5236,9 +5186,9 @@
     }
   ],
   "partialCommentPosts": 1,
-  "candidateCount": 273,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
@@ -5259,8 +5209,7 @@
     "refreshCachedComments": false,
     "collectOnce": true,
     "collectionMinAgeHours": 0,
-    "collectionMaxAgeHours": 24,
-    "useIssueApi": true
+    "collectionMaxAgeHours": 24
   },
   "mode": "snapshot",
   "comicPosts": [
