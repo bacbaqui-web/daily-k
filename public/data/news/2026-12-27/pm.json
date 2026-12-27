@@ -1,0 +1,590 @@
+{
+  "cutoffAt": "2026-12-27T21:00:00+09:00",
+  "date": "2026-12-27",
+  "edition": "pm",
+  "events": [],
+  "finalizedAt": "2026-12-27T21:06:45.144213+09:00",
+  "generatedAt": "2026-12-27T21:05:52.265851+09:00",
+  "generationMode": "codex-cli",
+  "id": "2026-12-27-pm",
+  "intro": "12월 27일 저녁 주요 뉴스입니다.",
+  "keywords": [
+    "대설주의보",
+    "기준금리",
+    "HBM",
+    "서해선",
+    "교복행진"
+  ],
+  "overview": [
+    "서울 서남권에 대설주의보가 내려졌습니다. 한국은행은 내년 기준금리를 결정할 때 가계부채와 수도권 주택시장을 함께 살피겠다고 밝혔습니다.",
+    "SK하이닉스가 7세대 고대역폭 메모리 양산을 발표했습니다. 정부는 홍성에서 용산까지 41분 만에 갈 수 있도록 서해선과 경부고속선을 연결할 계획입니다."
+  ],
+  "recordId": "2026-12-27-pm",
+  "scheduledFor": "2026-12-27T21:00:00+09:00",
+  "schemaVersion": 1,
+  "stories": [
+    {
+      "category": "사회",
+      "emphasis": [
+        "서울 서남권 7개 구"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "4afbfb997a9c8d3270f57adfa60cf206abfecd0bf3cbbc7c0f7a655851914a5c",
+      "followUp": {
+        "delta": "기상청이 오후 5시 서울 서남권 7개 구에 대설주의보를 내렸습니다.",
+        "editionId": "2026-12-27-am",
+        "storyId": "snow-reports-20261227"
+      },
+      "id": "seoul-snow-warning-20261227",
+      "keyFacts": {
+        "detail": "강서·관악·양천·구로·동작·영등포·금천구가 대상입니다. 밤사이 쌓인 눈이 얼 수 있어 출근길에 주의가 필요합니다.",
+        "result": "기상청이 오후 5시 서울 서남권 7개 구에 대설주의보를 내렸습니다."
+      },
+      "publishedAt": "2026-12-27T17:02:24+09:00",
+      "relatedArticles": [
+        {
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-27T17:02:24+09:00",
+          "title": "강서구 등 서울 서남권에 대설주의보 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261227048100527",
+          "verifiedAt": "2026-12-27T21:05:50.978428+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261227048100527",
+      "score": 95.5,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 100,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "강서·관악·양천·구로·동작·영등포·금천구가 대상입니다. 밤사이 쌓인 눈이 얼 수 있어 출근길에 주의가 필요합니다.",
+      "sources": [
+        {
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-27T17:02:24+09:00",
+          "title": "강서구 등 서울 서남권에 대설주의보 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261227048100527",
+          "verifiedAt": "2026-12-27T21:05:50.978428+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "기상청이 오후 5시 서울 서남권 7개 구에 대설주의보를 내렸습니다.",
+        "강서·관악·양천·구로·동작·영등포·금천구가 대상입니다. 밤사이 쌓인 눈이 얼 수 있어 출근길에 주의가 필요합니다."
+      ],
+      "timeline": {
+        "change": "기상청이 오후 5시 서울 서남권 7개 구에 대설주의보를 내렸습니다.",
+        "eventDate": "2026-12-27",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "christmas-snow-20261225",
+        "issueTitle": "성탄절 오후부터 눈…전라 서해안·제주 산지 최대 30㎝ 이상 예보",
+        "stage": "보도"
+      },
+      "title": "서울 서남권 7개 구에 대설주의보…월요일 출근길 빙판 주의",
+      "topicKey": "christmas-snow-20261225",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "기상청이 오후 5시 서울 서남권 7개 구에 대설주의보를 내렸습니다.",
+      "whyItMatters": "강서·관악·양천·구로·동작·영등포·금천구가 대상입니다. 밤사이 쌓인 눈이 얼 수 있어 출근길에 주의가 필요합니다."
+    },
+    {
+      "category": "경제",
+      "emphasis": [
+        "수도권 주택시장과 가계부채"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "b79a17b140076c7ebf6bcc07b3a3675165bddf3a01b3052a3a83b672a71b11b1",
+      "followUp": {
+        "delta": "한국은행은 내년 물가상승률이 상당 기간 목표치를 웃돌 것으로 내다봤습니다.",
+        "editionId": "2026-12-15-pm",
+        "storyId": "bok-inflation-outlook-20261215"
+      },
+      "id": "bok-policy-20261227",
+      "keyFacts": {
+        "detail": "한은은 내년 통화신용정책 운영방향에서 물가와 성장세뿐 아니라 수도권 주택시장과 가계부채도 함께 고려해 기준금리를 정하겠다고 밝혔습니다.",
+        "result": "한국은행은 내년 물가상승률이 상당 기간 목표치를 웃돌 것으로 내다봤습니다."
+      },
+      "publishedAt": "2026-12-27T12:00:01+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img2.yna.co.kr/photo/cms/2025/06/13/21/PCM20250613000021990_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-27T12:00:01+09:00",
+          "title": "한은 \"내년 물가·성장·금융안정 종합 고려해 기준금리 결정\" | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261226048700002",
+          "verifiedAt": "2026-12-27T21:05:52.200874+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261226048700002",
+      "score": 95.15,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 99,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "한은은 내년 통화신용정책 운영방향에서 물가와 성장세뿐 아니라 수도권 주택시장과 가계부채도 함께 고려해 기준금리를 정하겠다고 밝혔습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img2.yna.co.kr/photo/cms/2025/06/13/21/PCM20250613000021990_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-27T12:00:01+09:00",
+          "title": "한은 \"내년 물가·성장·금융안정 종합 고려해 기준금리 결정\" | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261226048700002",
+          "verifiedAt": "2026-12-27T21:05:52.200874+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "한국은행은 내년 물가상승률이 상당 기간 목표치를 웃돌 것으로 내다봤습니다.",
+        "한은은 내년 통화신용정책 운영방향에서 물가와 성장세뿐 아니라 수도권 주택시장과 가계부채도 함께 고려해 기준금리를 정하겠다고 밝혔습니다."
+      ],
+      "timeline": {
+        "change": "한국은행은 내년 물가상승률이 상당 기간 목표치를 웃돌 것으로 내다봤습니다.",
+        "eventDate": "2026-12-27",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "bok-inflation-outlook-20261215",
+        "issueTitle": "한은, 물가 상승률 상당 기간 목표 2% 웃돌 전망",
+        "stage": "보도"
+      },
+      "title": "한은, 내년 기준금리 결정 때 수도권 집값·가계부채도 살핀다",
+      "topicKey": "bok-inflation-outlook-20261215",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "한국은행은 내년 물가상승률이 상당 기간 목표치를 웃돌 것으로 내다봤습니다.",
+      "whyItMatters": "한은은 내년 통화신용정책 운영방향에서 물가와 성장세뿐 아니라 수도권 주택시장과 가계부채도 함께 고려해 기준금리를 정하겠다고 밝혔습니다."
+    },
+    {
+      "category": "경제",
+      "emphasis": [
+        "HBM4E 8단 제품"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "0df3a8864c08ad284276ecffc43a1616c30681bd3026302d581a4cb0e09f59ab",
+      "id": "hbm4e-production-20261227",
+      "keyFacts": {
+        "detail": "AI 반도체 고객도 다양해지고 있습니다. 시장조사업체 옴디아는 세계 HBM 수요에서 엔비디아가 차지하는 비중이 올해 57%에서 내년 43%로 낮아질 것으로 예상했습니다.",
+        "result": "SK하이닉스가 7세대 고대역폭 메모리 HBM4E 8단 제품 개발을 마치고 양산을 시작한다고 밝혔습니다."
+      },
+      "publishedAt": "2026-12-27T10:39:24+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img0.yna.co.kr/photo/cms/2026/10/29/28/PCM20261029000028990_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-27T10:39:24+09:00",
+          "title": "내년 HBM '엔비디아 과반' 깨져…삼전닉스 7세대 경쟁 본격화(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261226042751003",
+          "verifiedAt": "2026-12-27T21:05:52.201690+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261226042751003",
+      "score": 91.8,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 98,
+        "interest": 85,
+        "recency": 85,
+        "reliability": 95
+      },
+      "scoreReason": "AI 반도체 고객도 다양해지고 있습니다. 시장조사업체 옴디아는 세계 HBM 수요에서 엔비디아가 차지하는 비중이 올해 57%에서 내년 43%로 낮아질 것으로 예상했습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img0.yna.co.kr/photo/cms/2026/10/29/28/PCM20261029000028990_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-27T10:39:24+09:00",
+          "title": "내년 HBM '엔비디아 과반' 깨져…삼전닉스 7세대 경쟁 본격화(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261226042751003",
+          "verifiedAt": "2026-12-27T21:05:52.201690+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "SK하이닉스가 7세대 고대역폭 메모리 HBM4E 8단 제품 개발을 마치고 양산을 시작한다고 밝혔습니다.",
+        "AI 반도체 고객도 다양해지고 있습니다. 시장조사업체 옴디아는 세계 HBM 수요에서 엔비디아가 차지하는 비중이 올해 57%에서 내년 43%로 낮아질 것으로 예상했습니다."
+      ],
+      "timeline": {
+        "change": "SK하이닉스가 7세대 고대역폭 메모리 HBM4E 8단 제품 개발을 마치고 양산을 시작한다고 밝혔습니다.",
+        "eventDate": "2026-12-27",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "hbm4e-production-20261227",
+        "issueTitle": "SK하이닉스, 7세대 HBM 8단 제품 양산 시작 발표",
+        "stage": "보도"
+      },
+      "title": "SK하이닉스, 7세대 HBM 8단 제품 양산 시작 발표",
+      "topicKey": "hbm4e-production-20261227",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "SK하이닉스가 7세대 고대역폭 메모리 HBM4E 8단 제품 개발을 마치고 양산을 시작한다고 밝혔습니다.",
+      "whyItMatters": "AI 반도체 고객도 다양해지고 있습니다. 시장조사업체 옴디아는 세계 HBM 수요에서 엔비디아가 차지하는 비중이 올해 57%에서 내년 43%로 낮아질 것으로 예상했습니다."
+    },
+    {
+      "category": "경제",
+      "emphasis": [
+        "약 2시간에서 41분"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "16f631d97f162b3b3de0c4b416cf2fcd3f559a3d452ba2dff0ea3b697cdd30a2",
+      "id": "seohae-rail-20261227",
+      "keyFacts": {
+        "detail": "총사업비는 6,794억 원입니다. 2035년 목표대로 개통하면 홍성에서 용산까지 열차 이동 시간이 약 2시간에서 41분으로 줄어듭니다.",
+        "result": "국토교통부는 경기 평택과 화성을 잇는 6.3㎞ 철도 연결선 기본계획을 28일 고시한다고 밝혔습니다."
+      },
+      "publishedAt": "2026-12-27T11:00:01+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img9.yna.co.kr/photo/cms/2026/04/09/27/PCM20260409000027063_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-27T11:00:01+09:00",
+          "title": "서울∼홍성 철도로 2시간→41분…2035년 서해선∼경부선 잇는다 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261225025900003",
+          "verifiedAt": "2026-12-27T21:05:52.199506+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261225025900003",
+      "score": 91.45,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 97,
+        "interest": 85,
+        "recency": 85,
+        "reliability": 95
+      },
+      "scoreReason": "총사업비는 6,794억 원입니다. 2035년 목표대로 개통하면 홍성에서 용산까지 열차 이동 시간이 약 2시간에서 41분으로 줄어듭니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img9.yna.co.kr/photo/cms/2026/04/09/27/PCM20260409000027063_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-27T11:00:01+09:00",
+          "title": "서울∼홍성 철도로 2시간→41분…2035년 서해선∼경부선 잇는다 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261225025900003",
+          "verifiedAt": "2026-12-27T21:05:52.199506+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "국토교통부는 경기 평택과 화성을 잇는 6.3㎞ 철도 연결선 기본계획을 28일 고시한다고 밝혔습니다.",
+        "총사업비는 6,794억 원입니다. 2035년 목표대로 개통하면 홍성에서 용산까지 열차 이동 시간이 약 2시간에서 41분으로 줄어듭니다."
+      ],
+      "timeline": {
+        "change": "국토교통부는 경기 평택과 화성을 잇는 6.3㎞ 철도 연결선 기본계획을 28일 고시한다고 밝혔습니다.",
+        "eventDate": "2026-12-27",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "seohae-rail-20261227",
+        "issueTitle": "서해선과 경부고속선 연결 추진…홍성~용산 41분 목표",
+        "stage": "보도"
+      },
+      "title": "서해선과 경부고속선 연결 추진…홍성~용산 41분 목표",
+      "topicKey": "seohae-rail-20261227",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "국토교통부는 경기 평택과 화성을 잇는 6.3㎞ 철도 연결선 기본계획을 28일 고시한다고 밝혔습니다.",
+      "whyItMatters": "총사업비는 6,794억 원입니다. 2035년 목표대로 개통하면 홍성에서 용산까지 열차 이동 시간이 약 2시간에서 41분으로 줄어듭니다."
+    },
+    {
+      "category": "정치",
+      "emphasis": [
+        "약 2,100명"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "808d48bec1941a0411d70a40eeb7dcb7dcb62edf587b04c5a86fee1423b7fa42",
+      "followUp": {
+        "delta": "서울 여의도에서 중고등학생들이 조희대 대법원장 탄핵소추에 반대하며 국민의힘과 더불어민주당 당사 앞까지 행진했습니다.",
+        "editionId": "2026-12-25-pm",
+        "storyId": "cho-hearings-20261225"
+      },
+      "id": "uniform-march-20261227",
+      "keyFacts": {
+        "detail": "주최 측은 약 2,100명이 모였다고 추산했습니다. 경찰은 한파 속 안전사고에 대비해 경찰관 약 200명을 배치했습니다.",
+        "result": "서울 여의도에서 중고등학생들이 조희대 대법원장 탄핵소추에 반대하며 국민의힘과 더불어민주당 당사 앞까지 행진했습니다."
+      },
+      "publishedAt": "2026-12-27T17:18:32+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img2.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122706610001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-27T17:18:32+09:00",
+          "title": "교복 입은 중고생들 '曺탄핵 규탄'…여야 당사로 행진 후 해산(종합2보) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261227029752004",
+          "verifiedAt": "2026-12-27T21:05:51.270915+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261227029752004",
+      "score": 94.1,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 96,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "주최 측은 약 2,100명이 모였다고 추산했습니다. 경찰은 한파 속 안전사고에 대비해 경찰관 약 200명을 배치했습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img2.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122706610001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-27T17:18:32+09:00",
+          "title": "교복 입은 중고생들 '曺탄핵 규탄'…여야 당사로 행진 후 해산(종합2보) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261227029752004",
+          "verifiedAt": "2026-12-27T21:05:51.270915+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "서울 여의도에서 중고등학생들이 조희대 대법원장 탄핵소추에 반대하며 국민의힘과 더불어민주당 당사 앞까지 행진했습니다.",
+        "주최 측은 약 2,100명이 모였다고 추산했습니다. 경찰은 한파 속 안전사고에 대비해 경찰관 약 200명을 배치했습니다."
+      ],
+      "timeline": {
+        "change": "서울 여의도에서 중고등학생들이 조희대 대법원장 탄핵소추에 반대하며 국민의힘과 더불어민주당 당사 앞까지 행진했습니다.",
+        "eventDate": "2026-12-27",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "cho-hee-dae-impeachment-2026",
+        "issueTitle": "조희대 대법원장 탄핵 추진",
+        "stage": "보도"
+      },
+      "title": "중고생들, 조희대 대법원장 탄핵소추 반대하며 여야 당사까지 행진",
+      "topicKey": "cho-hee-dae-impeachment",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "서울 여의도에서 중고등학생들이 조희대 대법원장 탄핵소추에 반대하며 국민의힘과 더불어민주당 당사 앞까지 행진했습니다.",
+      "whyItMatters": "주최 측은 약 2,100명이 모였다고 추산했습니다. 경찰은 한파 속 안전사고에 대비해 경찰관 약 200명을 배치했습니다."
+    },
+    {
+      "category": "경제",
+      "emphasis": [
+        "전월보다 0.22%"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "9ee16109ce3234799f687023d92f19d74d4f7e2cf5264306102af5b22e2f9fff",
+      "followUp": {
+        "delta": "KB부동산 조사에서 12월 14일 기준 서울 아파트값은 전월보다 0.22% 올랐습니다.",
+        "editionId": "2026-12-17-pm",
+        "storyId": "seoul-apartment-prices-down-20261217"
+      },
+      "id": "seoul-kb-dec-20261227",
+      "keyFacts": {
+        "detail": "8월 1.14% 이후 넉 달째 상승 폭이 줄었습니다. 송파구는 0.86%, 강남구는 0.85%, 서초구는 0.27% 내렸습니다.",
+        "result": "KB부동산 조사에서 12월 14일 기준 서울 아파트값은 전월보다 0.22% 올랐습니다."
+      },
+      "publishedAt": "2026-12-27T13:40:41+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img1.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122411120003400_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-27T13:40:41+09:00",
+          "title": "서울 아파트 상승폭 4개월 연속 축소…집값 하락 전망 큰폭↑ | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261227031600003",
+          "verifiedAt": "2026-12-27T21:05:52.238969+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261227031600003",
+      "score": 93.75,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 95,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "8월 1.14% 이후 넉 달째 상승 폭이 줄었습니다. 송파구는 0.86%, 강남구는 0.85%, 서초구는 0.27% 내렸습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img1.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122411120003400_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-27T13:40:41+09:00",
+          "title": "서울 아파트 상승폭 4개월 연속 축소…집값 하락 전망 큰폭↑ | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261227031600003",
+          "verifiedAt": "2026-12-27T21:05:52.238969+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "KB부동산 조사에서 12월 14일 기준 서울 아파트값은 전월보다 0.22% 올랐습니다.",
+        "8월 1.14% 이후 넉 달째 상승 폭이 줄었습니다. 송파구는 0.86%, 강남구는 0.85%, 서초구는 0.27% 내렸습니다."
+      ],
+      "timeline": {
+        "change": "KB부동산 조사에서 12월 14일 기준 서울 아파트값은 전월보다 0.22% 올랐습니다.",
+        "eventDate": "2026-12-14",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "seoul-apartment-prices-down-20261217",
+        "issueTitle": "서울 아파트값 0.10% 하락…3주 연속 내림세",
+        "stage": "보도"
+      },
+      "title": "서울 아파트값 12월 0.22% 상승…오름폭 넉 달째 축소",
+      "topicKey": "seoul-apartment-prices-down-20261217",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "KB부동산 조사에서 12월 14일 기준 서울 아파트값은 전월보다 0.22% 올랐습니다.",
+      "whyItMatters": "8월 1.14% 이후 넉 달째 상승 폭이 줄었습니다. 송파구는 0.86%, 강남구는 0.85%, 서초구는 0.27% 내렸습니다."
+    },
+    {
+      "category": "국제",
+      "emphasis": [
+        "방위 장비 공동조달 협정"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "c0944b03c41406ba2fb741cdbcebc294275dfe439b5f867c69e7e97ccbefb7d5",
+      "id": "nato-japan-procurement-20261227",
+      "keyFacts": {
+        "detail": "일본은 방위성과 외무성 검토를 거쳐 협상을 시작할지 결정할 예정입니다. 협정을 맺으려면 일본 국회 승인도 필요합니다.",
+        "result": "나토가 일본에 방위 장비 공동조달 협정을 제안했다고 니혼게이자이신문이 보도했습니다."
+      },
+      "publishedAt": "2026-12-27T11:03:54+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img9.yna.co.kr/photo/cms/2019/12/05/76/PCM20191205000176990_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-27T11:03:54+09:00",
+          "title": "\"일본-나토, 방위장비 공동조달 협정 체결 검토\" | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261227024200073",
+          "verifiedAt": "2026-12-27T21:05:51.682546+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261227024200073",
+      "score": 90.4,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 94,
+        "interest": 85,
+        "recency": 85,
+        "reliability": 95
+      },
+      "scoreReason": "일본은 방위성과 외무성 검토를 거쳐 협상을 시작할지 결정할 예정입니다. 협정을 맺으려면 일본 국회 승인도 필요합니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img9.yna.co.kr/photo/cms/2019/12/05/76/PCM20191205000176990_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-27T11:03:54+09:00",
+          "title": "\"일본-나토, 방위장비 공동조달 협정 체결 검토\" | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261227024200073",
+          "verifiedAt": "2026-12-27T21:05:51.682546+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "나토가 일본에 방위 장비 공동조달 협정을 제안했다고 니혼게이자이신문이 보도했습니다.",
+        "일본은 방위성과 외무성 검토를 거쳐 협상을 시작할지 결정할 예정입니다. 협정을 맺으려면 일본 국회 승인도 필요합니다."
+      ],
+      "timeline": {
+        "change": "나토가 일본에 방위 장비 공동조달 협정을 제안했다고 니혼게이자이신문이 보도했습니다.",
+        "eventDate": "2026-12-27",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Tokyo",
+        "issueId": "nato-japan-procurement-20261227",
+        "issueTitle": "닛케이 “나토, 일본에 방위 장비 공동조달 협정 제안”",
+        "stage": "보도"
+      },
+      "title": "닛케이 “나토, 일본에 방위 장비 공동조달 협정 제안”",
+      "topicKey": "nato-japan-procurement-20261227",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "나토가 일본에 방위 장비 공동조달 협정을 제안했다고 니혼게이자이신문이 보도했습니다.",
+      "whyItMatters": "일본은 방위성과 외무성 검토를 거쳐 협상을 시작할지 결정할 예정입니다. 협정을 맺으려면 일본 국회 승인도 필요합니다."
+    },
+    {
+      "category": "정치",
+      "emphasis": [
+        "지방 개발 성과"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "81d5733390a13190f2f74ce122b7831fbbda553ac1046d1ada733372dfc0ca52",
+      "id": "rakwon-plants-20261227",
+      "keyFacts": {
+        "detail": "최고인민회의의 내년도 예산 심의를 앞두고 김 위원장은 지방 개발 성과를 강조했습니다.",
+        "result": "북한 조선중앙통신은 김정은 국무위원장이 26일 함경남도 낙원군 경공업공장과 종합봉사소 등의 준공식에 참석했다고 전했습니다."
+      },
+      "publishedAt": "2026-12-27T10:19:32+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img2.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122701280004200_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-27T10:19:32+09:00",
+          "title": "김정은, 北최고인민회의 앞두고 연일 지방행보…\"당적지도 강화\"(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261227005351504",
+          "verifiedAt": "2026-12-27T21:05:52.198947+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261227005351504",
+      "score": 90.05,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 93,
+        "interest": 85,
+        "recency": 85,
+        "reliability": 95
+      },
+      "scoreReason": "최고인민회의의 내년도 예산 심의를 앞두고 김 위원장은 지방 개발 성과를 강조했습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img2.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122701280004200_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-27T10:19:32+09:00",
+          "title": "김정은, 北최고인민회의 앞두고 연일 지방행보…\"당적지도 강화\"(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261227005351504",
+          "verifiedAt": "2026-12-27T21:05:52.198947+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "북한 조선중앙통신은 김정은 국무위원장이 26일 함경남도 낙원군 경공업공장과 종합봉사소 등의 준공식에 참석했다고 전했습니다.",
+        "최고인민회의의 내년도 예산 심의를 앞두고 김 위원장은 지방 개발 성과를 강조했습니다."
+      ],
+      "timeline": {
+        "change": "북한 조선중앙통신은 김정은 국무위원장이 26일 함경남도 낙원군 경공업공장과 종합봉사소 등의 준공식에 참석했다고 전했습니다.",
+        "eventDate": "2026-12-26",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Pyongyang",
+        "issueId": "rakwon-plants-20261227",
+        "issueTitle": "북한 예산 심의 앞두고 김정은, 함남 낙원군 공장 준공식 참석",
+        "stage": "보도"
+      },
+      "title": "북한 예산 심의 앞두고 김정은, 함남 낙원군 공장 준공식 참석",
+      "topicKey": "rakwon-plants-20261227",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "북한 조선중앙통신은 김정은 국무위원장이 26일 함경남도 낙원군 경공업공장과 종합봉사소 등의 준공식에 참석했다고 전했습니다.",
+      "whyItMatters": "최고인민회의의 내년도 예산 심의를 앞두고 김 위원장은 지방 개발 성과를 강조했습니다."
+    }
+  ],
+  "timezone": "Asia/Seoul"
+}

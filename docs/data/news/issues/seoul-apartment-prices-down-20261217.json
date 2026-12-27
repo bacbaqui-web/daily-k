@@ -1,6 +1,59 @@
 {
   "entries": [
     {
+      "briefingPath": "2026-12-27/pm.json",
+      "category": "경제",
+      "change": "KB부동산 조사에서 12월 14일 기준 서울 아파트값은 전월보다 0.22% 올랐습니다.",
+      "correctionOf": null,
+      "coveredAt": "2026-12-27T21:05:52.265851+09:00",
+      "coveredOn": "2026-12-27",
+      "edition": "pm",
+      "editionDate": "2026-12-27",
+      "editionId": "2026-12-27-pm",
+      "eventAt": null,
+      "eventDate": "2026-12-14",
+      "eventEndDate": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "eventTimezone": "Asia/Seoul",
+      "followUp": {
+        "delta": "KB부동산 조사에서 12월 14일 기준 서울 아파트값은 전월보다 0.22% 올랐습니다.",
+        "editionId": "2026-12-17-pm",
+        "storyId": "seoul-apartment-prices-down-20261217"
+      },
+      "id": "2026-12-27-pm/seoul-kb-dec-20261227",
+      "keyFacts": {
+        "detail": "8월 1.14% 이후 넉 달째 상승 폭이 줄었습니다. 송파구는 0.86%, 강남구는 0.85%, 서초구는 0.27% 내렸습니다.",
+        "result": "KB부동산 조사에서 12월 14일 기준 서울 아파트값은 전월보다 0.22% 올랐습니다."
+      },
+      "previous": {
+        "editionId": "2026-12-17-pm",
+        "storyId": "seoul-apartment-prices-down-20261217"
+      },
+      "publishedAt": "2026-12-27T13:40:41+09:00",
+      "sources": [
+        {
+          "imageUrl": "https://img1.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122411120003400_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-27T13:40:41+09:00",
+          "title": "서울 아파트 상승폭 4개월 연속 축소…집값 하락 전망 큰폭↑ | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261227031600003",
+          "verifiedAt": "2026-12-27T21:05:52.238969+09:00"
+        }
+      ],
+      "stage": "보도",
+      "status": "보도",
+      "storyId": "seoul-kb-dec-20261227",
+      "summary": [
+        "KB부동산 조사에서 12월 14일 기준 서울 아파트값은 전월보다 0.22% 올랐습니다.",
+        "8월 1.14% 이후 넉 달째 상승 폭이 줄었습니다. 송파구는 0.86%, 강남구는 0.85%, 서초구는 0.27% 내렸습니다."
+      ],
+      "supersededBy": [],
+      "title": "서울 아파트값 12월 0.22% 상승…오름폭 넉 달째 축소",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다."
+    },
+    {
       "briefingPath": "2026-12-17/pm.json",
       "category": "경제",
       "change": "한국부동산원에 따르면 서울 아파트 매매가격이 한 주 전보다 0.10% 내렸습니다.",
@@ -50,5 +103,5 @@
   "id": "seoul-apartment-prices-down-20261217",
   "schemaVersion": 1,
   "title": "서울 아파트값 0.10% 하락…3주 연속 내림세",
-  "updatedAt": "2026-12-27T09:01:27.171404+09:00"
+  "updatedAt": "2026-12-27T21:05:52.265851+09:00"
 }
