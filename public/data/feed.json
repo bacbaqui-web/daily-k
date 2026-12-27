@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-27",
-  "collectedAt": "2026-12-27T21:44:35.804376+09:00",
-  "windowEnd": "2026-12-27T21:44:04.968146+09:00",
+  "collectedAt": "2026-12-27T12:45:59.854604+00:00",
+  "windowEnd": "2026-12-27T21:45:59.418120+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -4836,56 +4836,12 @@
       "sourceTitlesFetchedAt": "2026-12-26T13:48:06.377878+00:00",
       "collectedAt": "2026-12-26T22:48:06.377897+09:00",
       "firstPublishedAt": "2026-12-26T13:48:06.477136+00:00"
-    },
-    {
-      "id": "aagag-1680102-0",
-      "url": "https://aagag.com/issue/?idx=1680102",
-      "source": "애객",
-      "title": "ㅇㅎ) 뱃살 asmr",
-      "publishedAt": "2026-12-26T21:44:11+09:00",
-      "content": [
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/LCgMZ.mp4",
-          "poster": ""
-        }
-      ],
-      "images": [],
-      "videos": [
-        {
-          "src": "https://i.aagag.com/LCgMZ.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        }
-      ],
-      "excerpt": "",
-      "reportedCommentCount": 0,
-      "commentsPartial": false,
-      "kCount": 0,
-      "commentCount": 0,
-      "laughingComments": 0,
-      "score": 0,
-      "kPerComment": 0.0,
-      "portalLinks": [],
-      "comments": [],
-      "commentsFetchedAt": "2026-12-26T21:45:06.302974+09:00",
-      "sourceTitles": [
-        "ㅇㅎ) 뱃살 만지는 ASMR",
-        "ㅇㅎ) 뱃살 asmr",
-        "ㅇㅎ) 뱃살 asmr",
-        "소리  ON) 뱃살 ASMR"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 4,
-      "sourceTitlesFetchedAt": "2026-12-26T12:45:13.661633+00:00",
-      "collectedAt": "2026-12-26T21:45:13.661651+09:00",
-      "firstPublishedAt": "2026-12-26T12:45:13.777531+00:00"
     }
   ],
   "partialCommentPosts": 1,
-  "candidateCount": 287,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
@@ -4906,8 +4862,7 @@
     "refreshCachedComments": false,
     "collectOnce": true,
     "collectionMinAgeHours": 0,
-    "collectionMaxAgeHours": 24,
-    "useIssueApi": true
+    "collectionMaxAgeHours": 24
   },
   "mode": "snapshot",
   "comicPosts": [
