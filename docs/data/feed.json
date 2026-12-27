@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-28",
-  "collectedAt": "2026-12-28T08:49:45.097150+09:00",
-  "windowEnd": "2026-12-28T08:49:17.897877+09:00",
+  "collectedAt": "2026-12-27T23:51:05.013341+00:00",
+  "windowEnd": "2026-12-28T08:51:04.656391+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -4840,54 +4840,12 @@
       "sourceTitlesFetchedAt": "2026-12-27T03:27:22.559964+00:00",
       "collectedAt": "2026-12-27T12:27:22.559983+09:00",
       "firstPublishedAt": "2026-12-27T03:27:22.681892+00:00"
-    },
-    {
-      "id": "aagag-1680184-0",
-      "url": "https://aagag.com/issue/?idx=1680184",
-      "source": "애객",
-      "title": "ㅇㅎ) 소년만화 여자 주인공급 몸매",
-      "publishedAt": "2026-12-27T08:48:11+09:00",
-      "content": [
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LCiZg.webp",
-          "alt": ""
-        }
-      ],
-      "images": [
-        "https://i.aagag.com/o/LCiZg.webp"
-      ],
-      "videos": [],
-      "excerpt": "",
-      "reportedCommentCount": 0,
-      "commentsPartial": false,
-      "kCount": 0,
-      "commentCount": 0,
-      "laughingComments": 0,
-      "score": 0,
-      "kPerComment": 0.0,
-      "portalLinks": [],
-      "comments": [],
-      "commentsFetchedAt": "2026-12-27T08:50:01.406011+09:00",
-      "sourceTitles": [
-        "소년만화 여자 주인공급 몸매",
-        "ㅇㅎ) 원피스 2년 후 나미와 유사한 몸매",
-        "ㅇㅎ) 소년만화 여자 주인공급 몸매",
-        "ㅇㅎ) 소년만화 여자 주인공급 몸매",
-        "ㅇㅎ) 소년만화 여자 주인공급 몸매",
-        "ㅇㅎ) 소년만화 여자 주인공급 몸매"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 6,
-      "sourceTitlesFetchedAt": "2026-12-26T23:50:11.162281+00:00",
-      "collectedAt": "2026-12-27T08:50:11.162298+09:00",
-      "firstPublishedAt": "2026-12-26T23:50:11.260763+00:00"
     }
   ],
   "partialCommentPosts": 1,
-  "candidateCount": 284,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
@@ -4908,8 +4866,7 @@
     "refreshCachedComments": false,
     "collectOnce": true,
     "collectionMinAgeHours": 0,
-    "collectionMaxAgeHours": 24,
-    "useIssueApi": true
+    "collectionMaxAgeHours": 24
   },
   "mode": "snapshot",
   "comicPosts": [
