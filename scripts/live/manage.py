@@ -510,14 +510,29 @@ def push_operation(root, command, payload):
             git(checkout, 'add', '--', *paths)
             git(checkout, 'commit', '-m', f"Live {command}: {payload['operationId']}", '--', *paths)
             commit = git(checkout, 'rev-parse', 'HEAD')
-            try:
-                git(checkout, 'push', 'origin', 'HEAD:main')
-                return dict(result, commit=commit, pushed=True)
-            except subprocess.CalledProcessError:
-                # Never rebase generated manifests or force push. Reapply intent.
+            for retry in range(3):
                 git(checkout, 'fetch', '--quiet', 'origin', 'main')
-                if git(checkout, 'rev-parse', 'origin/main') == base or attempt == 3:
-                    raise
+                latest = git(checkout, 'rev-parse', 'origin/main')
+                if command == 'publish-news' and latest != base:
+                    # Recompute the edition if any publication input or output changed.
+                    if git(checkout, 'diff', '--name-only', base, latest,
+                                                        '--', 'public/data/news', 'public/data/live',
+                                                        'scripts/news', 'scripts/live', *paths):
+                        break
+                    git(checkout, 'rebase', latest)
+                    base = latest
+                    commit = git(checkout, 'rev-parse', 'HEAD')
+                try:
+                    git(checkout, 'push', 'origin', 'HEAD:main')
+                    return dict(result, commit=commit, pushed=True)
+                except subprocess.CalledProcessError:
+                    git(checkout, 'fetch', '--quiet', 'origin', 'main')
+                    if git(checkout, 'merge-base', commit, 'origin/main') == commit:
+                        return dict(result, commit=commit, pushed=True)
+                    if git(checkout, 'rev-parse', 'origin/main') == base or retry == 2:
+                        raise
+                    if command != 'publish-news':
+                        break
         raise ValueError('remote changed repeatedly; retry with the same operationId')
 
 
