@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-27",
-  "collectedAt": "2026-12-27T22:47:40.170002+09:00",
-  "windowEnd": "2026-12-27T22:47:05.670387+09:00",
+  "collectedAt": "2026-12-27T13:49:07.208216+00:00",
+  "windowEnd": "2026-12-27T22:49:06.839218+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -4760,125 +4760,12 @@
       "sourceTitlesFetchedAt": "2026-12-26T19:56:39.446499+00:00",
       "collectedAt": "2026-12-27T04:56:39.446515+09:00",
       "firstPublishedAt": "2026-12-26T19:56:39.583853+00:00"
-    },
-    {
-      "id": "aagag-1680111-0",
-      "url": "https://aagag.com/issue/?idx=1680111",
-      "source": "애객",
-      "title": "호텔셀카) 동탄 지지원",
-      "publishedAt": "2026-12-26T22:46:09+09:00",
-      "content": [
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LCkeJ.webp",
-          "alt": ""
-        },
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LCkdd.webp",
-          "alt": ""
-        },
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LCkeP.webp",
-          "alt": ""
-        },
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LCkea.webp",
-          "alt": ""
-        },
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LCkd8.webp",
-          "alt": ""
-        },
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LCkda.webp",
-          "alt": ""
-        },
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LCkdg.webp",
-          "alt": ""
-        },
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LCkdl.webp",
-          "alt": ""
-        },
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LCkdq.webp",
-          "alt": ""
-        },
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LCkdx.webp",
-          "alt": ""
-        },
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LCke0.webp",
-          "alt": ""
-        },
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LCke4.webp",
-          "alt": ""
-        },
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LCkeA.webp",
-          "alt": ""
-        }
-      ],
-      "images": [
-        "https://i.aagag.com/o/LCkeJ.webp",
-        "https://i.aagag.com/o/LCkdd.webp",
-        "https://i.aagag.com/o/LCkeP.webp",
-        "https://i.aagag.com/o/LCkea.webp",
-        "https://i.aagag.com/o/LCkd8.webp",
-        "https://i.aagag.com/o/LCkda.webp",
-        "https://i.aagag.com/o/LCkdg.webp",
-        "https://i.aagag.com/o/LCkdl.webp",
-        "https://i.aagag.com/o/LCkdq.webp",
-        "https://i.aagag.com/o/LCkdx.webp",
-        "https://i.aagag.com/o/LCke0.webp",
-        "https://i.aagag.com/o/LCke4.webp",
-        "https://i.aagag.com/o/LCkeA.webp"
-      ],
-      "videos": [],
-      "excerpt": "",
-      "reportedCommentCount": 0,
-      "commentsPartial": false,
-      "kCount": 0,
-      "commentCount": 0,
-      "laughingComments": 0,
-      "score": 0,
-      "kPerComment": 0.0,
-      "portalLinks": [],
-      "comments": [],
-      "commentsFetchedAt": "2026-12-26T22:47:55.265430+09:00",
-      "sourceTitles": [
-        "지지원 동탄룩",
-        "ㅇㅎ?) 지지원 인스타 미시룩.jpg",
-        "호텔셀카) 동탄 지지원",
-        "지지원 미시룩 ㄷㄷ .jpg",
-        "지지원 인스타"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 5,
-      "sourceTitlesFetchedAt": "2026-12-26T13:48:06.377878+00:00",
-      "collectedAt": "2026-12-26T22:48:06.377897+09:00",
-      "firstPublishedAt": "2026-12-26T13:48:06.477136+00:00"
     }
   ],
   "partialCommentPosts": 1,
-  "candidateCount": 288,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
@@ -4899,8 +4786,7 @@
     "refreshCachedComments": false,
     "collectOnce": true,
     "collectionMinAgeHours": 0,
-    "collectionMaxAgeHours": 24,
-    "useIssueApi": true
+    "collectionMaxAgeHours": 24
   },
   "mode": "snapshot",
   "comicPosts": [
