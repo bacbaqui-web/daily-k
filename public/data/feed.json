@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-27",
-  "collectedAt": "2026-12-27T20:19:10.809900+09:00",
-  "windowEnd": "2026-12-27T20:18:10.211448+09:00",
+  "collectedAt": "2026-12-27T11:20:27.389886+00:00",
+  "windowEnd": "2026-12-27T20:20:27.283685+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -3713,59 +3713,6 @@
       "firstPublishedAt": "2026-12-26T13:02:10.290160+00:00"
     },
     {
-      "id": "aagag-1680086-0",
-      "url": "https://aagag.com/issue/?idx=1680086",
-      "source": "애객",
-      "title": "갑자기 가슴보여주는 시드니 스위니.mp4",
-      "publishedAt": "2026-12-26T20:16:23+09:00",
-      "content": [
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/LCNEB.mp4",
-          "poster": ""
-        }
-      ],
-      "images": [],
-      "videos": [
-        {
-          "src": "https://i.aagag.com/LCNEB.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        }
-      ],
-      "excerpt": "",
-      "reportedCommentCount": 2,
-      "commentsPartial": false,
-      "kCount": 0,
-      "commentCount": 2,
-      "laughingComments": 0,
-      "score": 0,
-      "kPerComment": 0.0,
-      "portalLinks": [],
-      "comments": [
-        {
-          "id": "9159954",
-          "text": "자기 제품 홍보하는건가?"
-        },
-        {
-          "id": "9159956",
-          "text": "시드니는 좋은나라구나"
-        }
-      ],
-      "commentsFetchedAt": "2026-12-26T20:19:25.864667+09:00",
-      "sourceTitles": [
-        "ㅇㅎ) 갑자기 가슴보여주는 시드니 스위니",
-        "ㅎㅂ) 갑자기 가슴보여주는 시드니 스위니",
-        "(ㅎㅂ) 갑자기 가슴보여주는 시드니 스위니.mp4",
-        "갑자기 가슴보여주는 시드니 스위니.mp4"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 4,
-      "sourceTitlesFetchedAt": "2026-12-26T11:19:31.473971+00:00",
-      "collectedAt": "2026-12-26T20:19:31.473989+09:00",
-      "firstPublishedAt": "2026-12-26T11:19:31.807420+00:00"
-    },
-    {
       "id": "aagag-1680283-0",
       "url": "https://aagag.com/issue/?idx=1680283",
       "source": "애객",
@@ -4445,9 +4392,9 @@
     }
   ],
   "partialCommentPosts": 1,
-  "candidateCount": 279,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
@@ -4468,8 +4415,7 @@
     "refreshCachedComments": false,
     "collectOnce": true,
     "collectionMinAgeHours": 0,
-    "collectionMaxAgeHours": 24,
-    "useIssueApi": true
+    "collectionMaxAgeHours": 24
   },
   "mode": "snapshot",
   "comicPosts": [
