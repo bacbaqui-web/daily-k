@@ -1,0 +1,594 @@
+{
+  "activatedAt": "2026-10-09T12:20:40.979182+09:00",
+  "channel": "news",
+  "checks": [],
+  "empty": false,
+  "finalizedAt": "2026-12-27T09:02:14.827347+09:00",
+  "id": "2026-12-27-am",
+  "items": [],
+  "news": {
+    "brief": {
+      "cutoffAt": "2026-12-27T09:00:00+09:00",
+      "date": "2026-12-27",
+      "edition": "am",
+      "events": [],
+      "generatedAt": "2026-12-27T09:01:27.171404+09:00",
+      "generationMode": "codex-cli",
+      "id": "2026-12-27-am",
+      "intro": "12월 27일 아침 주요 뉴스입니다.",
+      "keywords": [
+        "경제전망",
+        "대설",
+        "일몰법",
+        "이라크",
+        "천연가스"
+      ],
+      "overview": [
+        "국내 경제연구기관장 6명이 내년 한국 경제성장률을 평균 3.7%로 예상했습니다. 국회에서는 연말에 효력이 끝나는 법안 8건을 놓고 여야가 맞서고 있습니다.",
+        "광주와 전남에서 대설 신고가 80건 접수됐습니다. 이라크 정부는 미국 대사관을 겨냥한 위협에 수도 경비를 강화했습니다."
+      ],
+      "schemaVersion": 1,
+      "stories": [
+        {
+          "category": "경제",
+          "emphasis": [
+            "평균 3.7%"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "d3fc2c2b1536bdd4e5d5306072173596445720eceb33238255648a4e38b0c463",
+          "id": "growth-survey-20261227",
+          "keyFacts": {
+            "detail": "정부 전망치 3.9%보다 0.2%포인트 낮습니다. 연구기관장들은 반도체 호황이 이어져도 고금리가 내수 회복을 늦출 수 있다고 봤습니다.",
+            "result": "연합뉴스가 국내 경제연구기관장 6명에게 물은 내년 성장률 전망치는 3.4~4.0%로 평균 3.7%였습니다."
+          },
+          "publishedAt": "2026-12-27T05:47:01+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122103630001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-27T05:47:01+09:00",
+              "title": "[2027 경제전망] ① 한국 경제 3.4∼4.0% 성장…AI·금리가 변수 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261226045300002",
+              "verifiedAt": "2026-12-27T09:01:27.079701+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261226045300002",
+          "score": 95.5,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 100,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "정부 전망치 3.9%보다 0.2%포인트 낮습니다. 연구기관장들은 반도체 호황이 이어져도 고금리가 내수 회복을 늦출 수 있다고 봤습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/yna/YH/2026/12/21/PYH2026122103630001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-27T05:47:01+09:00",
+              "title": "[2027 경제전망] ① 한국 경제 3.4∼4.0% 성장…AI·금리가 변수 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261226045300002",
+              "verifiedAt": "2026-12-27T09:01:27.079701+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "연합뉴스가 국내 경제연구기관장 6명에게 물은 내년 성장률 전망치는 3.4~4.0%로 평균 3.7%였습니다.",
+            "정부 전망치 3.9%보다 0.2%포인트 낮습니다. 연구기관장들은 반도체 호황이 이어져도 고금리가 내수 회복을 늦출 수 있다고 봤습니다."
+          ],
+          "timeline": {
+            "change": "연합뉴스가 국내 경제연구기관장 6명에게 물은 내년 성장률 전망치는 3.4~4.0%로 평균 3.7%였습니다.",
+            "eventDate": "2026-12-27",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "growth-survey-20261227",
+            "issueTitle": "경제연구기관장 6명, 내년 한국 성장률 평균 3.7% 전망",
+            "stage": "보도"
+          },
+          "title": "경제연구기관장 6명, 내년 한국 성장률 평균 3.7% 전망",
+          "topicKey": "growth-survey-20261227",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "연합뉴스가 국내 경제연구기관장 6명에게 물은 내년 성장률 전망치는 3.4~4.0%로 평균 3.7%였습니다.",
+          "whyItMatters": "정부 전망치 3.9%보다 0.2%포인트 낮습니다. 연구기관장들은 반도체 호황이 이어져도 고금리가 내수 회복을 늦출 수 있다고 봤습니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "대설 관련 신고 80건"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "4d8bcd112c2f10c4a8456ed963df354ca9b8acdc46a8c16f1e73be89cdf7a9b9",
+          "followUp": {
+            "delta": "25일부터 27일 오전 6시까지 광주와 전남에서 소방 당국에 대설 관련 신고 80건이 접수됐습니다.",
+            "editionId": "2026-12-26-pm",
+            "storyId": "jeju-road-20261226"
+          },
+          "id": "snow-reports-20261227",
+          "keyFacts": {
+            "detail": "장흥에서는 오전 6시 13분쯤 영암~순천 고속도로에서 경차가 미끄러져 운전자 한 명이 병원으로 옮겨졌습니다.",
+            "result": "25일부터 27일 오전 6시까지 광주와 전남에서 소방 당국에 대설 관련 신고 80건이 접수됐습니다."
+          },
+          "publishedAt": "2026-12-27T07:46:23+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/photo/yna/YH/2026/12/26/PYH2026122603390005300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-27T07:46:23+09:00",
+              "title": "성탄절 연휴 전남광주 최대 31㎝ 폭설…눈길 사고 잇따라 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261227007700054",
+              "verifiedAt": "2026-12-27T09:01:27.170530+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261227007700054",
+          "score": 95.15,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 99,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "장흥에서는 오전 6시 13분쯤 영암~순천 고속도로에서 경차가 미끄러져 운전자 한 명이 병원으로 옮겨졌습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/photo/yna/YH/2026/12/26/PYH2026122603390005300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-27T07:46:23+09:00",
+              "title": "성탄절 연휴 전남광주 최대 31㎝ 폭설…눈길 사고 잇따라 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261227007700054",
+              "verifiedAt": "2026-12-27T09:01:27.170530+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "25일부터 27일 오전 6시까지 광주와 전남에서 소방 당국에 대설 관련 신고 80건이 접수됐습니다.",
+            "장흥에서는 오전 6시 13분쯤 영암~순천 고속도로에서 경차가 미끄러져 운전자 한 명이 병원으로 옮겨졌습니다."
+          ],
+          "timeline": {
+            "change": "25일부터 27일 오전 6시까지 광주와 전남에서 소방 당국에 대설 관련 신고 80건이 접수됐습니다.",
+            "eventDate": "2026-12-27",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "christmas-snow-20261225",
+            "issueTitle": "성탄절 오후부터 눈…전라 서해안·제주 산지 최대 30㎝ 이상 예보",
+            "stage": "보도"
+          },
+          "title": "광주·전남 대설 신고 80건…장흥 고속도로서 운전자 부상",
+          "topicKey": "christmas-snow-20261225",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "25일부터 27일 오전 6시까지 광주와 전남에서 소방 당국에 대설 관련 신고 80건이 접수됐습니다.",
+          "whyItMatters": "장흥에서는 오전 6시 13분쯤 영암~순천 고속도로에서 경차가 미끄러져 운전자 한 명이 병원으로 옮겨졌습니다."
+        },
+        {
+          "category": "정치",
+          "emphasis": [
+            "일몰 연장 법안 8건"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "ff6bc4710dbe302527a643de425edc31cd9056958edc4e24739e8418f3d5a438",
+          "id": "sunset-bills-20261227",
+          "keyFacts": {
+            "detail": "국민의힘의 무제한 토론 방침이 변수입니다. 청해부대 등 파견 연장 동의안 4건도 처리를 기다리고 있습니다.",
+            "result": "더불어민주당은 29일 본회의에서 청년고용촉진특별법 등 일몰 연장 법안 8건을 처리할 계획입니다."
+          },
+          "publishedAt": "2026-12-27T05:00:00+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122217730001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-27T05:00:00+09:00",
+              "title": "여야, 29일 필버 대치 예고…세밑 '일몰법 안되면 네 탓' 공방 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261226045200001",
+              "verifiedAt": "2026-12-27T09:01:27.116622+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261226045200001",
+          "score": 94.8,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 98,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "국민의힘의 무제한 토론 방침이 변수입니다. 청해부대 등 파견 연장 동의안 4건도 처리를 기다리고 있습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122217730001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-27T05:00:00+09:00",
+              "title": "여야, 29일 필버 대치 예고…세밑 '일몰법 안되면 네 탓' 공방 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261226045200001",
+              "verifiedAt": "2026-12-27T09:01:27.116622+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "더불어민주당은 29일 본회의에서 청년고용촉진특별법 등 일몰 연장 법안 8건을 처리할 계획입니다.",
+            "국민의힘의 무제한 토론 방침이 변수입니다. 청해부대 등 파견 연장 동의안 4건도 처리를 기다리고 있습니다."
+          ],
+          "timeline": {
+            "change": "더불어민주당은 29일 본회의에서 청년고용촉진특별법 등 일몰 연장 법안 8건을 처리할 계획입니다.",
+            "eventDate": "2026-12-27",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "sunset-bills-20261227",
+            "issueTitle": "연말 일몰 법안 8건, 29일 국회 본회의 앞두고 여야 대치",
+            "stage": "보도"
+          },
+          "title": "연말 일몰 법안 8건, 29일 국회 본회의 앞두고 여야 대치",
+          "topicKey": "sunset-bills-20261227",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "더불어민주당은 29일 본회의에서 청년고용촉진특별법 등 일몰 연장 법안 8건을 처리할 계획입니다.",
+          "whyItMatters": "국민의힘의 무제한 토론 방침이 변수입니다. 청해부대 등 파견 연장 동의안 4건도 처리를 기다리고 있습니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "수도 전역에 보안 병력"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "0eb1859f90f421c23853985ca53a817291383c6ffe5a2b62ebc2a92b7ff68d55",
+          "id": "baghdad-threat-20261227",
+          "keyFacts": {
+            "detail": "이라크 정부는 수도 전역에 보안 병력을 배치하라고 지시했습니다. 이란 외무장관은 이라크 측에 긴장 고조를 원하지 않는다고 밝혔습니다.",
+            "result": "이라크 친이란 무장단체 카타이브 헤즈볼라가 바그다드 미국 대사관 인근 주민들에게 대피하라고 경고했습니다."
+          },
+          "publishedAt": "2026-12-27T00:24:40+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/reuters/2026/12/26/PRU20261226098701009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-27T00:24:40+09:00",
+              "title": "이라크 친이란 무장조직, 바그다드 美대사관 위협…긴장 고조 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261226052500109",
+              "verifiedAt": "2026-12-27T09:01:27.092359+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261226052500109",
+          "score": 94.45,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 97,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "이라크 정부는 수도 전역에 보안 병력을 배치하라고 지시했습니다. 이란 외무장관은 이라크 측에 긴장 고조를 원하지 않는다고 밝혔습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/reuters/2026/12/26/PRU20261226098701009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-27T00:24:40+09:00",
+              "title": "이라크 친이란 무장조직, 바그다드 美대사관 위협…긴장 고조 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261226052500109",
+              "verifiedAt": "2026-12-27T09:01:27.092359+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "이라크 친이란 무장단체 카타이브 헤즈볼라가 바그다드 미국 대사관 인근 주민들에게 대피하라고 경고했습니다.",
+            "이라크 정부는 수도 전역에 보안 병력을 배치하라고 지시했습니다. 이란 외무장관은 이라크 측에 긴장 고조를 원하지 않는다고 밝혔습니다."
+          ],
+          "timeline": {
+            "change": "이라크 친이란 무장단체 카타이브 헤즈볼라가 바그다드 미국 대사관 인근 주민들에게 대피하라고 경고했습니다.",
+            "eventDate": "2026-12-26",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Baghdad",
+            "issueId": "baghdad-threat-20261227",
+            "issueTitle": "바그다드 미국 대사관 주변 대피 경고…이라크, 보안 병력 배치 지시",
+            "stage": "보도"
+          },
+          "title": "바그다드 미국 대사관 주변 대피 경고…이라크, 보안 병력 배치 지시",
+          "topicKey": "baghdad-threat-20261227",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "이라크 친이란 무장단체 카타이브 헤즈볼라가 바그다드 미국 대사관 인근 주민들에게 대피하라고 경고했습니다.",
+          "whyItMatters": "이라크 정부는 수도 전역에 보안 병력을 배치하라고 지시했습니다. 이란 외무장관은 이라크 측에 긴장 고조를 원하지 않는다고 밝혔습니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "러시아산 액화천연가스 수입을 전면 금지"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "b1523fff28b908d284075bd8dda967714cb80a6b82631da87ff07570af446e8c",
+          "id": "eu-gas-20261227",
+          "keyFacts": {
+            "detail": "블룸버그는 선박 추적 자료를 토대로 러시아 야말에서 떠난 두 척이 금지 전 유럽에 도착할 마지막 운반선이 될 것으로 봤습니다.",
+            "result": "유럽연합이 내년 1월 1일부터 러시아산 액화천연가스 수입을 전면 금지합니다."
+          },
+          "publishedAt": "2026-12-27T01:28:50+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/etc/inner/KR/2026/12/27/AKR20261227001300098_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-27T01:28:50+09:00",
+              "title": "EU, 러시아산 LNG에 빗장…운반선 유럽 입항 서둘러 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261227001300098",
+              "verifiedAt": "2026-12-27T09:01:26.990087+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261227001300098",
+          "score": 94.1,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 96,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "블룸버그는 선박 추적 자료를 토대로 러시아 야말에서 떠난 두 척이 금지 전 유럽에 도착할 마지막 운반선이 될 것으로 봤습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/etc/inner/KR/2026/12/27/AKR20261227001300098_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-27T01:28:50+09:00",
+              "title": "EU, 러시아산 LNG에 빗장…운반선 유럽 입항 서둘러 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261227001300098",
+              "verifiedAt": "2026-12-27T09:01:26.990087+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "유럽연합이 내년 1월 1일부터 러시아산 액화천연가스 수입을 전면 금지합니다.",
+            "블룸버그는 선박 추적 자료를 토대로 러시아 야말에서 떠난 두 척이 금지 전 유럽에 도착할 마지막 운반선이 될 것으로 봤습니다."
+          ],
+          "timeline": {
+            "change": "유럽연합이 내년 1월 1일부터 러시아산 액화천연가스 수입을 전면 금지합니다.",
+            "eventDate": "2026-12-26",
+            "eventEndDate": null,
+            "eventTimezone": "Europe/Brussels",
+            "issueId": "eu-gas-20261227",
+            "issueTitle": "EU 러시아산 LNG 수입 금지 임박…야말 운반선 두 척 유럽행",
+            "stage": "보도"
+          },
+          "title": "EU 러시아산 LNG 수입 금지 임박…야말 운반선 두 척 유럽행",
+          "topicKey": "eu-gas-20261227",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "유럽연합이 내년 1월 1일부터 러시아산 액화천연가스 수입을 전면 금지합니다.",
+          "whyItMatters": "블룸버그는 선박 추적 자료를 토대로 러시아 야말에서 떠난 두 척이 금지 전 유럽에 도착할 마지막 운반선이 될 것으로 봤습니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "3명 이상을 추천"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "a26b18ee1e8240068c646f0ff1c6d59e9dc4b1c0ac05ade6a50749824275a6d9",
+          "id": "prosecutor-panel-20261227",
+          "keyFacts": {
+            "detail": "추천위가 3명 이상을 추천하면 법무부 장관이 한 명을 대통령에게 제청합니다. 공소청 수장은 법에 따라 검찰총장 직함을 씁니다.",
+            "result": "검찰총장 후보추천위원회가 28일 과천 법무부 청사에서 공소청 출범 이후 첫 수장 후보를 심사합니다."
+          },
+          "publishedAt": "2026-12-27T05:00:01+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/yna/YH/2026/12/09/PYH2026120907210001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-27T05:00:01+09:00",
+              "title": "이재명정부 첫 검찰총장 겸 초대 공소청 수장, 내일 후보추천위 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261225038600004",
+              "verifiedAt": "2026-12-27T09:01:27.094570+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261225038600004",
+          "score": 93.75,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 95,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "추천위가 3명 이상을 추천하면 법무부 장관이 한 명을 대통령에게 제청합니다. 공소청 수장은 법에 따라 검찰총장 직함을 씁니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/yna/YH/2026/12/09/PYH2026120907210001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-27T05:00:01+09:00",
+              "title": "이재명정부 첫 검찰총장 겸 초대 공소청 수장, 내일 후보추천위 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261225038600004",
+              "verifiedAt": "2026-12-27T09:01:27.094570+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "검찰총장 후보추천위원회가 28일 과천 법무부 청사에서 공소청 출범 이후 첫 수장 후보를 심사합니다.",
+            "추천위가 3명 이상을 추천하면 법무부 장관이 한 명을 대통령에게 제청합니다. 공소청 수장은 법에 따라 검찰총장 직함을 씁니다."
+          ],
+          "timeline": {
+            "change": "검찰총장 후보추천위원회가 28일 과천 법무부 청사에서 공소청 출범 이후 첫 수장 후보를 심사합니다.",
+            "eventDate": "2026-12-27",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "prosecutor-panel-20261227",
+            "issueTitle": "공소청 첫 수장 맡을 검찰총장 후보 추천위 28일 개최",
+            "stage": "보도"
+          },
+          "title": "공소청 첫 수장 맡을 검찰총장 후보 추천위 28일 개최",
+          "topicKey": "prosecutor-panel-20261227",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "검찰총장 후보추천위원회가 28일 과천 법무부 청사에서 공소청 출범 이후 첫 수장 후보를 심사합니다.",
+          "whyItMatters": "추천위가 3명 이상을 추천하면 법무부 장관이 한 명을 대통령에게 제청합니다. 공소청 수장은 법에 따라 검찰총장 직함을 씁니다."
+        },
+        {
+          "category": "정치",
+          "emphasis": [
+            "조국통일을 언급한 해설"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "87f828eb7044d2a9e71bf22c9f9a8fbf8d8d903f17e123e2422e452f7b906dee",
+          "id": "nk-film-20261227",
+          "keyFacts": {
+            "detail": "2012년 제작된 영상과 비교하면 남한과 한반도 지도가 나오는 장면도 삭제됐습니다.",
+            "result": "조선중앙TV가 24일 다시 방영한 김정일 기록영화에서 조국통일을 언급한 해설이 빠졌다고 연합뉴스가 보도했습니다."
+          },
+          "publishedAt": "2026-12-27T06:30:04+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/etc/inner/KR/2026/12/27/AKR20261227000900504_02_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-27T06:30:04+09:00",
+              "title": "北 김정일 기록영화서 '통일' 삭제…한반도·남한 지도도 지워 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261227000900504",
+              "verifiedAt": "2026-12-27T09:01:27.126917+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261227000900504",
+          "score": 93.4,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 94,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "2012년 제작된 영상과 비교하면 남한과 한반도 지도가 나오는 장면도 삭제됐습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/etc/inner/KR/2026/12/27/AKR20261227000900504_02_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-27T06:30:04+09:00",
+              "title": "北 김정일 기록영화서 '통일' 삭제…한반도·남한 지도도 지워 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261227000900504",
+              "verifiedAt": "2026-12-27T09:01:27.126917+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "조선중앙TV가 24일 다시 방영한 김정일 기록영화에서 조국통일을 언급한 해설이 빠졌다고 연합뉴스가 보도했습니다.",
+            "2012년 제작된 영상과 비교하면 남한과 한반도 지도가 나오는 장면도 삭제됐습니다."
+          ],
+          "timeline": {
+            "change": "조선중앙TV가 24일 다시 방영한 김정일 기록영화에서 조국통일을 언급한 해설이 빠졌다고 연합뉴스가 보도했습니다.",
+            "eventDate": "2026-12-24",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Pyongyang",
+            "issueId": "nk-film-20261227",
+            "issueTitle": "북한, 김정일 기록영화 재방송에서 통일 언급 삭제",
+            "stage": "보도"
+          },
+          "title": "북한, 김정일 기록영화 재방송에서 통일 언급 삭제",
+          "topicKey": "nk-film-20261227",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "조선중앙TV가 24일 다시 방영한 김정일 기록영화에서 조국통일을 언급한 해설이 빠졌다고 연합뉴스가 보도했습니다.",
+          "whyItMatters": "2012년 제작된 영상과 비교하면 남한과 한반도 지도가 나오는 장면도 삭제됐습니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "최소 14명이 숨졌습니다"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "f02e3d13b7e2989b40c005f9b3f2cd5b20f835dd694babe17fcfde7d42636e91",
+          "id": "brazil-care-fire-20261227",
+          "keyFacts": {
+            "detail": "불은 건물을 모두 태우고 약 6시간 만에 꺼졌습니다. 현지 언론은 7명이 구조됐다고 전했습니다.",
+            "result": "브라질 남부 포르투벨루의 요양원에서 현지 시각 25일 저녁 불이 나 최소 14명이 숨졌습니다."
+          },
+          "publishedAt": "2026-12-27T01:40:58+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/etc/inner/KR/2026/12/27/AKR20261227001400087_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-27T01:40:58+09:00",
+              "title": "성탄절 참변…브라질 요양원 화재로 최소 14명 사망 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261227001400087",
+              "verifiedAt": "2026-12-27T09:01:26.802262+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261227001400087",
+          "score": 93.05,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 93,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "불은 건물을 모두 태우고 약 6시간 만에 꺼졌습니다. 현지 언론은 7명이 구조됐다고 전했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/etc/inner/KR/2026/12/27/AKR20261227001400087_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-27T01:40:58+09:00",
+              "title": "성탄절 참변…브라질 요양원 화재로 최소 14명 사망 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261227001400087",
+              "verifiedAt": "2026-12-27T09:01:26.802262+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "브라질 남부 포르투벨루의 요양원에서 현지 시각 25일 저녁 불이 나 최소 14명이 숨졌습니다.",
+            "불은 건물을 모두 태우고 약 6시간 만에 꺼졌습니다. 현지 언론은 7명이 구조됐다고 전했습니다."
+          ],
+          "timeline": {
+            "change": "브라질 남부 포르투벨루의 요양원에서 현지 시각 25일 저녁 불이 나 최소 14명이 숨졌습니다.",
+            "eventDate": "2026-12-25",
+            "eventEndDate": null,
+            "eventTimezone": "America/Sao_Paulo",
+            "issueId": "brazil-care-fire-20261227",
+            "issueTitle": "브라질 요양원 화재로 최소 14명 사망",
+            "stage": "보도"
+          },
+          "title": "브라질 요양원 화재로 최소 14명 사망",
+          "topicKey": "brazil-care-fire-20261227",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "브라질 남부 포르투벨루의 요양원에서 현지 시각 25일 저녁 불이 나 최소 14명이 숨졌습니다.",
+          "whyItMatters": "불은 건물을 모두 태우고 약 6시간 만에 꺼졌습니다. 현지 언론은 7명이 구조됐다고 전했습니다."
+        }
+      ],
+      "timezone": "Asia/Seoul"
+    },
+    "recordedAt": "2026-12-27T09:02:14.827347+09:00",
+    "revision": 1
+  },
+  "newsInputSha256": "0313c1dc79a189fd5e5d27e2254251e45d8f5631f1658075e334588c629979ac",
+  "opensAt": "2026-12-26T21:00:00+09:00",
+  "publicationMode": "single-run",
+  "scheduledFor": "2026-12-27T09:00:00+09:00",
+  "schemaVersion": 1,
+  "status": "finalized",
+  "timezone": "Asia/Seoul"
+}
