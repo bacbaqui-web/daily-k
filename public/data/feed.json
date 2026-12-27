@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-28",
-  "collectedAt": "2026-12-28T08:39:50.198460+09:00",
-  "windowEnd": "2026-12-28T08:39:19.287781+09:00",
+  "collectedAt": "2026-12-27T23:41:13.772237+00:00",
+  "windowEnd": "2026-12-28T08:41:13.320092+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -3802,91 +3802,6 @@
       "firstPublishedAt": "2026-12-27T06:58:59.093455+00:00"
     },
     {
-      "id": "aagag-1582032-0",
-      "url": "https://aagag.com/issue/?idx=1582032",
-      "source": "애객",
-      "title": "ㅇㅎ) 지가 야스 잘하는 줄 아는 남친 참교육 썰.manhwa",
-      "publishedAt": "2026-12-27T08:35:01+09:00",
-      "content": [
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/JsRiQ.webp",
-          "alt": ""
-        },
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/JsRiS.webp",
-          "alt": ""
-        },
-        {
-          "type": "text",
-          "text": "."
-        }
-      ],
-      "images": [
-        "https://i.aagag.com/o/JsRiQ.webp",
-        "https://i.aagag.com/o/JsRiS.webp"
-      ],
-      "videos": [],
-      "excerpt": ".",
-      "reportedCommentCount": 7,
-      "commentsPartial": false,
-      "kCount": 0,
-      "commentCount": 7,
-      "laughingComments": 0,
-      "score": 0,
-      "kPerComment": 0.0,
-      "portalLinks": [],
-      "comments": [
-        {
-          "id": "7403833",
-          "text": "혜정이었다면......."
-        },
-        {
-          "id": "7403848",
-          "text": "불끈..4회.."
-        },
-        {
-          "id": "7403834",
-          "text": "이제 저 이후로 종종 죽게 됨"
-        },
-        {
-          "id": "7403856",
-          "text": "코코 정말 감동적이야ㅠㅠ"
-        },
-        {
-          "id": "7403901",
-          "text": "영화 코코 바이럴"
-        },
-        {
-          "id": "7403932",
-          "text": "발기부전은 육체적인 것보다 심리적인 요인이 더 크다고 했음"
-        },
-        {
-          "id": "7404076",
-          "text": "https://www.pixiv.net/artworks/136607391"
-        }
-      ],
-      "commentsFetchedAt": "2026-12-27T08:40:10.637141+09:00",
-      "sourceTitles": [
-        "야스 잘하는 줄 아는 남친 참교육 썰.manhwa",
-        "ㅇㅎ) 야스 잘하는 줄 아는 남친 참교육 썰.manhwa",
-        "ㅇㅎ) 야스 잘하는 줄 아는 남친 참교육 썰.manhwa",
-        "ㅇㅎ) 야스 잘하는 줄 아는 남친 참교육 썰.manhwa",
-        "남자의 자존심이 무너지는 순간",
-        "ㅇㅎ) 지가 야스 잘하는 줄 아는 남친 참교육 썰.manhwa",
-        "ㅇㅎ) 지가 야스 잘하는 줄 아는 남친 참교육 썰.manhwa",
-        "ㅇㅎ) 야스 잘하는 줄 아는 남친 참교육 썰.manhwa",
-        "ㅇㅎ) 지가 야스 잘하는 줄 아는 남친 참교육 썰.manhwa",
-        "ㅇㅎ) 야스 잘하는 줄 아는 남친 참교육 썰.manhwa"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 10,
-      "sourceTitlesFetchedAt": "2026-12-26T23:40:20.651101+00:00",
-      "collectedAt": "2026-12-27T08:40:20.651120+09:00",
-      "firstPublishedAt": "2026-12-26T23:40:20.976063+00:00"
-    },
-    {
       "id": "aagag-1680368-0",
       "url": "https://aagag.com/issue/?idx=1680368",
       "source": "애객",
@@ -4970,9 +4885,9 @@
     }
   ],
   "partialCommentPosts": 1,
-  "candidateCount": 286,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
@@ -4993,8 +4908,7 @@
     "refreshCachedComments": false,
     "collectOnce": true,
     "collectionMinAgeHours": 0,
-    "collectionMaxAgeHours": 24,
-    "useIssueApi": true
+    "collectionMaxAgeHours": 24
   },
   "mode": "snapshot",
   "comicPosts": [
