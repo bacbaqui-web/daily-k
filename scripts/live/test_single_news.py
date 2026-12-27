@@ -112,6 +112,34 @@ class SingleNewsTests(unittest.TestCase):
     def test_concurrent_local_publishers_make_one_snapshot(self):
         with concurrent.futures.ThreadPoolExecutor(4) as pool:results=list(pool.map(lambda n:self.run_op(op=f'concurrent-{n}'),range(4)))
         self.assertEqual(sum(bool(r.get('replayed')) for r in results),3);self.assertEqual(len(self.state()['snapshots']),1)
+
+    def test_unrelated_push_reuses_generated_edition(self):
+        m.git(self.root, 'add', '.')
+        m.git(self.root, 'commit', '-qm', 'Initial test fixtures')
+        remote = self.root / 'remote.git'
+        subprocess.run(['git', 'clone', '--quiet', '--bare', str(self.root), str(remote)], check=True)
+        m.git(self.root, 'remote', 'add', 'origin', str(remote))
+        original = m.execute
+
+        def concurrent_update(*args):
+            result = original(*args)
+            (self.root / 'monitor.txt').write_text('latest')
+            m.git(self.root, 'add', 'monitor.txt')
+            m.git(self.root, 'commit', '-qm', 'Monitoring update')
+            m.git(self.root, 'push', 'origin', 'main')
+            return result
+
+        class Clock(datetime):
+            @classmethod
+            def now(cls, tz=None):
+                return NOW
+
+        with patch.object(m, 'datetime', Clock), patch.object(m, 'execute', side_effect=concurrent_update) as run:
+            result = m.push_operation(self.root, 'publish-news', payload('publish-race', brief=brief()))
+            self.assertTrue(result['pushed'])
+            self.assertEqual(run.call_count, 1)
+            self.assertEqual(m.git(remote, 'show', 'main:monitor.txt'), 'latest')
+
     def test_remote_cas_retries_same_edition_without_lost_history(self):
         m.git(self.root,'add','.');m.git(self.root,'commit','-qm','Initial test fixtures')
         remote=self.root/'remote.git';subprocess.run(['git','clone','--quiet','--bare',str(self.root),str(remote)],check=True)
