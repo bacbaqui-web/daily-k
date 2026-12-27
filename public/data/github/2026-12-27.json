@@ -1,0 +1,496 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-27",
+  "itemCount": 15,
+  "capturedAt": "2026-12-27T09:00:02.290788+09:00",
+  "recommendations": [
+    {
+      "repo": "ankitects/anki",
+      "title": "외운 단어 복습하기",
+      "reason": "잊어버릴 만한 시점에 카드를 다시 보여 줘서 외국어 단어를 복습하기 좋아요. · 누적 별 33,746개",
+      "imageUrl": "https://avatars.githubusercontent.com/u/42564322?v=4"
+    },
+    {
+      "repo": "jesseduffield/lazydocker",
+      "title": "도커 실행 상태 살펴보기",
+      "reason": "터미널 한 화면에서 여러 서비스의 실행 상태와 기록을 확인할 수 있어요. · 누적 별 53,668개",
+      "imageUrl": "https://avatars.githubusercontent.com/u/8456633?v=4"
+    },
+    {
+      "repo": "signalapp/Signal-Desktop",
+      "title": "컴퓨터로 시그널 메시지 보내기",
+      "reason": "휴대전화의 시그널 계정을 연결해 컴퓨터 키보드로 긴 메시지를 쓸 수 있어요. · 누적 별 16,871개",
+      "imageUrl": "https://avatars.githubusercontent.com/u/702459?v=4"
+    }
+  ],
+  "publishedAt": "2026-12-27T09:01:02.086337+09:00",
+  "rankingUrl": "https://github.com/trending?since=daily",
+  "intro": "GitHub가 공개한 일간 트렌딩 전체 목록입니다.",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "Thysrael/Horizon",
+      "title": "관심 뉴스를 매일 모아 읽기",
+      "summary": "여러 뉴스와 커뮤니티에서 글을 모으고 중복을 걸러 AI가 일간 요약을 만들어 줍니다.",
+      "explanation": [
+        "여러 뉴스와 커뮤니티에서 글을 모으고 중복을 걸러 AI가 일간 요약을 만들어 줍니다."
+      ],
+      "useCase": "관심 분야의 새 글을 매일 한 번에 훑어볼 수 있습니다.",
+      "requirements": "뉴스 출처와 AI 모델을 설정해야 합니다. 공식 기본 요약 언어는 영어와 중국어입니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/Thysrael/Horizon/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "중복을 걸러"
+      ],
+      "url": "https://github.com/Thysrael/Horizon",
+      "starsToday": 1276,
+      "starsTotal": 19567,
+      "forks": 2702,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-27/01.png",
+        "alt": "Thysrael/Horizon 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/Thysrael/Horizon/main/docs/assets/overview_en.png"
+      }
+    },
+    {
+      "rank": 2,
+      "repo": "0x0funky/agent-sprite-forge",
+      "title": "게임 캐릭터 동작 그림 만들기",
+      "summary": "캐릭터 그림 한 장을 바탕으로 걷기나 공격 같은 동작을 연속 그림으로 만드는 코딩 AI용 지침입니다.",
+      "explanation": [
+        "캐릭터 그림 한 장을 바탕으로 걷기나 공격 같은 동작을 연속 그림으로 만드는 코딩 AI용 지침입니다."
+      ],
+      "useCase": "게임에 넣을 캐릭터의 걷기 동작을 여러 프레임으로 준비할 때 쓸 수 있습니다.",
+      "requirements": "지원하는 코딩 AI와 이미지 생성 도구가 필요합니다. 제작 방식에 따라 영상 생성 비용이 들 수 있습니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "동작을 연속 그림으로"
+      ],
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "starsToday": 512,
+      "starsTotal": 8023,
+      "forks": 768,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-27/02.png",
+        "alt": "0x0funky/agent-sprite-forge 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/main/src/banner.png"
+      }
+    },
+    {
+      "rank": 3,
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "title": "AI에 웹 디자인 기준 알려주기",
+      "summary": "앱의 용도에 맞춰 색상, 글꼴, 화면 구성 등을 고르도록 코딩 AI에 디자인 지침을 더합니다.",
+      "explanation": [
+        "디자인 방식과 화면 구성의 예제를 제공합니다."
+      ],
+      "useCase": "새 사이트의 공통 색상과 글꼴을 정할 때 참고할 수 있습니다.",
+      "requirements": "지원 코딩 AI에 지침을 추가해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "색상, 글꼴, 화면 구성"
+      ],
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "starsToday": 1299,
+      "starsTotal": 172970,
+      "forks": 17950,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-27/03.png",
+        "alt": "nextlevelbuilder/ui-ux-pro-max-skill 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://repository-images.githubusercontent.com/1106996539/d7c84c2d-e797-405f-a868-87fb194e8432"
+      }
+    },
+    {
+      "rank": 4,
+      "repo": "google/or-tools",
+      "title": "배달 경로와 근무표 짜기",
+      "summary": "여러 조건을 만족하는 배달 경로나 근무 일정을 계산하는 데 쓰는 개발 도구입니다.",
+      "explanation": [
+        "여러 조건을 만족하는 배달 경로나 근무 일정을 계산하는 데 쓰는 개발 도구입니다."
+      ],
+      "useCase": "배송 차량마다 방문할 곳을 나눠 이동 거리를 줄이는 계획을 세울 수 있습니다.",
+      "requirements": "개발자가 조건과 목표를 코드로 정해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/google/or-tools/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "배달 경로나 근무 일정"
+      ],
+      "url": "https://github.com/google/or-tools",
+      "starsToday": 207,
+      "starsTotal": 15299,
+      "forks": 2676,
+      "language": "C++",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-27/04.png",
+        "alt": "google/or-tools 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://opengraph.githubassets.com/9401ae73d0b0d31391ae462f6573ca202452272544b19e5076abc0bc8164d0f5/google/or-tools"
+      }
+    },
+    {
+      "rank": 5,
+      "repo": "kalil0321/reverse-api-engineer",
+      "title": "웹사이트 데이터 연결 분석하기",
+      "summary": "웹사이트에서 데이터를 주고받는 방식을 분석하고 허가된 서비스와 연결할 코드를 만드는 개발 도구입니다.",
+      "explanation": [
+        "웹사이트의 데이터 연결 구조를 개발자가 분석하는 도구입니다."
+      ],
+      "useCase": "자신이 관리하는 웹 서비스의 데이터 연결을 조사할 때 참고할 수 있습니다.",
+      "requirements": "Python 3.11 이상이 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "데이터를 주고받는 방식"
+      ],
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "starsToday": 1380,
+      "starsTotal": 12852,
+      "forks": 1184,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-27/05.png",
+        "alt": "kalil0321/reverse-api-engineer 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/assets/reverse-api-banner.png"
+      }
+    },
+    {
+      "rank": 6,
+      "repo": "anthropics/claude-code-action",
+      "title": "깃허브에서 AI에 코드 검토 맡기기",
+      "summary": "깃허브의 코드 변경 요청이나 이슈에 질문을 남기면 Claude가 답하거나 수정안을 만들 수 있습니다.",
+      "explanation": [
+        "깃허브의 코드 변경 요청이나 이슈에 질문을 남기면 Claude가 답하거나 수정안을 만들 수 있습니다."
+      ],
+      "useCase": "동료가 올린 수정안에 어떤 부분이 바뀌었는지 물어볼 수 있습니다.",
+      "requirements": "저장소에 GitHub Actions와 Claude 연결을 설정해야 합니다. AI 사용료가 들 수 있습니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/anthropics/claude-code-action/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "질문을 남기면 Claude가 답하거나"
+      ],
+      "url": "https://github.com/anthropics/claude-code-action",
+      "starsToday": 253,
+      "starsTotal": 11012,
+      "forks": 2421,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-27/06.png",
+        "alt": "anthropics/claude-code-action 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://github.com/user-attachments/assets/1d60c2e9-82ed-4ee5-b749-f9e021c85f4d"
+      }
+    },
+    {
+      "rank": 7,
+      "repo": "thesysdev/openui",
+      "title": "AI 답변을 표와 차트로 보여 주기",
+      "summary": "개발자가 AI의 답변을 앱 안에서 표, 차트, 입력 양식 등으로 보여 줄 수 있게 해 줍니다.",
+      "explanation": [
+        "개발자가 AI의 답변을 앱 안에서 표, 차트, 입력 양식 등으로 보여 줄 수 있게 해 줍니다."
+      ],
+      "useCase": "월별 판매량을 물으면 앱이 차트로 보여 주도록 만들 수 있습니다.",
+      "requirements": "앱에 화면 요소와 AI 모델을 연결하는 개발 작업이 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/thesysdev/openui/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "표, 차트, 입력 양식"
+      ],
+      "url": "https://github.com/thesysdev/openui",
+      "starsToday": 938,
+      "starsTotal": 26773,
+      "forks": 1750,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-27/07.png",
+        "alt": "thesysdev/openui 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/thesysdev/openui/main/assets/banner.png"
+      }
+    },
+    {
+      "rank": 8,
+      "repo": "alibaba/open-code-review",
+      "title": "AI로 코드 변경 검토하기",
+      "summary": "프로젝트의 코드 변경 내용을 AI가 읽고 검토할 부분을 정리해 주는 개발 도구입니다.",
+      "explanation": [
+        "변경 사항을 검토하는 작업을 지원합니다."
+      ],
+      "useCase": "새 코드를 합치기 전에 검토할 사항을 찾는 데 쓸 수 있습니다.",
+      "requirements": "프로젝트에 연결하고 사용할 AI 모델을 설정해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/alibaba/open-code-review/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "검토할 부분을 정리"
+      ],
+      "url": "https://github.com/alibaba/open-code-review",
+      "starsToday": 433,
+      "starsTotal": 61876,
+      "forks": 4793,
+      "language": "Go",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-27/08.png",
+        "alt": "alibaba/open-code-review 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://repository-images.githubusercontent.com/1241960226/27bf01cb-17df-44d5-9b7b-bcf17c970c6d"
+      }
+    },
+    {
+      "rank": 9,
+      "repo": "google-gemini/demolab",
+      "title": "AI로 웹 시연 화면 만들기",
+      "summary": "Gemini 팀이 앱이나 움직이는 웹 화면을 만들 때 코딩 AI에 주는 디자인 지침을 모았습니다.",
+      "explanation": [
+        "Gemini 팀이 앱이나 움직이는 웹 화면을 만들 때 코딩 AI에 주는 디자인 지침을 모았습니다."
+      ],
+      "useCase": "제품 기능을 직접 눌러 볼 수 있는 소개 페이지를 만들 때 참고할 수 있습니다.",
+      "requirements": "작업 지침을 읽을 수 있는 코딩 AI가 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/google-gemini/demolab/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "움직이는 웹 화면"
+      ],
+      "url": "https://github.com/google-gemini/demolab",
+      "starsToday": 740,
+      "starsTotal": 10768,
+      "forks": 666,
+      "language": "JavaScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-27/09.png",
+        "alt": "google-gemini/demolab 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://opengraph.githubassets.com/c875a5c2ec652874b480354920177d5dd936d69b870abd9722faf42c1f2b0af1/google-gemini/demolab"
+      }
+    },
+    {
+      "rank": 10,
+      "repo": "future-agi/future-agi",
+      "title": "AI가 틀린 답을 한 과정 살펴보기",
+      "summary": "AI가 어떤 단계를 거쳐 답했는지 기록하고, 같은 질문으로 수정 전후의 결과를 비교할 수 있습니다.",
+      "explanation": [
+        "AI가 어떤 단계를 거쳐 답했는지 기록하고, 같은 질문으로 수정 전후의 결과를 비교할 수 있습니다."
+      ],
+      "useCase": "고객 문의에 잘못 답한 챗봇을 고친 뒤 같은 문제가 다시 생기는지 살펴볼 수 있습니다.",
+      "requirements": "직접 설치하거나 클라우드 계정을 연결해야 합니다. 사용하는 모델에 따라 비용이 들 수 있습니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/future-agi/future-agi/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "수정 전후의 결과를 비교"
+      ],
+      "url": "https://github.com/future-agi/future-agi",
+      "starsToday": 906,
+      "starsTotal": 6469,
+      "forks": 799,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-27/10.png",
+        "alt": "future-agi/future-agi 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/future-agi/future-agi/main/frontend/public/assets/readme/demo-6keOTAOUUWI-v4.png"
+      }
+    },
+    {
+      "rank": 11,
+      "repo": "sergebulaev/linkedin-skills",
+      "title": "링크드인 글과 댓글 초안 쓰기",
+      "summary": "평소 쓰는 말투에 맞춰 AI가 링크드인 게시글이나 댓글 초안을 작성하고 사용자가 검토할 수 있게 돕습니다.",
+      "explanation": [
+        "평소 쓰는 말투에 맞춰 AI가 링크드인 게시글이나 댓글 초안을 작성하고 사용자가 검토할 수 있게 돕습니다."
+      ],
+      "useCase": "새 프로젝트를 소개하는 글의 첫 문장을 여러 방식으로 써 볼 수 있습니다.",
+      "requirements": "Claude Code나 Codex에 작업 지침을 설치해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/sergebulaev/linkedin-skills/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "링크드인 게시글이나 댓글 초안"
+      ],
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "starsToday": 71,
+      "starsTotal": 7261,
+      "forks": 1119,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-27/11.png",
+        "alt": "sergebulaev/linkedin-skills 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/sergebulaev/linkedin-skills/main/assets/linkedin-skills-hero.png"
+      }
+    },
+    {
+      "rank": 12,
+      "repo": "meta/astryx",
+      "title": "웹 화면에 쓸 공통 부품 모음",
+      "summary": "메타가 공개한 버튼과 입력창 등을 가져와 여러 웹 화면에 같은 색과 모양을 적용할 수 있습니다.",
+      "explanation": [
+        "메타가 공개한 버튼과 입력창 등을 가져와 여러 웹 화면에 같은 색과 모양을 적용할 수 있습니다."
+      ],
+      "useCase": "설정 화면과 가입 화면에 같은 디자인을 적용할 수 있습니다.",
+      "requirements": "React 19 이상을 사용하는 개발자용 베타 버전입니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/meta/astryx/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "버튼과 입력창"
+      ],
+      "url": "https://github.com/meta/astryx",
+      "starsToday": 183,
+      "starsTotal": 37829,
+      "forks": 2870,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-27/12.png",
+        "alt": "meta/astryx 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://lookaside.facebook.com/assets/astryx/Astryx-Banner.png"
+      }
+    },
+    {
+      "rank": 13,
+      "repo": "RxinnotRstar/Rxinns-video-museum",
+      "title": "온라인에서 사라진 영상 모음",
+      "summary": "한때 중국 인터넷에서 유행하다가 지금은 찾기 어려워진 영상을 모은 개인 자료실입니다.",
+      "explanation": [
+        "한때 중국 인터넷에서 유행하다가 지금은 찾기 어려워진 영상을 모은 개인 자료실입니다."
+      ],
+      "useCase": "예전에 유행했던 영상의 제목을 목록에서 찾아볼 수 있습니다.",
+      "requirements": "제작자가 갑작스러운 장면을 경고합니다. 광과민성 뇌전증이나 심장 질환이 있는 분은 시청을 피하세요.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/RxinnotRstar/Rxinns-video-museum/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "찾기 어려워진 영상"
+      ],
+      "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+      "starsToday": 930,
+      "starsTotal": 6311,
+      "forks": 388,
+      "language": "JavaScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-27/13.png",
+        "alt": "RxinnotRstar/Rxinns-video-museum 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://opengraph.githubassets.com/6a0d0b1f7bbd817f4f1b38e94563da9e36356e583601f7e608e77b44ceab3514/RxinnotRstar/Rxinns-video-museum"
+      }
+    },
+    {
+      "rank": 14,
+      "repo": "opendatalab/MinerU",
+      "title": "PDF에서 표와 수식 뽑기",
+      "summary": "PDF나 스캔한 문서에서 글, 표, 그림, 수식을 찾아 편집하기 쉬운 문서나 데이터로 바꿉니다.",
+      "explanation": [
+        "PDF나 스캔한 문서에서 글, 표, 그림, 수식을 찾아 편집하기 쉬운 문서나 데이터로 바꿉니다."
+      ],
+      "useCase": "논문에 실린 표를 뽑아 분석에 쓸 수 있습니다.",
+      "requirements": "웹 데모를 쓰거나 컴퓨터에 설치할 수 있습니다. 모델에 따라 필요한 장비가 다릅니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/opendatalab/MinerU/master/README.md"
+        }
+      ],
+      "emphasis": [
+        "글, 표, 그림, 수식"
+      ],
+      "url": "https://github.com/opendatalab/MinerU",
+      "starsToday": 71,
+      "starsTotal": 86293,
+      "forks": 7066,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-27/14.png",
+        "alt": "opendatalab/MinerU 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://repository-images.githubusercontent.com/765083837/d49fc77f-f492-49b3-ae53-b2fc83aade5c"
+      }
+    },
+    {
+      "rank": 15,
+      "repo": "agegr/pi-web",
+      "title": "브라우저에서 Pi 코딩 작업 보기",
+      "summary": "웹브라우저에서 프로젝트별로 코딩 AI와 나눈 대화를 다시 열고 수정한 파일을 확인할 수 있습니다.",
+      "explanation": [
+        "웹브라우저에서 프로젝트별로 코딩 AI와 나눈 대화를 다시 열고 수정한 파일을 확인할 수 있습니다."
+      ],
+      "useCase": "어제 하던 코딩 대화를 이어 가며 파일이 어떻게 달라졌는지 볼 수 있습니다.",
+      "requirements": "Pi 연결과 모델 설정이 필요합니다. 명령줄로 실행하려면 Node.js 22.19 이상이 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/agegr/pi-web/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "수정한 파일을 확인"
+      ],
+      "url": "https://github.com/agegr/pi-web",
+      "starsToday": 157,
+      "starsTotal": 9296,
+      "forks": 1418,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-27/15.png",
+        "alt": "agegr/pi-web 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/agegr/pi-web/main/docs/screenshot2.png"
+      }
+    }
+  ]
+}
