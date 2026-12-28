@@ -310,10 +310,63 @@
       "supersededBy": [],
       "title": "성탄 휴전 끝난 지 한 시간 만에 키이우 미사일 경보",
       "uncertainty": "후속 발표를 확인할 필요가 있습니다."
+    },
+    {
+      "briefingPath": "2026-12-28/am.json",
+      "category": "국제",
+      "change": "성탄절 휴전이 끝난 뒤 27일 러시아의 공격으로 우크라이나에서 하루 동안 12명이 숨졌다고 AP통신이 전했습니다.",
+      "correctionOf": null,
+      "coveredAt": "2026-12-28T09:05:24.972254+09:00",
+      "coveredOn": "2026-12-28",
+      "edition": "am",
+      "editionDate": "2026-12-28",
+      "editionId": "2026-12-28-am",
+      "eventAt": null,
+      "eventDate": "2026-12-27",
+      "eventEndDate": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "eventTimezone": "Europe/Kyiv",
+      "followUp": {
+        "delta": "성탄절 휴전이 끝난 뒤 27일 러시아의 공격으로 우크라이나에서 하루 동안 12명이 숨졌다고 AP통신이 전했습니다.",
+        "editionId": "2026-12-26-am",
+        "storyId": "kyiv-after-truce-20261226"
+      },
+      "id": "2026-12-28-am/ukraine-strikes-20261228",
+      "keyFacts": {
+        "detail": "도네츠크주와 하르키우주에서 각각 4명이 숨졌습니다. 키이우에서는 드론이 5층 아파트를 덮쳐 한 명이 사망했습니다.",
+        "result": "성탄절 휴전이 끝난 뒤 27일 러시아의 공격으로 우크라이나에서 하루 동안 12명이 숨졌다고 AP통신이 전했습니다."
+      },
+      "previous": {
+        "editionId": "2026-12-26-am",
+        "storyId": "kyiv-after-truce-20261226"
+      },
+      "publishedAt": "2026-12-28T02:00:48+09:00",
+      "sources": [
+        {
+          "imageUrl": "https://img7.yna.co.kr/photo/reuters/2026/12/26/PRU20261226073401009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-28T02:00:48+09:00",
+          "title": "휴전 끝나자 공방 격화…러 공습에 우크라 하루 12명 사망(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261227060051108",
+          "verifiedAt": "2026-12-28T09:05:24.971466+09:00"
+        }
+      ],
+      "stage": "보도",
+      "status": "보도",
+      "storyId": "ukraine-strikes-20261228",
+      "summary": [
+        "성탄절 휴전이 끝난 뒤 27일 러시아의 공격으로 우크라이나에서 하루 동안 12명이 숨졌다고 AP통신이 전했습니다.",
+        "도네츠크주와 하르키우주에서 각각 4명이 숨졌습니다. 키이우에서는 드론이 5층 아파트를 덮쳐 한 명이 사망했습니다."
+      ],
+      "supersededBy": [],
+      "title": "성탄 휴전 종료 뒤 러시아 공격으로 우크라이나서 하루 12명 사망",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다."
     }
   ],
   "id": "ukraine-holiday-truce-20261212",
   "schemaVersion": 1,
   "title": "젤렌스키, 미국 제안 성탄·새해 휴전 지지",
-  "updatedAt": "2026-12-27T21:05:52.265851+09:00"
+  "updatedAt": "2026-12-28T09:05:24.972254+09:00"
 }

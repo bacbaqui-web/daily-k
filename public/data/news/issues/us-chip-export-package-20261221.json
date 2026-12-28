@@ -257,10 +257,63 @@
       "supersededBy": [],
       "title": "트럼프, 대중 반도체 수출통제 강화법 서명 예고…중국 반발",
       "uncertainty": "후속 발표를 확인할 필요가 있습니다."
+    },
+    {
+      "briefingPath": "2026-12-28/am.json",
+      "category": "국제",
+      "change": "트럼프 미국 대통령이 27일 중국으로의 반도체 수출 통제를 강화하는 법안에 서명하지 않겠다고 밝혔습니다.",
+      "correctionOf": null,
+      "coveredAt": "2026-12-28T09:05:24.972254+09:00",
+      "coveredOn": "2026-12-28",
+      "edition": "am",
+      "editionDate": "2026-12-28",
+      "editionId": "2026-12-28-am",
+      "eventAt": null,
+      "eventDate": "2026-12-27",
+      "eventEndDate": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "eventTimezone": "America/New_York",
+      "followUp": {
+        "delta": "트럼프 미국 대통령이 27일 중국으로의 반도체 수출 통제를 강화하는 법안에 서명하지 않겠다고 밝혔습니다.",
+        "editionId": "2026-12-25-am",
+        "storyId": "chip-signing-20261225"
+      },
+      "id": "2026-12-28-am/chip-no-signature-20261228",
+      "keyFacts": {
+        "detail": "사흘 전 서명하겠다는 입장을 바꿨지만 법안이 그대로 진행되도록 두겠다고 말해 거부권을 행사하지 않을 뜻을 내비쳤습니다.",
+        "result": "트럼프 미국 대통령이 27일 중국으로의 반도체 수출 통제를 강화하는 법안에 서명하지 않겠다고 밝혔습니다."
+      },
+      "previous": {
+        "editionId": "2026-12-25-am",
+        "storyId": "chip-signing-20261225"
+      },
+      "publishedAt": "2026-12-28T06:51:45+09:00",
+      "sources": [
+        {
+          "imageUrl": "https://img1.yna.co.kr/photo/ap/2026/12/22/PAP20261222036401009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-28T06:51:45+09:00",
+          "title": "트럼프 \"대중 반도체 수출통제법 서명 않고 발효 허용\" | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261228008700071",
+          "verifiedAt": "2026-12-28T09:05:24.895507+09:00"
+        }
+      ],
+      "stage": "보도",
+      "status": "보도",
+      "storyId": "chip-no-signature-20261228",
+      "summary": [
+        "트럼프 미국 대통령이 27일 중국으로의 반도체 수출 통제를 강화하는 법안에 서명하지 않겠다고 밝혔습니다.",
+        "사흘 전 서명하겠다는 입장을 바꿨지만 법안이 그대로 진행되도록 두겠다고 말해 거부권을 행사하지 않을 뜻을 내비쳤습니다."
+      ],
+      "supersededBy": [],
+      "title": "트럼프, 대중 반도체 통제법 서명 방침 철회…발효는 허용할 뜻",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다."
     }
   ],
   "id": "us-chip-export-package-20261221",
   "schemaVersion": 1,
   "title": "미 상원, 대중 반도체 수출통제 강화 법안 통과",
-  "updatedAt": "2026-12-27T21:05:52.265851+09:00"
+  "updatedAt": "2026-12-28T09:05:24.972254+09:00"
 }
