@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-28",
-  "collectedAt": "2026-12-28T16:28:01.487646+09:00",
-  "windowEnd": "2026-12-28T16:27:31.542703+09:00",
+  "collectedAt": "2026-12-28T07:29:28.174252+00:00",
+  "windowEnd": "2026-12-28T16:29:27.837960+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -4976,100 +4976,12 @@
       "sourceTitlesFetchedAt": "2026-12-27T09:15:52.858664+00:00",
       "collectedAt": "2026-12-27T18:15:52.858683+09:00",
       "firstPublishedAt": "2026-12-27T09:15:52.982708+00:00"
-    },
-    {
-      "id": "aagag-1680261-0",
-      "url": "https://aagag.com/issue/?idx=1680261",
-      "source": "애객",
-      "title": "산타 카리나 도전",
-      "publishedAt": "2026-12-27T16:26:29+09:00",
-      "content": [
-        {
-          "type": "text",
-          "text": "​"
-        },
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/Ky83y.mp4",
-          "poster": ""
-        },
-        {
-          "type": "text",
-          "text": "​"
-        },
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/LCoPJ.mp4",
-          "poster": ""
-        },
-        {
-          "type": "text",
-          "text": "​"
-        },
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/LCUtX.mp4",
-          "poster": ""
-        },
-        {
-          "type": "text",
-          "text": "​"
-        }
-      ],
-      "images": [],
-      "videos": [
-        {
-          "src": "https://i.aagag.com/Ky83y.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        },
-        {
-          "src": "https://i.aagag.com/LCoPJ.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        },
-        {
-          "src": "https://i.aagag.com/LCUtX.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        }
-      ],
-      "excerpt": "​\n​\n​\n​",
-      "reportedCommentCount": 0,
-      "commentsPartial": false,
-      "kCount": 0,
-      "commentCount": 0,
-      "laughingComments": 0,
-      "score": 0,
-      "kPerComment": 0.0,
-      "portalLinks": [],
-      "comments": [],
-      "commentsFetchedAt": "2026-12-27T16:27:54.391345+09:00",
-      "sourceTitles": [
-        "산타 카리나 도전",
-        "산타카리나 도전",
-        "에스파 카리나",
-        "ㅇㅎ) 산타걸 카리나",
-        "봐도봐도 경이로운 카리나.gif",
-        "에스파 카리나",
-        "크리스마스) 산타 카리나",
-        "에스파 카리나",
-        "묵직한 카리나 (에스파)",
-        "묵직한 카리나",
-        "카리나 (에스파)",
-        "묵직한 카리나"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 12,
-      "sourceTitlesFetchedAt": "2026-12-27T07:28:09.395277+00:00",
-      "collectedAt": "2026-12-27T16:28:09.395296+09:00",
-      "firstPublishedAt": "2026-12-27T07:28:09.548234+00:00"
     }
   ],
   "partialCommentPosts": 2,
-  "candidateCount": 306,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
@@ -5090,8 +5002,7 @@
     "refreshCachedComments": false,
     "collectOnce": true,
     "collectionMinAgeHours": 0,
-    "collectionMaxAgeHours": 24,
-    "useIssueApi": true
+    "collectionMaxAgeHours": 24
   },
   "mode": "snapshot",
   "comicPosts": [
