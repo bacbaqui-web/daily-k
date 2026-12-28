@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-28",
-  "collectedAt": "2026-12-28T03:14:27.817931+00:00",
+  "collectedAt": "2026-12-28T03:15:22.191373+00:00",
   "windowEnd": "2026-12-28T12:14:27.401431+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -4034,6 +4034,74 @@
       "firstPublishedAt": "2026-12-28T02:18:12.460716+00:00"
     },
     {
+      "id": "aagag-1680463-0",
+      "url": "https://aagag.com/issue/?idx=1680463",
+      "source": "애객",
+      "title": "중국 미인대회 우승자",
+      "publishedAt": "2026-12-28T12:14:15+09:00",
+      "content": [
+        {
+          "type": "video",
+          "src": "https://i.aagag.com/LChoU.mp4",
+          "poster": ""
+        },
+        {
+          "type": "video",
+          "src": "https://i.aagag.com/LChog.mp4",
+          "poster": ""
+        },
+        {
+          "type": "video",
+          "src": "https://i.aagag.com/LChom.mp4",
+          "poster": ""
+        }
+      ],
+      "images": [],
+      "videos": [
+        {
+          "src": "https://i.aagag.com/LChoU.mp4",
+          "poster": "",
+          "type": "video/mp4"
+        },
+        {
+          "src": "https://i.aagag.com/LChog.mp4",
+          "poster": "",
+          "type": "video/mp4"
+        },
+        {
+          "src": "https://i.aagag.com/LChom.mp4",
+          "poster": "",
+          "type": "video/mp4"
+        }
+      ],
+      "excerpt": "",
+      "reportedCommentCount": 1,
+      "commentsPartial": false,
+      "kCount": 0,
+      "commentCount": 1,
+      "laughingComments": 0,
+      "score": 0,
+      "kPerComment": 0.0,
+      "portalLinks": [],
+      "comments": [
+        {
+          "id": "9165948",
+          "text": "강남이보인다"
+        }
+      ],
+      "commentsFetchedAt": "2026-12-28T12:15:07.758216+09:00",
+      "sourceTitles": [
+        "중국 미인 대회 근황",
+        "ㅇㅎ 중국 미인대회 우승자 누나",
+        "중국 미인대회 우승자"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 3,
+      "sourceTitlesFetchedAt": "2026-12-28T03:15:22.111567+00:00",
+      "collectedAt": "2026-12-28T12:15:22.111585+09:00",
+      "firstPublishedAt": "2026-12-28T03:15:22.361243+00:00"
+    },
+    {
       "id": "aagag-1680368-0",
       "url": "https://aagag.com/issue/?idx=1680368",
       "source": "애객",
@@ -5075,7 +5143,7 @@
     }
   ],
   "partialCommentPosts": 2,
-  "candidateCount": 0,
+  "candidateCount": 305,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
