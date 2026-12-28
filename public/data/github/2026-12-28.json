@@ -1,0 +1,434 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-28",
+  "itemCount": 13,
+  "capturedAt": "2026-12-28T09:01:02.009369+09:00",
+  "recommendations": [
+    {
+      "repo": "zotero/zotero",
+      "title": "논문과 참고문헌 정리하기",
+      "reason": "읽은 논문을 모아 두고 글을 쓸 때 인용과 참고문헌 목록을 만들 수 있어요. · 누적 별 16,325개",
+      "imageUrl": "https://avatars.githubusercontent.com/u/891917?v=4"
+    },
+    {
+      "repo": "junegunn/fzf",
+      "title": "파일 이름 일부로 검색하기",
+      "reason": "터미널에서 파일 이름이 정확히 기억나지 않아도 글자 몇 개로 후보를 좁힐 수 있어요. · 누적 별 85,071개",
+      "imageUrl": "https://avatars.githubusercontent.com/u/700826?v=4"
+    },
+    {
+      "repo": "OpenRefine/OpenRefine",
+      "title": "표에 섞인 데이터 정리하기",
+      "reason": "내 컴퓨터의 브라우저에서 표를 열고 제각각인 항목 표기를 한꺼번에 정리할 수 있어요. · 누적 별 12,274개",
+      "imageUrl": "https://avatars.githubusercontent.com/u/2538880?v=4"
+    }
+  ],
+  "publishedAt": "2026-12-28T09:02:38.599142+09:00",
+  "rankingUrl": "https://github.com/trending?since=daily",
+  "intro": "GitHub가 공개한 일간 트렌딩 전체 목록입니다.",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "Thysrael/Horizon",
+      "title": "관심 뉴스를 매일 모아 읽기",
+      "summary": "여러 뉴스와 커뮤니티에서 글을 모으고 중복을 걸러 AI가 일간 요약을 만들어 줍니다.",
+      "explanation": [
+        "여러 뉴스와 커뮤니티에서 글을 모으고 중복을 걸러 AI가 일간 요약을 만들어 줍니다."
+      ],
+      "useCase": "관심 분야의 새 글을 매일 한 번에 훑어볼 수 있습니다.",
+      "requirements": "뉴스 출처와 AI 모델을 설정해야 합니다. 공식 기본 요약 언어는 영어와 중국어입니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/Thysrael/Horizon/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "중복을 걸러"
+      ],
+      "url": "https://github.com/Thysrael/Horizon",
+      "starsToday": 1579,
+      "starsTotal": 20997,
+      "forks": 2830,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-28/01.png",
+        "alt": "Thysrael/Horizon 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/Thysrael/Horizon/main/docs/assets/overview_en.png"
+      }
+    },
+    {
+      "rank": 2,
+      "repo": "0x0funky/agent-sprite-forge",
+      "title": "게임 캐릭터 동작 그림 만들기",
+      "summary": "캐릭터 그림 한 장을 바탕으로 걷기나 공격 같은 동작을 연속 그림으로 만드는 코딩 AI용 지침입니다.",
+      "explanation": [
+        "캐릭터 그림 한 장을 바탕으로 걷기나 공격 같은 동작을 연속 그림으로 만드는 코딩 AI용 지침입니다."
+      ],
+      "useCase": "게임에 넣을 캐릭터의 걷기 동작을 여러 프레임으로 준비할 때 쓸 수 있습니다.",
+      "requirements": "지원하는 코딩 AI와 이미지 생성 도구가 필요합니다. 제작 방식에 따라 영상 생성 비용이 들 수 있습니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "동작을 연속 그림으로"
+      ],
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "starsToday": 770,
+      "starsTotal": 8947,
+      "forks": 822,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-28/02.png",
+        "alt": "0x0funky/agent-sprite-forge 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/main/src/banner.png"
+      }
+    },
+    {
+      "rank": 3,
+      "repo": "Panniantong/Agent-Reach",
+      "title": "AI로 웹 글과 자막 읽기",
+      "summary": "웹페이지와 유튜브 자막 등을 AI가 읽을 수 있도록 연결해 주는 도구입니다.",
+      "explanation": [
+        "웹페이지와 유튜브 자막 등을 AI가 읽을 수 있도록 연결해 주는 도구입니다."
+      ],
+      "useCase": "강의 자막에서 원하는 주제를 찾는 데 쓸 수 있습니다.",
+      "requirements": "AI 연결이 필요하며 일부 사이트는 로그인과 추가 설정이 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "웹페이지와 유튜브 자막"
+      ],
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "starsToday": 1913,
+      "starsTotal": 126640,
+      "forks": 11475,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-28/03.png",
+        "alt": "Panniantong/Agent-Reach 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://opengraph.githubassets.com/125f6bcc6f175a4198190e301cf8a58a4e0cc792b645c55249c5c647c9eb65cc/Panniantong/Agent-Reach"
+      }
+    },
+    {
+      "rank": 4,
+      "repo": "sergebulaev/linkedin-skills",
+      "title": "링크드인 글과 댓글 초안 쓰기",
+      "summary": "평소 쓰는 말투에 맞춰 AI가 링크드인 게시글이나 댓글 초안을 작성하고 사용자가 검토할 수 있게 돕습니다.",
+      "explanation": [
+        "평소 쓰는 말투에 맞춰 AI가 링크드인 게시글이나 댓글 초안을 작성하고 사용자가 검토할 수 있게 돕습니다."
+      ],
+      "useCase": "새 프로젝트를 소개하는 글의 첫 문장을 여러 방식으로 써 볼 수 있습니다.",
+      "requirements": "Claude Code나 Codex에 작업 지침을 설치해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/sergebulaev/linkedin-skills/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "링크드인 게시글이나 댓글 초안"
+      ],
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "starsToday": 675,
+      "starsTotal": 8032,
+      "forks": 1151,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-28/04.png",
+        "alt": "sergebulaev/linkedin-skills 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/sergebulaev/linkedin-skills/main/assets/linkedin-skills-hero.png"
+      }
+    },
+    {
+      "rank": 5,
+      "repo": "google/or-tools",
+      "title": "배달 경로와 근무표 짜기",
+      "summary": "여러 조건을 만족하는 배달 경로나 근무 일정을 계산하는 데 쓰는 개발 도구입니다.",
+      "explanation": [
+        "여러 조건을 만족하는 배달 경로나 근무 일정을 계산하는 데 쓰는 개발 도구입니다."
+      ],
+      "useCase": "배송 차량마다 방문할 곳을 나눠 이동 거리를 줄이는 계획을 세울 수 있습니다.",
+      "requirements": "개발자가 조건과 목표를 코드로 정해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/google/or-tools/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "배달 경로나 근무 일정"
+      ],
+      "url": "https://github.com/google/or-tools",
+      "starsToday": 649,
+      "starsTotal": 15942,
+      "forks": 2747,
+      "language": "C++",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-28/05.png",
+        "alt": "google/or-tools 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://opengraph.githubassets.com/77d422093249f6b3059ec1971bf87b1b4504ab292a9d52a202f15ab88c6a8e07/google/or-tools"
+      }
+    },
+    {
+      "rank": 6,
+      "repo": "opendatalab/MinerU",
+      "title": "PDF에서 표와 수식 뽑기",
+      "summary": "PDF나 스캔한 문서에서 글, 표, 그림, 수식을 찾아 편집하기 쉬운 문서나 데이터로 바꿉니다.",
+      "explanation": [
+        "PDF나 스캔한 문서에서 글, 표, 그림, 수식을 찾아 편집하기 쉬운 문서나 데이터로 바꿉니다."
+      ],
+      "useCase": "논문에 실린 표를 뽑아 분석에 쓸 수 있습니다.",
+      "requirements": "웹 데모를 쓰거나 컴퓨터에 설치할 수 있습니다. 모델에 따라 필요한 장비가 다릅니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/opendatalab/MinerU/master/README.md"
+        }
+      ],
+      "emphasis": [
+        "글, 표, 그림, 수식"
+      ],
+      "url": "https://github.com/opendatalab/MinerU",
+      "starsToday": 963,
+      "starsTotal": 87148,
+      "forks": 7104,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-28/06.png",
+        "alt": "opendatalab/MinerU 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://repository-images.githubusercontent.com/765083837/d49fc77f-f492-49b3-ae53-b2fc83aade5c"
+      }
+    },
+    {
+      "rank": 7,
+      "repo": "google-gemini/demolab",
+      "title": "브라우저 프로필 따로 관리하기",
+      "summary": "브라우저 창마다 다른 프로필을 사용해 로그인 상태와 방문 기록을 따로 관리할 수 있습니다.",
+      "explanation": [
+        "브라우저 창마다 다른 프로필을 사용해 로그인 상태와 방문 기록을 따로 관리할 수 있습니다."
+      ],
+      "useCase": "테스트용 계정과 개인 계정의 화면을 각각 열어 볼 수 있습니다.",
+      "requirements": "공식 문서는 애플 실리콘 맥, 윈도우와 리눅스용 설치 파일을 안내합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/google-gemini/demolab/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "다른 프로필"
+      ],
+      "url": "https://github.com/google-gemini/demolab",
+      "starsToday": 504,
+      "starsTotal": 11290,
+      "forks": 695,
+      "language": "JavaScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-28/07.png",
+        "alt": "google-gemini/demolab 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://opengraph.githubassets.com/f2f64c9d0c8ec579535da1a6aa0d2795afc10960ce78ba589449fb6372926349/google-gemini/demolab"
+      }
+    },
+    {
+      "rank": 8,
+      "repo": "openai/whisper",
+      "title": "녹음한 말을 글로 옮기기",
+      "summary": "녹음 파일에 담긴 한국어 등 여러 언어의 말을 글로 옮기거나 영어로 번역합니다.",
+      "explanation": [
+        "녹음 파일에 담긴 한국어 등 여러 언어의 말을 글로 옮기거나 영어로 번역합니다."
+      ],
+      "useCase": "인터뷰 녹음에서 필요한 발언을 글로 찾아볼 수 있습니다.",
+      "requirements": "직접 실행하려면 Python과 FFmpeg, 모델 파일이 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/openai/whisper/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "여러 언어의 말을 글로 옮기거나"
+      ],
+      "url": "https://github.com/openai/whisper",
+      "starsToday": 204,
+      "starsTotal": 116275,
+      "forks": 14112,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-28/08.png",
+        "alt": "openai/whisper 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/openai/whisper/main/approach.png"
+      }
+    },
+    {
+      "rank": 9,
+      "repo": "yushui2022/Moltskin-Browser",
+      "title": "브라우저 프로필 따로 관리하기",
+      "summary": "브라우저 창마다 프로필을 분리해 로그인 상태와 방문 기록을 따로 관리할 수 있습니다.",
+      "explanation": [
+        "브라우저 창마다 프로필을 분리해 로그인 상태와 방문 기록을 따로 관리할 수 있습니다."
+      ],
+      "useCase": "개인 계정과 테스트 계정의 화면을 각각 열어 볼 수 있습니다.",
+      "requirements": "애플 실리콘 맥, 윈도우와 리눅스용 설치판이 있습니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/yushui2022/Moltskin-Browser/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "로그인 상태와 방문 기록"
+      ],
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "starsToday": 227,
+      "starsTotal": 1140,
+      "forks": 225,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-28/09.png",
+        "alt": "yushui2022/Moltskin-Browser 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/yushui2022/Moltskin-Browser/main/docs/screenshots/product-showcase.png"
+      }
+    },
+    {
+      "rank": 10,
+      "repo": "HeyPuter/everything",
+      "title": "일상 앱을 공개 코드로 만들기",
+      "summary": "문서 편집기나 메신저처럼 자주 쓰는 프로그램을 직접 만들어 소스 코드를 공개하는 프로젝트입니다.",
+      "explanation": [
+        "문서 편집기나 메신저처럼 자주 쓰는 프로그램을 직접 만들어 소스 코드를 공개하는 프로젝트입니다."
+      ],
+      "useCase": "사무용 프로그램의 화면을 어떻게 구현했는지 살펴볼 수 있습니다.",
+      "requirements": "앱마다 구현 범위가 다릅니다. 직접 실행하려면 Node.js 22.12 이상이 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/HeyPuter/everything/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "문서 편집기나 메신저"
+      ],
+      "url": "https://github.com/HeyPuter/everything",
+      "starsToday": 1529,
+      "starsTotal": 14408,
+      "forks": 1471,
+      "language": "JavaScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-28/10.png",
+        "alt": "HeyPuter/everything 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/HeyPuter/everything/main/assets/hero/variants/34-app-wall-intact.png"
+      }
+    },
+    {
+      "rank": 11,
+      "repo": "agegr/pi-web",
+      "title": "브라우저에서 Pi 코딩 작업 보기",
+      "summary": "웹브라우저에서 프로젝트별로 코딩 AI와 나눈 대화를 다시 열고 수정한 파일을 확인할 수 있습니다.",
+      "explanation": [
+        "웹브라우저에서 프로젝트별로 코딩 AI와 나눈 대화를 다시 열고 수정한 파일을 확인할 수 있습니다."
+      ],
+      "useCase": "어제 하던 코딩 대화를 이어 가며 파일이 어떻게 달라졌는지 볼 수 있습니다.",
+      "requirements": "Pi 연결과 모델 설정이 필요합니다. 명령줄로 실행하려면 Node.js 22.19 이상이 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/agegr/pi-web/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "수정한 파일을 확인"
+      ],
+      "url": "https://github.com/agegr/pi-web",
+      "starsToday": 200,
+      "starsTotal": 9511,
+      "forks": 1444,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-28/11.png",
+        "alt": "agegr/pi-web 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/agegr/pi-web/main/docs/screenshot2.png"
+      }
+    },
+    {
+      "rank": 12,
+      "repo": "lusor-ai/lusor",
+      "title": "스마트폰 앱 동작 확인하기",
+      "summary": "AI나 코드로 아이폰과 안드로이드 앱을 조작해 실제 기기에서 화면이 어떻게 바뀌는지 확인할 수 있습니다.",
+      "explanation": [
+        "AI나 코드로 아이폰과 안드로이드 앱을 조작해 실제 기기에서 화면이 어떻게 바뀌는지 확인할 수 있습니다."
+      ],
+      "useCase": "메뉴를 누른 뒤 원하는 화면이 뜨는지 반복 확인할 수 있습니다.",
+      "requirements": "기기 연결이 필요합니다. 아이폰을 명령줄에서 직접 연결하려면 맥과 Xcode가 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/lusor-ai/lusor/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "실제 기기에서 화면이 어떻게 바뀌는지"
+      ],
+      "url": "https://github.com/lusor-ai/lusor",
+      "starsToday": 58,
+      "starsTotal": 1714,
+      "forks": 246,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-28/12.png",
+        "alt": "lusor-ai/lusor 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/lusor-ai/lusor/main/.github/assets/lusor-readme-header.png"
+      }
+    },
+    {
+      "rank": 13,
+      "repo": "NVIDIA/warp",
+      "title": "물리 시뮬레이션 계산하기",
+      "summary": "파이썬으로 작성한 계산을 CPU나 그래픽 칩에서 실행해 로봇과 물체의 움직임을 연구할 수 있습니다.",
+      "explanation": [
+        "파이썬으로 작성한 계산을 CPU나 그래픽 칩에서 실행해 로봇과 물체의 움직임을 연구할 수 있습니다."
+      ],
+      "useCase": "로봇이 물체와 어떻게 상호작용하는지 모의실험할 수 있습니다.",
+      "requirements": "Python 3.11 이상이 필요합니다. 그래픽 가속에는 지원 장비와 드라이버가 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/NVIDIA/warp/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "로봇과 물체의 움직임"
+      ],
+      "url": "https://github.com/NVIDIA/warp",
+      "starsToday": 230,
+      "starsTotal": 8066,
+      "forks": 832,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-28/13.png",
+        "alt": "NVIDIA/warp 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://github.com/NVIDIA/warp/raw/main/docs/img/header.jpg"
+      }
+    }
+  ]
+}
