@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-28",
-  "collectedAt": "2026-12-28T13:07:53.797029+00:00",
+  "collectedAt": "2026-12-28T13:08:49.281319+00:00",
   "windowEnd": "2026-12-28T22:07:53.406039+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -5396,7 +5396,7 @@
     }
   ],
   "partialCommentPosts": 2,
-  "candidateCount": 0,
+  "candidateCount": 302,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
@@ -5423,6 +5423,65 @@
   },
   "mode": "snapshot",
   "comicPosts": [
+    {
+      "id": "aagag-1680584-0",
+      "url": "https://aagag.com/issue/?idx=1680584",
+      "source": "애객",
+      "title": "선배 저는 얼굴도 반반하고 인기도 많은데 왜 고백을 안 받아주시는거에요?",
+      "publishedAt": "2026-12-28T22:08:04+09:00",
+      "content": [
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/LD4oQ.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/LD4oT.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/LD4oV.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/LD4oe.webp",
+          "alt": ""
+        }
+      ],
+      "images": [
+        "https://i.aagag.com/o/LD4oQ.webp",
+        "https://i.aagag.com/o/LD4oT.webp",
+        "https://i.aagag.com/o/LD4oV.webp",
+        "https://i.aagag.com/o/LD4oe.webp"
+      ],
+      "videos": [],
+      "excerpt": "",
+      "reportedCommentCount": 0,
+      "commentsPartial": false,
+      "kCount": 0,
+      "commentCount": 0,
+      "laughingComments": 0,
+      "score": 0,
+      "kPerComment": 0.0,
+      "portalLinks": [],
+      "comments": [],
+      "commentsFetchedAt": "2026-12-28T22:08:35.245038+09:00",
+      "sourceTitles": [
+        "선배 저는 얼굴도 반반하고 인기도 많은데 왜 고백을 안 받아주시는거에요?",
+        "고백 거절하는 만화",
+        "ㅆㄷ) 후배의 고백",
+        "쫄보 같으니",
+        "선배에게 고백했다."
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 5,
+      "sourceTitlesFetchedAt": "2026-12-28T13:08:49.207410+00:00",
+      "collectedAt": "2026-12-28T22:08:49.207427+09:00",
+      "firstPublishedAt": "2026-12-28T13:08:49.335023+00:00"
+    },
     {
       "id": "aagag-1680551-0",
       "url": "https://aagag.com/issue/?idx=1680551",
