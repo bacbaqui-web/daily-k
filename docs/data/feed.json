@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-28",
-  "collectedAt": "2026-12-28T22:19:49.002652+09:00",
-  "windowEnd": "2026-12-28T22:19:17.000069+09:00",
+  "collectedAt": "2026-12-28T13:21:09.524082+00:00",
+  "windowEnd": "2026-12-28T22:21:09.044625+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -5342,63 +5342,12 @@
       "sourceTitlesFetchedAt": "2026-12-27T13:22:24.557656+00:00",
       "collectedAt": "2026-12-27T22:22:24.557673+09:00",
       "firstPublishedAt": "2026-12-27T13:22:24.664180+00:00"
-    },
-    {
-      "id": "aagag-1680327-0",
-      "url": "https://aagag.com/issue/?idx=1680327",
-      "source": "애객",
-      "title": "트와이스 모모 인스타",
-      "publishedAt": "2026-12-27T22:18:46+09:00",
-      "content": [
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LCueA.webp",
-          "alt": ""
-        },
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LCueB.webp",
-          "alt": ""
-        },
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LCue9.webp",
-          "alt": ""
-        }
-      ],
-      "images": [
-        "https://i.aagag.com/o/LCueA.webp",
-        "https://i.aagag.com/o/LCueB.webp",
-        "https://i.aagag.com/o/LCue9.webp"
-      ],
-      "videos": [],
-      "excerpt": "",
-      "reportedCommentCount": 0,
-      "commentsPartial": false,
-      "kCount": 0,
-      "commentCount": 0,
-      "laughingComments": 0,
-      "score": 0,
-      "kPerComment": 0.0,
-      "portalLinks": [],
-      "comments": [],
-      "commentsFetchedAt": "2026-12-27T22:19:49.701587+09:00",
-      "sourceTitles": [
-        "ㅇㅎ?) 모모 인스타 업뎃.jpg",
-        "트와이스 모모 인스타",
-        "트와이스 모모 인스타"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 3,
-      "sourceTitlesFetchedAt": "2026-12-27T13:19:59.074168+00:00",
-      "collectedAt": "2026-12-27T22:19:59.074185+09:00",
-      "firstPublishedAt": "2026-12-27T13:19:59.195006+00:00"
     }
   ],
   "partialCommentPosts": 2,
-  "candidateCount": 299,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
@@ -5419,8 +5368,7 @@
     "refreshCachedComments": false,
     "collectOnce": true,
     "collectionMinAgeHours": 0,
-    "collectionMaxAgeHours": 24,
-    "useIssueApi": true
+    "collectionMaxAgeHours": 24
   },
   "mode": "snapshot",
   "comicPosts": [
