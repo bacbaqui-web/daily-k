@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-29",
-  "collectedAt": "2026-12-28T20:39:54.796664+00:00",
+  "collectedAt": "2026-12-28T20:40:45.853132+00:00",
   "windowEnd": "2026-12-29T05:39:54.312454+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -4752,6 +4752,50 @@
       "firstPublishedAt": "2026-12-28T03:15:22.361243+00:00"
     },
     {
+      "id": "aagag-1680620-0",
+      "url": "https://aagag.com/issue/?idx=1680620",
+      "source": "애객",
+      "title": "만화 카페 누나",
+      "publishedAt": "2026-12-29T05:38:27+09:00",
+      "content": [
+        {
+          "type": "video",
+          "src": "https://i.aagag.com/LClBB.mp4",
+          "poster": ""
+        }
+      ],
+      "images": [],
+      "videos": [
+        {
+          "src": "https://i.aagag.com/LClBB.mp4",
+          "poster": "",
+          "type": "video/mp4"
+        }
+      ],
+      "excerpt": "",
+      "reportedCommentCount": 0,
+      "commentsPartial": false,
+      "kCount": 0,
+      "commentCount": 0,
+      "laughingComments": 0,
+      "score": 0,
+      "kPerComment": 0.0,
+      "portalLinks": [],
+      "comments": [],
+      "commentsFetchedAt": "2026-12-29T05:40:33.805933+09:00",
+      "sourceTitles": [
+        "ㅇㅎ 만화 카페 알바 누나",
+        "ㅇㅎ)테오갓님과 만화 카페 간 누나",
+        "(ㅎㅂ) 만화 까페 눈나",
+        "만화 카페 누나"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 4,
+      "sourceTitlesFetchedAt": "2026-12-28T20:40:45.748990+00:00",
+      "collectedAt": "2026-12-29T05:40:45.749008+09:00",
+      "firstPublishedAt": "2026-12-28T20:40:46.121762+00:00"
+    },
+    {
       "id": "aagag-1680600-0",
       "url": "https://aagag.com/issue/?idx=1680600",
       "source": "애객",
@@ -5139,7 +5183,7 @@
     }
   ],
   "partialCommentPosts": 2,
-  "candidateCount": 0,
+  "candidateCount": 282,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
