@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-28",
-  "collectedAt": "2026-12-28T23:44:51.569681+09:00",
-  "windowEnd": "2026-12-28T23:44:27.090463+09:00",
+  "collectedAt": "2026-12-28T14:46:11.934843+00:00",
+  "windowEnd": "2026-12-28T23:46:11.534003+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -5249,61 +5249,12 @@
       "sourceTitlesFetchedAt": "2026-12-27T19:47:53.998876+00:00",
       "collectedAt": "2026-12-28T04:47:53.998892+09:00",
       "firstPublishedAt": "2026-12-27T19:47:54.281333+00:00"
-    },
-    {
-      "id": "aagag-1680351-0",
-      "url": "https://aagag.com/issue/?idx=1680351",
-      "source": "애객",
-      "title": "ㅇㅎ 호불호 안 갈리는 몸매",
-      "publishedAt": "2026-12-27T23:44:04+09:00",
-      "content": [
-        {
-          "type": "text",
-          "text": ","
-        },
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/KjPeM.mp4",
-          "poster": ""
-        }
-      ],
-      "images": [],
-      "videos": [
-        {
-          "src": "https://i.aagag.com/KjPeM.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        }
-      ],
-      "excerpt": ",",
-      "reportedCommentCount": 0,
-      "commentsPartial": false,
-      "kCount": 0,
-      "commentCount": 0,
-      "laughingComments": 0,
-      "score": 0,
-      "kPerComment": 0.0,
-      "portalLinks": [],
-      "comments": [],
-      "commentsFetchedAt": "2026-12-27T23:46:05.359917+09:00",
-      "sourceTitles": [
-        "ㅇㅎ 호불호 안 갈리는 몸매",
-        "(ㅇㅎ?) 호불호 안 갈리는 몸매",
-        "호불호 안 갈리는 몸매",
-        "호불호 갈리는 몸매",
-        "호불호 안 갈리는 몸매"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 5,
-      "sourceTitlesFetchedAt": "2026-12-27T14:46:11.191596+00:00",
-      "collectedAt": "2026-12-27T23:46:11.191613+09:00",
-      "firstPublishedAt": "2026-12-27T14:46:11.326830+00:00"
     }
   ],
   "partialCommentPosts": 2,
-  "candidateCount": 292,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
@@ -5324,8 +5275,7 @@
     "refreshCachedComments": false,
     "collectOnce": true,
     "collectionMinAgeHours": 0,
-    "collectionMaxAgeHours": 24,
-    "useIssueApi": true
+    "collectionMaxAgeHours": 24
   },
   "mode": "snapshot",
   "comicPosts": [
