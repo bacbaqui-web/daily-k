@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-29",
-  "collectedAt": "2026-12-29T08:36:47.308587+09:00",
-  "windowEnd": "2026-12-29T08:36:22.705287+09:00",
+  "collectedAt": "2026-12-28T23:38:06.839590+00:00",
+  "windowEnd": "2026-12-29T08:38:06.461007+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -4549,57 +4549,12 @@
       "sourceTitlesFetchedAt": "2026-12-28T08:53:56.590989+00:00",
       "collectedAt": "2026-12-28T17:53:56.591011+09:00",
       "firstPublishedAt": "2026-12-28T08:53:56.712513+00:00"
-    },
-    {
-      "id": "aagag-1680418-0",
-      "url": "https://aagag.com/issue/?idx=1680418",
-      "source": "애객",
-      "title": "ㅇㅎ) 프라모델 조립",
-      "publishedAt": "2026-12-28T08:36:35+09:00",
-      "content": [
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/LCnG9.mp4",
-          "poster": ""
-        }
-      ],
-      "images": [],
-      "videos": [
-        {
-          "src": "https://i.aagag.com/LCnG9.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        }
-      ],
-      "excerpt": "",
-      "reportedCommentCount": 0,
-      "commentsPartial": false,
-      "kCount": 0,
-      "commentCount": 0,
-      "laughingComments": 0,
-      "score": 0,
-      "kPerComment": 0.0,
-      "portalLinks": [],
-      "comments": [],
-      "commentsFetchedAt": "2026-12-28T08:37:34.068365+09:00",
-      "sourceTitles": [
-        "ㅇㅎ) 프라모델 조립",
-        "ㅎㅂ 편안한 복장으로 건프라 조립하는 누나",
-        "후방)편안한 복장으로 건프라 조립하는 누나",
-        "건담 조립하는 일본 눈나...",
-        "ㅇㅎ)혹시 건프라 좋아하세요?"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 5,
-      "sourceTitlesFetchedAt": "2026-12-27T23:37:42.602646+00:00",
-      "collectedAt": "2026-12-28T08:37:42.602663+09:00",
-      "firstPublishedAt": "2026-12-27T23:37:42.920969+00:00"
     }
   ],
   "partialCommentPosts": 2,
-  "candidateCount": 284,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
@@ -4620,8 +4575,7 @@
     "refreshCachedComments": false,
     "collectOnce": true,
     "collectionMinAgeHours": 0,
-    "collectionMaxAgeHours": 24,
-    "useIssueApi": true
+    "collectionMaxAgeHours": 24
   },
   "mode": "snapshot",
   "comicPosts": [
