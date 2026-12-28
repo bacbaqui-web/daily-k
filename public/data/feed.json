@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-28",
-  "collectedAt": "2026-12-28T22:21:36.465597+09:00",
-  "windowEnd": "2026-12-28T22:21:09.044625+09:00",
+  "collectedAt": "2026-12-28T13:22:55.364933+00:00",
+  "windowEnd": "2026-12-28T22:22:55.032192+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -5298,56 +5298,12 @@
       "sourceTitlesFetchedAt": "2026-12-27T14:46:11.191596+00:00",
       "collectedAt": "2026-12-27T23:46:11.191613+09:00",
       "firstPublishedAt": "2026-12-27T14:46:11.326830+00:00"
-    },
-    {
-      "id": "aagag-1680338-0",
-      "url": "https://aagag.com/issue/?idx=1680338",
-      "source": "애객",
-      "title": "금방 올라원 지지원 인스타",
-      "publishedAt": "2026-12-27T22:19:48+09:00",
-      "content": [
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/LCvL6.mp4",
-          "poster": ""
-        }
-      ],
-      "images": [],
-      "videos": [
-        {
-          "src": "https://i.aagag.com/LCvL6.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        }
-      ],
-      "excerpt": "",
-      "reportedCommentCount": 0,
-      "commentsPartial": false,
-      "kCount": 0,
-      "commentCount": 0,
-      "laughingComments": 0,
-      "score": 0,
-      "kPerComment": 0.0,
-      "portalLinks": [],
-      "comments": [],
-      "commentsFetchedAt": "2026-12-27T22:22:13.149372+09:00",
-      "sourceTitles": [
-        "ㅇㅎ?) 지지원 챌린지 업뎃.mp4",
-        "금방 올라원 지지원 인스타",
-        "ㅇㅎ) 전 시그니처 지원",
-        "지지원 무브먼트"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 4,
-      "sourceTitlesFetchedAt": "2026-12-27T13:22:24.557656+00:00",
-      "collectedAt": "2026-12-27T22:22:24.557673+09:00",
-      "firstPublishedAt": "2026-12-27T13:22:24.664180+00:00"
     }
   ],
   "partialCommentPosts": 2,
-  "candidateCount": 298,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
@@ -5368,8 +5324,7 @@
     "refreshCachedComments": false,
     "collectOnce": true,
     "collectionMinAgeHours": 0,
-    "collectionMaxAgeHours": 24,
-    "useIssueApi": true
+    "collectionMaxAgeHours": 24
   },
   "mode": "snapshot",
   "comicPosts": [
