@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-29",
-  "collectedAt": "2026-12-29T03:08:36.795807+09:00",
-  "windowEnd": "2026-12-29T03:08:15.844631+09:00",
+  "collectedAt": "2026-12-28T18:09:57.168096+00:00",
+  "windowEnd": "2026-12-29T03:09:56.831638+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -4590,70 +4590,6 @@
       "firstPublishedAt": "2026-12-28T03:15:22.361243+00:00"
     },
     {
-      "id": "aagag-1680368-0",
-      "url": "https://aagag.com/issue/?idx=1680368",
-      "source": "애객",
-      "title": "오늘자 극한직업 산타걸",
-      "publishedAt": "2026-12-28T03:06:39+09:00",
-      "content": [
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/LCvd8.mp4",
-          "poster": ""
-        },
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/LCvdF.mp4",
-          "poster": ""
-        },
-        {
-          "type": "text",
-          "text": "추운데서 겁나 고생함"
-        }
-      ],
-      "images": [],
-      "videos": [
-        {
-          "src": "https://i.aagag.com/LCvd8.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        },
-        {
-          "src": "https://i.aagag.com/LCvdF.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        }
-      ],
-      "excerpt": "추운데서 겁나 고생함",
-      "reportedCommentCount": 1,
-      "commentsPartial": false,
-      "kCount": 0,
-      "commentCount": 1,
-      "laughingComments": 0,
-      "score": 0,
-      "kPerComment": 0.0,
-      "portalLinks": [],
-      "comments": [
-        {
-          "id": "9164472",
-          "text": "수련수련"
-        }
-      ],
-      "commentsFetchedAt": "2026-12-28T03:08:35.948891+09:00",
-      "sourceTitles": [
-        "ㅇㅂ) 수련수련 버스킹",
-        "ㅇㅂ) 수련수련 버스킹",
-        "극한직업 산타걸",
-        "오늘자 극한직업 산타걸",
-        "ㅇㅎ?) 오늘자 극한직업 산타걸 ㄷㄷㄷ"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 5,
-      "sourceTitlesFetchedAt": "2026-12-27T18:08:47.390527+00:00",
-      "collectedAt": "2026-12-28T03:08:47.390546+09:00",
-      "firstPublishedAt": "2026-12-27T18:08:47.633189+00:00"
-    },
-    {
       "id": "aagag-1680594-0",
       "url": "https://aagag.com/issue/?idx=1680594",
       "source": "애객",
@@ -5178,9 +5114,9 @@
     }
   ],
   "partialCommentPosts": 2,
-  "candidateCount": 283,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
@@ -5201,8 +5137,7 @@
     "refreshCachedComments": false,
     "collectOnce": true,
     "collectionMinAgeHours": 0,
-    "collectionMaxAgeHours": 24,
-    "useIssueApi": true
+    "collectionMaxAgeHours": 24
   },
   "mode": "snapshot",
   "comicPosts": [
