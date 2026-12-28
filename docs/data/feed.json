@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-29",
-  "collectedAt": "2026-12-28T15:16:32.547880+00:00",
+  "collectedAt": "2026-12-29T00:16:59.950875+09:00",
   "windowEnd": "2026-12-29T00:16:32.433277+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -785,89 +785,6 @@
       "sourceTitlesFetchedAt": "2026-12-27T22:20:26.092121+00:00",
       "collectedAt": "2026-12-28T07:20:26.092162+09:00",
       "firstPublishedAt": "2026-12-27T22:20:26.231569+00:00"
-    },
-    {
-      "id": "aagag-1635534-0",
-      "url": "https://aagag.com/issue/?idx=1635534",
-      "source": "애객",
-      "title": "실종된 IT 유튜버",
-      "publishedAt": "2026-12-28T00:15:09+09:00",
-      "content": [
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/KgJmG.webp",
-          "alt": ""
-        }
-      ],
-      "images": [
-        "https://i.aagag.com/o/KgJmG.webp"
-      ],
-      "videos": [],
-      "excerpt": "",
-      "reportedCommentCount": 8,
-      "commentsPartial": false,
-      "kCount": 70,
-      "commentCount": 8,
-      "laughingComments": 6,
-      "score": 70,
-      "kPerComment": 8.75,
-      "portalLinks": [],
-      "comments": [
-        {
-          "id": "8363080",
-          "text": "ㅗ ㅋㄱㅋㅋㅋㅋㅋㄱ"
-        },
-        {
-          "id": "8363083",
-          "text": "짐캐리 납치설은 안믿는데 뻘짓 중국인 교체설은 이건 킹리적갓심으로 의심해볼만해"
-        },
-        {
-          "id": "8363092",
-          "text": "ㅋㅋㅋ"
-        },
-        {
-          "id": "8363102",
-          "text": ""
-        },
-        {
-          "id": "8363502",
-          "text": "앜ㅋㅋㅋㅋㅋㅋㅋㅋㅋ 똑같탘ㅋㅋ"
-        },
-        {
-          "id": "8363134",
-          "text": "ㅋㅋㅋㅋㅋㅋㅋㅋ 찐으로 긁힌 ㅗ"
-        },
-        {
-          "id": "8363151",
-          "text": "ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ"
-        },
-        {
-          "id": "8363354",
-          "text": "ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ"
-        }
-      ],
-      "commentsFetchedAt": "2026-12-28T00:16:48.645210+09:00",
-      "sourceTitles": [
-        "실종된 IT 유튜버",
-        "실종된 IT 유튜버",
-        "어느 순간 실종된 유튜버 ㄷㄷㄷ",
-        "실종된 IT 유튜버",
-        "실종된 IT 유튜버",
-        "실종된 IT 유튜버",
-        "실종된 IT 유튜버",
-        "실종된 IT 유튜버 악플 근황",
-        "실종된 IT 유튜버ㅋㅋㅋㅋㅋㅋ",
-        "실종된 IT 유튜버",
-        "실종된 IT 유튜버",
-        "저게 발가락이야 곰플레이어야.jpg",
-        "실종된 IT 유튜버",
-        "실종된 IT 유튜버"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 14,
-      "sourceTitlesFetchedAt": "2026-12-27T15:16:57.409373+00:00",
-      "collectedAt": "2026-12-28T00:16:57.409392+09:00",
-      "firstPublishedAt": "2026-12-27T15:16:57.509991+00:00"
     },
     {
       "id": "aagag-1367131-0",
@@ -5252,9 +5169,9 @@
     }
   ],
   "partialCommentPosts": 2,
-  "candidateCount": 0,
-  "collectionStatus": "partial",
-  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
+  "candidateCount": 290,
+  "collectionStatus": "complete",
+  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
   "sources": [
     {
       "name": "애객",
@@ -5275,7 +5192,8 @@
     "refreshCachedComments": false,
     "collectOnce": true,
     "collectionMinAgeHours": 0,
-    "collectionMaxAgeHours": 24
+    "collectionMaxAgeHours": 24,
+    "useIssueApi": true
   },
   "mode": "snapshot",
   "comicPosts": [
