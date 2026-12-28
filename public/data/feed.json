@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-29",
-  "collectedAt": "2026-12-29T05:01:39.044973+09:00",
-  "windowEnd": "2026-12-29T04:59:15.954479+09:00",
+  "collectedAt": "2026-12-28T20:02:59.155002+00:00",
+  "windowEnd": "2026-12-29T05:02:58.802616+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -5136,56 +5136,12 @@
       "sourceTitlesFetchedAt": "2026-12-27T22:34:25.851402+00:00",
       "collectedAt": "2026-12-28T07:34:25.851421+09:00",
       "firstPublishedAt": "2026-12-27T22:34:25.956168+00:00"
-    },
-    {
-      "id": "aagag-1680389-0",
-      "url": "https://aagag.com/issue/?idx=1680389",
-      "source": "애객",
-      "title": "89년생 티아라 효민 몸매 근황",
-      "publishedAt": "2026-12-28T05:00:07+09:00",
-      "content": [
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/LCty6.mp4",
-          "poster": ""
-        }
-      ],
-      "images": [],
-      "videos": [
-        {
-          "src": "https://i.aagag.com/LCty6.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        }
-      ],
-      "excerpt": "",
-      "reportedCommentCount": 0,
-      "commentsPartial": false,
-      "kCount": 0,
-      "commentCount": 0,
-      "laughingComments": 0,
-      "score": 0,
-      "kPerComment": 0.0,
-      "portalLinks": [],
-      "comments": [],
-      "commentsFetchedAt": "2026-12-28T05:02:27.930780+09:00",
-      "sourceTitles": [
-        "ㅇㅎ) 티아라 효민 근황",
-        "89년생 티아라 효민 몸매 근황",
-        "[티아라] 효민.mp4",
-        "89년생 효민 몸매 근황...mp4"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 4,
-      "sourceTitlesFetchedAt": "2026-12-27T20:02:39.169385+00:00",
-      "collectedAt": "2026-12-28T05:02:39.169401+09:00",
-      "firstPublishedAt": "2026-12-27T20:02:39.281336+00:00"
     }
   ],
   "partialCommentPosts": 2,
-  "candidateCount": 285,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
@@ -5206,8 +5162,7 @@
     "refreshCachedComments": false,
     "collectOnce": true,
     "collectionMinAgeHours": 0,
-    "collectionMaxAgeHours": 24,
-    "useIssueApi": true
+    "collectionMaxAgeHours": 24
   },
   "mode": "snapshot",
   "comicPosts": [
