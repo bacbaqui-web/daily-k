@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-29",
-  "collectedAt": "2026-12-29T10:12:26.902490+09:00",
-  "windowEnd": "2026-12-29T10:11:53.090016+09:00",
+  "collectedAt": "2026-12-29T01:13:41.207571+00:00",
+  "windowEnd": "2026-12-29T10:13:41.087783+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -1797,80 +1797,6 @@
       "sourceTitlesFetchedAt": "2026-12-28T05:25:36.372352+00:00",
       "collectedAt": "2026-12-28T14:25:36.372375+09:00",
       "firstPublishedAt": "2026-12-28T05:25:36.503562+00:00"
-    },
-    {
-      "id": "aagag-1680435-0",
-      "url": "https://aagag.com/issue/?idx=1680435",
-      "source": "애객",
-      "title": "한은 강영대 노조 위원장 작년 2월 인터뷰 내용",
-      "publishedAt": "2026-12-28T10:10:26+09:00",
-      "content": [
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LCB2T.webp",
-          "alt": ""
-        },
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LCB2Z.webp",
-          "alt": ""
-        },
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LCB2d.webp",
-          "alt": ""
-        },
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LCAof.webp",
-          "alt": ""
-        },
-        {
-          "type": "text",
-          "text": "기절하겠네~\n아무리 강호의 의리가 무너져도 사내가 한입으로 두마디 하면 안되는거ㅜ아니냐고요.\n아니면 나만 빼고??"
-        }
-      ],
-      "images": [
-        "https://i.aagag.com/o/LCB2T.webp",
-        "https://i.aagag.com/o/LCB2Z.webp",
-        "https://i.aagag.com/o/LCB2d.webp",
-        "https://i.aagag.com/o/LCAof.webp"
-      ],
-      "videos": [],
-      "excerpt": "기절하겠네~\n아무리 강호의 의리가 무너져도 사내가 한입으로 두마디 하면 안되는거ㅜ아니냐고요.\n아니면 나만 빼고??",
-      "reportedCommentCount": 2,
-      "commentsPartial": false,
-      "kCount": 19,
-      "commentCount": 2,
-      "laughingComments": 2,
-      "score": 19,
-      "kPerComment": 9.5,
-      "portalLinks": [],
-      "comments": [
-        {
-          "id": "9165270",
-          "text": "ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ"
-        },
-        {
-          "id": "9165277",
-          "text": "ㅋㅋㅋ 지들이 내려갈 생각을 못했던 거지 ㅋㅋㅋㅋ 까라면 까야지머.. 내려가자.. 내려갈 집 알아보자 아니면 퇴사하던가... 퇴사하면 그 자리 채울 사람 많다"
-        }
-      ],
-      "commentsFetchedAt": "2026-12-28T10:12:35.211900+09:00",
-      "sourceTitles": [
-        "한은 강영대 노조 위원장 작년 2월 인터뷰 내용",
-        "한은 노조위원장의 작년 초 인터뷰",
-        "한국은행 노조위원장 \"죽창 들고 청와대로\".jpg",
-        "\"수도권에 모여 너무 비효율적인 삶을 살고 있다는 뜻이다.\"",
-        "대한민국의 선비 한은 죽창들고 돌진하겠다",
-        "대선 전 한은노조위원장",
-        "한은 노조 위원장 \"한국은행이 세종하고 어울립니까?\""
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 7,
-      "sourceTitlesFetchedAt": "2026-12-28T01:12:50.023588+00:00",
-      "collectedAt": "2026-12-28T10:12:50.023609+09:00",
-      "firstPublishedAt": "2026-12-28T01:12:50.143090+00:00"
     },
     {
       "id": "aagag-1017299-0",
@@ -5302,9 +5228,9 @@
     }
   ],
   "partialCommentPosts": 2,
-  "candidateCount": 284,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
@@ -5325,8 +5251,7 @@
     "refreshCachedComments": false,
     "collectOnce": true,
     "collectionMinAgeHours": 0,
-    "collectionMaxAgeHours": 24,
-    "useIssueApi": true
+    "collectionMaxAgeHours": 24
   },
   "mode": "snapshot",
   "comicPosts": [
