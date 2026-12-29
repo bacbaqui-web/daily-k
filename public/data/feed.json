@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-29",
-  "collectedAt": "2026-12-29T19:22:12.938168+09:00",
-  "windowEnd": "2026-12-29T19:21:44.330923+09:00",
+  "collectedAt": "2026-12-29T10:23:35.181908+00:00",
+  "windowEnd": "2026-12-29T19:23:34.862752+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -6119,52 +6119,12 @@
       "sourceTitlesFetchedAt": "2026-12-28T12:01:43.786600+00:00",
       "collectedAt": "2026-12-28T21:01:43.786617+09:00",
       "firstPublishedAt": "2026-12-28T12:01:43.902378+00:00"
-    },
-    {
-      "id": "aagag-1680551-0",
-      "url": "https://aagag.com/issue/?idx=1680551",
-      "source": "애객",
-      "title": "ㅇㅆㅇㅆ)여친의 모습대로 게임 캐릭터 만드는 만화",
-      "publishedAt": "2026-12-28T19:20:30+09:00",
-      "content": [
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LCyz4.webp",
-          "alt": ""
-        }
-      ],
-      "images": [
-        "https://i.aagag.com/o/LCyz4.webp"
-      ],
-      "videos": [],
-      "excerpt": "",
-      "reportedCommentCount": 0,
-      "commentsPartial": false,
-      "kCount": 0,
-      "commentCount": 0,
-      "laughingComments": 0,
-      "score": 0,
-      "kPerComment": 0.0,
-      "portalLinks": [],
-      "comments": [],
-      "commentsFetchedAt": "2026-12-28T19:22:50.344908+09:00",
-      "sourceTitles": [
-        "ㅇㅎ)여친의 모습대로 게임 캐릭터 만드는 만화",
-        "ㅇㅎ?)여친의 모습대로 게임 캐릭터 만드는 만화",
-        "ㅇㅆㅇㅆ)여친의 모습대로 게임 캐릭터 만드는 만화",
-        "ㅇㅆㅇㅆ)여친의 모습대로 게임 캐릭터 만드는 만화"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 4,
-      "sourceTitlesFetchedAt": "2026-12-28T10:23:04.260434+00:00",
-      "collectedAt": "2026-12-28T19:23:04.260452+09:00",
-      "firstPublishedAt": "2026-12-28T10:23:04.386549+00:00"
     }
   ],
   "partialCommentPosts": 2,
-  "candidateCount": 279,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
@@ -6185,8 +6145,7 @@
     "refreshCachedComments": false,
     "collectOnce": true,
     "collectionMinAgeHours": 0,
-    "collectionMaxAgeHours": 24,
-    "useIssueApi": true
+    "collectionMaxAgeHours": 24
   },
   "mode": "snapshot",
   "comicPosts": [
