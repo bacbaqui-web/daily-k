@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-30",
-  "collectedAt": "2026-12-30T01:50:50.560038+09:00",
-  "windowEnd": "2026-12-30T01:50:25.054756+09:00",
+  "collectedAt": "2026-12-29T16:52:11.187504+00:00",
+  "windowEnd": "2026-12-30T01:52:10.838147+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -5658,62 +5658,12 @@
       "sourceTitlesFetchedAt": "2026-12-28T19:39:05.280042+00:00",
       "collectedAt": "2026-12-29T04:39:05.280063+09:00",
       "firstPublishedAt": "2026-12-28T19:39:05.395913+00:00"
-    },
-    {
-      "id": "aagag-1680594-0",
-      "url": "https://aagag.com/issue/?idx=1680594",
-      "source": "애객",
-      "title": "시드니 스위니 상대로 시선처리 확실한 남자",
-      "publishedAt": "2026-12-29T01:50:16+09:00",
-      "content": [
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/LCwZO.mp4",
-          "poster": ""
-        },
-        {
-          "type": "text",
-          "text": "역시 제모 남작이야 엄청난 자제력...!"
-        }
-      ],
-      "images": [],
-      "videos": [
-        {
-          "src": "https://i.aagag.com/LCwZO.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        }
-      ],
-      "excerpt": "역시 제모 남작이야 엄청난 자제력...!",
-      "reportedCommentCount": 0,
-      "commentsPartial": false,
-      "kCount": 0,
-      "commentCount": 0,
-      "laughingComments": 0,
-      "score": 0,
-      "kPerComment": 0.0,
-      "portalLinks": [],
-      "comments": [],
-      "commentsFetchedAt": "2026-12-29T01:50:55.090518+09:00",
-      "sourceTitles": [
-        "필사적인 시선처리",
-        "제모 남작의 슈퍼 파워",
-        "필사적인 인내심",
-        "ㅇㅎ) 정말 잘 참는 남자배우",
-        "시드니 스위니 상대로 시선처리 확실한 남자",
-        "ㅇㅎ 복장 시드니 스위니 상대로 시선처리 확실한 남자"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 6,
-      "sourceTitlesFetchedAt": "2026-12-28T16:51:03.709309+00:00",
-      "collectedAt": "2026-12-29T01:51:03.709326+09:00",
-      "firstPublishedAt": "2026-12-28T16:51:03.825677+00:00"
     }
   ],
   "partialCommentPosts": 2,
-  "candidateCount": 285,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
@@ -5734,8 +5684,7 @@
     "refreshCachedComments": false,
     "collectOnce": true,
     "collectionMinAgeHours": 0,
-    "collectionMaxAgeHours": 24,
-    "useIssueApi": true
+    "collectionMaxAgeHours": 24
   },
   "mode": "snapshot",
   "comicPosts": [
