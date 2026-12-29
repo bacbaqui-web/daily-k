@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-29",
-  "collectedAt": "2026-12-29T17:53:46.163911+09:00",
-  "windowEnd": "2026-12-29T17:53:08.759160+09:00",
+  "collectedAt": "2026-12-29T08:55:09.641612+00:00",
+  "windowEnd": "2026-12-29T17:55:09.193716+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -6382,58 +6382,12 @@
       "sourceTitlesFetchedAt": "2026-12-28T10:23:04.260434+00:00",
       "collectedAt": "2026-12-28T19:23:04.260452+09:00",
       "firstPublishedAt": "2026-12-28T10:23:04.386549+00:00"
-    },
-    {
-      "id": "aagag-1680534-0",
-      "url": "https://aagag.com/issue/?idx=1680534",
-      "source": "애객",
-      "title": "테오갓픽이라는 정설아 치어리더",
-      "publishedAt": "2026-12-28T17:52:11+09:00",
-      "content": [
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/LCjQb.mp4",
-          "poster": ""
-        }
-      ],
-      "images": [],
-      "videos": [
-        {
-          "src": "https://i.aagag.com/LCjQb.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        }
-      ],
-      "excerpt": "",
-      "reportedCommentCount": 0,
-      "commentsPartial": false,
-      "kCount": 0,
-      "commentCount": 0,
-      "laughingComments": 0,
-      "score": 0,
-      "kPerComment": 0.0,
-      "portalLinks": [],
-      "comments": [],
-      "commentsFetchedAt": "2026-12-28T17:53:45.744262+09:00",
-      "sourceTitles": [
-        "ㅇㅎ)가슴뛰는 정설아 치어리더",
-        "테오갓픽이라는 정설아 치어리더",
-        "ㅇㅎ?) 정설아 치어리더 블랙산타.mp4",
-        "산타복 입은 치어리더들",
-        "(ㅎㅂ) 블랙산타 정설아 치어리더",
-        "ㅇㅎ?) 정설아 치어리더 박수 응원.mp4"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 6,
-      "sourceTitlesFetchedAt": "2026-12-28T08:53:56.590989+00:00",
-      "collectedAt": "2026-12-28T17:53:56.591011+09:00",
-      "firstPublishedAt": "2026-12-28T08:53:56.712513+00:00"
     }
   ],
   "partialCommentPosts": 2,
-  "candidateCount": 274,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
@@ -6454,8 +6408,7 @@
     "refreshCachedComments": false,
     "collectOnce": true,
     "collectionMinAgeHours": 0,
-    "collectionMaxAgeHours": 24,
-    "useIssueApi": true
+    "collectionMaxAgeHours": 24
   },
   "mode": "snapshot",
   "comicPosts": [
