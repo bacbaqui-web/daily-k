@@ -1,0 +1,640 @@
+{
+  "command": "publish-news",
+  "payload": {
+    "brief": {
+      "cutoffAt": "2026-12-29T21:00:00+09:00",
+      "date": "2026-12-29",
+      "edition": "pm",
+      "events": [],
+      "generatedAt": "2026-12-29T21:00:06.510981+09:00",
+      "generationMode": "codex-cli",
+      "id": "2026-12-29-pm",
+      "intro": "12월 29일 저녁 주요 뉴스입니다.",
+      "keywords": [
+        "소득세",
+        "탄핵심판",
+        "제주",
+        "청년고용",
+        "핵추진잠수함"
+      ],
+      "overview": [
+        "정부가 소득세 과세표준 구간을 높이는 방안을 내놨습니다. 헌법재판소는 조희대 대법원장 탄핵심판에서 양측에 추가 설명을 요구했습니다.",
+        "진도 해상 사고로 유출된 것으로 추정되는 기름이 제주 해안에 도착했습니다. 국회는 공공부문 청년 의무고용을 3년 연장했습니다."
+      ],
+      "schemaVersion": 1,
+      "stories": [
+        {
+          "category": "경제",
+          "emphasis": [
+            "1,400만 원에서 1,500만 원"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "income-brackets-20261229",
+          "keyFacts": {
+            "detail": "15% 구간의 상한도 5,000만 원에서 5,300만 원으로 높이고, 식대 비과세 한도는 월 20만 원에서 25만 원으로 늘릴 계획입니다. 과세표준을 바꾸려면 국회가 소득세법을 개정해야 합니다.",
+            "result": "정부가 내년 소득부터 소득세율 6%를 적용하는 과세표준 상한을 1,400만 원에서 1,500만 원으로 올리는 방안을 발표했습니다."
+          },
+          "publishedAt": "2026-12-29T16:37:15+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/yna/YH/2026/11/25/PYH2026112501990001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-29T16:37:15+09:00",
+              "title": "내년 직장인 세금 얼마나 줄까…연봉 8천500만원 최대 55만원↓(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261229120051002",
+              "verifiedAt": "2026-12-29T21:00:06.113578+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261229120051002",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 100,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "15% 구간의 상한도 5,000만 원에서 5,300만 원으로 높이고, 식대 비과세 한도는 월 20만 원에서 25만 원으로 늘릴 계획입니다. 과세표준을 바꾸려면 국회가 소득세법을 개정해야 합니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/yna/YH/2026/11/25/PYH2026112501990001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-29T16:37:15+09:00",
+              "title": "내년 직장인 세금 얼마나 줄까…연봉 8천500만원 최대 55만원↓(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261229120051002",
+              "verifiedAt": "2026-12-29T21:00:06.113578+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "정부가 내년 소득부터 소득세율 6%를 적용하는 과세표준 상한을 1,400만 원에서 1,500만 원으로 올리는 방안을 발표했습니다.",
+            "15% 구간의 상한도 5,000만 원에서 5,300만 원으로 높이고, 식대 비과세 한도는 월 20만 원에서 25만 원으로 늘릴 계획입니다. 과세표준을 바꾸려면 국회가 소득세법을 개정해야 합니다."
+          ],
+          "timeline": {
+            "change": "정부가 내년 소득부터 소득세율 6%를 적용하는 과세표준 상한을 1,400만 원에서 1,500만 원으로 올리는 방안을 발표했습니다.",
+            "eventDate": "2026-12-29",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "income-brackets-20261229",
+            "issueTitle": "정부, 소득세 6% 구간 1,500만 원까지 확대 추진",
+            "stage": "보도"
+          },
+          "title": "정부, 소득세 6% 구간 1,500만 원까지 확대 추진",
+          "topicKey": "income-brackets-20261229",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "정부가 내년 소득부터 소득세율 6%를 적용하는 과세표준 상한을 1,400만 원에서 1,500만 원으로 올리는 방안을 발표했습니다.",
+          "whyItMatters": "15% 구간의 상한도 5,000만 원에서 5,300만 원으로 높이고, 식대 비과세 한도는 월 20만 원에서 25만 원으로 늘릴 계획입니다. 과세표준을 바꾸려면 국회가 소득세법을 개정해야 합니다."
+        },
+        {
+          "category": "정치",
+          "emphasis": [
+            "소추 사유 6건"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "헌법재판소가 조희대 대법원장 탄핵심판 첫 변론준비기일에서 국회 측에 소추 사유 6건을 구체적으로 설명해 달라고 요청했습니다.",
+            "editionId": "2026-12-27-pm",
+            "storyId": "uniform-march-20261227"
+          },
+          "id": "cho-prep-20261229",
+          "keyFacts": {
+            "detail": "조 대법원장 측에는 비상계엄 당일 법원행정처 간부회의를 연 경위와 목적 등을 정리해 달라고 했습니다. 다음 준비기일은 1월 12일입니다.",
+            "result": "헌법재판소가 조희대 대법원장 탄핵심판 첫 변론준비기일에서 국회 측에 소추 사유 6건을 구체적으로 설명해 달라고 요청했습니다."
+          },
+          "publishedAt": "2026-12-29T18:38:41+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916710001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-29T18:38:41+09:00",
+              "title": "헌재, 曺탄핵심판서 양측에 소추사유·주장 보완 지시(종합2보) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261229125252004",
+              "verifiedAt": "2026-12-29T21:00:06.240876+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261229125252004",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 99,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "조 대법원장 측에는 비상계엄 당일 법원행정처 간부회의를 연 경위와 목적 등을 정리해 달라고 했습니다. 다음 준비기일은 1월 12일입니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122916710001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-29T18:38:41+09:00",
+              "title": "헌재, 曺탄핵심판서 양측에 소추사유·주장 보완 지시(종합2보) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261229125252004",
+              "verifiedAt": "2026-12-29T21:00:06.240876+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "헌법재판소가 조희대 대법원장 탄핵심판 첫 변론준비기일에서 국회 측에 소추 사유 6건을 구체적으로 설명해 달라고 요청했습니다.",
+            "조 대법원장 측에는 비상계엄 당일 법원행정처 간부회의를 연 경위와 목적 등을 정리해 달라고 했습니다. 다음 준비기일은 1월 12일입니다."
+          ],
+          "timeline": {
+            "change": "헌법재판소가 조희대 대법원장 탄핵심판 첫 변론준비기일에서 국회 측에 소추 사유 6건을 구체적으로 설명해 달라고 요청했습니다.",
+            "eventDate": "2026-12-29",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "cho-hee-dae-impeachment-2026",
+            "issueTitle": "조희대 대법원장 탄핵 추진",
+            "stage": "보도"
+          },
+          "title": "헌재, 조희대 탄핵심판 첫 준비기일서 국회에 소추 사유 보완 요구",
+          "topicKey": "cho-hee-dae-impeachment",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "헌법재판소가 조희대 대법원장 탄핵심판 첫 변론준비기일에서 국회 측에 소추 사유 6건을 구체적으로 설명해 달라고 요청했습니다.",
+          "whyItMatters": "조 대법원장 측에는 비상계엄 당일 법원행정처 간부회의를 연 경위와 목적 등을 정리해 달라고 했습니다. 다음 준비기일은 1월 12일입니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "월정리와 행원리 해안"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "제주 구좌읍 월정리와 행원리 해안에서 25일 진도 해상 선박 충돌 때 유출된 것으로 추정되는 벙커C유 덩어리가 발견됐습니다.",
+            "editionId": "2026-12-25-pm",
+            "storyId": "jindo-spill-20261225"
+          },
+          "id": "jindo-jeju-20261229",
+          "keyFacts": {
+            "detail": "오전 9시 30분까지 세화항 앞 3㎞ 해상 등에서 관측되던 기름이 낮부터 제주 동부 해안으로 밀려왔습니다.",
+            "result": "제주 구좌읍 월정리와 행원리 해안에서 25일 진도 해상 선박 충돌 때 유출된 것으로 추정되는 벙커C유 덩어리가 발견됐습니다."
+          },
+          "publishedAt": "2026-12-29T15:24:42+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122909480005600_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-29T15:24:42+09:00",
+              "title": "진도 충돌 유조선 유출 벙커C유 제주 유입…구좌읍 해안 오염(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261229066151056",
+              "verifiedAt": "2026-12-29T21:00:06.167685+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261229066151056",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 98,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "오전 9시 30분까지 세화항 앞 3㎞ 해상 등에서 관측되던 기름이 낮부터 제주 동부 해안으로 밀려왔습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122909480005600_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-29T15:24:42+09:00",
+              "title": "진도 충돌 유조선 유출 벙커C유 제주 유입…구좌읍 해안 오염(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261229066151056",
+              "verifiedAt": "2026-12-29T21:00:06.167685+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "제주 구좌읍 월정리와 행원리 해안에서 25일 진도 해상 선박 충돌 때 유출된 것으로 추정되는 벙커C유 덩어리가 발견됐습니다.",
+            "오전 9시 30분까지 세화항 앞 3㎞ 해상 등에서 관측되던 기름이 낮부터 제주 동부 해안으로 밀려왔습니다."
+          ],
+          "timeline": {
+            "change": "제주 구좌읍 월정리와 행원리 해안에서 25일 진도 해상 선박 충돌 때 유출된 것으로 추정되는 벙커C유 덩어리가 발견됐습니다.",
+            "eventDate": "2026-12-29",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "jindo-spill-20261225",
+            "issueTitle": "진도 앞바다 운반선 두 척 충돌…벙커C유 유출",
+            "stage": "보도"
+          },
+          "title": "진도 해상 충돌 사고 나흘 만에 제주 구좌읍 해안에 기름 유입",
+          "topicKey": "jindo-spill-20261225",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "제주 구좌읍 월정리와 행원리 해안에서 25일 진도 해상 선박 충돌 때 유출된 것으로 추정되는 벙커C유 덩어리가 발견됐습니다.",
+          "whyItMatters": "오전 9시 30분까지 세화항 앞 3㎞ 해상 등에서 관측되던 기름이 낮부터 제주 동부 해안으로 밀려왔습니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "2029년 말까지 연장"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "국회가 청년고용촉진 특별법 개정안을 통과시켜 올해 말 끝날 예정이던 청년 의무고용제를 2029년 말까지 연장했습니다.",
+            "editionId": "2026-12-27-am",
+            "storyId": "sunset-bills-20261227"
+          },
+          "id": "youth-extension-20261229",
+          "keyFacts": {
+            "detail": "적용 대상 공공기관과 지방공기업은 해마다 정원의 3% 이상을 미취업 청년으로 새로 뽑아야 합니다.",
+            "result": "국회가 청년고용촉진 특별법 개정안을 통과시켜 올해 말 끝날 예정이던 청년 의무고용제를 2029년 말까지 연장했습니다."
+          },
+          "publishedAt": "2026-12-29T15:44:22+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122913470001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-29T15:44:22+09:00",
+              "title": "공공부문 청년 3% 이상 의무고용, 3년 연장…국회 본회의 통과 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261229131100530",
+              "verifiedAt": "2026-12-29T21:00:05.972973+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261229131100530",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 97,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "적용 대상 공공기관과 지방공기업은 해마다 정원의 3% 이상을 미취업 청년으로 새로 뽑아야 합니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122913470001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-29T15:44:22+09:00",
+              "title": "공공부문 청년 3% 이상 의무고용, 3년 연장…국회 본회의 통과 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261229131100530",
+              "verifiedAt": "2026-12-29T21:00:05.972973+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "국회가 청년고용촉진 특별법 개정안을 통과시켜 올해 말 끝날 예정이던 청년 의무고용제를 2029년 말까지 연장했습니다.",
+            "적용 대상 공공기관과 지방공기업은 해마다 정원의 3% 이상을 미취업 청년으로 새로 뽑아야 합니다."
+          ],
+          "timeline": {
+            "change": "국회가 청년고용촉진 특별법 개정안을 통과시켜 올해 말 끝날 예정이던 청년 의무고용제를 2029년 말까지 연장했습니다.",
+            "eventDate": "2026-12-29",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "sunset-bills-20261227",
+            "issueTitle": "연말 일몰 법안 8건, 29일 국회 본회의 앞두고 여야 대치",
+            "stage": "보도"
+          },
+          "title": "공공기관 청년 의무고용 3년 연장…2029년 말까지",
+          "topicKey": "sunset-bills-20261227",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "국회가 청년고용촉진 특별법 개정안을 통과시켜 올해 말 끝날 예정이던 청년 의무고용제를 2029년 말까지 연장했습니다.",
+          "whyItMatters": "적용 대상 공공기관과 지방공기업은 해마다 정원의 3% 이상을 미취업 청년으로 새로 뽑아야 합니다."
+        },
+        {
+          "category": "정치",
+          "emphasis": [
+            "농축도 20% 미만"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "nuclear-sub-fuel-20261229",
+          "keyFacts": {
+            "detail": "정부는 농축도 20% 미만의 저농축 우라늄을 고체 형태로 들여와 국내에서 연료봉을 만드는 방안을 추진합니다.",
+            "result": "국방부는 기존 한미 원자력 협정이 민간용이어서 군사용 잠수함 연료를 들여오려면 별도 협정이 필요하다고 밝혔습니다."
+          },
+          "publishedAt": "2026-12-29T15:29:22+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/photo/yna/YH/2026/05/26/PYH2026052614110001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-29T15:29:22+09:00",
+              "title": "정부 \"핵잠 연료 도입, 한미 별도협정 필요…美와 신속 협의\"(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261229098451504",
+              "verifiedAt": "2026-12-29T21:00:06.203090+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261229098451504",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 96,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "정부는 농축도 20% 미만의 저농축 우라늄을 고체 형태로 들여와 국내에서 연료봉을 만드는 방안을 추진합니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/photo/yna/YH/2026/05/26/PYH2026052614110001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-29T15:29:22+09:00",
+              "title": "정부 \"핵잠 연료 도입, 한미 별도협정 필요…美와 신속 협의\"(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261229098451504",
+              "verifiedAt": "2026-12-29T21:00:06.203090+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "국방부는 기존 한미 원자력 협정이 민간용이어서 군사용 잠수함 연료를 들여오려면 별도 협정이 필요하다고 밝혔습니다.",
+            "정부는 농축도 20% 미만의 저농축 우라늄을 고체 형태로 들여와 국내에서 연료봉을 만드는 방안을 추진합니다."
+          ],
+          "timeline": {
+            "change": "국방부는 기존 한미 원자력 협정이 민간용이어서 군사용 잠수함 연료를 들여오려면 별도 협정이 필요하다고 밝혔습니다.",
+            "eventDate": "2026-12-29",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "nuclear-sub-fuel-20261229",
+            "issueTitle": "정부, 핵추진잠수함 연료 확보 위해 미국과 별도 협정 추진",
+            "stage": "보도"
+          },
+          "title": "정부, 핵추진잠수함 연료 확보 위해 미국과 별도 협정 추진",
+          "topicKey": "nuclear-sub-fuel-20261229",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "국방부는 기존 한미 원자력 협정이 민간용이어서 군사용 잠수함 연료를 들여오려면 별도 협정이 필요하다고 밝혔습니다.",
+          "whyItMatters": "정부는 농축도 20% 미만의 저농축 우라늄을 고체 형태로 들여와 국내에서 연료봉을 만드는 방안을 추진합니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "1.93% 반등"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "kospi-dividend-20261229",
+          "keyFacts": {
+            "detail": "개인이 유가증권시장에서 5,248억 원어치를 순매수했습니다. 코스닥도 3.27% 오른 761.80으로 마감했습니다.",
+            "result": "코스피가 전날보다 99.35포인트 오른 5,238.44에 마감했습니다. 전날 2.05% 하락한 뒤 하루 만에 1.93% 반등했습니다."
+          },
+          "publishedAt": "2026-12-29T16:34:20+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122902230001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-29T16:34:20+09:00",
+              "title": "배당락일임에도 선방…코스피 1.93%, 코스닥 3.27% 상승(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261229134051008",
+              "verifiedAt": "2026-12-29T21:00:05.865660+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261229134051008",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 95,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "개인이 유가증권시장에서 5,248억 원어치를 순매수했습니다. 코스닥도 3.27% 오른 761.80으로 마감했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122902230001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-29T16:34:20+09:00",
+              "title": "배당락일임에도 선방…코스피 1.93%, 코스닥 3.27% 상승(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261229134051008",
+              "verifiedAt": "2026-12-29T21:00:05.865660+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "코스피가 전날보다 99.35포인트 오른 5,238.44에 마감했습니다. 전날 2.05% 하락한 뒤 하루 만에 1.93% 반등했습니다.",
+            "개인이 유가증권시장에서 5,248억 원어치를 순매수했습니다. 코스닥도 3.27% 오른 761.80으로 마감했습니다."
+          ],
+          "timeline": {
+            "change": "코스피가 전날보다 99.35포인트 오른 5,238.44에 마감했습니다. 전날 2.05% 하락한 뒤 하루 만에 1.93% 반등했습니다.",
+            "eventDate": "2026-12-29",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "kospi-dividend-20261229",
+            "issueTitle": "배당락일 코스피 1.93% 반등…5,200선 회복",
+            "stage": "보도"
+          },
+          "title": "배당락일 코스피 1.93% 반등…5,200선 회복",
+          "topicKey": "kospi-dividend-20261229",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "코스피가 전날보다 99.35포인트 오른 5,238.44에 마감했습니다. 전날 2.05% 하락한 뒤 하루 만에 1.93% 반등했습니다.",
+          "whyItMatters": "개인이 유가증권시장에서 5,248억 원어치를 순매수했습니다. 코스닥도 3.27% 오른 761.80으로 마감했습니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "3,600여 명 부족"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "police-staffing-20261229",
+          "keyFacts": {
+            "detail": "경찰은 숙련된 수사관이 다른 부서로 빠져나가는 일을 줄이기 위해 수사경찰의 승진과 평가를 별도로 운영하는 방안을 발표했습니다.",
+            "result": "경찰청은 검찰청 폐지 이후 수사 업무에 필요한 인력이 3,600여 명 부족하다고 추산했습니다."
+          },
+          "publishedAt": "2026-12-29T15:30:00+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122915830001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-29T15:30:00+09:00",
+              "title": "수사권 쥔 경찰, 인력 3천600명 부족 추산…별도 승진체계 추진 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261229121600004",
+              "verifiedAt": "2026-12-29T21:00:06.166616+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261229121600004",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 94,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "경찰은 숙련된 수사관이 다른 부서로 빠져나가는 일을 줄이기 위해 수사경찰의 승진과 평가를 별도로 운영하는 방안을 발표했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122915830001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-29T15:30:00+09:00",
+              "title": "수사권 쥔 경찰, 인력 3천600명 부족 추산…별도 승진체계 추진 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261229121600004",
+              "verifiedAt": "2026-12-29T21:00:06.166616+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "경찰청은 검찰청 폐지 이후 수사 업무에 필요한 인력이 3,600여 명 부족하다고 추산했습니다.",
+            "경찰은 숙련된 수사관이 다른 부서로 빠져나가는 일을 줄이기 위해 수사경찰의 승진과 평가를 별도로 운영하는 방안을 발표했습니다."
+          ],
+          "timeline": {
+            "change": "경찰청은 검찰청 폐지 이후 수사 업무에 필요한 인력이 3,600여 명 부족하다고 추산했습니다.",
+            "eventDate": "2026-12-29",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "police-staffing-20261229",
+            "issueTitle": "경찰 “수사 인력 3,600여 명 부족”…수사관 별도 승진제 추진",
+            "stage": "보도"
+          },
+          "title": "경찰 “수사 인력 3,600여 명 부족”…수사관 별도 승진제 추진",
+          "topicKey": "police-staffing-20261229",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "경찰청은 검찰청 폐지 이후 수사 업무에 필요한 인력이 3,600여 명 부족하다고 추산했습니다.",
+          "whyItMatters": "경찰은 숙련된 수사관이 다른 부서로 빠져나가는 일을 줄이기 위해 수사경찰의 승진과 평가를 별도로 운영하는 방안을 발표했습니다."
+        },
+        {
+          "category": "과학기술",
+          "emphasis": [
+            "클라우드 업계와 긴급 점검 회의"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "cloud-review-20261229",
+          "keyFacts": {
+            "detail": "류제명 과기정통부 2차관은 국회에서 관계 당국과 대응책을 협의하고 있다며 AI로 보안 취약점을 미리 찾을 필요성에 공감했습니다.",
+            "result": "과학기술정보통신부가 네이버클라우드 해킹 등 잇따른 보안 사고에 대응해 클라우드 업계와 긴급 점검 회의를 열었습니다."
+          },
+          "publishedAt": "2026-12-29T15:00:00+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122906120001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-29T15:00:00+09:00",
+              "title": "정부, 잇단 해킹에 클라우드 업계 긴급소집…\"보안 점검 강화\"(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261229073351017",
+              "verifiedAt": "2026-12-29T21:00:06.275823+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261229073351017",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 93,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "류제명 과기정통부 2차관은 국회에서 관계 당국과 대응책을 협의하고 있다며 AI로 보안 취약점을 미리 찾을 필요성에 공감했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/photo/yna/YH/2026/12/29/PYH2026122906120001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-29T15:00:00+09:00",
+              "title": "정부, 잇단 해킹에 클라우드 업계 긴급소집…\"보안 점검 강화\"(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261229073351017",
+              "verifiedAt": "2026-12-29T21:00:06.275823+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "과학기술정보통신부가 네이버클라우드 해킹 등 잇따른 보안 사고에 대응해 클라우드 업계와 긴급 점검 회의를 열었습니다.",
+            "류제명 과기정통부 2차관은 국회에서 관계 당국과 대응책을 협의하고 있다며 AI로 보안 취약점을 미리 찾을 필요성에 공감했습니다."
+          ],
+          "timeline": {
+            "change": "과학기술정보통신부가 네이버클라우드 해킹 등 잇따른 보안 사고에 대응해 클라우드 업계와 긴급 점검 회의를 열었습니다.",
+            "eventDate": "2026-12-29",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "cloud-review-20261229",
+            "issueTitle": "네이버클라우드 해킹 여파…과기정통부, 업계 긴급 점검",
+            "stage": "보도"
+          },
+          "title": "네이버클라우드 해킹 여파…과기정통부, 업계 긴급 점검",
+          "topicKey": "cloud-review-20261229",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "과학기술정보통신부가 네이버클라우드 해킹 등 잇따른 보안 사고에 대응해 클라우드 업계와 긴급 점검 회의를 열었습니다.",
+          "whyItMatters": "류제명 과기정통부 2차관은 국회에서 관계 당국과 대응책을 협의하고 있다며 AI로 보안 취약점을 미리 찾을 필요성에 공감했습니다."
+        },
+        {
+          "category": "정치",
+          "emphasis": [
+            "일정과 장소를 조율 중"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "shuttle-january-20261229",
+          "keyFacts": {
+            "detail": "NHK는 1월 8일 후쿠이현 아와라 온천에서 회담이 열릴 전망이라고 전했습니다. 청와대는 구체적인 일정을 확정하지 않았습니다.",
+            "result": "청와대는 내년 1월 일본에서 한일 정상회담을 열기 위해 양국 외교 당국이 일정과 장소를 조율 중이라고 밝혔습니다."
+          },
+          "publishedAt": "2026-12-29T14:38:38+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/photo/yna/YH/2026/11/17/PYH2026111718500001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-29T14:38:38+09:00",
+              "title": "NHK \"한일정상, 내달 8∼9일 日후쿠이현 온천서 회담 전망\"(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261229092651001",
+              "verifiedAt": "2026-12-29T21:00:06.510211+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261229092651001",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 92,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "NHK는 1월 8일 후쿠이현 아와라 온천에서 회담이 열릴 전망이라고 전했습니다. 청와대는 구체적인 일정을 확정하지 않았습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/photo/yna/YH/2026/11/17/PYH2026111718500001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-29T14:38:38+09:00",
+              "title": "NHK \"한일정상, 내달 8∼9일 日후쿠이현 온천서 회담 전망\"(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261229092651001",
+              "verifiedAt": "2026-12-29T21:00:06.510211+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "청와대는 내년 1월 일본에서 한일 정상회담을 열기 위해 양국 외교 당국이 일정과 장소를 조율 중이라고 밝혔습니다.",
+            "NHK는 1월 8일 후쿠이현 아와라 온천에서 회담이 열릴 전망이라고 전했습니다. 청와대는 구체적인 일정을 확정하지 않았습니다."
+          ],
+          "timeline": {
+            "change": "청와대는 내년 1월 일본에서 한일 정상회담을 열기 위해 양국 외교 당국이 일정과 장소를 조율 중이라고 밝혔습니다.",
+            "eventDate": "2026-12-29",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "shuttle-january-20261229",
+            "issueTitle": "한일 정상, 1월 일본서 회담 추진…청와대 “일정 조율 중”",
+            "stage": "보도"
+          },
+          "title": "한일 정상, 1월 일본서 회담 추진…청와대 “일정 조율 중”",
+          "topicKey": "shuttle-january-20261229",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "청와대는 내년 1월 일본에서 한일 정상회담을 열기 위해 양국 외교 당국이 일정과 장소를 조율 중이라고 밝혔습니다.",
+          "whyItMatters": "NHK는 1월 8일 후쿠이현 아와라 온천에서 회담이 열릴 전망이라고 전했습니다. 청와대는 구체적인 일정을 확정하지 않았습니다."
+        }
+      ],
+      "timezone": "Asia/Seoul"
+    },
+    "operationId": "publish-news-2026-12-29-pm",
+    "schemaVersion": 1
+  },
+  "recordedAt": "2026-12-29T21:00:41.977134+09:00",
+  "result": {
+    "id": "2026-12-29-pm",
+    "operationId": "publish-news-2026-12-29-pm",
+    "recordedAt": "2026-12-29T21:00:41.977134+09:00",
+    "sha256": "929eacedd0e9f890c600d5ea9b299605b27dc868b267113c8b80730a998ec3ed",
+    "windowId": "2026-12-29-pm"
+  }
+}
