@@ -1,0 +1,587 @@
+{
+  "cutoffAt": "2026-12-29T09:00:00+09:00",
+  "date": "2026-12-29",
+  "edition": "am",
+  "events": [],
+  "finalizedAt": "2026-12-29T09:02:01.648525+09:00",
+  "generatedAt": "2026-12-29T09:01:27.424130+09:00",
+  "generationMode": "codex-cli",
+  "id": "2026-12-29-am",
+  "intro": "12월 29일 아침 주요 뉴스입니다.",
+  "keywords": [
+    "쿠바",
+    "코스피",
+    "가자지구",
+    "뉴욕증시",
+    "한파"
+  ],
+  "overview": [
+    "미국의 쿠바 공습을 두고 유엔 안전보장이사회가 긴급회의를 엽니다. 뉴욕증시 주요 지수와 국제유가는 모두 내렸습니다.",
+    "올해 코스피 개인투자자 손실이 약 29조 원이라는 추산이 나왔습니다. 강원 북부 내륙과 산지에는 한파특보가 내려졌습니다."
+  ],
+  "recordId": "2026-12-29-am",
+  "scheduledFor": "2026-12-29T09:00:00+09:00",
+  "schemaVersion": 1,
+  "stories": [
+    {
+      "category": "국제",
+      "emphasis": [
+        "미국의 쿠바 공격"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "a2fe0169d0cfe541fbc0402cb75f4d635e4d1997e45a02dcb34cebddf76fa1cf",
+      "followUp": {
+        "delta": "중국과 러시아의 요청으로 유엔 안전보장이사회가 뉴욕 현지 시각 29일 오전 10시 미국의 쿠바 공격을 논의합니다.",
+        "editionId": "2026-12-28-am",
+        "storyId": "cuba-opposition-20261228"
+      },
+      "id": "cuba-unsc-20261229",
+      "keyFacts": {
+        "detail": "미국이 아바나의 군사시설을 공습한 뒤 쿠바 정부는 미국에 이번 사태의 책임이 있다고 밝혔습니다.",
+        "result": "중국과 러시아의 요청으로 유엔 안전보장이사회가 뉴욕 현지 시각 29일 오전 10시 미국의 쿠바 공격을 논의합니다."
+      },
+      "publishedAt": "2026-12-29T06:00:54+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img6.yna.co.kr/etc/inner/KR/2026/12/29/AKR20261229004251072_04_i_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-29T06:00:54+09:00",
+          "title": "[美 쿠바 공격] 中·러, 29일 안보리 긴급회의 소집…\"美 불법공격\"(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261229004251072",
+          "verifiedAt": "2026-12-29T09:01:27.313359+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261229004251072",
+      "score": 95.5,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 100,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "미국이 아바나의 군사시설을 공습한 뒤 쿠바 정부는 미국에 이번 사태의 책임이 있다고 밝혔습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img6.yna.co.kr/etc/inner/KR/2026/12/29/AKR20261229004251072_04_i_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-29T06:00:54+09:00",
+          "title": "[美 쿠바 공격] 中·러, 29일 안보리 긴급회의 소집…\"美 불법공격\"(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261229004251072",
+          "verifiedAt": "2026-12-29T09:01:27.313359+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "중국과 러시아의 요청으로 유엔 안전보장이사회가 뉴욕 현지 시각 29일 오전 10시 미국의 쿠바 공격을 논의합니다.",
+        "미국이 아바나의 군사시설을 공습한 뒤 쿠바 정부는 미국에 이번 사태의 책임이 있다고 밝혔습니다."
+      ],
+      "timeline": {
+        "change": "중국과 러시아의 요청으로 유엔 안전보장이사회가 뉴욕 현지 시각 29일 오전 10시 미국의 쿠바 공격을 논의합니다.",
+        "eventDate": "2026-12-28",
+        "eventEndDate": null,
+        "eventTimezone": "America/New_York",
+        "issueId": "cuba-us-military-options-20261219",
+        "issueTitle": "미 국방부, 쿠바 군사 작전 검토 보도",
+        "stage": "보도"
+      },
+      "title": "미국의 쿠바 공습에 유엔 안보리 긴급회의 소집",
+      "topicKey": "cuba-us-military-options-20261219",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "중국과 러시아의 요청으로 유엔 안전보장이사회가 뉴욕 현지 시각 29일 오전 10시 미국의 쿠바 공격을 논의합니다.",
+      "whyItMatters": "미국이 아바나의 군사시설을 공습한 뒤 쿠바 정부는 미국에 이번 사태의 책임이 있다고 밝혔습니다."
+    },
+    {
+      "category": "경제",
+      "emphasis": [
+        "28조6,900억 원"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "6b6fc3011a3ed0ff9681f2b8b2f88b3b8514d998b050f4f1dbae53f5371742aa",
+      "id": "kospi-estimate-20261229",
+      "keyFacts": {
+        "detail": "한국거래소의 주간 매매 자료로 추산한 결과입니다. 같은 기간 외국인은 약 48조 원의 이익을 낸 것으로 나타났습니다.",
+        "result": "리더스인덱스는 올해 1월 2일부터 12월 21일까지 유가증권시장에서 개인투자자가 28조6,900억 원을 잃은 것으로 추정했습니다."
+      },
+      "publishedAt": "2026-12-29T06:00:04+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img2.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122814220001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-29T06:00:04+09:00",
+          "title": "코스피 7,764 돼야 개미 본전…고점매수에 29조원 손실 추정 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261228151800003",
+          "verifiedAt": "2026-12-29T09:01:27.313697+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261228151800003",
+      "score": 95.15,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 99,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "한국거래소의 주간 매매 자료로 추산한 결과입니다. 같은 기간 외국인은 약 48조 원의 이익을 낸 것으로 나타났습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img2.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122814220001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-29T06:00:04+09:00",
+          "title": "코스피 7,764 돼야 개미 본전…고점매수에 29조원 손실 추정 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261228151800003",
+          "verifiedAt": "2026-12-29T09:01:27.313697+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "리더스인덱스는 올해 1월 2일부터 12월 21일까지 유가증권시장에서 개인투자자가 28조6,900억 원을 잃은 것으로 추정했습니다.",
+        "한국거래소의 주간 매매 자료로 추산한 결과입니다. 같은 기간 외국인은 약 48조 원의 이익을 낸 것으로 나타났습니다."
+      ],
+      "timeline": {
+        "change": "리더스인덱스는 올해 1월 2일부터 12월 21일까지 유가증권시장에서 개인투자자가 28조6,900억 원을 잃은 것으로 추정했습니다.",
+        "eventDate": "2026-12-29",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "kospi-estimate-20261229",
+        "issueTitle": "올해 코스피 개인투자자 손실 28조6,900억 원 추정",
+        "stage": "보도"
+      },
+      "title": "올해 코스피 개인투자자 손실 28조6,900억 원 추정",
+      "topicKey": "kospi-estimate-20261229",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "리더스인덱스는 올해 1월 2일부터 12월 21일까지 유가증권시장에서 개인투자자가 28조6,900억 원을 잃은 것으로 추정했습니다.",
+      "whyItMatters": "한국거래소의 주간 매매 자료로 추산한 결과입니다. 같은 기간 외국인은 약 48조 원의 이익을 낸 것으로 나타났습니다."
+    },
+    {
+      "category": "국제",
+      "emphasis": [
+        "7만5천 명"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "4c2f5b75911745796551375722c0b8175f5b23d02541fd2d476aa87df9da5a9f",
+      "id": "gaza-toll-20261229",
+      "keyFacts": {
+        "detail": "보건부가 발표한 이 수치에는 영양실조나 질병, 악천후로 숨진 사람은 포함되지 않습니다.",
+        "result": "하마스가 통제하는 가자지구 보건부는 28일 전쟁 발발 이후 이스라엘 군사작전과 직접 관련된 팔레스타인 사망자가 7만5천 명에 이르렀다고 발표했습니다."
+      },
+      "publishedAt": "2026-12-29T04:48:45+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img2.yna.co.kr/photo/etc/af/2026/12/28/PAF20261228181101009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-29T04:48:45+09:00",
+          "title": "\"가자전쟁 발발 후 팔레스타인인 7만5천명 사망\" | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261229006700099",
+          "verifiedAt": "2026-12-29T09:01:26.976392+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261229006700099",
+      "score": 94.8,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 98,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "보건부가 발표한 이 수치에는 영양실조나 질병, 악천후로 숨진 사람은 포함되지 않습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img2.yna.co.kr/photo/etc/af/2026/12/28/PAF20261228181101009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-29T04:48:45+09:00",
+          "title": "\"가자전쟁 발발 후 팔레스타인인 7만5천명 사망\" | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261229006700099",
+          "verifiedAt": "2026-12-29T09:01:26.976392+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "하마스가 통제하는 가자지구 보건부는 28일 전쟁 발발 이후 이스라엘 군사작전과 직접 관련된 팔레스타인 사망자가 7만5천 명에 이르렀다고 발표했습니다.",
+        "보건부가 발표한 이 수치에는 영양실조나 질병, 악천후로 숨진 사람은 포함되지 않습니다."
+      ],
+      "timeline": {
+        "change": "하마스가 통제하는 가자지구 보건부는 28일 전쟁 발발 이후 이스라엘 군사작전과 직접 관련된 팔레스타인 사망자가 7만5천 명에 이르렀다고 발표했습니다.",
+        "eventDate": "2026-12-28",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Gaza",
+        "issueId": "gaza-toll-20261229",
+        "issueTitle": "가자지구 보건부 “전쟁 이후 팔레스타인 사망자 7만5천 명”",
+        "stage": "보도"
+      },
+      "title": "가자지구 보건부 “전쟁 이후 팔레스타인 사망자 7만5천 명”",
+      "topicKey": "gaza-toll-20261229",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "하마스가 통제하는 가자지구 보건부는 28일 전쟁 발발 이후 이스라엘 군사작전과 직접 관련된 팔레스타인 사망자가 7만5천 명에 이르렀다고 발표했습니다.",
+      "whyItMatters": "보건부가 발표한 이 수치에는 영양실조나 질병, 악천후로 숨진 사람은 포함되지 않습니다."
+    },
+    {
+      "category": "경제",
+      "emphasis": [
+        "나스닥이 0.38%"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "40f58953694f9681249f499521e7d2f136f6ef2223ed581c8d5eb8aaddc2b045",
+      "followUp": {
+        "delta": "미국의 쿠바 공습 소식과 기술주 약세 속에 28일 나스닥이 0.38% 내린 25,090.63으로 마감했습니다.",
+        "editionId": "2026-12-25-am",
+        "storyId": "ny-christmas-20261225"
+      },
+      "id": "wall-street-close-20261229",
+      "keyFacts": {
+        "detail": "다우지수는 0.11% 하락한 50,481.92로, S&P 500은 0.16% 내린 7,418.97로 거래를 마쳤습니다.",
+        "result": "미국의 쿠바 공습 소식과 기술주 약세 속에 28일 나스닥이 0.38% 내린 25,090.63으로 마감했습니다."
+      },
+      "publishedAt": "2026-12-29T06:18:22+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img7.yna.co.kr/photo/etc/af/2026/12/28/PAF20261228179701009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-29T06:18:22+09:00",
+          "title": "뉴욕증시, 기술주 약세·美쿠바 공습여파에 하락…나스닥 0.4%↓ | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261229010300072",
+          "verifiedAt": "2026-12-29T09:01:27.339898+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261229010300072",
+      "score": 94.45,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 97,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "다우지수는 0.11% 하락한 50,481.92로, S&P 500은 0.16% 내린 7,418.97로 거래를 마쳤습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img7.yna.co.kr/photo/etc/af/2026/12/28/PAF20261228179701009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-29T06:18:22+09:00",
+          "title": "뉴욕증시, 기술주 약세·美쿠바 공습여파에 하락…나스닥 0.4%↓ | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261229010300072",
+          "verifiedAt": "2026-12-29T09:01:27.339898+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "미국의 쿠바 공습 소식과 기술주 약세 속에 28일 나스닥이 0.38% 내린 25,090.63으로 마감했습니다.",
+        "다우지수는 0.11% 하락한 50,481.92로, S&P 500은 0.16% 내린 7,418.97로 거래를 마쳤습니다."
+      ],
+      "timeline": {
+        "change": "미국의 쿠바 공습 소식과 기술주 약세 속에 28일 나스닥이 0.38% 내린 25,090.63으로 마감했습니다.",
+        "eventDate": "2026-12-28",
+        "eventEndDate": null,
+        "eventTimezone": "America/New_York",
+        "issueId": "wall-street-selloff-20261211",
+        "issueTitle": "뉴욕증시 급락…다우 3.13% 하락",
+        "stage": "보도"
+      },
+      "title": "뉴욕증시 3대 지수 하락…나스닥 0.38% 내려",
+      "topicKey": "wall-street-selloff-20261211",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "미국의 쿠바 공습 소식과 기술주 약세 속에 28일 나스닥이 0.38% 내린 25,090.63으로 마감했습니다.",
+      "whyItMatters": "다우지수는 0.11% 하락한 50,481.92로, S&P 500은 0.16% 내린 7,418.97로 거래를 마쳤습니다."
+    },
+    {
+      "category": "경제",
+      "emphasis": [
+        "배럴당 79.89달러"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "0be4a9f1bf3f2323fc3ef6733774fea214e254d9366edd6d339b1e8b32de443c",
+      "id": "wti-feb-20261229",
+      "keyFacts": {
+        "detail": "미국의 쿠바 공습 직후 유가가 급등했지만 쿠바의 원유 공급 비중이 작다는 분석이 나오며 하락세로 돌아섰습니다. 브렌트유도 0.72% 내렸습니다.",
+        "result": "뉴욕에서 내년 2월 인도분 서부텍사스산 원유가 1.29% 하락한 배럴당 79.89달러로 마감했습니다."
+      },
+      "publishedAt": "2026-12-29T06:09:53+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img6.yna.co.kr/photo/etc/af/2026/12/29/PAF20261229057101009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-29T06:09:53+09:00",
+          "title": "국제유가, 美 쿠바 공격에도 시선은 이란에…WTI 1.3%↓ | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261229009800072",
+          "verifiedAt": "2026-12-29T09:01:27.311700+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261229009800072",
+      "score": 94.1,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 96,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "미국의 쿠바 공습 직후 유가가 급등했지만 쿠바의 원유 공급 비중이 작다는 분석이 나오며 하락세로 돌아섰습니다. 브렌트유도 0.72% 내렸습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img6.yna.co.kr/photo/etc/af/2026/12/29/PAF20261229057101009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-29T06:09:53+09:00",
+          "title": "국제유가, 美 쿠바 공격에도 시선은 이란에…WTI 1.3%↓ | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261229009800072",
+          "verifiedAt": "2026-12-29T09:01:27.311700+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "뉴욕에서 내년 2월 인도분 서부텍사스산 원유가 1.29% 하락한 배럴당 79.89달러로 마감했습니다.",
+        "미국의 쿠바 공습 직후 유가가 급등했지만 쿠바의 원유 공급 비중이 작다는 분석이 나오며 하락세로 돌아섰습니다. 브렌트유도 0.72% 내렸습니다."
+      ],
+      "timeline": {
+        "change": "뉴욕에서 내년 2월 인도분 서부텍사스산 원유가 1.29% 하락한 배럴당 79.89달러로 마감했습니다.",
+        "eventDate": "2026-12-28",
+        "eventEndDate": null,
+        "eventTimezone": "America/New_York",
+        "issueId": "wti-feb-20261229",
+        "issueTitle": "쿠바 공습 직후 뛰었던 국제유가, 하락 마감…WTI 79.89달러",
+        "stage": "보도"
+      },
+      "title": "쿠바 공습 직후 뛰었던 국제유가, 하락 마감…WTI 79.89달러",
+      "topicKey": "wti-feb-20261229",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "뉴욕에서 내년 2월 인도분 서부텍사스산 원유가 1.29% 하락한 배럴당 79.89달러로 마감했습니다.",
+      "whyItMatters": "미국의 쿠바 공습 직후 유가가 급등했지만 쿠바의 원유 공급 비중이 작다는 분석이 나오며 하락세로 돌아섰습니다. 브렌트유도 0.72% 내렸습니다."
+    },
+    {
+      "category": "사회",
+      "emphasis": [
+        "영하 5도 안팎"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "d3fadd8527d10db5ac1dcdfdeb37cad61ac81115620adad1df5aeb7764460756",
+      "followUp": {
+        "delta": "기상청은 강원 북부 내륙과 산지에 한파특보가 내려진 가운데 중부와 경북 내륙의 아침 기온이 영하 5도 안팎까지 떨어질 것으로 예보했습니다.",
+        "editionId": "2026-12-25-pm",
+        "storyId": "cold-alert-20261225"
+      },
+      "id": "gangwon-morning-20261229",
+      "keyFacts": {
+        "detail": "강한 바람에 체감온도는 더 낮겠습니다. 전국의 낮 최고기온은 1~8도로 예상됩니다.",
+        "result": "기상청은 강원 북부 내륙과 산지에 한파특보가 내려진 가운데 중부와 경북 내륙의 아침 기온이 영하 5도 안팎까지 떨어질 것으로 예보했습니다."
+      },
+      "publishedAt": "2026-12-29T05:22:23+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img6.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122703840006200_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-29T05:22:23+09:00",
+          "title": "맑은 하늘·아침 추위…전국 대부분 영하권 출근길 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261229007400034",
+          "verifiedAt": "2026-12-29T09:01:27.311216+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261229007400034",
+      "score": 93.75,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 95,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "강한 바람에 체감온도는 더 낮겠습니다. 전국의 낮 최고기온은 1~8도로 예상됩니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img6.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122703840006200_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-29T05:22:23+09:00",
+          "title": "맑은 하늘·아침 추위…전국 대부분 영하권 출근길 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261229007400034",
+          "verifiedAt": "2026-12-29T09:01:27.311216+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "기상청은 강원 북부 내륙과 산지에 한파특보가 내려진 가운데 중부와 경북 내륙의 아침 기온이 영하 5도 안팎까지 떨어질 것으로 예보했습니다.",
+        "강한 바람에 체감온도는 더 낮겠습니다. 전국의 낮 최고기온은 1~8도로 예상됩니다."
+      ],
+      "timeline": {
+        "change": "기상청은 강원 북부 내륙과 산지에 한파특보가 내려진 가운데 중부와 경북 내륙의 아침 기온이 영하 5도 안팎까지 떨어질 것으로 예보했습니다.",
+        "eventDate": "2026-12-29",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "cold-alert-20261225",
+        "issueTitle": "밤 9시 전국 220개 구역 한파특보…위기경보 ‘주의’",
+        "stage": "보도"
+      },
+      "title": "강원 북부 내륙·산지 한파특보…중부 출근길 영하 5도 안팎",
+      "topicKey": "cold-alert-20261225",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "기상청은 강원 북부 내륙과 산지에 한파특보가 내려진 가운데 중부와 경북 내륙의 아침 기온이 영하 5도 안팎까지 떨어질 것으로 예보했습니다.",
+      "whyItMatters": "강한 바람에 체감온도는 더 낮겠습니다. 전국의 낮 최고기온은 1~8도로 예상됩니다."
+    },
+    {
+      "category": "국제",
+      "emphasis": [
+        "2명이 숨지고 4명이 다쳤습니다"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "f649d101944d7b858fa3dbf89b9df7446cd7e110fe5d6694b76b3cce01258054",
+      "id": "leverkusen-collapse-20261229",
+      "keyFacts": {
+        "detail": "구조대원 등 300여 명이 잔해 속 실종자 10여 명을 찾고 있습니다. 건물 위층에서 불이 난 뒤 폭발음이 들렸다는 증언이 나왔습니다.",
+        "result": "독일 레버쿠젠에서 28일 4층 아파트가 무너져 2명이 숨지고 4명이 다쳤습니다."
+      },
+      "publishedAt": "2026-12-29T02:43:50+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img9.yna.co.kr/photo/reuters/2026/12/28/PRU20261228142701009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-29T02:43:50+09:00",
+          "title": "독일 레버쿠젠서 4층 아파트 붕괴…6명 사상·10여명 매몰(종합2보) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261228151752098",
+          "verifiedAt": "2026-12-29T09:01:27.277812+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261228151752098",
+      "score": 93.4,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 94,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "구조대원 등 300여 명이 잔해 속 실종자 10여 명을 찾고 있습니다. 건물 위층에서 불이 난 뒤 폭발음이 들렸다는 증언이 나왔습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img9.yna.co.kr/photo/reuters/2026/12/28/PRU20261228142701009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-29T02:43:50+09:00",
+          "title": "독일 레버쿠젠서 4층 아파트 붕괴…6명 사상·10여명 매몰(종합2보) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261228151752098",
+          "verifiedAt": "2026-12-29T09:01:27.277812+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "독일 레버쿠젠에서 28일 4층 아파트가 무너져 2명이 숨지고 4명이 다쳤습니다.",
+        "구조대원 등 300여 명이 잔해 속 실종자 10여 명을 찾고 있습니다. 건물 위층에서 불이 난 뒤 폭발음이 들렸다는 증언이 나왔습니다."
+      ],
+      "timeline": {
+        "change": "독일 레버쿠젠에서 28일 4층 아파트가 무너져 2명이 숨지고 4명이 다쳤습니다.",
+        "eventDate": "2026-12-28",
+        "eventEndDate": null,
+        "eventTimezone": "Europe/Berlin",
+        "issueId": "leverkusen-collapse-20261229",
+        "issueTitle": "독일 레버쿠젠 아파트 붕괴…2명 사망·10여 명 수색 중",
+        "stage": "보도"
+      },
+      "title": "독일 레버쿠젠 아파트 붕괴…2명 사망·10여 명 수색 중",
+      "topicKey": "leverkusen-collapse-20261229",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "독일 레버쿠젠에서 28일 4층 아파트가 무너져 2명이 숨지고 4명이 다쳤습니다.",
+      "whyItMatters": "구조대원 등 300여 명이 잔해 속 실종자 10여 명을 찾고 있습니다. 건물 위층에서 불이 난 뒤 폭발음이 들렸다는 증언이 나왔습니다."
+    },
+    {
+      "category": "정치",
+      "emphasis": [
+        "시설 220여 개"
+      ],
+      "eventAt": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "factsHash": "bc3ba569d39c8e306c5d271f0fc539a2a4e710c57a9aba7e3ae806df3fd8243f",
+      "id": "nk-local-20261229",
+      "keyFacts": {
+        "detail": "최고인민회의를 앞두고 북한이 공개한 자체 집계로, 시설별 가동률이나 실제 생산 실적은 확인되지 않았습니다.",
+        "result": "북한 조선중앙통신은 지방발전 정책으로 3년간 시·군 60여 곳에 시설 220여 개를 지었다고 주장했습니다."
+      },
+      "publishedAt": "2026-12-29T07:05:14+09:00",
+      "relatedArticles": [
+        {
+          "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121400470004200_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-29T07:05:14+09:00",
+          "title": "北 \"지방발전 3년차 과업 완결\"…최고인민회 앞두고 성과 부각 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261229013100504",
+          "verifiedAt": "2026-12-29T09:01:27.423397+09:00"
+        }
+      ],
+      "representativeUrl": "https://www.yna.co.kr/view/AKR20261229013100504",
+      "score": 93.05,
+      "scoreComponents": {
+        "domesticImpact": 90,
+        "importance": 93,
+        "interest": 85,
+        "recency": 100,
+        "reliability": 95
+      },
+      "scoreReason": "최고인민회의를 앞두고 북한이 공개한 자체 집계로, 시설별 가동률이나 실제 생산 실적은 확인되지 않았습니다.",
+      "sources": [
+        {
+          "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121400470004200_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-29T07:05:14+09:00",
+          "title": "北 \"지방발전 3년차 과업 완결\"…최고인민회 앞두고 성과 부각 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261229013100504",
+          "verifiedAt": "2026-12-29T09:01:27.423397+09:00"
+        }
+      ],
+      "status": "보도",
+      "summary": [
+        "북한 조선중앙통신은 지방발전 정책으로 3년간 시·군 60여 곳에 시설 220여 개를 지었다고 주장했습니다.",
+        "최고인민회의를 앞두고 북한이 공개한 자체 집계로, 시설별 가동률이나 실제 생산 실적은 확인되지 않았습니다."
+      ],
+      "timeline": {
+        "change": "북한 조선중앙통신은 지방발전 정책으로 3년간 시·군 60여 곳에 시설 220여 개를 지었다고 주장했습니다.",
+        "eventDate": "2026-12-29",
+        "eventEndDate": null,
+        "eventTimezone": "Asia/Seoul",
+        "issueId": "nk-local-20261229",
+        "issueTitle": "북한, 최고인민회의 앞두고 지방발전 3년 차 사업 완료 발표",
+        "stage": "보도"
+      },
+      "title": "북한, 최고인민회의 앞두고 지방발전 3년 차 사업 완료 발표",
+      "topicKey": "nk-local-20261229",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+      "whatChanged": "북한 조선중앙통신은 지방발전 정책으로 3년간 시·군 60여 곳에 시설 220여 개를 지었다고 주장했습니다.",
+      "whyItMatters": "최고인민회의를 앞두고 북한이 공개한 자체 집계로, 시설별 가동률이나 실제 생산 실적은 확인되지 않았습니다."
+    }
+  ],
+  "timezone": "Asia/Seoul"
+}

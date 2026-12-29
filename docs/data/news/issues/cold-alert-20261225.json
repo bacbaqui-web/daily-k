@@ -45,10 +45,63 @@
       "supersededBy": [],
       "title": "밤 9시 전국 220개 구역 한파특보…위기경보 ‘주의’",
       "uncertainty": "후속 발표를 확인할 필요가 있습니다."
+    },
+    {
+      "briefingPath": "2026-12-29/am.json",
+      "category": "사회",
+      "change": "기상청은 강원 북부 내륙과 산지에 한파특보가 내려진 가운데 중부와 경북 내륙의 아침 기온이 영하 5도 안팎까지 떨어질 것으로 예보했습니다.",
+      "correctionOf": null,
+      "coveredAt": "2026-12-29T09:01:27.424130+09:00",
+      "coveredOn": "2026-12-29",
+      "edition": "am",
+      "editionDate": "2026-12-29",
+      "editionId": "2026-12-29-am",
+      "eventAt": null,
+      "eventDate": "2026-12-29",
+      "eventEndDate": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "eventTimezone": "Asia/Seoul",
+      "followUp": {
+        "delta": "기상청은 강원 북부 내륙과 산지에 한파특보가 내려진 가운데 중부와 경북 내륙의 아침 기온이 영하 5도 안팎까지 떨어질 것으로 예보했습니다.",
+        "editionId": "2026-12-25-pm",
+        "storyId": "cold-alert-20261225"
+      },
+      "id": "2026-12-29-am/gangwon-morning-20261229",
+      "keyFacts": {
+        "detail": "강한 바람에 체감온도는 더 낮겠습니다. 전국의 낮 최고기온은 1~8도로 예상됩니다.",
+        "result": "기상청은 강원 북부 내륙과 산지에 한파특보가 내려진 가운데 중부와 경북 내륙의 아침 기온이 영하 5도 안팎까지 떨어질 것으로 예보했습니다."
+      },
+      "previous": {
+        "editionId": "2026-12-25-pm",
+        "storyId": "cold-alert-20261225"
+      },
+      "publishedAt": "2026-12-29T05:22:23+09:00",
+      "sources": [
+        {
+          "imageUrl": "https://img6.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122703840006200_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-29T05:22:23+09:00",
+          "title": "맑은 하늘·아침 추위…전국 대부분 영하권 출근길 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261229007400034",
+          "verifiedAt": "2026-12-29T09:01:27.311216+09:00"
+        }
+      ],
+      "stage": "보도",
+      "status": "보도",
+      "storyId": "gangwon-morning-20261229",
+      "summary": [
+        "기상청은 강원 북부 내륙과 산지에 한파특보가 내려진 가운데 중부와 경북 내륙의 아침 기온이 영하 5도 안팎까지 떨어질 것으로 예보했습니다.",
+        "강한 바람에 체감온도는 더 낮겠습니다. 전국의 낮 최고기온은 1~8도로 예상됩니다."
+      ],
+      "supersededBy": [],
+      "title": "강원 북부 내륙·산지 한파특보…중부 출근길 영하 5도 안팎",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다."
     }
   ],
   "id": "cold-alert-20261225",
   "schemaVersion": 1,
   "title": "밤 9시 전국 220개 구역 한파특보…위기경보 ‘주의’",
-  "updatedAt": "2026-12-28T09:05:24.972254+09:00"
+  "updatedAt": "2026-12-29T09:01:27.424130+09:00"
 }
