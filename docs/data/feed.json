@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-30",
-  "collectedAt": "2026-12-30T05:39:29.757867+09:00",
-  "windowEnd": "2026-12-30T05:38:59.797180+09:00",
+  "collectedAt": "2026-12-29T20:40:49.445921+00:00",
+  "windowEnd": "2026-12-30T05:40:48.830417+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -5574,56 +5574,12 @@
       "sourceTitlesFetchedAt": "2026-12-28T21:32:23.571274+00:00",
       "collectedAt": "2026-12-29T06:32:23.571291+09:00",
       "firstPublishedAt": "2026-12-28T21:32:23.807624+00:00"
-    },
-    {
-      "id": "aagag-1680620-0",
-      "url": "https://aagag.com/issue/?idx=1680620",
-      "source": "애객",
-      "title": "만화 카페 누나",
-      "publishedAt": "2026-12-29T05:38:27+09:00",
-      "content": [
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/LClBB.mp4",
-          "poster": ""
-        }
-      ],
-      "images": [],
-      "videos": [
-        {
-          "src": "https://i.aagag.com/LClBB.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        }
-      ],
-      "excerpt": "",
-      "reportedCommentCount": 0,
-      "commentsPartial": false,
-      "kCount": 0,
-      "commentCount": 0,
-      "laughingComments": 0,
-      "score": 0,
-      "kPerComment": 0.0,
-      "portalLinks": [],
-      "comments": [],
-      "commentsFetchedAt": "2026-12-29T05:40:33.805933+09:00",
-      "sourceTitles": [
-        "ㅇㅎ 만화 카페 알바 누나",
-        "ㅇㅎ)테오갓님과 만화 카페 간 누나",
-        "(ㅎㅂ) 만화 까페 눈나",
-        "만화 카페 누나"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 4,
-      "sourceTitlesFetchedAt": "2026-12-28T20:40:45.748990+00:00",
-      "collectedAt": "2026-12-29T05:40:45.749008+09:00",
-      "firstPublishedAt": "2026-12-28T20:40:46.121762+00:00"
     }
   ],
   "partialCommentPosts": 3,
-  "candidateCount": 278,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
@@ -5644,8 +5600,7 @@
     "refreshCachedComments": false,
     "collectOnce": true,
     "collectionMinAgeHours": 0,
-    "collectionMaxAgeHours": 24,
-    "useIssueApi": true
+    "collectionMaxAgeHours": 24
   },
   "mode": "snapshot",
   "comicPosts": [
