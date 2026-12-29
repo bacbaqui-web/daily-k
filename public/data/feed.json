@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-30",
-  "collectedAt": "2026-12-30T07:32:08.559519+09:00",
-  "windowEnd": "2026-12-30T07:31:33.908650+09:00",
+  "collectedAt": "2026-12-29T22:33:27.342481+00:00",
+  "windowEnd": "2026-12-30T07:33:27.005021+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -5725,60 +5725,12 @@
       "sourceTitlesFetchedAt": "2026-12-28T23:50:33.932381+00:00",
       "collectedAt": "2026-12-29T08:50:33.932400+09:00",
       "firstPublishedAt": "2026-12-28T23:50:34.060375+00:00"
-    },
-    {
-      "id": "aagag-1680630-0",
-      "url": "https://aagag.com/issue/?idx=1680630",
-      "source": "애객",
-      "title": "일론 머스크의 놀라운 의지력",
-      "publishedAt": "2026-12-29T07:30:25+09:00",
-      "content": [
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/LD3Ba.mp4",
-          "poster": ""
-        },
-        {
-          "type": "text",
-          "text": "그.. 그걸 안 본다고??"
-        }
-      ],
-      "images": [],
-      "videos": [
-        {
-          "src": "https://i.aagag.com/LD3Ba.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        }
-      ],
-      "excerpt": "그.. 그걸 안 본다고??",
-      "reportedCommentCount": 0,
-      "commentsPartial": false,
-      "kCount": 0,
-      "commentCount": 0,
-      "laughingComments": 0,
-      "score": 0,
-      "kPerComment": 0.0,
-      "portalLinks": [],
-      "comments": [],
-      "commentsFetchedAt": "2026-12-29T07:31:55.005042+09:00",
-      "sourceTitles": [
-        "일론 머스크가 정말 위대한 인간인 이유",
-        "ㅇㅎ) 시선처리 올타임 레전드...",
-        "일론 머스크를 믿을 수 있는 이유",
-        "일론 머스크의 놀라운 의지력"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 4,
-      "sourceTitlesFetchedAt": "2026-12-28T22:32:09.122763+00:00",
-      "collectedAt": "2026-12-29T07:32:09.122781+09:00",
-      "firstPublishedAt": "2026-12-28T22:32:09.428550+00:00"
     }
   ],
   "partialCommentPosts": 3,
-  "candidateCount": 282,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
@@ -5799,8 +5751,7 @@
     "refreshCachedComments": false,
     "collectOnce": true,
     "collectionMinAgeHours": 0,
-    "collectionMaxAgeHours": 24,
-    "useIssueApi": true
+    "collectionMaxAgeHours": 24
   },
   "mode": "snapshot",
   "comicPosts": [
