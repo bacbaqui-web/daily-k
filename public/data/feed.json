@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-29",
-  "collectedAt": "2026-12-29T21:01:21.791664+09:00",
-  "windowEnd": "2026-12-29T21:00:48.343525+09:00",
+  "collectedAt": "2026-12-29T12:02:43.010211+00:00",
+  "windowEnd": "2026-12-29T21:02:42.609677+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -6045,70 +6045,12 @@
       "sourceTitlesFetchedAt": "2026-12-28T12:43:39.890123+00:00",
       "collectedAt": "2026-12-28T21:43:39.890140+09:00",
       "firstPublishedAt": "2026-12-28T12:43:40.059685+00:00"
-    },
-    {
-      "id": "aagag-1680573-0",
-      "url": "https://aagag.com/issue/?idx=1680573",
-      "source": "애객",
-      "title": "무용학과 출신 애엄마 몸매",
-      "publishedAt": "2026-12-28T21:00:12+09:00",
-      "content": [
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LD0R1.webp",
-          "alt": ""
-        },
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LD0R3.webp",
-          "alt": ""
-        },
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/LD0R4.mp4",
-          "poster": ""
-        }
-      ],
-      "images": [
-        "https://i.aagag.com/o/LD0R1.webp",
-        "https://i.aagag.com/o/LD0R3.webp"
-      ],
-      "videos": [
-        {
-          "src": "https://i.aagag.com/LD0R4.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        }
-      ],
-      "excerpt": "",
-      "reportedCommentCount": 0,
-      "commentsPartial": false,
-      "kCount": 0,
-      "commentCount": 0,
-      "laughingComments": 0,
-      "score": 0,
-      "kPerComment": 0.0,
-      "portalLinks": [],
-      "comments": [],
-      "commentsFetchedAt": "2026-12-28T21:01:32.725642+09:00",
-      "sourceTitles": [
-        "호불호 여친 육신",
-        "힙 운동을 열심히 하신 분",
-        "무용학과 출신 애엄마 몸매",
-        "ㅇㅎ) 힙 운동을 열심히 하신 분",
-        "무용학과 출신 애엄마 몸매"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 5,
-      "sourceTitlesFetchedAt": "2026-12-28T12:01:43.786600+00:00",
-      "collectedAt": "2026-12-28T21:01:43.786617+09:00",
-      "firstPublishedAt": "2026-12-28T12:01:43.902378+00:00"
     }
   ],
   "partialCommentPosts": 3,
-  "candidateCount": 286,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
@@ -6129,8 +6071,7 @@
     "refreshCachedComments": false,
     "collectOnce": true,
     "collectionMinAgeHours": 0,
-    "collectionMaxAgeHours": 24,
-    "useIssueApi": true
+    "collectionMaxAgeHours": 24
   },
   "mode": "snapshot",
   "comicPosts": [
