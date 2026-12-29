@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-29",
-  "collectedAt": "2026-12-29T11:04:01.231645+09:00",
-  "windowEnd": "2026-12-29T11:03:06.493382+09:00",
+  "collectedAt": "2026-12-29T02:05:21.368339+00:00",
+  "windowEnd": "2026-12-29T11:05:20.916035+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -3055,61 +3055,6 @@
       "firstPublishedAt": "2026-12-28T15:22:49.522811+00:00"
     },
     {
-      "id": "aagag-1680447-0",
-      "url": "https://aagag.com/issue/?idx=1680447",
-      "source": "애객",
-      "title": "열림음악회 전설의 성탄절 기념무대",
-      "publishedAt": "2026-12-28T11:02:32+09:00",
-      "content": [
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/LC5Bm.mp4",
-          "poster": ""
-        },
-        {
-          "type": "text",
-          "text": "진짜 이떄 무대 장난 아니었는데"
-        }
-      ],
-      "images": [],
-      "videos": [
-        {
-          "src": "https://i.aagag.com/LC5Bm.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        }
-      ],
-      "excerpt": "진짜 이떄 무대 장난 아니었는데",
-      "reportedCommentCount": 1,
-      "commentsPartial": false,
-      "kCount": 14,
-      "commentCount": 1,
-      "laughingComments": 1,
-      "score": 14,
-      "kPerComment": 14.0,
-      "portalLinks": [],
-      "comments": [
-        {
-          "id": "9165574",
-          "text": "진짜 ㅋㅋㅋㅋ ai 엄청나네 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ"
-        }
-      ],
-      "commentsFetchedAt": "2026-12-28T11:04:58.630620+09:00",
-      "sourceTitles": [
-        "열림음악회 전설의 성탄절 기념무대",
-        "와 ~ 이건 진짜 미쳤네 ㄷㄷㄷ",
-        "눈물 없이 볼 수 없는 감동의 크리스마스 캐럴",
-        "2026년 한 해를 마무리하는 특별 무대...jpg",
-        "Ai 열린 음악회 - 오 홀리 나잍",
-        "열린음악회 트럼프 등"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 6,
-      "sourceTitlesFetchedAt": "2026-12-28T02:05:10.898104+00:00",
-      "collectedAt": "2026-12-28T11:05:10.898121+09:00",
-      "firstPublishedAt": "2026-12-28T02:05:11.168312+00:00"
-    },
-    {
       "id": "aagag-1152411-0",
       "url": "https://aagag.com/issue/?idx=1152411",
       "source": "애객",
@@ -5392,9 +5337,9 @@
     }
   ],
   "partialCommentPosts": 2,
-  "candidateCount": 283,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
@@ -5415,8 +5360,7 @@
     "refreshCachedComments": false,
     "collectOnce": true,
     "collectionMinAgeHours": 0,
-    "collectionMaxAgeHours": 24,
-    "useIssueApi": true
+    "collectionMaxAgeHours": 24
   },
   "mode": "snapshot",
   "comicPosts": [
