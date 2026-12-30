@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-31",
-  "collectedAt": "2026-12-30T19:30:40.524190+00:00",
+  "collectedAt": "2026-12-30T19:31:50.622904+00:00",
   "windowEnd": "2026-12-31T04:30:40.173034+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -5515,7 +5515,7 @@
     }
   ],
   "partialCommentPosts": 5,
-  "candidateCount": 0,
+  "candidateCount": 294,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
@@ -5542,6 +5542,88 @@
   },
   "mode": "snapshot",
   "comicPosts": [
+    {
+      "id": "aagag-935097-0",
+      "url": "https://aagag.com/issue/?idx=935097",
+      "source": "애객",
+      "title": "폐급 부산 후임 들어온 만화",
+      "publishedAt": "2026-12-31T04:30:34+09:00",
+      "content": [
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/FFTvP.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/EoMST.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/EoMSX.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/EoMSb.webp",
+          "alt": ""
+        }
+      ],
+      "images": [
+        "https://i.aagag.com/o/FFTvP.webp",
+        "https://i.aagag.com/o/EoMST.webp",
+        "https://i.aagag.com/o/EoMSX.webp",
+        "https://i.aagag.com/o/EoMSb.webp"
+      ],
+      "videos": [],
+      "excerpt": "",
+      "reportedCommentCount": 4,
+      "commentsPartial": false,
+      "kCount": 2,
+      "commentCount": 4,
+      "laughingComments": 1,
+      "score": 2,
+      "kPerComment": 0.5,
+      "portalLinks": [],
+      "comments": [
+        {
+          "id": "1568382",
+          "text": "우는걸보니 이등병이 군단장 자식인갑다"
+        },
+        {
+          "id": "1568387",
+          "text": "언제적 부산댁 ㅋㅋ 근데 캐릭터 제대로 살렸네"
+        },
+        {
+          "id": "1568414",
+          "text": "아즈망가 오른쪽 케릭터 카스가 아유무 오사카 사람이라는 설정 흔히 오사카 = 부산으로 묘사됨"
+        },
+        {
+          "id": "1568723",
+          "text": "아즈망가 대왕"
+        }
+      ],
+      "commentsFetchedAt": "2026-12-31T04:31:38.999389+09:00",
+      "sourceTitles": [
+        "이등병이 된 부산댁",
+        "이등병이 된 부산댁",
+        "아즈망가) 이등병이 된 부산댁",
+        "폐급 부산 후임 들어오는 만화.manwha",
+        "폐급 부산 후임 들어온 만화",
+        "폐급 부산 후임 들어온 만화",
+        "폐급 부산 후임 들어온 만화",
+        "폐급 부산 후임 들어온 만화",
+        "소리가 들리는 만화",
+        "후임이 폐급인 manhwa",
+        "후임이 폐급인 manhwa"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 11,
+      "sourceTitlesFetchedAt": "2026-12-30T19:31:50.555352+00:00",
+      "collectedAt": "2026-12-31T04:31:50.555369+09:00",
+      "firstPublishedAt": "2026-12-30T19:31:50.809524+00:00"
+    },
     {
       "id": "aagag-1521149-0",
       "url": "https://aagag.com/issue/?idx=1521149",
