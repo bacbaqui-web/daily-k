@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-30",
-  "collectedAt": "2026-12-30T05:07:06.247710+00:00",
+  "collectedAt": "2026-12-30T14:07:34.213657+09:00",
   "windowEnd": "2026-12-30T14:07:05.800957+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -6389,55 +6389,6 @@
       "firstPublishedAt": "2026-12-29T05:17:40.396267+00:00"
     },
     {
-      "id": "aagag-1680706-0",
-      "url": "https://aagag.com/issue/?idx=1680706",
-      "source": "애객",
-      "title": "ㅇㅎ?) 바로 앞에서 본 지지원 오피스룩.mp4",
-      "publishedAt": "2026-12-29T14:04:40+09:00",
-      "content": [
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/LD7mv.mp4",
-          "poster": ""
-        }
-      ],
-      "images": [],
-      "videos": [
-        {
-          "src": "https://i.aagag.com/LD7mv.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        }
-      ],
-      "excerpt": "",
-      "reportedCommentCount": 1,
-      "commentsPartial": false,
-      "kCount": 0,
-      "commentCount": 1,
-      "laughingComments": 0,
-      "score": 0,
-      "kPerComment": 0.0,
-      "portalLinks": [],
-      "comments": [
-        {
-          "id": "9170349",
-          "text": "역시 애객 2대장이야"
-        }
-      ],
-      "commentsFetchedAt": "2026-12-29T14:07:23.824037+09:00",
-      "sourceTitles": [
-        "ㅇㅎ?) 바로 앞에서 본 지지원 오피스룩.mp4",
-        "호불호 갈리는 복장 gif",
-        "ㅇㅎ?) 바로 앞에서 본 지지원 오피스룩.mp4",
-        "지지원"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 4,
-      "sourceTitlesFetchedAt": "2026-12-29T05:07:31.279074+00:00",
-      "collectedAt": "2026-12-29T14:07:31.279091+09:00",
-      "firstPublishedAt": "2026-12-29T05:07:31.423106+00:00"
-    },
-    {
       "id": "aagag-1680774-0",
       "url": "https://aagag.com/issue/?idx=1680774",
       "source": "애객",
@@ -6487,9 +6438,9 @@
     }
   ],
   "partialCommentPosts": 4,
-  "candidateCount": 0,
-  "collectionStatus": "partial",
-  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
+  "candidateCount": 284,
+  "collectionStatus": "complete",
+  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
   "sources": [
     {
       "name": "애객",
@@ -6510,7 +6461,8 @@
     "refreshCachedComments": false,
     "collectOnce": true,
     "collectionMinAgeHours": 0,
-    "collectionMaxAgeHours": 24
+    "collectionMaxAgeHours": 24,
+    "useIssueApi": true
   },
   "mode": "snapshot",
   "comicPosts": [
