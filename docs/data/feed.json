@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-30",
-  "collectedAt": "2026-12-30T15:05:23.903180+09:00",
-  "windowEnd": "2026-12-30T15:04:02.963100+09:00",
+  "collectedAt": "2026-12-30T06:06:43.048415+00:00",
+  "windowEnd": "2026-12-30T15:06:42.608400+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -6333,9 +6333,9 @@
     }
   ],
   "partialCommentPosts": 4,
-  "candidateCount": 286,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
@@ -6356,8 +6356,7 @@
     "refreshCachedComments": false,
     "collectOnce": true,
     "collectionMinAgeHours": 0,
-    "collectionMaxAgeHours": 24,
-    "useIssueApi": true
+    "collectionMaxAgeHours": 24
   },
   "mode": "snapshot",
   "comicPosts": [
