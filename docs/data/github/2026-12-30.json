@@ -1,0 +1,372 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-30",
+  "itemCount": 11,
+  "capturedAt": "2026-12-30T09:01:43.023639+09:00",
+  "recommendations": [
+    {
+      "repo": "hluk/CopyQ",
+      "title": "복사한 내용 다시 찾기",
+      "reason": "조금 전에 복사한 글이나 그림을 목록에서 골라 다시 붙여 넣을 수 있어요. · 누적 별 12,915개",
+      "imageUrl": "https://avatars.githubusercontent.com/u/38054?v=4"
+    },
+    {
+      "repo": "mkdocs/mkdocs",
+      "title": "설명서를 웹사이트로 만들기",
+      "reason": "마크다운으로 작성한 사용 설명서를 여러 페이지로 묶어 웹사이트로 만들 수 있어요. · 누적 별 22,624개",
+      "imageUrl": "https://avatars.githubusercontent.com/u/9692741?v=4"
+    },
+    {
+      "repo": "languagetool-org/languagetool",
+      "title": "외국어 문장 교정하기",
+      "reason": "영어와 독일어 등으로 쓴 글에서 철자와 문법을 확인할 수 있어요. · 누적 별 15,424개",
+      "imageUrl": "https://avatars.githubusercontent.com/u/5187764?v=4"
+    }
+  ],
+  "publishedAt": "2026-12-30T09:02:39.953207+09:00",
+  "rankingUrl": "https://github.com/trending?since=daily",
+  "intro": "GitHub가 공개한 일간 트렌딩 전체 목록입니다.",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "0x0funky/agent-sprite-forge",
+      "title": "게임 캐릭터 동작 그림 만들기",
+      "summary": "캐릭터 그림 한 장을 바탕으로 걷기나 공격 같은 동작을 연속 그림으로 만드는 코딩 AI용 지침입니다.",
+      "explanation": [
+        "캐릭터 그림 한 장을 바탕으로 걷기나 공격 같은 동작을 연속 그림으로 만드는 코딩 AI용 지침입니다."
+      ],
+      "useCase": "게임에 넣을 캐릭터의 걷기 동작을 여러 프레임으로 준비할 때 쓸 수 있습니다.",
+      "requirements": "지원하는 코딩 AI와 이미지 생성 도구가 필요합니다. 제작 방식에 따라 영상 생성 비용이 들 수 있습니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "동작을 연속 그림으로"
+      ],
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "starsToday": 2086,
+      "starsTotal": 12964,
+      "forks": 1071,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-30/01.png",
+        "alt": "0x0funky/agent-sprite-forge 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/main/src/banner.png"
+      }
+    },
+    {
+      "rank": 2,
+      "repo": "BitterSecurity/Decepticon",
+      "title": "AI 모의 보안 점검 도구",
+      "summary": "허가된 모의 보안 점검을 자동화하는 AI 개발 도구입니다. 점검 작업을 한곳에서 살펴볼 수 있게 설계됐습니다.",
+      "explanation": [
+        "기업의 공격 대응을 살피는 모의 점검을 위한 프로젝트입니다."
+      ],
+      "useCase": "보안팀이 자체 점검 프로젝트를 검토할 때 참고할 수 있습니다.",
+      "requirements": "공식 문서에 따르면 Rust로 옮기는 중이며 데스크톱 앱은 개발 중입니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "허가된 모의 보안 점검"
+      ],
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "starsToday": 2508,
+      "starsTotal": 30350,
+      "forks": 5339,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-30/02.png",
+        "alt": "BitterSecurity/Decepticon 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/assets/logo_banner.png"
+      }
+    },
+    {
+      "rank": 3,
+      "repo": "Thysrael/Horizon",
+      "title": "관심 뉴스를 매일 모아 읽기",
+      "summary": "여러 뉴스와 커뮤니티에서 글을 모으고 중복을 걸러 AI가 일간 요약을 만들어 줍니다.",
+      "explanation": [
+        "여러 뉴스와 커뮤니티에서 글을 모으고 중복을 걸러 AI가 일간 요약을 만들어 줍니다."
+      ],
+      "useCase": "관심 분야의 새 글을 매일 한 번에 훑어볼 수 있습니다.",
+      "requirements": "뉴스 출처와 AI 모델을 설정해야 합니다. 공식 기본 요약 언어는 영어와 중국어입니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/Thysrael/Horizon/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "중복을 걸러"
+      ],
+      "url": "https://github.com/Thysrael/Horizon",
+      "starsToday": 1197,
+      "starsTotal": 23744,
+      "forks": 3069,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-30/03.png",
+        "alt": "Thysrael/Horizon 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/Thysrael/Horizon/main/docs/assets/overview_en.png"
+      }
+    },
+    {
+      "rank": 4,
+      "repo": "thisnick/agent-wechat",
+      "title": "컴퓨터에서 위챗 대화하기",
+      "summary": "컴퓨터에서 위챗 대화를 검색하고 사진과 메시지를 주고받을 수 있는 비공식 앱입니다.",
+      "explanation": [
+        "위챗의 대화와 사진을 컴퓨터에서 볼 수 있습니다."
+      ],
+      "useCase": "지난 대화에서 전달받은 내용을 검색할 때 쓸 수 있습니다.",
+      "requirements": "위챗 계정이 필요합니다. 검색은 기기에 저장된 대화만 지원합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/thisnick/agent-wechat/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "위챗 대화를 검색"
+      ],
+      "url": "https://github.com/thisnick/agent-wechat",
+      "starsToday": 1877,
+      "starsTotal": 5106,
+      "forks": 2115,
+      "language": "Rust",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-30/04.png",
+        "alt": "thisnick/agent-wechat 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/thisnick/agent-wechat/main/docs/public/demo/desktop.jpg"
+      }
+    },
+    {
+      "rank": 5,
+      "repo": "shinyobjectz/raea",
+      "title": "말로 영상과 게임 만들기",
+      "summary": "채팅으로 원하는 장면을 설명하면 연결한 AI가 코드를 쓰고 내 컴퓨터에서 영상이나 3D 장면을 만들어 줍니다.",
+      "explanation": [
+        "채팅으로 원하는 장면을 설명하면 연결한 AI가 코드를 쓰고 내 컴퓨터에서 영상이나 3D 장면을 만들어 줍니다."
+      ],
+      "useCase": "제품 소개 영상에서 제목이 등장하는 장면을 만든 뒤 수정할 부분을 표시해 다시 요청할 수 있습니다.",
+      "requirements": "AI 연결이 필요합니다. 실험 단계라 특히 윈도우와 리눅스에서 불안정할 수 있습니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/shinyobjectz/raea/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "원하는 장면을 설명하면"
+      ],
+      "url": "https://github.com/shinyobjectz/raea",
+      "starsToday": 295,
+      "starsTotal": 7749,
+      "forks": 593,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-30/05.png",
+        "alt": "shinyobjectz/raea 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://repository-images.githubusercontent.com/1424671157/9e9abd4d-fcdd-4c35-993e-6e4eef1881d2"
+      }
+    },
+    {
+      "rank": 6,
+      "repo": "infiniflow/ragflow",
+      "title": "내 문서에서 AI 답변 근거 찾기",
+      "summary": "문서를 올리고 질문하면 AI가 관련 내용을 찾아 답하고 어떤 자료를 참고했는지 보여 줍니다.",
+      "explanation": [
+        "문서를 올리고 질문하면 AI가 관련 내용을 찾아 답하고 어떤 자료를 참고했는지 보여 줍니다."
+      ],
+      "useCase": "회사 규정에서 휴가 기준을 물어본 뒤 답변의 근거가 된 조항을 확인할 수 있습니다.",
+      "requirements": "직접 설치할 때는 메모리 16GB와 여유 공간 50GB를 권장합니다. 연결한 모델에 따라 사용료가 들 수 있습니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/infiniflow/ragflow/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "어떤 자료를 참고했는지"
+      ],
+      "url": "https://github.com/infiniflow/ragflow",
+      "starsToday": 280,
+      "starsTotal": 96653,
+      "forks": 11855,
+      "language": "Go",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-30/06.png",
+        "alt": "infiniflow/ragflow 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://opengraph.githubassets.com/dad1af19fb970caa8add2927c097ffeed046994b2e5d4cbed22285ac86efbac2/infiniflow/ragflow"
+      }
+    },
+    {
+      "rank": 7,
+      "repo": "Panniantong/Agent-Reach",
+      "title": "AI로 웹 글과 자막 읽기",
+      "summary": "웹페이지와 유튜브 자막 등을 AI가 읽을 수 있도록 연결해 주는 도구입니다.",
+      "explanation": [
+        "웹페이지와 유튜브 자막 등을 AI가 읽을 수 있도록 연결해 주는 도구입니다."
+      ],
+      "useCase": "강의 자막에서 원하는 주제를 찾는 데 쓸 수 있습니다.",
+      "requirements": "AI 연결이 필요하며 일부 사이트는 로그인과 추가 설정이 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "웹페이지와 유튜브 자막"
+      ],
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "starsToday": 1676,
+      "starsTotal": 130214,
+      "forks": 11693,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-30/07.png",
+        "alt": "Panniantong/Agent-Reach 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://opengraph.githubassets.com/124ba5391d14591785f1875f4ed616b5ce4bdb8315a99f37e46a57acdce97944/Panniantong/Agent-Reach"
+      }
+    },
+    {
+      "rank": 8,
+      "repo": "mattpocock/skills",
+      "title": "코딩 AI용 작업 지침 모음",
+      "summary": "코딩 AI에 요구사항을 질문하는 법이나 테스트를 작성하는 법 등 작업별 지침을 더할 수 있습니다.",
+      "explanation": [
+        "작업에 필요한 지침을 골라 사용할 수 있습니다."
+      ],
+      "useCase": "만들 기능의 범위가 모호할 때 AI가 질문을 통해 구체화하도록 할 수 있습니다.",
+      "requirements": "사용하는 코딩 AI에 설치해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/mattpocock/skills/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "작업별 지침"
+      ],
+      "url": "https://github.com/mattpocock/skills",
+      "starsToday": 1134,
+      "starsTotal": 360760,
+      "forks": 30533,
+      "language": "Shell",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-30/08.png",
+        "alt": "mattpocock/skills 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://res.cloudinary.com/total-typescript/image/upload/v1777382277/skill-repo-light_2x.png"
+      }
+    },
+    {
+      "rank": 9,
+      "repo": "pbakaus/impeccable",
+      "title": "AI로 웹 화면 디자인 다듬기",
+      "summary": "코딩 AI가 웹 화면의 글자 크기와 여백, 버튼 배치 등을 살펴보고 사용하기 불편한 부분을 고치도록 돕습니다.",
+      "explanation": [
+        "코딩 AI가 웹 화면의 글자 크기와 여백, 버튼 배치 등을 살펴보고 사용하기 불편한 부분을 고치도록 돕습니다."
+      ],
+      "useCase": "휴대폰에서 버튼을 누르기 어려운 화면을 찾아 간격을 조정할 수 있습니다.",
+      "requirements": "지원하는 코딩 AI에 작업 지침을 설치해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/pbakaus/impeccable/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "글자 크기와 여백, 버튼 배치"
+      ],
+      "url": "https://github.com/pbakaus/impeccable",
+      "starsToday": 561,
+      "starsTotal": 132986,
+      "forks": 8148,
+      "language": "Rust",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-30/09.png",
+        "alt": "pbakaus/impeccable 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://github.com/pbakaus/impeccable/raw/main/docs/images/readme-with.webp"
+      }
+    },
+    {
+      "rank": 10,
+      "repo": "HeyPuter/everything",
+      "title": "일상 앱을 공개 코드로 만들기",
+      "summary": "문서 편집기나 메신저처럼 자주 쓰는 프로그램을 직접 만들어 소스 코드를 공개하는 프로젝트입니다.",
+      "explanation": [
+        "문서 편집기나 메신저처럼 자주 쓰는 프로그램을 직접 만들어 소스 코드를 공개하는 프로젝트입니다."
+      ],
+      "useCase": "사무용 프로그램의 화면을 어떻게 구현했는지 살펴볼 수 있습니다.",
+      "requirements": "앱마다 구현 범위가 다릅니다. 직접 실행하려면 Node.js 22.12 이상이 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/HeyPuter/everything/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "문서 편집기나 메신저"
+      ],
+      "url": "https://github.com/HeyPuter/everything",
+      "starsToday": 692,
+      "starsTotal": 17432,
+      "forks": 1681,
+      "language": "JavaScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-30/10.png",
+        "alt": "HeyPuter/everything 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/HeyPuter/everything/main/assets/hero/variants/34-app-wall-intact.png"
+      }
+    },
+    {
+      "rank": 11,
+      "repo": "NousResearch/hermes-agent",
+      "title": "지난 작업을 기억하는 AI",
+      "summary": "AI가 이전 대화에서 알게 된 내용을 저장해 두고 다음 작업에서 다시 참고할 수 있습니다.",
+      "explanation": [
+        "지난 대화와 저장한 정보를 다시 찾아 활용하는 기능이 있습니다."
+      ],
+      "useCase": "자주 쓰는 작업 방식이나 형식을 다음 대화에서도 참고하게 할 수 있습니다.",
+      "requirements": "앱을 설치하고 사용할 AI 모델을 연결해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "이전 대화에서 알게 된 내용"
+      ],
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "starsToday": 390,
+      "starsTotal": 277495,
+      "forks": 63824,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2026-12-30/11.png",
+        "alt": "NousResearch/hermes-agent 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/assets/banner.png"
+      }
+    }
+  ]
+}
