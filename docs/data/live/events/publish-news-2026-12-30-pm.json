@@ -1,0 +1,575 @@
+{
+  "command": "publish-news",
+  "payload": {
+    "brief": {
+      "cutoffAt": "2026-12-30T21:00:00+09:00",
+      "date": "2026-12-30",
+      "edition": "pm",
+      "events": [],
+      "generatedAt": "2026-12-30T21:00:06.036870+09:00",
+      "generationMode": "codex-cli",
+      "id": "2026-12-30-pm",
+      "intro": "12월 30일 저녁 주요 뉴스입니다.",
+      "keywords": [
+        "검찰총장",
+        "산업생산",
+        "코스피",
+        "인공지능",
+        "주택공급"
+      ],
+      "overview": [
+        "이재명 대통령이 이정현 검찰총장 직무대행을 공소청 출범 이후 첫 검찰총장 후보로 지명했습니다. 지난달 산업생산은 늘었지만 소비와 설비투자는 두 달째 줄었습니다.",
+        "코스피는 올해 22.9% 상승했습니다. 정부는 민간과 함께 독자 AI 개발에 9조 원 이상을 투입할 계획입니다."
+      ],
+      "schemaVersion": 1,
+      "stories": [
+        {
+          "category": "정치",
+          "emphasis": [
+            "첫 검찰총장 후보자"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "이재명 대통령이 이정현 검찰총장 직무대행을 공소청 출범 후 첫 검찰총장 후보자로 지명했습니다.",
+            "editionId": "2026-12-27-am",
+            "storyId": "prosecutor-panel-20261227"
+          },
+          "id": "prosecutor-designation-20261230",
+          "keyFacts": {
+            "detail": "지난해 7월 전임 총장이 물러난 뒤 약 1년 반 만입니다. 후보추천위원회가 후보를 압축한 지 이틀 만에 지명이 이뤄졌습니다.",
+            "result": "이재명 대통령이 이정현 검찰총장 직무대행을 공소청 출범 후 첫 검찰총장 후보자로 지명했습니다."
+          },
+          "publishedAt": "2026-12-30T16:02:53+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/etc/inner/KR/2026/12/30/AKR20261230126951001_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-30T16:02:53+09:00",
+              "title": "李대통령, 검찰총장 후보에 이정현 지명…공석 1년반 만(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261230126951001",
+              "verifiedAt": "2026-12-30T21:00:05.999227+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261230126951001",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 100,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "지난해 7월 전임 총장이 물러난 뒤 약 1년 반 만입니다. 후보추천위원회가 후보를 압축한 지 이틀 만에 지명이 이뤄졌습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/etc/inner/KR/2026/12/30/AKR20261230126951001_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-30T16:02:53+09:00",
+              "title": "李대통령, 검찰총장 후보에 이정현 지명…공석 1년반 만(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261230126951001",
+              "verifiedAt": "2026-12-30T21:00:05.999227+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "이재명 대통령이 이정현 검찰총장 직무대행을 공소청 출범 후 첫 검찰총장 후보자로 지명했습니다.",
+            "지난해 7월 전임 총장이 물러난 뒤 약 1년 반 만입니다. 후보추천위원회가 후보를 압축한 지 이틀 만에 지명이 이뤄졌습니다."
+          ],
+          "timeline": {
+            "change": "이재명 대통령이 이정현 검찰총장 직무대행을 공소청 출범 후 첫 검찰총장 후보자로 지명했습니다.",
+            "eventDate": "2026-12-30",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "prosecutor-panel-20261227",
+            "issueTitle": "공소청 첫 수장 맡을 검찰총장 후보 추천위 28일 개최",
+            "stage": "보도"
+          },
+          "title": "이정현 검찰총장 후보 지명…공소청 출범 89일 만",
+          "topicKey": "prosecutor-panel-20261227",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "이재명 대통령이 이정현 검찰총장 직무대행을 공소청 출범 후 첫 검찰총장 후보자로 지명했습니다.",
+          "whyItMatters": "지난해 7월 전임 총장이 물러난 뒤 약 1년 반 만입니다. 후보추천위원회가 후보를 압축한 지 이틀 만에 지명이 이뤄졌습니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "소매판매는 1.8%, 설비투자는 1.3%"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "nov-output-20261230",
+          "keyFacts": {
+            "detail": "소매판매는 1.8%, 설비투자는 1.3% 줄었습니다. 소비와 설비투자가 두 달 연속 함께 감소한 가운데 반도체 생산도 1.9% 줄었습니다.",
+            "result": "국가데이터처가 발표한 11월 전산업생산지수는 121.6으로 전월보다 0.6% 올랐습니다."
+          },
+          "publishedAt": "2026-12-30T08:55:21+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123003400001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-30T08:55:21+09:00",
+              "title": "숙박음식업 한파·소비 줄었다…투자도 두 달째 동반 감소(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261230017852002",
+              "verifiedAt": "2026-12-30T21:00:05.872907+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261230017852002",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 99,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "소매판매는 1.8%, 설비투자는 1.3% 줄었습니다. 소비와 설비투자가 두 달 연속 함께 감소한 가운데 반도체 생산도 1.9% 줄었습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123003400001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-30T08:55:21+09:00",
+              "title": "숙박음식업 한파·소비 줄었다…투자도 두 달째 동반 감소(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261230017852002",
+              "verifiedAt": "2026-12-30T21:00:05.872907+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "국가데이터처가 발표한 11월 전산업생산지수는 121.6으로 전월보다 0.6% 올랐습니다.",
+            "소매판매는 1.8%, 설비투자는 1.3% 줄었습니다. 소비와 설비투자가 두 달 연속 함께 감소한 가운데 반도체 생산도 1.9% 줄었습니다."
+          ],
+          "timeline": {
+            "change": "국가데이터처가 발표한 11월 전산업생산지수는 121.6으로 전월보다 0.6% 올랐습니다.",
+            "eventDate": "2026-12-30",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "nov-output-20261230",
+            "issueTitle": "11월 산업생산 0.6% 반등…소비와 설비투자는 두 달째 감소",
+            "stage": "보도"
+          },
+          "title": "11월 산업생산 0.6% 반등…소비와 설비투자는 두 달째 감소",
+          "topicKey": "nov-output-20261230",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "국가데이터처가 발표한 11월 전산업생산지수는 121.6으로 전월보다 0.6% 올랐습니다.",
+          "whyItMatters": "소매판매는 1.8%, 설비투자는 1.3% 줄었습니다. 소비와 설비투자가 두 달 연속 함께 감소한 가운데 반도체 생산도 1.9% 줄었습니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "지난해 말보다 22.9%"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "코스피는 올해 마지막 거래일에 전날보다 1.16% 내린 5,177.80으로 장을 마쳤습니다.",
+            "editionId": "2026-12-29-pm",
+            "storyId": "kospi-dividend-20261229"
+          },
+          "id": "yearend-kospi-20261230",
+          "keyFacts": {
+            "detail": "지난해 말보다 22.9% 올랐습니다. 상반기에 101.1% 급등한 뒤 하반기에 38.9% 하락하면서 상승 폭이 줄었습니다.",
+            "result": "코스피는 올해 마지막 거래일에 전날보다 1.16% 내린 5,177.80으로 장을 마쳤습니다."
+          },
+          "publishedAt": "2026-12-30T16:07:09+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123016730001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-30T16:07:09+09:00",
+              "title": "'9천' 찍었던 코스피, 5,177로 피날레…연간 상승률 22.9%(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261230133751008",
+              "verifiedAt": "2026-12-30T21:00:05.480252+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261230133751008",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 98,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "지난해 말보다 22.9% 올랐습니다. 상반기에 101.1% 급등한 뒤 하반기에 38.9% 하락하면서 상승 폭이 줄었습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img0.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123016730001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-30T16:07:09+09:00",
+              "title": "'9천' 찍었던 코스피, 5,177로 피날레…연간 상승률 22.9%(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261230133751008",
+              "verifiedAt": "2026-12-30T21:00:05.480252+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "코스피는 올해 마지막 거래일에 전날보다 1.16% 내린 5,177.80으로 장을 마쳤습니다.",
+            "지난해 말보다 22.9% 올랐습니다. 상반기에 101.1% 급등한 뒤 하반기에 38.9% 하락하면서 상승 폭이 줄었습니다."
+          ],
+          "timeline": {
+            "change": "코스피는 올해 마지막 거래일에 전날보다 1.16% 내린 5,177.80으로 장을 마쳤습니다.",
+            "eventDate": "2026-12-30",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "kospi-dividend-20261229",
+            "issueTitle": "배당락일 코스피 1.93% 반등…5,200선 회복",
+            "stage": "보도"
+          },
+          "title": "코스피 5,177.80으로 올해 마감…연간 22.9% 상승",
+          "topicKey": "kospi-dividend-20261229",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "코스피는 올해 마지막 거래일에 전날보다 1.16% 내린 5,177.80으로 장을 마쳤습니다.",
+          "whyItMatters": "지난해 말보다 22.9% 올랐습니다. 상반기에 101.1% 급등한 뒤 하반기에 38.9% 하락하면서 상승 폭이 줄었습니다."
+        },
+        {
+          "category": "과학기술",
+          "emphasis": [
+            "9조 원 이상"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "frontier-ai-20261230",
+          "keyFacts": {
+            "detail": "정부 출자 계획은 4조6,450억 원입니다. 과학기술정보통신부는 31일부터 내년 3월까지 사업에 참여할 민간 컨소시엄을 모집합니다.",
+            "result": "정부가 민간과 함께 9조 원 이상을 투입해 세계 최고 수준의 AI 모델 개발을 목표로 하는 합작기업을 내년에 세울 계획입니다."
+          },
+          "publishedAt": "2026-12-30T16:00:01+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/cms/2026/04/03/63/PCM20260403000063990_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-30T16:00:01+09:00",
+              "title": "민관 9조원 이상 투입 세계 최상위AI 개발…내년 합작기업 출범 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261230120400017",
+              "verifiedAt": "2026-12-30T21:00:05.971410+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261230120400017",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 97,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "정부 출자 계획은 4조6,450억 원입니다. 과학기술정보통신부는 31일부터 내년 3월까지 사업에 참여할 민간 컨소시엄을 모집합니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/cms/2026/04/03/63/PCM20260403000063990_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-30T16:00:01+09:00",
+              "title": "민관 9조원 이상 투입 세계 최상위AI 개발…내년 합작기업 출범 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261230120400017",
+              "verifiedAt": "2026-12-30T21:00:05.971410+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "정부가 민간과 함께 9조 원 이상을 투입해 세계 최고 수준의 AI 모델 개발을 목표로 하는 합작기업을 내년에 세울 계획입니다.",
+            "정부 출자 계획은 4조6,450억 원입니다. 과학기술정보통신부는 31일부터 내년 3월까지 사업에 참여할 민간 컨소시엄을 모집합니다."
+          ],
+          "timeline": {
+            "change": "정부가 민간과 함께 9조 원 이상을 투입해 세계 최고 수준의 AI 모델 개발을 목표로 하는 합작기업을 내년에 세울 계획입니다.",
+            "eventDate": "2026-12-30",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "frontier-ai-20261230",
+            "issueTitle": "정부·민간, 독자 AI 개발에 9조 원 이상 투자 추진",
+            "stage": "보도"
+          },
+          "title": "정부·민간, 독자 AI 개발에 9조 원 이상 투자 추진",
+          "topicKey": "frontier-ai-20261230",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "정부가 민간과 함께 9조 원 이상을 투입해 세계 최고 수준의 AI 모델 개발을 목표로 하는 합작기업을 내년에 세울 계획입니다.",
+          "whyItMatters": "정부 출자 계획은 4조6,450억 원입니다. 과학기술정보통신부는 31일부터 내년 3월까지 사업에 참여할 민간 컨소시엄을 모집합니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "6,800가구를 공급"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "taereung-housing-20261230",
+          "keyFacts": {
+            "detail": "왕릉에서 보이는 경관을 고려해 아파트 높이를 최대 15층으로 제한합니다. 정부의 착공 목표는 2029년 9월입니다.",
+            "result": "국토교통부가 서울 노원구 태릉골프장에 6,800가구를 공급하기 위한 세계유산 영향평가를 마쳤다고 밝혔습니다."
+          },
+          "publishedAt": "2026-12-30T15:59:05+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123011450001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-30T15:59:05+09:00",
+              "title": "태릉CC에 6천800가구 공급 속도…최고 15층·2029년 9월 착공(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261230071451003",
+              "verifiedAt": "2026-12-30T21:00:05.993470+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261230071451003",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 96,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "왕릉에서 보이는 경관을 고려해 아파트 높이를 최대 15층으로 제한합니다. 정부의 착공 목표는 2029년 9월입니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123011450001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-30T15:59:05+09:00",
+              "title": "태릉CC에 6천800가구 공급 속도…최고 15층·2029년 9월 착공(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261230071451003",
+              "verifiedAt": "2026-12-30T21:00:05.993470+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "국토교통부가 서울 노원구 태릉골프장에 6,800가구를 공급하기 위한 세계유산 영향평가를 마쳤다고 밝혔습니다.",
+            "왕릉에서 보이는 경관을 고려해 아파트 높이를 최대 15층으로 제한합니다. 정부의 착공 목표는 2029년 9월입니다."
+          ],
+          "timeline": {
+            "change": "국토교통부가 서울 노원구 태릉골프장에 6,800가구를 공급하기 위한 세계유산 영향평가를 마쳤다고 밝혔습니다.",
+            "eventDate": "2026-12-30",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "taereung-housing-20261230",
+            "issueTitle": "태릉골프장 6,800가구 공급 계획, 세계유산 영향평가 마쳐",
+            "stage": "보도"
+          },
+          "title": "태릉골프장 6,800가구 공급 계획, 세계유산 영향평가 마쳐",
+          "topicKey": "taereung-housing-20261230",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "국토교통부가 서울 노원구 태릉골프장에 6,800가구를 공급하기 위한 세계유산 영향평가를 마쳤다고 밝혔습니다.",
+          "whyItMatters": "왕릉에서 보이는 경관을 고려해 아파트 높이를 최대 15층으로 제한합니다. 정부의 착공 목표는 2029년 9월입니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "미국과 쿠바가 대화를 이어가고"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "트럼프 미국 대통령은 쿠바 군사시설 공습 이후 미국과 쿠바가 대화를 이어가고 있다고 밝혔습니다.",
+            "editionId": "2026-12-30-am",
+            "storyId": "cuba-debate-20261230"
+          },
+          "id": "cuba-talks-20261230",
+          "keyFacts": {
+            "detail": "트럼프 대통령은 29일 플로리다에서 루비오 국무장관이 쿠바 대표단과 매일 접촉해 왔다고 말하면서도 미국의 인내에는 한계가 있다고 경고했습니다.",
+            "result": "트럼프 미국 대통령은 쿠바 군사시설 공습 이후 미국과 쿠바가 대화를 이어가고 있다고 밝혔습니다."
+          },
+          "publishedAt": "2026-12-30T12:31:19+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/etc/gt/2026/12/30/PGT20261230016701009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-30T12:31:19+09:00",
+              "title": "트럼프 \"쿠바와 좋은 대화중…독재 참는 美 인내에 한계 있다\"(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261230062551071",
+              "verifiedAt": "2026-12-30T21:00:05.936599+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261230062551071",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 95,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "트럼프 대통령은 29일 플로리다에서 루비오 국무장관이 쿠바 대표단과 매일 접촉해 왔다고 말하면서도 미국의 인내에는 한계가 있다고 경고했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/etc/gt/2026/12/30/PGT20261230016701009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-30T12:31:19+09:00",
+              "title": "트럼프 \"쿠바와 좋은 대화중…독재 참는 美 인내에 한계 있다\"(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261230062551071",
+              "verifiedAt": "2026-12-30T21:00:05.936599+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "트럼프 미국 대통령은 쿠바 군사시설 공습 이후 미국과 쿠바가 대화를 이어가고 있다고 밝혔습니다.",
+            "트럼프 대통령은 29일 플로리다에서 루비오 국무장관이 쿠바 대표단과 매일 접촉해 왔다고 말하면서도 미국의 인내에는 한계가 있다고 경고했습니다."
+          ],
+          "timeline": {
+            "change": "트럼프 미국 대통령은 쿠바 군사시설 공습 이후 미국과 쿠바가 대화를 이어가고 있다고 밝혔습니다.",
+            "eventDate": "2026-12-29",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "cuba-us-military-options-20261219",
+            "issueTitle": "미 국방부, 쿠바 군사 작전 검토 보도",
+            "stage": "보도"
+          },
+          "title": "트럼프, 쿠바 공습 이후 양국 대화 사실 공개",
+          "topicKey": "cuba-us-military-options-20261219",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "트럼프 미국 대통령은 쿠바 군사시설 공습 이후 미국과 쿠바가 대화를 이어가고 있다고 밝혔습니다.",
+          "whyItMatters": "트럼프 대통령은 29일 플로리다에서 루비오 국무장관이 쿠바 대표단과 매일 접촉해 왔다고 말하면서도 미국의 인내에는 한계가 있다고 경고했습니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "10여 개 기관에서 210명"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "drug-taskforce-20261230",
+          "keyFacts": {
+            "detail": "서울지방중대범죄수사청에 본부를 두고 최재민 서울중수청장이 지휘합니다. 국세청과 금융정보분석원도 수사에 참여합니다.",
+            "result": "중대범죄수사청과 경찰청, 관세청 등 10여 개 기관에서 210명이 참여하는 마약범죄 합동수사본부가 출범했습니다."
+          },
+          "publishedAt": "2026-12-30T17:01:26+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/etc/inner/KR/2026/12/30/AKR20261230144051004_03_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-30T17:01:26+09:00",
+              "title": "중수청·경찰청·관세청 등 범정부 '마약제로 합수본' 출범 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261230144051004",
+              "verifiedAt": "2026-12-30T21:00:06.000400+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261230144051004",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 94,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "서울지방중대범죄수사청에 본부를 두고 최재민 서울중수청장이 지휘합니다. 국세청과 금융정보분석원도 수사에 참여합니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/etc/inner/KR/2026/12/30/AKR20261230144051004_03_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-30T17:01:26+09:00",
+              "title": "중수청·경찰청·관세청 등 범정부 '마약제로 합수본' 출범 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261230144051004",
+              "verifiedAt": "2026-12-30T21:00:06.000400+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "중대범죄수사청과 경찰청, 관세청 등 10여 개 기관에서 210명이 참여하는 마약범죄 합동수사본부가 출범했습니다.",
+            "서울지방중대범죄수사청에 본부를 두고 최재민 서울중수청장이 지휘합니다. 국세청과 금융정보분석원도 수사에 참여합니다."
+          ],
+          "timeline": {
+            "change": "중대범죄수사청과 경찰청, 관세청 등 10여 개 기관에서 210명이 참여하는 마약범죄 합동수사본부가 출범했습니다.",
+            "eventDate": "2026-12-30",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "drug-taskforce-20261230",
+            "issueTitle": "범정부 마약 수사본부 출범…10여 개 기관 210명 참여",
+            "stage": "보도"
+          },
+          "title": "범정부 마약 수사본부 출범…10여 개 기관 210명 참여",
+          "topicKey": "drug-taskforce-20261230",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "중대범죄수사청과 경찰청, 관세청 등 10여 개 기관에서 210명이 참여하는 마약범죄 합동수사본부가 출범했습니다.",
+          "whyItMatters": "서울지방중대범죄수사청에 본부를 두고 최재민 서울중수청장이 지휘합니다. 국세청과 금융정보분석원도 수사에 참여합니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "스카버러 암초 주변"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "south-china-sea-20261230",
+          "keyFacts": {
+            "detail": "중국은 이달 들어 이 해역에서 순찰을 강화했다고 밝혔습니다. 필리핀과 중국이 모두 영유권을 주장하는 곳입니다.",
+            "result": "중국 해경은 남중국해 스카버러 암초 주변에서 30일 해상 순찰을 벌였다고 발표했습니다."
+          },
+          "publishedAt": "2026-12-30T16:01:48+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/cms/2024/04/09/64/PCM20240409000164990_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-30T16:01:48+09:00",
+              "title": "中, 남중국해 영유권 분쟁 해역서 무력시위…日, 견제 강화(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261230042351073",
+              "verifiedAt": "2026-12-30T21:00:06.029209+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261230042351073",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 93,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "중국은 이달 들어 이 해역에서 순찰을 강화했다고 밝혔습니다. 필리핀과 중국이 모두 영유권을 주장하는 곳입니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/cms/2024/04/09/64/PCM20240409000164990_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2026-12-30T16:01:48+09:00",
+              "title": "中, 남중국해 영유권 분쟁 해역서 무력시위…日, 견제 강화(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261230042351073",
+              "verifiedAt": "2026-12-30T21:00:06.029209+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "중국 해경은 남중국해 스카버러 암초 주변에서 30일 해상 순찰을 벌였다고 발표했습니다.",
+            "중국은 이달 들어 이 해역에서 순찰을 강화했다고 밝혔습니다. 필리핀과 중국이 모두 영유권을 주장하는 곳입니다."
+          ],
+          "timeline": {
+            "change": "중국 해경은 남중국해 스카버러 암초 주변에서 30일 해상 순찰을 벌였다고 발표했습니다.",
+            "eventDate": "2026-12-30",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Shanghai",
+            "issueId": "south-china-sea-20261230",
+            "issueTitle": "중국 해경, 필리핀과 영유권 다투는 스카버러 암초 순찰",
+            "stage": "보도"
+          },
+          "title": "중국 해경, 필리핀과 영유권 다투는 스카버러 암초 순찰",
+          "topicKey": "south-china-sea-20261230",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "중국 해경은 남중국해 스카버러 암초 주변에서 30일 해상 순찰을 벌였다고 발표했습니다.",
+          "whyItMatters": "중국은 이달 들어 이 해역에서 순찰을 강화했다고 밝혔습니다. 필리핀과 중국이 모두 영유권을 주장하는 곳입니다."
+        }
+      ],
+      "timezone": "Asia/Seoul"
+    },
+    "operationId": "publish-news-2026-12-30-pm",
+    "schemaVersion": 1
+  },
+  "recordedAt": "2026-12-30T21:00:36.416626+09:00",
+  "result": {
+    "id": "2026-12-30-pm",
+    "operationId": "publish-news-2026-12-30-pm",
+    "recordedAt": "2026-12-30T21:00:36.416626+09:00",
+    "sha256": "27fbdf4314dc9b82a4aad7e5a9a09d44e6aa103b01bf85658835e6e9b05a736b",
+    "windowId": "2026-12-30-pm"
+  }
+}

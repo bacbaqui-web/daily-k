@@ -257,10 +257,63 @@
       "supersededBy": [],
       "title": "유엔 안보리 긴급회의서 중국·러시아, 미국의 쿠바 공습 규탄",
       "uncertainty": "후속 발표를 확인할 필요가 있습니다."
+    },
+    {
+      "briefingPath": "2026-12-30/pm.json",
+      "category": "국제",
+      "change": "트럼프 미국 대통령은 쿠바 군사시설 공습 이후 미국과 쿠바가 대화를 이어가고 있다고 밝혔습니다.",
+      "correctionOf": null,
+      "coveredAt": "2026-12-30T21:00:06.036870+09:00",
+      "coveredOn": "2026-12-30",
+      "edition": "pm",
+      "editionDate": "2026-12-30",
+      "editionId": "2026-12-30-pm",
+      "eventAt": null,
+      "eventDate": "2026-12-29",
+      "eventEndDate": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "eventTimezone": "America/New_York",
+      "followUp": {
+        "delta": "트럼프 미국 대통령은 쿠바 군사시설 공습 이후 미국과 쿠바가 대화를 이어가고 있다고 밝혔습니다.",
+        "editionId": "2026-12-30-am",
+        "storyId": "cuba-debate-20261230"
+      },
+      "id": "2026-12-30-pm/cuba-talks-20261230",
+      "keyFacts": {
+        "detail": "트럼프 대통령은 29일 플로리다에서 루비오 국무장관이 쿠바 대표단과 매일 접촉해 왔다고 말하면서도 미국의 인내에는 한계가 있다고 경고했습니다.",
+        "result": "트럼프 미국 대통령은 쿠바 군사시설 공습 이후 미국과 쿠바가 대화를 이어가고 있다고 밝혔습니다."
+      },
+      "previous": {
+        "editionId": "2026-12-30-am",
+        "storyId": "cuba-debate-20261230"
+      },
+      "publishedAt": "2026-12-30T12:31:19+09:00",
+      "sources": [
+        {
+          "imageUrl": "https://img9.yna.co.kr/photo/etc/gt/2026/12/30/PGT20261230016701009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2026-12-30T12:31:19+09:00",
+          "title": "트럼프 \"쿠바와 좋은 대화중…독재 참는 美 인내에 한계 있다\"(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261230062551071",
+          "verifiedAt": "2026-12-30T21:00:05.936599+09:00"
+        }
+      ],
+      "stage": "보도",
+      "status": "보도",
+      "storyId": "cuba-talks-20261230",
+      "summary": [
+        "트럼프 미국 대통령은 쿠바 군사시설 공습 이후 미국과 쿠바가 대화를 이어가고 있다고 밝혔습니다.",
+        "트럼프 대통령은 29일 플로리다에서 루비오 국무장관이 쿠바 대표단과 매일 접촉해 왔다고 말하면서도 미국의 인내에는 한계가 있다고 경고했습니다."
+      ],
+      "supersededBy": [],
+      "title": "트럼프, 쿠바 공습 이후 양국 대화 사실 공개",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다."
     }
   ],
   "id": "cuba-us-military-options-20261219",
   "schemaVersion": 1,
   "title": "미 국방부, 쿠바 군사 작전 검토 보도",
-  "updatedAt": "2026-12-30T09:00:05.871752+09:00"
+  "updatedAt": "2026-12-30T21:00:06.036870+09:00"
 }
