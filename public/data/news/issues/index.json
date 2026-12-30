@@ -1,27 +1,175 @@
 {
-  "editionCount": 206,
+  "editionCount": 207,
   "issues": [
+    {
+      "categories": [
+        "경제",
+        "금융"
+      ],
+      "eventCount": 9,
+      "firstCoveredAt": "2026-12-11T09:00:29.418050+09:00",
+      "firstCoveredDate": "2026-12-11",
+      "id": "wall-street-selloff-20261211",
+      "lastCoveredAt": "2026-12-30T09:00:05.871752+09:00",
+      "lastCoveredDate": "2026-12-30",
+      "latest": {
+        "archive": false,
+        "change": "미국 국채금리가 오르고 기술주가 약세를 보이면서 29일 나스닥은 0.62% 내린 24,936.33에 마감했습니다.",
+        "editionId": "2026-12-30-am",
+        "stage": "보도",
+        "storyId": "tech-stocks-20261230",
+        "title": "뉴욕증시 이틀째 하락…나스닥 0.62% 내려"
+      },
+      "path": "wall-street-selloff-20261211.json",
+      "title": "뉴욕증시 급락…다우 3.13% 하락"
+    },
     {
       "categories": [
         "경제",
         "정치"
       ],
-      "eventCount": 2,
+      "eventCount": 3,
       "firstCoveredAt": "2026-12-27T09:01:27.171404+09:00",
       "firstCoveredDate": "2026-12-27",
       "id": "sunset-bills-20261227",
-      "lastCoveredAt": "2026-12-29T21:00:06.510981+09:00",
-      "lastCoveredDate": "2026-12-29",
+      "lastCoveredAt": "2026-12-30T09:00:05.871752+09:00",
+      "lastCoveredDate": "2026-12-30",
       "latest": {
         "archive": false,
-        "change": "국회가 청년고용촉진 특별법 개정안을 통과시켜 올해 말 끝날 예정이던 청년 의무고용제를 2029년 말까지 연장했습니다.",
-        "editionId": "2026-12-29-pm",
+        "change": "국민의힘이 29일 지방세기본법 개정안에 무제한 토론을 시작하면서 31일 기한이 끝나는 담배소비세분 지방교육세 1조5천억 원의 처리 여부가 불투명해졌습니다.",
+        "editionId": "2026-12-30-am",
         "stage": "보도",
-        "storyId": "youth-extension-20261229",
-        "title": "공공기관 청년 의무고용 3년 연장…2029년 말까지"
+        "storyId": "local-tax-debate-20261230",
+        "title": "지방교육세 1조5천억 원 일몰 앞두고 국회 무제한 토론"
       },
       "path": "sunset-bills-20261227.json",
       "title": "연말 일몰 법안 8건, 29일 국회 본회의 앞두고 여야 대치"
+    },
+    {
+      "categories": [
+        "경제"
+      ],
+      "eventCount": 1,
+      "firstCoveredAt": "2026-12-30T09:00:05.871752+09:00",
+      "firstCoveredDate": "2026-12-30",
+      "id": "steel-plan-20261230",
+      "lastCoveredAt": "2026-12-30T09:00:05.871752+09:00",
+      "lastCoveredDate": "2026-12-30",
+      "latest": {
+        "archive": false,
+        "change": "산업통상부가 철강산업법 시행에 따라 향후 5년간 국내 철강산업을 지원할 기본계획을 내년 1분기에 발표합니다.",
+        "editionId": "2026-12-30-am",
+        "stage": "보도",
+        "storyId": "steel-plan-20261230",
+        "title": "정부, 내년 1분기 첫 철강산업 5개년 계획 발표"
+      },
+      "path": "steel-plan-20261230.json",
+      "title": "정부, 내년 1분기 첫 철강산업 5개년 계획 발표"
+    },
+    {
+      "categories": [
+        "경제"
+      ],
+      "eventCount": 1,
+      "firstCoveredAt": "2026-12-30T09:00:05.871752+09:00",
+      "firstCoveredDate": "2026-12-30",
+      "id": "soldier-credit-20261230",
+      "lastCoveredAt": "2026-12-30T09:00:05.871752+09:00",
+      "lastCoveredDate": "2026-12-30",
+      "latest": {
+        "archive": false,
+        "change": "금융위원회가 장병내일준비적금 납입 실적을 별도 신청 없이 신용평가에 반영하는 방안을 추진합니다.",
+        "editionId": "2026-12-30-am",
+        "stage": "보도",
+        "storyId": "soldier-credit-20261230",
+        "title": "장병내일준비적금 성실 납입자에 신용점수 자동 가점 추진"
+      },
+      "path": "soldier-credit-20261230.json",
+      "title": "장병내일준비적금 성실 납입자에 신용점수 자동 가점 추진"
+    },
+    {
+      "categories": [
+        "정치"
+      ],
+      "eventCount": 1,
+      "firstCoveredAt": "2026-12-30T09:00:05.871752+09:00",
+      "firstCoveredDate": "2026-12-30",
+      "id": "kim-us-policy-20261230",
+      "lastCoveredAt": "2026-12-30T09:00:05.871752+09:00",
+      "lastCoveredDate": "2026-12-30",
+      "latest": {
+        "archive": false,
+        "change": "김정은 북한 국무위원장은 29일 최고인민회의 연설에서 미국이 대북 적대정책을 철회하면 양국이 잘 지낼 수 있다고 밝혔습니다.",
+        "editionId": "2026-12-30-am",
+        "stage": "보도",
+        "storyId": "kim-us-policy-20261230",
+        "title": "김정은, 미국과 관계 개선 조건으로 적대정책 철회 요구…한국엔 선 그어"
+      },
+      "path": "kim-us-policy-20261230.json",
+      "title": "김정은, 미국과 관계 개선 조건으로 적대정책 철회 요구…한국엔 선 그어"
+    },
+    {
+      "categories": [
+        "국제"
+      ],
+      "eventCount": 1,
+      "firstCoveredAt": "2026-12-30T09:00:05.871752+09:00",
+      "firstCoveredDate": "2026-12-30",
+      "id": "hormuz-mines-20261230",
+      "lastCoveredAt": "2026-12-30T09:00:05.871752+09:00",
+      "lastCoveredDate": "2026-12-30",
+      "latest": {
+        "archive": false,
+        "change": "이란 혁명수비대는 29일 호르무즈 해협에서 유조선 3척이 기뢰와 충돌해 폭발과 화재가 발생했다고 발표했습니다.",
+        "editionId": "2026-12-30-am",
+        "stage": "보도",
+        "storyId": "hormuz-mines-20261230",
+        "title": "이란 혁명수비대 “호르무즈 해협서 유조선 3척 기뢰와 충돌”"
+      },
+      "path": "hormuz-mines-20261230.json",
+      "title": "이란 혁명수비대 “호르무즈 해협서 유조선 3척 기뢰와 충돌”"
+    },
+    {
+      "categories": [
+        "사회"
+      ],
+      "eventCount": 1,
+      "firstCoveredAt": "2026-12-30T09:00:05.871752+09:00",
+      "firstCoveredDate": "2026-12-30",
+      "id": "female-employment-20261230",
+      "lastCoveredAt": "2026-12-30T09:00:05.871752+09:00",
+      "lastCoveredDate": "2026-12-30",
+      "latest": {
+        "archive": false,
+        "change": "정부가 발표한 여성경제활동백서에 따르면 30~34세 여성 고용률은 2015년 59.6%에서 지난해 75.1%로 올랐습니다.",
+        "editionId": "2026-12-30-am",
+        "stage": "보도",
+        "storyId": "female-employment-20261230",
+        "title": "30~34세 여성 고용률 10년 새 59.6%에서 75.1%로 상승"
+      },
+      "path": "female-employment-20261230.json",
+      "title": "30~34세 여성 고용률 10년 새 59.6%에서 75.1%로 상승"
+    },
+    {
+      "categories": [
+        "국제"
+      ],
+      "eventCount": 5,
+      "firstCoveredAt": "2026-12-19T21:08:59.772601+09:00",
+      "firstCoveredDate": "2026-12-19",
+      "id": "cuba-us-military-options-20261219",
+      "lastCoveredAt": "2026-12-30T09:00:05.871752+09:00",
+      "lastCoveredDate": "2026-12-30",
+      "latest": {
+        "archive": false,
+        "change": "29일 뉴욕 유엔본부에서 열린 긴급회의에서 중국과 러시아가 미국의 쿠바 공격을 국제법 위반이라고 비판했습니다.",
+        "editionId": "2026-12-30-am",
+        "stage": "보도",
+        "storyId": "cuba-debate-20261230",
+        "title": "유엔 안보리 긴급회의서 중국·러시아, 미국의 쿠바 공습 규탄"
+      },
+      "path": "cuba-us-military-options-20261219.json",
+      "title": "미 국방부, 쿠바 군사 작전 검토 보도"
     },
     {
       "categories": [
@@ -217,28 +365,6 @@
     },
     {
       "categories": [
-        "경제",
-        "금융"
-      ],
-      "eventCount": 8,
-      "firstCoveredAt": "2026-12-11T09:00:29.418050+09:00",
-      "firstCoveredDate": "2026-12-11",
-      "id": "wall-street-selloff-20261211",
-      "lastCoveredAt": "2026-12-29T09:01:27.424130+09:00",
-      "lastCoveredDate": "2026-12-29",
-      "latest": {
-        "archive": false,
-        "change": "미국의 쿠바 공습 소식과 기술주 약세 속에 28일 나스닥이 0.38% 내린 25,090.63으로 마감했습니다.",
-        "editionId": "2026-12-29-am",
-        "stage": "보도",
-        "storyId": "wall-street-close-20261229",
-        "title": "뉴욕증시 3대 지수 하락…나스닥 0.38% 내려"
-      },
-      "path": "wall-street-selloff-20261211.json",
-      "title": "뉴욕증시 급락…다우 3.13% 하락"
-    },
-    {
-      "categories": [
         "정치"
       ],
       "eventCount": 1,
@@ -320,27 +446,6 @@
       },
       "path": "gaza-toll-20261229.json",
       "title": "가자지구 보건부 “전쟁 이후 팔레스타인 사망자 7만5천 명”"
-    },
-    {
-      "categories": [
-        "국제"
-      ],
-      "eventCount": 4,
-      "firstCoveredAt": "2026-12-19T21:08:59.772601+09:00",
-      "firstCoveredDate": "2026-12-19",
-      "id": "cuba-us-military-options-20261219",
-      "lastCoveredAt": "2026-12-29T09:01:27.424130+09:00",
-      "lastCoveredDate": "2026-12-29",
-      "latest": {
-        "archive": false,
-        "change": "중국과 러시아의 요청으로 유엔 안전보장이사회가 뉴욕 현지 시각 29일 오전 10시 미국의 쿠바 공격을 논의합니다.",
-        "editionId": "2026-12-29-am",
-        "stage": "보도",
-        "storyId": "cuba-unsc-20261229",
-        "title": "미국의 쿠바 공습에 유엔 안보리 긴급회의 소집"
-      },
-      "path": "cuba-us-military-options-20261219.json",
-      "title": "미 국방부, 쿠바 군사 작전 검토 보도"
     },
     {
       "categories": [
@@ -20752,7 +20857,7 @@
     }
   ],
   "schemaVersion": 1,
-  "storyCount": 1552,
+  "storyCount": 1560,
   "unlinkedStoryCount": 0,
-  "updatedAt": "2026-12-29T21:00:06.510981+09:00"
+  "updatedAt": "2026-12-30T09:00:05.871752+09:00"
 }
