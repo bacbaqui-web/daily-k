@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-30",
-  "collectedAt": "2026-12-30T14:16:38.104723+09:00",
-  "windowEnd": "2026-12-30T14:16:08.684481+09:00",
+  "collectedAt": "2026-12-30T05:17:53.323913+00:00",
+  "windowEnd": "2026-12-30T14:17:53.172927+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -6221,55 +6221,6 @@
       "firstPublishedAt": "2026-12-29T09:22:06.507147+00:00"
     },
     {
-      "id": "aagag-1680707-0",
-      "url": "https://aagag.com/issue/?idx=1680707",
-      "source": "애객",
-      "title": "ㅇㅎ) 워터파크",
-      "publishedAt": "2026-12-29T14:15:55+09:00",
-      "content": [
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/LCifp.mp4",
-          "poster": ""
-        }
-      ],
-      "images": [],
-      "videos": [
-        {
-          "src": "https://i.aagag.com/LCifp.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        }
-      ],
-      "excerpt": "",
-      "reportedCommentCount": 1,
-      "commentsPartial": false,
-      "kCount": 0,
-      "commentCount": 1,
-      "laughingComments": 0,
-      "score": 0,
-      "kPerComment": 0.0,
-      "portalLinks": [],
-      "comments": [
-        {
-          "id": "9170386",
-          "text": "누나 좋아해요 ~"
-        }
-      ],
-      "commentsFetchedAt": "2026-12-29T14:17:32.611449+09:00",
-      "sourceTitles": [
-        "ㅇㅎ)의도가 뻔히 보이는 서양 눈나",
-        "ㅇㅎ) 워터파크",
-        "ㅇㅎ) 워터파크",
-        "[ㅇㅎ] 워터파크 미끄럼틀 ㅎㄷㄷ.MP4"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 4,
-      "sourceTitlesFetchedAt": "2026-12-29T05:17:40.123747+00:00",
-      "collectedAt": "2026-12-29T14:17:40.123767+09:00",
-      "firstPublishedAt": "2026-12-29T05:17:40.396267+00:00"
-    },
-    {
       "id": "aagag-1680774-0",
       "url": "https://aagag.com/issue/?idx=1680774",
       "source": "애객",
@@ -6319,9 +6270,9 @@
     }
   ],
   "partialCommentPosts": 4,
-  "candidateCount": 285,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
@@ -6342,8 +6293,7 @@
     "refreshCachedComments": false,
     "collectOnce": true,
     "collectionMinAgeHours": 0,
-    "collectionMaxAgeHours": 24,
-    "useIssueApi": true
+    "collectionMaxAgeHours": 24
   },
   "mode": "snapshot",
   "comicPosts": [
