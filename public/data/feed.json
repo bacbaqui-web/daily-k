@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2027-01-01",
-  "collectedAt": "2026-12-31T15:06:47.353611+00:00",
+  "collectedAt": "2026-12-31T15:08:18.219370+00:00",
   "windowEnd": "2027-01-01T00:06:46.897474+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -5355,6 +5355,57 @@
       "firstPublishedAt": "2026-12-31T04:14:28.827766+00:00"
     },
     {
+      "id": "aagag-1681241-0",
+      "url": "https://aagag.com/issue/?idx=1681241",
+      "source": "애객",
+      "title": "ㅇㅎ) 많이 자연스러워진 AI 영상",
+      "publishedAt": "2027-01-01T00:06:17+09:00",
+      "content": [
+        {
+          "type": "video",
+          "src": "https://i.aagag.com/LDUXd.mp4",
+          "poster": ""
+        }
+      ],
+      "images": [],
+      "videos": [
+        {
+          "src": "https://i.aagag.com/LDUXd.mp4",
+          "poster": "",
+          "type": "video/mp4"
+        }
+      ],
+      "excerpt": "",
+      "reportedCommentCount": 1,
+      "commentsPartial": false,
+      "kCount": 0,
+      "commentCount": 1,
+      "laughingComments": 0,
+      "score": 0,
+      "kPerComment": 0.0,
+      "portalLinks": [],
+      "comments": [
+        {
+          "id": "9180600",
+          "text": "새해 선물입니다."
+        }
+      ],
+      "commentsFetchedAt": "2027-01-01T00:08:10.498867+09:00",
+      "sourceTitles": [
+        "(ㅎㅂ) 많이 자연스러워진 AI 영상",
+        "ㅇㅎ) 램값이 올라가는 원인",
+        "ㅇㅎ) AI.mp4",
+        "ㅇㅎ) 램값이 올라가는 원인",
+        "ㅇㅎ) 많이 자연스러워진 AI 영상",
+        "ㅇㅎ) 많이 자연스러워진 AI 영상"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 6,
+      "sourceTitlesFetchedAt": "2026-12-31T15:08:18.069172+00:00",
+      "collectedAt": "2027-01-01T00:08:18.069190+09:00",
+      "firstPublishedAt": "2026-12-31T15:08:18.277194+00:00"
+    },
+    {
       "id": "aagag-1681142-0",
       "url": "https://aagag.com/issue/?idx=1681142",
       "source": "애객",
@@ -5735,7 +5786,7 @@
     }
   ],
   "partialCommentPosts": 5,
-  "candidateCount": 0,
+  "candidateCount": 261,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
