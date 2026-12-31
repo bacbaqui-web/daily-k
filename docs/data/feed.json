@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-31",
-  "collectedAt": "2026-12-31T09:42:41.732300+00:00",
+  "collectedAt": "2026-12-31T09:43:42.383933+00:00",
   "windowEnd": "2026-12-31T18:42:41.368896+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -4464,7 +4464,7 @@
     }
   ],
   "partialCommentPosts": 5,
-  "candidateCount": 0,
+  "candidateCount": 260,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
@@ -4491,6 +4491,57 @@
   },
   "mode": "snapshot",
   "comicPosts": [
+    {
+      "id": "aagag-1681193-0",
+      "url": "https://aagag.com/issue/?idx=1681193",
+      "source": "애객",
+      "title": "소원을 들어주는 달님.manwha",
+      "publishedAt": "2026-12-31T18:42:02+09:00",
+      "content": [
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/CSsT7.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/CSsTH.webp",
+          "alt": ""
+        }
+      ],
+      "images": [
+        "https://i.aagag.com/o/CSsT7.webp",
+        "https://i.aagag.com/o/CSsTH.webp"
+      ],
+      "videos": [],
+      "excerpt": "",
+      "reportedCommentCount": 0,
+      "commentsPartial": false,
+      "kCount": 0,
+      "commentCount": 0,
+      "laughingComments": 0,
+      "score": 0,
+      "kPerComment": 0.0,
+      "portalLinks": [],
+      "comments": [],
+      "commentsFetchedAt": "2026-12-31T18:43:35.783722+09:00",
+      "sourceTitles": [
+        "소원을 들어주는 달님.manwha",
+        "소원을 들어주는 달님.manwha",
+        "소원을 들어주는 달님.manwha",
+        "소원을 들어주는 달님.manwha",
+        "달의 여신님이 여자아이 소원 들어주는 comic",
+        "달의 여신이랑 보비는 방법",
+        "달의 여신이랑 보비는 방법",
+        "달님이 소원 들어주는 manhwa",
+        "소원을 들어주는 달님.MANHWA"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 9,
+      "sourceTitlesFetchedAt": "2026-12-31T09:43:42.320901+00:00",
+      "collectedAt": "2026-12-31T18:43:42.320921+09:00",
+      "firstPublishedAt": "2026-12-31T09:43:42.432730+00:00"
+    },
     {
       "id": "aagag-1139618-0",
       "url": "https://aagag.com/issue/?idx=1139618",
