@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2027-01-01",
-  "collectedAt": "2026-12-31T21:52:11.745590+00:00",
+  "collectedAt": "2027-01-01T06:52:47.122304+09:00",
   "windowEnd": "2027-01-01T06:52:11.359477+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -6156,63 +6156,12 @@
       "sourceTitlesFetchedAt": "2026-12-30T22:02:08.750210+00:00",
       "collectedAt": "2026-12-31T07:02:08.750227+09:00",
       "firstPublishedAt": "2026-12-30T22:02:08.900549+00:00"
-    },
-    {
-      "id": "aagag-1681076-0",
-      "url": "https://aagag.com/issue/?idx=1681076",
-      "source": "애객",
-      "title": "요즘 대만 장례식",
-      "publishedAt": "2026-12-31T06:50:11+09:00",
-      "content": [
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/L0npX.webp",
-          "alt": ""
-        },
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/L0npT.webp",
-          "alt": ""
-        },
-        {
-          "type": "text",
-          "text": "고인을위한 진심이 느껴지네요."
-        }
-      ],
-      "images": [
-        "https://i.aagag.com/o/L0npX.webp",
-        "https://i.aagag.com/o/L0npT.webp"
-      ],
-      "videos": [],
-      "excerpt": "고인을위한 진심이 느껴지네요.",
-      "reportedCommentCount": 0,
-      "commentsPartial": false,
-      "kCount": 0,
-      "commentCount": 0,
-      "laughingComments": 0,
-      "score": 0,
-      "kPerComment": 0.0,
-      "portalLinks": [],
-      "comments": [],
-      "commentsFetchedAt": "2026-12-31T06:52:28.204987+09:00",
-      "sourceTitles": [
-        "고인을 위한 진심이 느껴지는 대만 장례식",
-        "요즘 대만 장례식",
-        "요즘 대만 장례식.jpg",
-        "요즘 대만에서 유행하는 제사",
-        "ㅇㅎ) 요즘 대만에서 유행하는 제사.jpg"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 5,
-      "sourceTitlesFetchedAt": "2026-12-30T21:52:43.236989+00:00",
-      "collectedAt": "2026-12-31T06:52:43.237008+09:00",
-      "firstPublishedAt": "2026-12-30T21:52:43.364005+00:00"
     }
   ],
   "partialCommentPosts": 4,
-  "candidateCount": 0,
-  "collectionStatus": "partial",
-  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
+  "candidateCount": 266,
+  "collectionStatus": "complete",
+  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
   "sources": [
     {
       "name": "애객",
@@ -6233,7 +6182,8 @@
     "refreshCachedComments": false,
     "collectOnce": true,
     "collectionMinAgeHours": 0,
-    "collectionMaxAgeHours": 24
+    "collectionMaxAgeHours": 24,
+    "useIssueApi": true
   },
   "mode": "snapshot",
   "comicPosts": [
