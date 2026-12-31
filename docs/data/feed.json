@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-31",
-  "collectedAt": "2026-12-31T09:14:33.347008+09:00",
-  "windowEnd": "2026-12-31T09:14:06.152361+09:00",
+  "collectedAt": "2026-12-31T00:15:52.241236+00:00",
+  "windowEnd": "2026-12-31T09:15:51.880075+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -4887,84 +4887,6 @@
       "firstPublishedAt": "2026-12-30T09:51:21.685313+00:00"
     },
     {
-      "id": "aagag-1680876-0",
-      "url": "https://aagag.com/issue/?idx=1680876",
-      "source": "애객",
-      "title": "산타 김현영 치어리더",
-      "publishedAt": "2026-12-30T09:12:11+09:00",
-      "content": [
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LCMWK.webp",
-          "alt": ""
-        },
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LCMWL.webp",
-          "alt": ""
-        },
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LCMWS.webp",
-          "alt": ""
-        },
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LCMWY.webp",
-          "alt": ""
-        },
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LCMWZ.webp",
-          "alt": ""
-        },
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/LCMWg.webp",
-          "alt": ""
-        }
-      ],
-      "images": [
-        "https://i.aagag.com/o/LCMWK.webp",
-        "https://i.aagag.com/o/LCMWL.webp",
-        "https://i.aagag.com/o/LCMWS.webp",
-        "https://i.aagag.com/o/LCMWY.webp",
-        "https://i.aagag.com/o/LCMWZ.webp",
-        "https://i.aagag.com/o/LCMWg.webp"
-      ],
-      "videos": [],
-      "excerpt": "",
-      "reportedCommentCount": 2,
-      "commentsPartial": false,
-      "kCount": 0,
-      "commentCount": 2,
-      "laughingComments": 0,
-      "score": 0,
-      "kPerComment": 0.0,
-      "portalLinks": [],
-      "comments": [
-        {
-          "id": "9173141",
-          "text": "감사합니다 ㅁㅁㅁ　　　ㅁ　　　ㅁㅁㅁ ㅁ　　　ㅁ　　ㅁ　　ㅁㅁㅁㅁㅁ ㅁ　　　ㅁ　　ㅁ　　　ㅁㅁㅁ　　　　ㅁㅁ　　　ㅁ ㅁ　　　ㅁㅁㅁㅁ　　ㅁ　　　ㅁ　　ㅁ　　ㅁ　ㅁ ㅁ　　　ㅁ　　ㅁ　　　ㅁㅁㅁ　　　　　　　ㅁ ㅁㅁㅁ　　　ㅁ ㅁ　ㅁㅁㅁㅁㅁㅁㅁ"
-        },
-        {
-          "id": "9173142",
-          "text": "오우야 서비스 쥑이네여"
-        }
-      ],
-      "commentsFetchedAt": "2026-12-30T09:14:39.111339+09:00",
-      "sourceTitles": [
-        "산타 김현영 치어리더",
-        "(ㅇㅎ?) 오늘 하루 고생하셨습니다 여러분!!",
-        "김현영 치어리더 인스타 산타걸.jpg"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 3,
-      "sourceTitlesFetchedAt": "2026-12-30T00:14:48.998348+00:00",
-      "collectedAt": "2026-12-30T09:14:48.998365+09:00",
-      "firstPublishedAt": "2026-12-30T00:14:49.125701+00:00"
-    },
-    {
       "id": "aagag-1681085-0",
       "url": "https://aagag.com/issue/?idx=1681085",
       "source": "애객",
@@ -5361,9 +5283,9 @@
     }
   ],
   "partialCommentPosts": 8,
-  "candidateCount": 286,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
@@ -5384,8 +5306,7 @@
     "refreshCachedComments": false,
     "collectOnce": true,
     "collectionMinAgeHours": 0,
-    "collectionMaxAgeHours": 24,
-    "useIssueApi": true
+    "collectionMaxAgeHours": 24
   },
   "mode": "snapshot",
   "comicPosts": [
