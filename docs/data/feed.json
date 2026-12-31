@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2026-12-31",
-  "collectedAt": "2026-12-31T01:27:36.201091+00:00",
+  "collectedAt": "2026-12-31T01:28:36.164611+00:00",
   "windowEnd": "2026-12-31T10:27:35.806917+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -4975,7 +4975,7 @@
     }
   ],
   "partialCommentPosts": 7,
-  "candidateCount": 0,
+  "candidateCount": 283,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
@@ -5002,6 +5002,61 @@
   },
   "mode": "snapshot",
   "comicPosts": [
+    {
+      "id": "aagag-1681105-0",
+      "url": "https://aagag.com/issue/?idx=1681105",
+      "source": "애객",
+      "title": "삼국지) 유선이 죽어서 저승에 간.manhwa",
+      "publishedAt": "2026-12-31T10:26:11+09:00",
+      "content": [
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/LBcj0.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/LBcj2.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/LBcj4.webp",
+          "alt": ""
+        }
+      ],
+      "images": [
+        "https://i.aagag.com/o/LBcj0.webp",
+        "https://i.aagag.com/o/LBcj2.webp",
+        "https://i.aagag.com/o/LBcj4.webp"
+      ],
+      "videos": [],
+      "excerpt": "",
+      "reportedCommentCount": 0,
+      "commentsPartial": false,
+      "kCount": 0,
+      "commentCount": 0,
+      "laughingComments": 0,
+      "score": 0,
+      "kPerComment": 0.0,
+      "portalLinks": [],
+      "comments": [],
+      "commentsFetchedAt": "2026-12-31T10:28:21.399387+09:00",
+      "sourceTitles": [
+        "(삼국지) 유선이 죽어서 저승에 간 manhwa",
+        "삼국지) 유선이 죽어서 저승에 간.manhwa",
+        "삼국지) 유선이 죽어서 저승에 간.manhwa",
+        "저승에서 유비와 제갈량을 만난 아두",
+        "저승에서 유비와 제갈량을 만난 아두",
+        "저승에서 유비와 제갈량을 만난 아두",
+        "거짓말은 안한 유선"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 7,
+      "sourceTitlesFetchedAt": "2026-12-31T01:28:36.102132+00:00",
+      "collectedAt": "2026-12-31T10:28:36.102151+09:00",
+      "firstPublishedAt": "2026-12-31T01:28:36.384581+00:00"
+    },
     {
       "id": "aagag-1308351-0",
       "url": "https://aagag.com/issue/?idx=1308351",
