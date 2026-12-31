@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2027-01-01",
-  "collectedAt": "2027-01-01T05:43:56.586860+09:00",
-  "windowEnd": "2027-01-01T05:42:53.123217+09:00",
+  "collectedAt": "2026-12-31T20:45:20.750533+00:00",
+  "windowEnd": "2027-01-01T05:45:20.287384+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -6428,56 +6428,12 @@
       "sourceTitlesFetchedAt": "2026-12-30T21:52:43.236989+00:00",
       "collectedAt": "2026-12-31T06:52:43.237008+09:00",
       "firstPublishedAt": "2026-12-30T21:52:43.364005+00:00"
-    },
-    {
-      "id": "aagag-1681073-0",
-      "url": "https://aagag.com/issue/?idx=1681073",
-      "source": "애객",
-      "title": "ㅇㅎ) 응원하는 화이트 산타걸",
-      "publishedAt": "2026-12-31T05:42:59+09:00",
-      "content": [
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/LCvar.mp4",
-          "poster": ""
-        }
-      ],
-      "images": [],
-      "videos": [
-        {
-          "src": "https://i.aagag.com/LCvar.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        }
-      ],
-      "excerpt": "",
-      "reportedCommentCount": 0,
-      "commentsPartial": false,
-      "kCount": 0,
-      "commentCount": 0,
-      "laughingComments": 0,
-      "score": 0,
-      "kPerComment": 0.0,
-      "portalLinks": [],
-      "comments": [],
-      "commentsFetchedAt": "2026-12-31T05:44:21.683871+09:00",
-      "sourceTitles": [
-        "ㅇㅎ)매우 우수한 눈나",
-        "ㅇㅎ) 응원하는 화이트 산타걸",
-        "ㅇㅎ) 산타걸&루돌프 우수한",
-        "ㅇㅎ) 열정 넘치게 응원하는 우수한 치어리더.mp4"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 4,
-      "sourceTitlesFetchedAt": "2026-12-30T20:44:26.865070+00:00",
-      "collectedAt": "2026-12-31T05:44:26.865088+09:00",
-      "firstPublishedAt": "2026-12-30T20:44:27.176460+00:00"
     }
   ],
   "partialCommentPosts": 3,
-  "candidateCount": 264,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
@@ -6498,8 +6454,7 @@
     "refreshCachedComments": false,
     "collectOnce": true,
     "collectionMinAgeHours": 0,
-    "collectionMaxAgeHours": 24,
-    "useIssueApi": true
+    "collectionMaxAgeHours": 24
   },
   "mode": "snapshot",
   "comicPosts": [
