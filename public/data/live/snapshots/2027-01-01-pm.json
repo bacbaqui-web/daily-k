@@ -1,0 +1,609 @@
+{
+  "activatedAt": "2026-10-09T12:20:40.979182+09:00",
+  "channel": "news",
+  "checks": [],
+  "empty": false,
+  "finalizedAt": "2027-01-01T21:02:28.385888+09:00",
+  "id": "2027-01-01-pm",
+  "items": [],
+  "news": {
+    "brief": {
+      "cutoffAt": "2027-01-01T21:00:00+09:00",
+      "date": "2027-01-01",
+      "edition": "pm",
+      "events": [],
+      "generatedAt": "2027-01-01T21:01:33.506665+09:00",
+      "generationMode": "codex-cli",
+      "id": "2027-01-01-pm",
+      "intro": "1월 1일 저녁 주요 뉴스입니다.",
+      "keywords": [
+        "수출",
+        "제주공항",
+        "중국차",
+        "서울대",
+        "이란"
+      ],
+      "overview": [
+        "한국의 연간 수출이 처음으로 1조 달러를 넘었습니다. 제주공항에서는 강풍과 폭설로 오후 1시까지 52편이 결항했습니다.",
+        "중국은 미국이 중국산 자동차 판매를 금지하는 법을 제정하자 보복을 예고했습니다. 서울대에서는 이메일 관리 업체가 해킹을 당해 이용자 정보가 유출됐습니다."
+      ],
+      "schemaVersion": 1,
+      "stories": [
+        {
+          "category": "경제",
+          "emphasis": [
+            "1조1,931억 달러"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "b8183b4882d76572fe65f66ce261fb310075f7af8d23bc563731d26e14a00320",
+          "followUp": {
+            "delta": "산업통상부가 발표한 2026년 수출액은 1조1,931억 달러로 전년보다 68.2% 늘었습니다.",
+            "editionId": "2026-12-21-pm",
+            "storyId": "december-twenty-day-exports-20261221"
+          },
+          "id": "exports-annual-20270101",
+          "keyFacts": {
+            "detail": "반도체 수출은 5,342억 달러로 전년의 두 배를 넘었습니다. 수출액 100달러 가운데 약 45달러를 반도체가 벌어들인 셈입니다.",
+            "result": "산업통상부가 발표한 2026년 수출액은 1조1,931억 달러로 전년보다 68.2% 늘었습니다."
+          },
+          "publishedAt": "2027-01-01T11:14:45+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123111780001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2027-01-01T11:14:45+09:00",
+              "title": "반도체가 쏘아올린 수출 1조2천억달러…새해에도 이어지나 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20270101032500003",
+              "verifiedAt": "2027-01-01T21:01:33.365996+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20270101032500003",
+          "score": 92.5,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 100,
+            "interest": 85,
+            "recency": 85,
+            "reliability": 95
+          },
+          "scoreReason": "반도체 수출은 5,342억 달러로 전년의 두 배를 넘었습니다. 수출액 100달러 가운데 약 45달러를 반도체가 벌어들인 셈입니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img8.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123111780001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2027-01-01T11:14:45+09:00",
+              "title": "반도체가 쏘아올린 수출 1조2천억달러…새해에도 이어지나 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20270101032500003",
+              "verifiedAt": "2027-01-01T21:01:33.365996+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "산업통상부가 발표한 2026년 수출액은 1조1,931억 달러로 전년보다 68.2% 늘었습니다.",
+            "반도체 수출은 5,342억 달러로 전년의 두 배를 넘었습니다. 수출액 100달러 가운데 약 45달러를 반도체가 벌어들인 셈입니다."
+          ],
+          "timeline": {
+            "change": "산업통상부가 발표한 2026년 수출액은 1조1,931억 달러로 전년보다 68.2% 늘었습니다.",
+            "eventDate": "2027-01-01",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "december-early-exports-20261211",
+            "issueTitle": "12월 초 열흘 수출 377억 달러…역대 최대",
+            "stage": "보도"
+          },
+          "title": "한국 수출 첫 1조 달러 돌파…반도체가 45% 차지",
+          "topicKey": "december-early-exports-20261211",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "산업통상부가 발표한 2026년 수출액은 1조1,931억 달러로 전년보다 68.2% 늘었습니다.",
+          "whyItMatters": "반도체 수출은 5,342억 달러로 전년의 두 배를 넘었습니다. 수출액 100달러 가운데 약 45달러를 반도체가 벌어들인 셈입니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "국내선 51편과 국제선 1편"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "854b6289fff98f30358cc103b3dec867c5e94058c7ee1f813838b3339d8adbf9",
+          "followUp": {
+            "delta": "새해 첫날 오후 1시 기준 제주공항에서 국내선 51편과 국제선 1편이 결항했습니다.",
+            "editionId": "2027-01-01-am",
+            "storyId": "jeju-jan-snow-20270101"
+          },
+          "id": "jeju-flight-20270101",
+          "keyFacts": {
+            "detail": "국내선 28편과 국제선 8편은 운항이 늦어졌고 국제선 도착편 한 대는 회항했습니다. 제주공항에는 강풍과 급변풍 경보가 내려졌습니다.",
+            "result": "새해 첫날 오후 1시 기준 제주공항에서 국내선 51편과 국제선 1편이 결항했습니다."
+          },
+          "publishedAt": "2027-01-01T13:57:24+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/yna/YH/2027/01/01/PYH2027010106960005600_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2027-01-01T13:57:24+09:00",
+              "title": "새해 첫날 제주에 강풍·폭설…항공편 결항·어선 화재도(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20270101038451056",
+              "verifiedAt": "2027-01-01T21:01:33.505851+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20270101038451056",
+          "score": 95.15,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 99,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "국내선 28편과 국제선 8편은 운항이 늦어졌고 국제선 도착편 한 대는 회항했습니다. 제주공항에는 강풍과 급변풍 경보가 내려졌습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img1.yna.co.kr/photo/yna/YH/2027/01/01/PYH2027010106960005600_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2027-01-01T13:57:24+09:00",
+              "title": "새해 첫날 제주에 강풍·폭설…항공편 결항·어선 화재도(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20270101038451056",
+              "verifiedAt": "2027-01-01T21:01:33.505851+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "새해 첫날 오후 1시 기준 제주공항에서 국내선 51편과 국제선 1편이 결항했습니다.",
+            "국내선 28편과 국제선 8편은 운항이 늦어졌고 국제선 도착편 한 대는 회항했습니다. 제주공항에는 강풍과 급변풍 경보가 내려졌습니다."
+          ],
+          "timeline": {
+            "change": "새해 첫날 오후 1시 기준 제주공항에서 국내선 51편과 국제선 1편이 결항했습니다.",
+            "eventDate": "2027-01-01",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "christmas-snow-20261225",
+            "issueTitle": "성탄절 오후부터 눈…전라 서해안·제주 산지 최대 30㎝ 이상 예보",
+            "stage": "보도"
+          },
+          "title": "제주공항 강풍과 폭설로 항공편 52편 결항…36편 지연",
+          "topicKey": "christmas-snow-20261225",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "새해 첫날 오후 1시 기준 제주공항에서 국내선 51편과 국제선 1편이 결항했습니다.",
+          "whyItMatters": "국내선 28편과 국제선 8편은 운항이 늦어졌고 국제선 도착편 한 대는 회항했습니다. 제주공항에는 강풍과 급변풍 경보가 내려졌습니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "보복 조치를 예고"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "935e5d67e31ece0f7604e90b873d12109687d6253bbc32b4034c6f4dae0d0e67",
+          "id": "china-car-response-20270101",
+          "keyFacts": {
+            "detail": "중국은 이 법이 세계무역기구의 최혜국 대우와 내국민 대우 원칙을 어긴다고 주장했습니다. 대응 수단과 발표 시점은 밝히지 않았습니다.",
+            "result": "중국 상무부가 미국의 커넥티드 차량 안보법 제정에 반발해 보복 조치를 예고했습니다."
+          },
+          "publishedAt": "2027-01-01T15:09:56+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/etc/inner/KR/2027/01/01/AKR20270101043951083_02_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2027-01-01T15:09:56+09:00",
+              "title": "中, 중국차 美판매 금지법에 보복 예고…\"적시에 조치 발표\"(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20270101043951083",
+              "verifiedAt": "2027-01-01T21:01:33.440834+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20270101043951083",
+          "score": 94.8,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 98,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "중국은 이 법이 세계무역기구의 최혜국 대우와 내국민 대우 원칙을 어긴다고 주장했습니다. 대응 수단과 발표 시점은 밝히지 않았습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/etc/inner/KR/2027/01/01/AKR20270101043951083_02_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2027-01-01T15:09:56+09:00",
+              "title": "中, 중국차 美판매 금지법에 보복 예고…\"적시에 조치 발표\"(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20270101043951083",
+              "verifiedAt": "2027-01-01T21:01:33.440834+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "중국 상무부가 미국의 커넥티드 차량 안보법 제정에 반발해 보복 조치를 예고했습니다.",
+            "중국은 이 법이 세계무역기구의 최혜국 대우와 내국민 대우 원칙을 어긴다고 주장했습니다. 대응 수단과 발표 시점은 밝히지 않았습니다."
+          ],
+          "timeline": {
+            "change": "중국 상무부가 미국의 커넥티드 차량 안보법 제정에 반발해 보복 조치를 예고했습니다.",
+            "eventDate": "2027-01-01",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Shanghai",
+            "issueId": "china-car-response-20270101",
+            "issueTitle": "미국이 중국산 자동차 판매 금지법에 서명하자 중국 보복 예고",
+            "stage": "보도"
+          },
+          "title": "미국이 중국산 자동차 판매 금지법에 서명하자 중국 보복 예고",
+          "topicKey": "china-car-response-20270101",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "중국 상무부가 미국의 커넥티드 차량 안보법 제정에 반발해 보복 조치를 예고했습니다.",
+          "whyItMatters": "중국은 이 법이 세계무역기구의 최혜국 대우와 내국민 대우 원칙을 어긴다고 주장했습니다. 대응 수단과 발표 시점은 밝히지 않았습니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "이용자 이름과 이메일 주소"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "c12ea1d28ffe49e61cc2a1f5a65ed685bb43aafd6510f50d15d0a38c2274dee7",
+          "id": "snu-mail-20270101",
+          "keyFacts": {
+            "detail": "유출은 12월 30일 오후 3시 11분쯤 발생했습니다. 학교는 유출 경로를 차단하고 이용자에게 2단계 인증 설정과 사칭 메일 주의를 당부했습니다.",
+            "result": "서울대는 이메일 서비스를 관리하는 외부 업체가 해킹을 당해 이용자 이름과 이메일 주소, 소속 등이 유출됐다고 공지했습니다."
+          },
+          "publishedAt": "2027-01-01T11:20:54+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/photo/cms/2025/08/16/14/PCM20250816000014990_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2027-01-01T11:20:54+09:00",
+              "title": "서울대 구글 메일 이용자 개인정보 유출…대학가 해킹 '비상' | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20270101035300004",
+              "verifiedAt": "2027-01-01T21:01:33.443531+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20270101035300004",
+          "score": 91.45,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 97,
+            "interest": 85,
+            "recency": 85,
+            "reliability": 95
+          },
+          "scoreReason": "유출은 12월 30일 오후 3시 11분쯤 발생했습니다. 학교는 유출 경로를 차단하고 이용자에게 2단계 인증 설정과 사칭 메일 주의를 당부했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/photo/cms/2025/08/16/14/PCM20250816000014990_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2027-01-01T11:20:54+09:00",
+              "title": "서울대 구글 메일 이용자 개인정보 유출…대학가 해킹 '비상' | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20270101035300004",
+              "verifiedAt": "2027-01-01T21:01:33.443531+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "서울대는 이메일 서비스를 관리하는 외부 업체가 해킹을 당해 이용자 이름과 이메일 주소, 소속 등이 유출됐다고 공지했습니다.",
+            "유출은 12월 30일 오후 3시 11분쯤 발생했습니다. 학교는 유출 경로를 차단하고 이용자에게 2단계 인증 설정과 사칭 메일 주의를 당부했습니다."
+          ],
+          "timeline": {
+            "change": "서울대는 이메일 서비스를 관리하는 외부 업체가 해킹을 당해 이용자 이름과 이메일 주소, 소속 등이 유출됐다고 공지했습니다.",
+            "eventDate": "2026-12-30",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "snu-mail-20270101",
+            "issueTitle": "서울대 구글 메일 이용자 개인정보 유출…유지보수 업체 해킹",
+            "stage": "보도"
+          },
+          "title": "서울대 구글 메일 이용자 개인정보 유출…유지보수 업체 해킹",
+          "topicKey": "snu-mail-20270101",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "서울대는 이메일 서비스를 관리하는 외부 업체가 해킹을 당해 이용자 이름과 이메일 주소, 소속 등이 유출됐다고 공지했습니다.",
+          "whyItMatters": "유출은 12월 30일 오후 3시 11분쯤 발생했습니다. 학교는 유출 경로를 차단하고 이용자에게 2단계 인증 설정과 사칭 메일 주의를 당부했습니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "이란 추가 공습이 임박하지 않았다고"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "4d6cafcd9ad74e45f1da9f474bc5827a4aaa497b864ea3fcbddb0c807018c0e2",
+          "followUp": {
+            "delta": "트럼프 미국 대통령이 31일 플로리다에서 이란 추가 공습이 임박하지 않았다고 말했습니다.",
+            "editionId": "2027-01-01-am",
+            "storyId": "iran-decision-20270101"
+          },
+          "id": "iran-talks-20270101",
+          "keyFacts": {
+            "detail": "앞서 공습 여부를 결정하지 않았다고 밝힌 뒤 나온 발언입니다. 이란 외무부는 긴장을 낮추기 위해 주변 국가들과 회의를 열겠다고 밝혔습니다.",
+            "result": "트럼프 미국 대통령이 31일 플로리다에서 이란 추가 공습이 임박하지 않았다고 말했습니다."
+          },
+          "publishedAt": "2027-01-01T12:41:34+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/reuters/2027/01/01/PRU20270101111601009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2027-01-01T12:41:34+09:00",
+              "title": "트럼프 \"이란 공격 임박한 것 없다\"…이란, 역내회담 추진 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20270101040600009",
+              "verifiedAt": "2027-01-01T21:01:33.325779+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20270101040600009",
+          "score": 94.1,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 96,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "앞서 공습 여부를 결정하지 않았다고 밝힌 뒤 나온 발언입니다. 이란 외무부는 긴장을 낮추기 위해 주변 국가들과 회의를 열겠다고 밝혔습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/reuters/2027/01/01/PRU20270101111601009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2027-01-01T12:41:34+09:00",
+              "title": "트럼프 \"이란 공격 임박한 것 없다\"…이란, 역내회담 추진 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20270101040600009",
+              "verifiedAt": "2027-01-01T21:01:33.325779+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "트럼프 미국 대통령이 31일 플로리다에서 이란 추가 공습이 임박하지 않았다고 말했습니다.",
+            "앞서 공습 여부를 결정하지 않았다고 밝힌 뒤 나온 발언입니다. 이란 외무부는 긴장을 낮추기 위해 주변 국가들과 회의를 열겠다고 밝혔습니다."
+          ],
+          "timeline": {
+            "change": "트럼프 미국 대통령이 31일 플로리다에서 이란 추가 공습이 임박하지 않았다고 말했습니다.",
+            "eventDate": "2026-12-31",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "iran-decision-20270101",
+            "issueTitle": "트럼프 “이란 추가 공습 아직 결정 안 해”…이란 측은 확전 경고",
+            "stage": "보도"
+          },
+          "title": "트럼프 “이란 공습 임박하지 않아”…이란은 역내 회담 추진",
+          "topicKey": "iran-decision-20270101",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "트럼프 미국 대통령이 31일 플로리다에서 이란 추가 공습이 임박하지 않았다고 말했습니다.",
+          "whyItMatters": "앞서 공습 여부를 결정하지 않았다고 밝힌 뒤 나온 발언입니다. 이란 외무부는 긴장을 낮추기 위해 주변 국가들과 회의를 열겠다고 밝혔습니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "해맞이 축제를 취소"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "27795a7a44de4b9bbe0c2391b3ff0967a0039a157b5cc9dc504289a710f0e0cb",
+          "followUp": {
+            "delta": "진도 앞바다 선박 충돌로 유출된 기름이 제주 구좌읍 하도리까지 밀려와 주민들이 해맞이 축제를 취소했습니다.",
+            "editionId": "2026-12-29-pm",
+            "storyId": "jindo-jeju-20261229"
+          },
+          "id": "jeju-hado-20270101",
+          "keyFacts": {
+            "detail": "이틀간 기름과 오염 폐기물을 수거한 주민들은 새해 첫날 강풍과 높은 파도 때문에 해안 방제 작업을 쉬기로 했습니다.",
+            "result": "진도 앞바다 선박 충돌로 유출된 기름이 제주 구좌읍 하도리까지 밀려와 주민들이 해맞이 축제를 취소했습니다."
+          },
+          "publishedAt": "2027-01-01T10:53:41+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/etc/inner/KR/2027/01/01/AKR20270101033600056_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2027-01-01T10:53:41+09:00",
+              "title": "[르포] \"다 굶겠어요\"…새해 밝았지만 기름 덮친 제주 어촌마을 시름 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20270101033600056",
+              "verifiedAt": "2027-01-01T21:01:33.441625+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20270101033600056",
+          "score": 90.75,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 95,
+            "interest": 85,
+            "recency": 85,
+            "reliability": 95
+          },
+          "scoreReason": "이틀간 기름과 오염 폐기물을 수거한 주민들은 새해 첫날 강풍과 높은 파도 때문에 해안 방제 작업을 쉬기로 했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/etc/inner/KR/2027/01/01/AKR20270101033600056_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2027-01-01T10:53:41+09:00",
+              "title": "[르포] \"다 굶겠어요\"…새해 밝았지만 기름 덮친 제주 어촌마을 시름 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20270101033600056",
+              "verifiedAt": "2027-01-01T21:01:33.441625+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "진도 앞바다 선박 충돌로 유출된 기름이 제주 구좌읍 하도리까지 밀려와 주민들이 해맞이 축제를 취소했습니다.",
+            "이틀간 기름과 오염 폐기물을 수거한 주민들은 새해 첫날 강풍과 높은 파도 때문에 해안 방제 작업을 쉬기로 했습니다."
+          ],
+          "timeline": {
+            "change": "진도 앞바다 선박 충돌로 유출된 기름이 제주 구좌읍 하도리까지 밀려와 주민들이 해맞이 축제를 취소했습니다.",
+            "eventDate": "2027-01-01",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "jindo-spill-20261225",
+            "issueTitle": "진도 앞바다 운반선 두 척 충돌…벙커C유 유출",
+            "stage": "보도"
+          },
+          "title": "진도 사고 기름 덮친 제주 하도리, 새해 강풍에 방제 중단",
+          "topicKey": "jindo-spill-20261225",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "진도 앞바다 선박 충돌로 유출된 기름이 제주 구좌읍 하도리까지 밀려와 주민들이 해맞이 축제를 취소했습니다.",
+          "whyItMatters": "이틀간 기름과 오염 폐기물을 수거한 주민들은 새해 첫날 강풍과 높은 파도 때문에 해안 방제 작업을 쉬기로 했습니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "4월 1일부터"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "2a32e11211035891fd04ce60b8b73e0013dcc94f68ec8ba0e3c458dfa15873b4",
+          "id": "china-financial-law-20270101",
+          "keyFacts": {
+            "detail": "4월 1일부터 중국 금융당국의 승인 없이 외국 기관이나 개인이 중국에서 금융상품과 서비스를 제공할 수 없습니다. 중국의 금융 안전을 위협하는 해외 금융 활동에도 책임을 물을 수 있습니다.",
+            "result": "중국 전국인민대표대회 상무위원회가 은행·증권·보험에 공통으로 적용할 금융법을 제정했습니다."
+          },
+          "publishedAt": "2027-01-01T10:29:51+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/etc/inner/KR/2027/01/01/AKR20270101028600083_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2027-01-01T10:29:51+09:00",
+              "title": "中, 금융산업 통합감독 강화…해외 금융기관 규제도 가능 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20270101028600083",
+              "verifiedAt": "2027-01-01T21:01:33.291933+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20270101028600083",
+          "score": 90.4,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 94,
+            "interest": 85,
+            "recency": 85,
+            "reliability": 95
+          },
+          "scoreReason": "4월 1일부터 중국 금융당국의 승인 없이 외국 기관이나 개인이 중국에서 금융상품과 서비스를 제공할 수 없습니다. 중국의 금융 안전을 위협하는 해외 금융 활동에도 책임을 물을 수 있습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/etc/inner/KR/2027/01/01/AKR20270101028600083_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2027-01-01T10:29:51+09:00",
+              "title": "中, 금융산업 통합감독 강화…해외 금융기관 규제도 가능 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20270101028600083",
+              "verifiedAt": "2027-01-01T21:01:33.291933+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "중국 전국인민대표대회 상무위원회가 은행·증권·보험에 공통으로 적용할 금융법을 제정했습니다.",
+            "4월 1일부터 중국 금융당국의 승인 없이 외국 기관이나 개인이 중국에서 금융상품과 서비스를 제공할 수 없습니다. 중국의 금융 안전을 위협하는 해외 금융 활동에도 책임을 물을 수 있습니다."
+          ],
+          "timeline": {
+            "change": "중국 전국인민대표대회 상무위원회가 은행·증권·보험에 공통으로 적용할 금융법을 제정했습니다.",
+            "eventDate": "2026-12-31",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Shanghai",
+            "issueId": "china-financial-law-20270101",
+            "issueTitle": "중국, 은행·증권·보험 감독 기준 통합…4월 시행",
+            "stage": "보도"
+          },
+          "title": "중국, 은행·증권·보험 감독 기준 통합…4월 시행",
+          "topicKey": "china-financial-law-20270101",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "중국 전국인민대표대회 상무위원회가 은행·증권·보험에 공통으로 적용할 금융법을 제정했습니다.",
+          "whyItMatters": "4월 1일부터 중국 금융당국의 승인 없이 외국 기관이나 개인이 중국에서 금융상품과 서비스를 제공할 수 없습니다. 중국의 금융 안전을 위협하는 해외 금융 활동에도 책임을 물을 수 있습니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "고객정보를 삭제하는 방안"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "2a06e4aef2fba759fb7b21f4bf2a8c5b82c6807fc3413e1a711c08fda7810d58",
+          "id": "japan-data-20270101",
+          "keyFacts": {
+            "detail": "해지 계좌의 거래 내역과 상환이 끝난 대출의 심사 자료 등이 대상입니다. 은행들은 정보 보관 기간과 폐기 기준도 다시 정할 계획입니다.",
+            "result": "일본 3대 금융그룹이 사이버 공격에 대비해 업무에 필요하지 않은 고객정보를 삭제하는 방안을 검토한다고 니혼게이자이신문이 보도했습니다."
+          },
+          "publishedAt": "2027-01-01T11:50:13+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/photo/cms/2024/07/25/35/PCM20240725000135990_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2027-01-01T11:50:13+09:00",
+              "title": "日 대형은행들, AI 해킹 대응해 필요없는 고객정보 폐기하기로 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20270101038200073",
+              "verifiedAt": "2027-01-01T21:01:33.170959+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20270101038200073",
+          "score": 90.05,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 93,
+            "interest": 85,
+            "recency": 85,
+            "reliability": 95
+          },
+          "scoreReason": "해지 계좌의 거래 내역과 상환이 끝난 대출의 심사 자료 등이 대상입니다. 은행들은 정보 보관 기간과 폐기 기준도 다시 정할 계획입니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/photo/cms/2024/07/25/35/PCM20240725000135990_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2027-01-01T11:50:13+09:00",
+              "title": "日 대형은행들, AI 해킹 대응해 필요없는 고객정보 폐기하기로 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20270101038200073",
+              "verifiedAt": "2027-01-01T21:01:33.170959+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "일본 3대 금융그룹이 사이버 공격에 대비해 업무에 필요하지 않은 고객정보를 삭제하는 방안을 검토한다고 니혼게이자이신문이 보도했습니다.",
+            "해지 계좌의 거래 내역과 상환이 끝난 대출의 심사 자료 등이 대상입니다. 은행들은 정보 보관 기간과 폐기 기준도 다시 정할 계획입니다."
+          ],
+          "timeline": {
+            "change": "일본 3대 금융그룹이 사이버 공격에 대비해 업무에 필요하지 않은 고객정보를 삭제하는 방안을 검토한다고 니혼게이자이신문이 보도했습니다.",
+            "eventDate": "2027-01-01",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Tokyo",
+            "issueId": "japan-data-20270101",
+            "issueTitle": "일본 대형 은행들, 해킹 피해 줄이려 고객정보 보관 축소 검토",
+            "stage": "보도"
+          },
+          "title": "일본 대형 은행들, 해킹 피해 줄이려 고객정보 보관 축소 검토",
+          "topicKey": "japan-data-20270101",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "일본 3대 금융그룹이 사이버 공격에 대비해 업무에 필요하지 않은 고객정보를 삭제하는 방안을 검토한다고 니혼게이자이신문이 보도했습니다.",
+          "whyItMatters": "해지 계좌의 거래 내역과 상환이 끝난 대출의 심사 자료 등이 대상입니다. 은행들은 정보 보관 기간과 폐기 기준도 다시 정할 계획입니다."
+        }
+      ],
+      "timezone": "Asia/Seoul"
+    },
+    "recordedAt": "2027-01-01T21:02:28.385888+09:00",
+    "revision": 1
+  },
+  "newsInputSha256": "53eac741afbcfc45648813b489dc86d3a0c0c72c0002b91732cb7a0556128ed9",
+  "opensAt": "2027-01-01T09:00:00+09:00",
+  "publicationMode": "single-run",
+  "scheduledFor": "2027-01-01T21:00:00+09:00",
+  "schemaVersion": 1,
+  "status": "finalized",
+  "timezone": "Asia/Seoul"
+}

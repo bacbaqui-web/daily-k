@@ -256,10 +256,63 @@
       "supersededBy": [],
       "title": "새해 첫날 한파…이틀간 제주 산지 30㎝ 이상 눈 예보",
       "uncertainty": "후속 발표를 확인할 필요가 있습니다."
+    },
+    {
+      "briefingPath": "2027-01-01/pm.json",
+      "category": "사회",
+      "change": "새해 첫날 오후 1시 기준 제주공항에서 국내선 51편과 국제선 1편이 결항했습니다.",
+      "correctionOf": null,
+      "coveredAt": "2027-01-01T21:01:33.506665+09:00",
+      "coveredOn": "2027-01-01",
+      "edition": "pm",
+      "editionDate": "2027-01-01",
+      "editionId": "2027-01-01-pm",
+      "eventAt": null,
+      "eventDate": "2027-01-01",
+      "eventEndDate": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "eventTimezone": "Asia/Seoul",
+      "followUp": {
+        "delta": "새해 첫날 오후 1시 기준 제주공항에서 국내선 51편과 국제선 1편이 결항했습니다.",
+        "editionId": "2027-01-01-am",
+        "storyId": "jeju-jan-snow-20270101"
+      },
+      "id": "2027-01-01-pm/jeju-flight-20270101",
+      "keyFacts": {
+        "detail": "국내선 28편과 국제선 8편은 운항이 늦어졌고 국제선 도착편 한 대는 회항했습니다. 제주공항에는 강풍과 급변풍 경보가 내려졌습니다.",
+        "result": "새해 첫날 오후 1시 기준 제주공항에서 국내선 51편과 국제선 1편이 결항했습니다."
+      },
+      "previous": {
+        "editionId": "2027-01-01-am",
+        "storyId": "jeju-jan-snow-20270101"
+      },
+      "publishedAt": "2027-01-01T13:57:24+09:00",
+      "sources": [
+        {
+          "imageUrl": "https://img1.yna.co.kr/photo/yna/YH/2027/01/01/PYH2027010106960005600_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2027-01-01T13:57:24+09:00",
+          "title": "새해 첫날 제주에 강풍·폭설…항공편 결항·어선 화재도(종합) | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20270101038451056",
+          "verifiedAt": "2027-01-01T21:01:33.505851+09:00"
+        }
+      ],
+      "stage": "보도",
+      "status": "보도",
+      "storyId": "jeju-flight-20270101",
+      "summary": [
+        "새해 첫날 오후 1시 기준 제주공항에서 국내선 51편과 국제선 1편이 결항했습니다.",
+        "국내선 28편과 국제선 8편은 운항이 늦어졌고 국제선 도착편 한 대는 회항했습니다. 제주공항에는 강풍과 급변풍 경보가 내려졌습니다."
+      ],
+      "supersededBy": [],
+      "title": "제주공항 강풍과 폭설로 항공편 52편 결항…36편 지연",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다."
     }
   ],
   "id": "christmas-snow-20261225",
   "schemaVersion": 1,
   "title": "성탄절 오후부터 눈…전라 서해안·제주 산지 최대 30㎝ 이상 예보",
-  "updatedAt": "2027-01-01T09:03:47.880846+09:00"
+  "updatedAt": "2027-01-01T21:01:33.506665+09:00"
 }

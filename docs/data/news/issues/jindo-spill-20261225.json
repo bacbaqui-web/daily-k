@@ -98,10 +98,63 @@
       "supersededBy": [],
       "title": "진도 해상 충돌 사고 나흘 만에 제주 구좌읍 해안에 기름 유입",
       "uncertainty": "후속 발표를 확인할 필요가 있습니다."
+    },
+    {
+      "briefingPath": "2027-01-01/pm.json",
+      "category": "사회",
+      "change": "진도 앞바다 선박 충돌로 유출된 기름이 제주 구좌읍 하도리까지 밀려와 주민들이 해맞이 축제를 취소했습니다.",
+      "correctionOf": null,
+      "coveredAt": "2027-01-01T21:01:33.506665+09:00",
+      "coveredOn": "2027-01-01",
+      "edition": "pm",
+      "editionDate": "2027-01-01",
+      "editionId": "2027-01-01-pm",
+      "eventAt": null,
+      "eventDate": "2027-01-01",
+      "eventEndDate": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "eventTimezone": "Asia/Seoul",
+      "followUp": {
+        "delta": "진도 앞바다 선박 충돌로 유출된 기름이 제주 구좌읍 하도리까지 밀려와 주민들이 해맞이 축제를 취소했습니다.",
+        "editionId": "2026-12-29-pm",
+        "storyId": "jindo-jeju-20261229"
+      },
+      "id": "2027-01-01-pm/jeju-hado-20270101",
+      "keyFacts": {
+        "detail": "이틀간 기름과 오염 폐기물을 수거한 주민들은 새해 첫날 강풍과 높은 파도 때문에 해안 방제 작업을 쉬기로 했습니다.",
+        "result": "진도 앞바다 선박 충돌로 유출된 기름이 제주 구좌읍 하도리까지 밀려와 주민들이 해맞이 축제를 취소했습니다."
+      },
+      "previous": {
+        "editionId": "2026-12-29-pm",
+        "storyId": "jindo-jeju-20261229"
+      },
+      "publishedAt": "2027-01-01T10:53:41+09:00",
+      "sources": [
+        {
+          "imageUrl": "https://img3.yna.co.kr/etc/inner/KR/2027/01/01/AKR20270101033600056_01_i_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2027-01-01T10:53:41+09:00",
+          "title": "[르포] \"다 굶겠어요\"…새해 밝았지만 기름 덮친 제주 어촌마을 시름 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20270101033600056",
+          "verifiedAt": "2027-01-01T21:01:33.441625+09:00"
+        }
+      ],
+      "stage": "보도",
+      "status": "보도",
+      "storyId": "jeju-hado-20270101",
+      "summary": [
+        "진도 앞바다 선박 충돌로 유출된 기름이 제주 구좌읍 하도리까지 밀려와 주민들이 해맞이 축제를 취소했습니다.",
+        "이틀간 기름과 오염 폐기물을 수거한 주민들은 새해 첫날 강풍과 높은 파도 때문에 해안 방제 작업을 쉬기로 했습니다."
+      ],
+      "supersededBy": [],
+      "title": "진도 사고 기름 덮친 제주 하도리, 새해 강풍에 방제 중단",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다."
     }
   ],
   "id": "jindo-spill-20261225",
   "schemaVersion": 1,
   "title": "진도 앞바다 운반선 두 척 충돌…벙커C유 유출",
-  "updatedAt": "2027-01-01T09:03:47.880846+09:00"
+  "updatedAt": "2027-01-01T21:01:33.506665+09:00"
 }

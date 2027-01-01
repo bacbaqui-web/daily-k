@@ -45,10 +45,63 @@
       "supersededBy": [],
       "title": "트럼프 “이란 추가 공습 아직 결정 안 해”…이란 측은 확전 경고",
       "uncertainty": "후속 발표를 확인할 필요가 있습니다."
+    },
+    {
+      "briefingPath": "2027-01-01/pm.json",
+      "category": "국제",
+      "change": "트럼프 미국 대통령이 31일 플로리다에서 이란 추가 공습이 임박하지 않았다고 말했습니다.",
+      "correctionOf": null,
+      "coveredAt": "2027-01-01T21:01:33.506665+09:00",
+      "coveredOn": "2027-01-01",
+      "edition": "pm",
+      "editionDate": "2027-01-01",
+      "editionId": "2027-01-01-pm",
+      "eventAt": null,
+      "eventDate": "2026-12-31",
+      "eventEndDate": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "eventTimezone": "America/New_York",
+      "followUp": {
+        "delta": "트럼프 미국 대통령이 31일 플로리다에서 이란 추가 공습이 임박하지 않았다고 말했습니다.",
+        "editionId": "2027-01-01-am",
+        "storyId": "iran-decision-20270101"
+      },
+      "id": "2027-01-01-pm/iran-talks-20270101",
+      "keyFacts": {
+        "detail": "앞서 공습 여부를 결정하지 않았다고 밝힌 뒤 나온 발언입니다. 이란 외무부는 긴장을 낮추기 위해 주변 국가들과 회의를 열겠다고 밝혔습니다.",
+        "result": "트럼프 미국 대통령이 31일 플로리다에서 이란 추가 공습이 임박하지 않았다고 말했습니다."
+      },
+      "previous": {
+        "editionId": "2027-01-01-am",
+        "storyId": "iran-decision-20270101"
+      },
+      "publishedAt": "2027-01-01T12:41:34+09:00",
+      "sources": [
+        {
+          "imageUrl": "https://img2.yna.co.kr/photo/reuters/2027/01/01/PRU20270101111601009_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2027-01-01T12:41:34+09:00",
+          "title": "트럼프 \"이란 공격 임박한 것 없다\"…이란, 역내회담 추진 | 연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20270101040600009",
+          "verifiedAt": "2027-01-01T21:01:33.325779+09:00"
+        }
+      ],
+      "stage": "보도",
+      "status": "보도",
+      "storyId": "iran-talks-20270101",
+      "summary": [
+        "트럼프 미국 대통령이 31일 플로리다에서 이란 추가 공습이 임박하지 않았다고 말했습니다.",
+        "앞서 공습 여부를 결정하지 않았다고 밝힌 뒤 나온 발언입니다. 이란 외무부는 긴장을 낮추기 위해 주변 국가들과 회의를 열겠다고 밝혔습니다."
+      ],
+      "supersededBy": [],
+      "title": "트럼프 “이란 공습 임박하지 않아”…이란은 역내 회담 추진",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다."
     }
   ],
   "id": "iran-decision-20270101",
   "schemaVersion": 1,
   "title": "트럼프 “이란 추가 공습 아직 결정 안 해”…이란 측은 확전 경고",
-  "updatedAt": "2027-01-01T09:03:47.880846+09:00"
+  "updatedAt": "2027-01-01T21:01:33.506665+09:00"
 }
