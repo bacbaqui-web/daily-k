@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2027-01-01",
-  "collectedAt": "2027-01-01T19:27:32.592065+09:00",
-  "windowEnd": "2027-01-01T19:26:22.894465+09:00",
+  "collectedAt": "2027-01-01T10:29:01.199549+00:00",
+  "windowEnd": "2027-01-01T19:29:00.775118+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -7627,106 +7627,6 @@
       "firstPublishedAt": "2026-12-31T19:43:20.964532+00:00"
     },
     {
-      "id": "aagag-1545267-0",
-      "url": "https://aagag.com/issue/?idx=1545267",
-      "source": "애객",
-      "title": "커플이 되면 테슬라를 사야 되는 이유",
-      "publishedAt": "2026-12-31T19:26:05+09:00",
-      "content": [
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/JL3Dt.mp4",
-          "poster": ""
-        }
-      ],
-      "images": [],
-      "videos": [
-        {
-          "src": "https://i.aagag.com/JL3Dt.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        }
-      ],
-      "excerpt": "",
-      "reportedCommentCount": 12,
-      "commentsPartial": false,
-      "kCount": 6,
-      "commentCount": 12,
-      "laughingComments": 1,
-      "score": 6,
-      "kPerComment": 0.5,
-      "portalLinks": [],
-      "comments": [
-        {
-          "id": "6730398",
-          "text": "내가 이래서 테슬라를 안사는거임"
-        },
-        {
-          "id": "6730412",
-          "text": "저거는 25년전에도.."
-        },
-        {
-          "id": "6730441",
-          "text": "그래서 애객인들은 테슬라를 못샀구나"
-        },
-        {
-          "id": "6730499",
-          "text": "테슬라는 센터콘솔이 넓어서 불편하던데..."
-        },
-        {
-          "id": "6730535",
-          "text": "탔으면 빨아"
-        },
-        {
-          "id": "6730544",
-          "text": "여보 안전벨트 미착용 과태료 3만원이야. 벨트매"
-        },
-        {
-          "id": "6730597",
-          "text": "뀨뀨 아침부터 꼴리게 뭐하는거야"
-        },
-        {
-          "id": "6730632",
-          "text": "삿갓삿갓 김삿갓!"
-        },
-        {
-          "id": "6731115",
-          "text": "막슬라"
-        },
-        {
-          "id": "6731152",
-          "text": "남자 영어로 뭐라 하는건지 아시는분? 영어가 딸려서 말하는게 안들리네요"
-        },
-        {
-          "id": "6731607",
-          "text": "여: Didn't we buy this tesla for a reason? 남: You mean self-driving? Oh I think that's a great idea."
-        },
-        {
-          "id": "6736434",
-          "text": "테슬라 안사도 가능함 ㅋㅋㅋㅋㅋㅋ"
-        }
-      ],
-      "commentsFetchedAt": "2026-12-31T19:27:24.633649+09:00",
-      "sourceTitles": [
-        "ㅇㅎ?) 테슬라를 사는 이유.mp4",
-        "ㅇㅎ?) 테슬라를 사는 이유.mp4",
-        "ㅇㅎ?) 테슬라 사는 이유.mp4",
-        "부부가 테슬라를 산 이유.avi",
-        "테슬라를 사는 이유",
-        "테슬라를 구매하는 이유",
-        "커플들이 유독 테슬라를 사는 이유.mp4",
-        "커플들이 유독 테슬라를 사는 이유.",
-        "커플이면 테슬라를 사야하는 이유",
-        "커플이 되면 테슬라를 사야 되는 이유",
-        "테슬라를 사는 이유"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 11,
-      "sourceTitlesFetchedAt": "2026-12-31T10:27:39.625508+00:00",
-      "collectedAt": "2026-12-31T19:27:39.625527+09:00",
-      "firstPublishedAt": "2026-12-31T10:27:39.891460+00:00"
-    },
-    {
       "id": "aagag-1592990-1",
       "url": "https://aagag.com/issue/?idx=1592990_1",
       "source": "애객",
@@ -8221,9 +8121,9 @@
     }
   ],
   "partialCommentPosts": 3,
-  "candidateCount": 260,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
@@ -8244,8 +8144,7 @@
     "refreshCachedComments": false,
     "collectOnce": true,
     "collectionMinAgeHours": 0,
-    "collectionMaxAgeHours": 24,
-    "useIssueApi": true
+    "collectionMaxAgeHours": 24
   },
   "mode": "snapshot",
   "comicPosts": [
