@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2027-01-01",
-  "collectedAt": "2027-01-01T12:51:13.313259+00:00",
+  "collectedAt": "2027-01-01T12:52:12.786423+00:00",
   "windowEnd": "2027-01-01T21:51:12.971960+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -7604,7 +7604,7 @@
     }
   ],
   "partialCommentPosts": 4,
-  "candidateCount": 0,
+  "candidateCount": 260,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
@@ -7631,6 +7631,75 @@
   },
   "mode": "snapshot",
   "comicPosts": [
+    {
+      "id": "aagag-1681433-0",
+      "url": "https://aagag.com/issue/?idx=1681433",
+      "source": "애객",
+      "title": "응답하라 1997에 대한 무서운 사실.jpg",
+      "publishedAt": "2027-01-01T21:50:20+09:00",
+      "content": [
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/LDfd6.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/LDfdC.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/LDfdG.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/LDfdM.webp",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/LDfdP.webp",
+          "alt": ""
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ],
+      "images": [
+        "https://i.aagag.com/o/LDfd6.webp",
+        "https://i.aagag.com/o/LDfdC.webp",
+        "https://i.aagag.com/o/LDfdG.webp",
+        "https://i.aagag.com/o/LDfdM.webp",
+        "https://i.aagag.com/o/LDfdP.webp"
+      ],
+      "videos": [],
+      "excerpt": ".",
+      "reportedCommentCount": 0,
+      "commentsPartial": false,
+      "kCount": 0,
+      "commentCount": 0,
+      "laughingComments": 0,
+      "score": 0,
+      "kPerComment": 0.0,
+      "portalLinks": [],
+      "comments": [],
+      "commentsFetchedAt": "2027-01-01T21:51:58.535436+09:00",
+      "sourceTitles": [
+        "응답하라 1997에 대한 무서운 사실.jpg",
+        "올해가 굉장히 무서운 해인 만화",
+        "응답하라1997에대한무서운사실.jpg",
+        "응답하라 1997에 대한 무서운 사실.jpg",
+        "응답하라 1997에 대한 무서운 사실.jpg"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 5,
+      "sourceTitlesFetchedAt": "2027-01-01T12:52:12.717055+00:00",
+      "collectedAt": "2027-01-01T21:52:12.717072+09:00",
+      "firstPublishedAt": "2027-01-01T12:52:12.837203+00:00"
+    },
     {
       "id": "aagag-1561089-0",
       "url": "https://aagag.com/issue/?idx=1561089",
