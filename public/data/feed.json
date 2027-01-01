@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2027-01-01",
-  "collectedAt": "2027-01-01T07:40:15.850458+00:00",
+  "collectedAt": "2027-01-01T07:41:33.511478+00:00",
   "windowEnd": "2027-01-01T16:40:15.483607+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -7769,7 +7769,7 @@
     }
   ],
   "partialCommentPosts": 3,
-  "candidateCount": 0,
+  "candidateCount": 262,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
@@ -7796,6 +7796,75 @@
   },
   "mode": "snapshot",
   "comicPosts": [
+    {
+      "id": "aagag-1561089-0",
+      "url": "https://aagag.com/issue/?idx=1561089",
+      "source": "애객",
+      "title": "아빠가 요즘 늦게 들어오는 만화.manhwa",
+      "publishedAt": "2027-01-01T16:38:20+09:00",
+      "content": [
+        {
+          "type": "image",
+          "src": "https://i.aagag.com/o/Jc04E.webp",
+          "alt": ""
+        }
+      ],
+      "images": [
+        "https://i.aagag.com/o/Jc04E.webp"
+      ],
+      "videos": [],
+      "excerpt": "",
+      "reportedCommentCount": 5,
+      "commentsPartial": false,
+      "kCount": 0,
+      "commentCount": 5,
+      "laughingComments": 0,
+      "score": 0,
+      "kPerComment": 0.0,
+      "portalLinks": [],
+      "comments": [
+        {
+          "id": "7012017",
+          "text": "???"
+        },
+        {
+          "id": "7012018",
+          "text": "????"
+        },
+        {
+          "id": "7012060",
+          "text": ""
+        },
+        {
+          "id": "7012104",
+          "text": "딸앞에서?!"
+        },
+        {
+          "id": "7012214",
+          "text": "딸쳐야하니까?"
+        }
+      ],
+      "commentsFetchedAt": "2027-01-01T16:41:26.031221+09:00",
+      "sourceTitles": [
+        "아빠의 불륜 의혹을 잠재우는 딸",
+        "너희 아빠 바람 피우고 있는 거 아닐까?",
+        "부부금슬의 증거",
+        "요새 퇴근이 늦는 아빠가 야근이 아니라 바람 피는거 아닐까 걱정하는.manga",
+        "어제 엄마로 ㄸ치더라 .manwha",
+        "\"그이가 요즘 돌아오는게 늦어....\" .manwha",
+        "아빠 요즘 늦게 들어오는.manhwa",
+        "다음 장면은 스릴러물인 만화",
+        "매일 늦는 남편 때문에 고민인 여자.jpg",
+        "아빠 요즘 늦게 들어오는.manhwa",
+        "아빠가 요즘 늦게 들어오는 만화.manhwa",
+        "이건 순애 일까요?"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 12,
+      "sourceTitlesFetchedAt": "2027-01-01T07:41:33.440263+00:00",
+      "collectedAt": "2027-01-01T16:41:33.440285+09:00",
+      "firstPublishedAt": "2027-01-01T07:41:33.714831+00:00"
+    },
     {
       "id": "aagag-1377377-1",
       "url": "https://aagag.com/issue/?idx=1377377_1",
