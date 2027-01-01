@@ -1,6 +1,175 @@
 {
-  "editionCount": 208,
+  "editionCount": 209,
   "issues": [
+    {
+      "categories": [
+        "경제"
+      ],
+      "eventCount": 2,
+      "firstCoveredAt": "2026-12-29T09:01:27.424130+09:00",
+      "firstCoveredDate": "2026-12-29",
+      "id": "wti-feb-20261229",
+      "lastCoveredAt": "2027-01-01T09:03:47.880846+09:00",
+      "lastCoveredDate": "2027-01-01",
+      "latest": {
+        "archive": false,
+        "change": "미국이 이란을 다시 공격할 수 있다는 보도에 31일 서부텍사스산원유 2월물은 5.91% 오른 배럴당 80.87달러로 마감했습니다.",
+        "editionId": "2027-01-01-am",
+        "stage": "보도",
+        "storyId": "wti-year-end-20270101",
+        "title": "이란 추가 공습 우려에 미국 원유 선물 5.91% 급등"
+      },
+      "path": "wti-feb-20261229.json",
+      "title": "쿠바 공습 직후 뛰었던 국제유가, 하락 마감…WTI 79.89달러"
+    },
+    {
+      "categories": [
+        "경제",
+        "금융"
+      ],
+      "eventCount": 10,
+      "firstCoveredAt": "2026-12-11T09:00:29.418050+09:00",
+      "firstCoveredDate": "2026-12-11",
+      "id": "wall-street-selloff-20261211",
+      "lastCoveredAt": "2027-01-01T09:03:47.880846+09:00",
+      "lastCoveredDate": "2027-01-01",
+      "latest": {
+        "archive": false,
+        "change": "미국 국채금리가 오르고 기술주가 약세를 보이면서 뉴욕증시 3대 지수가 4거래일 연속 하락했습니다.",
+        "editionId": "2027-01-01-am",
+        "stage": "보도",
+        "storyId": "nyse-annual-20270101",
+        "title": "뉴욕증시 나흘째 하락…연간으로는 S&P 500 6.13% 상승"
+      },
+      "path": "wall-street-selloff-20261211.json",
+      "title": "뉴욕증시 급락…다우 3.13% 하락"
+    },
+    {
+      "categories": [
+        "국제"
+      ],
+      "eventCount": 1,
+      "firstCoveredAt": "2027-01-01T09:03:47.880846+09:00",
+      "firstCoveredDate": "2027-01-01",
+      "id": "us-facility-defense-20270101",
+      "lastCoveredAt": "2027-01-01T09:03:47.880846+09:00",
+      "lastCoveredDate": "2027-01-01",
+      "latest": {
+        "archive": false,
+        "change": "미국 국가핵안보청이 핵무기 관련 시설을 보호하기 위해 레이저와 고출력 마이크로파를 활용한 드론 방어 장비를 시험하고 있다고 월스트리트저널이 보도했습니다.",
+        "editionId": "2027-01-01-am",
+        "stage": "보도",
+        "storyId": "us-facility-defense-20270101",
+        "title": "미국, 핵시설 주변 드론 출몰 늘자 레이저 방어 장비 시험"
+      },
+      "path": "us-facility-defense-20270101.json",
+      "title": "미국, 핵시설 주변 드론 출몰 늘자 레이저 방어 장비 시험"
+    },
+    {
+      "categories": [
+        "정치"
+      ],
+      "eventCount": 1,
+      "firstCoveredAt": "2027-01-01T09:03:47.880846+09:00",
+      "firstCoveredDate": "2027-01-01",
+      "id": "speaker-reform-20270101",
+      "lastCoveredAt": "2027-01-01T09:03:47.880846+09:00",
+      "lastCoveredDate": "2027-01-01",
+      "latest": {
+        "archive": false,
+        "change": "조정식 국회의장은 신년사에서 국민주권 강화와 기본권 보장을 중심으로 여야의 의견을 모아 개헌 논의를 이끌겠다고 밝혔습니다.",
+        "editionId": "2027-01-01-am",
+        "stage": "보도",
+        "storyId": "speaker-reform-20270101",
+        "title": "조정식 국회의장, 현행 헌법 40년 맞아 개헌 논의 주도하겠다고 밝혀"
+      },
+      "path": "speaker-reform-20270101.json",
+      "title": "조정식 국회의장, 현행 헌법 40년 맞아 개헌 논의 주도하겠다고 밝혀"
+    },
+    {
+      "categories": [
+        "정치"
+      ],
+      "eventCount": 1,
+      "firstCoveredAt": "2027-01-01T09:03:47.880846+09:00",
+      "firstCoveredDate": "2027-01-01",
+      "id": "lee-newyear-20270101",
+      "lastCoveredAt": "2027-01-01T09:03:47.880846+09:00",
+      "lastCoveredDate": "2027-01-01",
+      "latest": {
+        "archive": false,
+        "change": "이재명 대통령은 신년사에서 성장의 혜택이 일부에 쏠리는 양극화를 줄이기 위해 주거·일자리·서민금융을 올해 핵심 과제로 내세웠습니다.",
+        "editionId": "2027-01-01-am",
+        "stage": "보도",
+        "storyId": "lee-newyear-20270101",
+        "title": "이 대통령 신년사 “양극화 극복”…주거·일자리·서민금융에 집중"
+      },
+      "path": "lee-newyear-20270101.json",
+      "title": "이 대통령 신년사 “양극화 극복”…주거·일자리·서민금융에 집중"
+    },
+    {
+      "categories": [
+        "국제"
+      ],
+      "eventCount": 1,
+      "firstCoveredAt": "2027-01-01T09:03:47.880846+09:00",
+      "firstCoveredDate": "2027-01-01",
+      "id": "iran-decision-20270101",
+      "lastCoveredAt": "2027-01-01T09:03:47.880846+09:00",
+      "lastCoveredDate": "2027-01-01",
+      "latest": {
+        "archive": false,
+        "change": "트럼프 미국 대통령은 31일 악시오스 인터뷰에서 이란에 대한 대규모 폭격을 재개할지 아직 결정하지 않았다고 밝혔습니다.",
+        "editionId": "2027-01-01-am",
+        "stage": "보도",
+        "storyId": "iran-decision-20270101",
+        "title": "트럼프 “이란 추가 공습 아직 결정 안 해”…이란 측은 확전 경고"
+      },
+      "path": "iran-decision-20270101.json",
+      "title": "트럼프 “이란 추가 공습 아직 결정 안 해”…이란 측은 확전 경고"
+    },
+    {
+      "categories": [
+        "사회"
+      ],
+      "eventCount": 1,
+      "firstCoveredAt": "2027-01-01T09:03:47.880846+09:00",
+      "firstCoveredDate": "2027-01-01",
+      "id": "chuncheon-fire-20270101",
+      "lastCoveredAt": "2027-01-01T09:03:47.880846+09:00",
+      "lastCoveredDate": "2027-01-01",
+      "latest": {
+        "archive": false,
+        "change": "새해 첫날 0시 36분쯤 춘천시 후평동 아파트 복도에서 충전 중인 전동휠체어에 불이 나 주민 4명이 연기를 마셔 병원으로 옮겨졌습니다.",
+        "editionId": "2027-01-01-am",
+        "stage": "보도",
+        "storyId": "chuncheon-fire-20270101",
+        "title": "춘천 아파트 복도서 전동휠체어 화재…4명 병원 이송"
+      },
+      "path": "chuncheon-fire-20270101.json",
+      "title": "춘천 아파트 복도서 전동휠체어 화재…4명 병원 이송"
+    },
+    {
+      "categories": [
+        "사회"
+      ],
+      "eventCount": 5,
+      "firstCoveredAt": "2026-12-25T09:02:43.476770+09:00",
+      "firstCoveredDate": "2026-12-25",
+      "id": "christmas-snow-20261225",
+      "lastCoveredAt": "2027-01-01T09:03:47.880846+09:00",
+      "lastCoveredDate": "2027-01-01",
+      "latest": {
+        "archive": false,
+        "change": "기상청은 1~2일 제주 산지에 10~20㎝, 많은 곳은 30㎝ 이상 눈이 쌓일 것으로 예보했습니다.",
+        "editionId": "2027-01-01-am",
+        "stage": "보도",
+        "storyId": "jeju-jan-snow-20270101",
+        "title": "새해 첫날 한파…이틀간 제주 산지 30㎝ 이상 눈 예보"
+      },
+      "path": "christmas-snow-20261225.json",
+      "title": "성탄절 오후부터 눈…전라 서해안·제주 산지 최대 30㎝ 이상 예보"
+    },
     {
       "categories": [
         "경제"
@@ -169,28 +338,6 @@
       },
       "path": "cuba-us-military-options-20261219.json",
       "title": "미 국방부, 쿠바 군사 작전 검토 보도"
-    },
-    {
-      "categories": [
-        "경제",
-        "금융"
-      ],
-      "eventCount": 9,
-      "firstCoveredAt": "2026-12-11T09:00:29.418050+09:00",
-      "firstCoveredDate": "2026-12-11",
-      "id": "wall-street-selloff-20261211",
-      "lastCoveredAt": "2026-12-30T09:00:05.871752+09:00",
-      "lastCoveredDate": "2026-12-30",
-      "latest": {
-        "archive": false,
-        "change": "미국 국채금리가 오르고 기술주가 약세를 보이면서 29일 나스닥은 0.62% 내린 24,936.33에 마감했습니다.",
-        "editionId": "2026-12-30-am",
-        "stage": "보도",
-        "storyId": "tech-stocks-20261230",
-        "title": "뉴욕증시 이틀째 하락…나스닥 0.62% 내려"
-      },
-      "path": "wall-street-selloff-20261211.json",
-      "title": "뉴욕증시 급락…다우 3.13% 하락"
     },
     {
       "categories": [
@@ -468,27 +615,6 @@
       },
       "path": "cho-hee-dae-impeachment-2026.json",
       "title": "조희대 대법원장 탄핵 추진"
-    },
-    {
-      "categories": [
-        "경제"
-      ],
-      "eventCount": 1,
-      "firstCoveredAt": "2026-12-29T09:01:27.424130+09:00",
-      "firstCoveredDate": "2026-12-29",
-      "id": "wti-feb-20261229",
-      "lastCoveredAt": "2026-12-29T09:01:27.424130+09:00",
-      "lastCoveredDate": "2026-12-29",
-      "latest": {
-        "archive": false,
-        "change": "뉴욕에서 내년 2월 인도분 서부텍사스산 원유가 1.29% 하락한 배럴당 79.89달러로 마감했습니다.",
-        "editionId": "2026-12-29-am",
-        "stage": "보도",
-        "storyId": "wti-feb-20261229",
-        "title": "쿠바 공습 직후 뛰었던 국제유가, 하락 마감…WTI 79.89달러"
-      },
-      "path": "wti-feb-20261229.json",
-      "title": "쿠바 공습 직후 뛰었던 국제유가, 하락 마감…WTI 79.89달러"
     },
     {
       "categories": [
@@ -848,27 +974,6 @@
       },
       "path": "hbm4e-production-20261227.json",
       "title": "SK하이닉스, 7세대 HBM 8단 제품 양산 시작 발표"
-    },
-    {
-      "categories": [
-        "사회"
-      ],
-      "eventCount": 4,
-      "firstCoveredAt": "2026-12-25T09:02:43.476770+09:00",
-      "firstCoveredDate": "2026-12-25",
-      "id": "christmas-snow-20261225",
-      "lastCoveredAt": "2026-12-27T21:05:52.265851+09:00",
-      "lastCoveredDate": "2026-12-27",
-      "latest": {
-        "archive": false,
-        "change": "기상청이 오후 5시 서울 서남권 7개 구에 대설주의보를 내렸습니다.",
-        "editionId": "2026-12-27-pm",
-        "stage": "보도",
-        "storyId": "seoul-snow-warning-20261227",
-        "title": "서울 서남권 7개 구에 대설주의보…월요일 출근길 빙판 주의"
-      },
-      "path": "christmas-snow-20261225.json",
-      "title": "성탄절 오후부터 눈…전라 서해안·제주 산지 최대 30㎝ 이상 예보"
     },
     {
       "categories": [
@@ -20963,7 +21068,7 @@
     }
   ],
   "schemaVersion": 1,
-  "storyCount": 1568,
+  "storyCount": 1576,
   "unlinkedStoryCount": 0,
-  "updatedAt": "2026-12-30T21:00:06.036870+09:00"
+  "updatedAt": "2027-01-01T09:03:47.880846+09:00"
 }

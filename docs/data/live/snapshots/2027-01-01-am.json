@@ -1,0 +1,604 @@
+{
+  "activatedAt": "2026-10-09T12:20:40.979182+09:00",
+  "channel": "news",
+  "checks": [],
+  "empty": false,
+  "finalizedAt": "2027-01-01T09:04:49.704634+09:00",
+  "id": "2027-01-01-am",
+  "items": [],
+  "news": {
+    "brief": {
+      "cutoffAt": "2027-01-01T09:00:00+09:00",
+      "date": "2027-01-01",
+      "edition": "am",
+      "events": [],
+      "generatedAt": "2027-01-01T09:03:47.880846+09:00",
+      "generationMode": "codex-cli",
+      "id": "2027-01-01-am",
+      "intro": "1월 1일 아침 주요 뉴스입니다.",
+      "keywords": [
+        "신년사",
+        "이란",
+        "대설",
+        "유가",
+        "뉴욕증시"
+      ],
+      "overview": [
+        "이재명 대통령은 새해 주거와 일자리, 서민금융에 집중하겠다고 밝혔습니다. 제주 산지와 전북 서해안에는 이틀간 많은 눈이 예보됐습니다.",
+        "트럼프 대통령이 이란 추가 공습 여부를 결정하지 않았다고 밝힌 가운데 국제유가는 급등했습니다. 뉴욕증시는 나흘 연속 하락했습니다."
+      ],
+      "schemaVersion": 1,
+      "stories": [
+        {
+          "category": "정치",
+          "emphasis": [
+            "주거·일자리·서민금융"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "fe23d6870a403fb5f9c6985888d9412fccfc0a0df38119d9e60d3dafdd14ccd3",
+          "id": "lee-newyear-20270101",
+          "keyFacts": {
+            "detail": "전월세 시장을 안정시키고 실수요자의 주거비 부담을 줄이기 위해 주택 공급을 앞당기겠다고 밝혔습니다.",
+            "result": "이재명 대통령은 신년사에서 성장의 혜택이 일부에 쏠리는 양극화를 줄이기 위해 주거·일자리·서민금융을 올해 핵심 과제로 내세웠습니다."
+          },
+          "publishedAt": "2027-01-01T05:00:03+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123109960001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2027-01-01T05:00:03+09:00",
+              "title": "[신년사] 李대통령 \"양극화 극복…'모두의 대통령' 통합·포용정치 앞장\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261231130100001",
+              "verifiedAt": "2027-01-01T09:03:47.791562+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261231130100001",
+          "score": 95.5,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 100,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "전월세 시장을 안정시키고 실수요자의 주거비 부담을 줄이기 위해 주택 공급을 앞당기겠다고 밝혔습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img3.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123109960001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2027-01-01T05:00:03+09:00",
+              "title": "[신년사] 李대통령 \"양극화 극복…'모두의 대통령' 통합·포용정치 앞장\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261231130100001",
+              "verifiedAt": "2027-01-01T09:03:47.791562+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "이재명 대통령은 신년사에서 성장의 혜택이 일부에 쏠리는 양극화를 줄이기 위해 주거·일자리·서민금융을 올해 핵심 과제로 내세웠습니다.",
+            "전월세 시장을 안정시키고 실수요자의 주거비 부담을 줄이기 위해 주택 공급을 앞당기겠다고 밝혔습니다."
+          ],
+          "timeline": {
+            "change": "이재명 대통령은 신년사에서 성장의 혜택이 일부에 쏠리는 양극화를 줄이기 위해 주거·일자리·서민금융을 올해 핵심 과제로 내세웠습니다.",
+            "eventDate": "2027-01-01",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "lee-newyear-20270101",
+            "issueTitle": "이 대통령 신년사 “양극화 극복”…주거·일자리·서민금융에 집중",
+            "stage": "보도"
+          },
+          "title": "이 대통령 신년사 “양극화 극복”…주거·일자리·서민금융에 집중",
+          "topicKey": "lee-newyear-20270101",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "이재명 대통령은 신년사에서 성장의 혜택이 일부에 쏠리는 양극화를 줄이기 위해 주거·일자리·서민금융을 올해 핵심 과제로 내세웠습니다.",
+          "whyItMatters": "전월세 시장을 안정시키고 실수요자의 주거비 부담을 줄이기 위해 주택 공급을 앞당기겠다고 밝혔습니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "아직 결정하지 않았다고"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "397735f96cf48fb155ffafd153922729be0f6334d6d2dccaf98022052b21cc80",
+          "id": "iran-decision-20270101",
+          "keyFacts": {
+            "detail": "이란 안보 당국자는 CNN에 미국이 다시 공격하면 전쟁이 중동 밖으로도 번질 수 있다고 경고했습니다.",
+            "result": "트럼프 미국 대통령은 31일 악시오스 인터뷰에서 이란에 대한 대규모 폭격을 재개할지 아직 결정하지 않았다고 밝혔습니다."
+          },
+          "publishedAt": "2027-01-01T03:43:43+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/photo/etc/af/2026/12/30/PAF20261230062101009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2027-01-01T03:43:43+09:00",
+              "title": "트럼프, 이란 대규모 폭격 재개 여부에 \"아직 결정 안해\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20270101005500071",
+              "verifiedAt": "2027-01-01T09:03:47.686983+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20270101005500071",
+          "score": 95.15,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 99,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "이란 안보 당국자는 CNN에 미국이 다시 공격하면 전쟁이 중동 밖으로도 번질 수 있다고 경고했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/photo/etc/af/2026/12/30/PAF20261230062101009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2027-01-01T03:43:43+09:00",
+              "title": "트럼프, 이란 대규모 폭격 재개 여부에 \"아직 결정 안해\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20270101005500071",
+              "verifiedAt": "2027-01-01T09:03:47.686983+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "트럼프 미국 대통령은 31일 악시오스 인터뷰에서 이란에 대한 대규모 폭격을 재개할지 아직 결정하지 않았다고 밝혔습니다.",
+            "이란 안보 당국자는 CNN에 미국이 다시 공격하면 전쟁이 중동 밖으로도 번질 수 있다고 경고했습니다."
+          ],
+          "timeline": {
+            "change": "트럼프 미국 대통령은 31일 악시오스 인터뷰에서 이란에 대한 대규모 폭격을 재개할지 아직 결정하지 않았다고 밝혔습니다.",
+            "eventDate": "2026-12-31",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "iran-decision-20270101",
+            "issueTitle": "트럼프 “이란 추가 공습 아직 결정 안 해”…이란 측은 확전 경고",
+            "stage": "보도"
+          },
+          "title": "트럼프 “이란 추가 공습 아직 결정 안 해”…이란 측은 확전 경고",
+          "topicKey": "iran-decision-20270101",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "트럼프 미국 대통령은 31일 악시오스 인터뷰에서 이란에 대한 대규모 폭격을 재개할지 아직 결정하지 않았다고 밝혔습니다.",
+          "whyItMatters": "이란 안보 당국자는 CNN에 미국이 다시 공격하면 전쟁이 중동 밖으로도 번질 수 있다고 경고했습니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "많은 곳은 30㎝ 이상"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "cda13509bb78f44d87cf95ee384b76dca3aadd7ae8c8db9c246f36115c8809e6",
+          "followUp": {
+            "delta": "기상청은 1~2일 제주 산지에 10~20㎝, 많은 곳은 30㎝ 이상 눈이 쌓일 것으로 예보했습니다.",
+            "editionId": "2026-12-27-pm",
+            "storyId": "seoul-snow-warning-20261227"
+          },
+          "id": "jeju-jan-snow-20270101",
+          "keyFacts": {
+            "detail": "전북 서해안에는 5~15㎝, 많은 곳에는 25㎝ 이상 내릴 전망입니다. 충남 서해안과 전라권, 제주에는 3일 오전까지 눈이나 비가 이어지겠습니다.",
+            "result": "기상청은 1~2일 제주 산지에 10~20㎝, 많은 곳은 30㎝ 이상 눈이 쌓일 것으로 예보했습니다."
+          },
+          "publishedAt": "2027-01-01T05:33:53+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122007450001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2027-01-01T05:33:53+09:00",
+              "title": "새해 첫날 매서운 한파…충청·전라·제주에는 많은 눈 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20270101008000034",
+              "verifiedAt": "2027-01-01T09:03:47.734823+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20270101008000034",
+          "score": 94.8,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 98,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "전북 서해안에는 5~15㎝, 많은 곳에는 25㎝ 이상 내릴 전망입니다. 충남 서해안과 전라권, 제주에는 3일 오전까지 눈이나 비가 이어지겠습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122007450001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2027-01-01T05:33:53+09:00",
+              "title": "새해 첫날 매서운 한파…충청·전라·제주에는 많은 눈 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20270101008000034",
+              "verifiedAt": "2027-01-01T09:03:47.734823+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "기상청은 1~2일 제주 산지에 10~20㎝, 많은 곳은 30㎝ 이상 눈이 쌓일 것으로 예보했습니다.",
+            "전북 서해안에는 5~15㎝, 많은 곳에는 25㎝ 이상 내릴 전망입니다. 충남 서해안과 전라권, 제주에는 3일 오전까지 눈이나 비가 이어지겠습니다."
+          ],
+          "timeline": {
+            "change": "기상청은 1~2일 제주 산지에 10~20㎝, 많은 곳은 30㎝ 이상 눈이 쌓일 것으로 예보했습니다.",
+            "eventDate": "2027-01-01",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "christmas-snow-20261225",
+            "issueTitle": "성탄절 오후부터 눈…전라 서해안·제주 산지 최대 30㎝ 이상 예보",
+            "stage": "보도"
+          },
+          "title": "새해 첫날 한파…이틀간 제주 산지 30㎝ 이상 눈 예보",
+          "topicKey": "christmas-snow-20261225",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "기상청은 1~2일 제주 산지에 10~20㎝, 많은 곳은 30㎝ 이상 눈이 쌓일 것으로 예보했습니다.",
+          "whyItMatters": "전북 서해안에는 5~15㎝, 많은 곳에는 25㎝ 이상 내릴 전망입니다. 충남 서해안과 전라권, 제주에는 3일 오전까지 눈이나 비가 이어지겠습니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "5.91% 오른"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "2ad48d8d70dfea69676ad4019257ae9cee33fb089cb9a107c1c44beff5de0b56",
+          "followUp": {
+            "delta": "미국이 이란을 다시 공격할 수 있다는 보도에 31일 서부텍사스산원유 2월물은 5.91% 오른 배럴당 80.87달러로 마감했습니다.",
+            "editionId": "2026-12-29-am",
+            "storyId": "wti-feb-20261229"
+          },
+          "id": "wti-year-end-20270101",
+          "keyFacts": {
+            "detail": "런던 시장에서 브렌트유 3월물도 3.79% 올라 배럴당 90.33달러에 거래를 마쳤습니다.",
+            "result": "미국이 이란을 다시 공격할 수 있다는 보도에 31일 서부텍사스산원유 2월물은 5.91% 오른 배럴당 80.87달러로 마감했습니다."
+          },
+          "publishedAt": "2027-01-01T06:12:54+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img7.yna.co.kr/etc/inner/KR/2027/01/01/AKR20270101010800072_02_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2027-01-01T06:12:54+09:00",
+              "title": "트럼프 이란 공습 재개 검토설에 국제유가 급등…WTI 5.9%↑ | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20270101010800072",
+              "verifiedAt": "2027-01-01T09:03:47.608810+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20270101010800072",
+          "score": 94.45,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 97,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "런던 시장에서 브렌트유 3월물도 3.79% 올라 배럴당 90.33달러에 거래를 마쳤습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img7.yna.co.kr/etc/inner/KR/2027/01/01/AKR20270101010800072_02_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2027-01-01T06:12:54+09:00",
+              "title": "트럼프 이란 공습 재개 검토설에 국제유가 급등…WTI 5.9%↑ | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20270101010800072",
+              "verifiedAt": "2027-01-01T09:03:47.608810+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "미국이 이란을 다시 공격할 수 있다는 보도에 31일 서부텍사스산원유 2월물은 5.91% 오른 배럴당 80.87달러로 마감했습니다.",
+            "런던 시장에서 브렌트유 3월물도 3.79% 올라 배럴당 90.33달러에 거래를 마쳤습니다."
+          ],
+          "timeline": {
+            "change": "미국이 이란을 다시 공격할 수 있다는 보도에 31일 서부텍사스산원유 2월물은 5.91% 오른 배럴당 80.87달러로 마감했습니다.",
+            "eventDate": "2026-12-31",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "wti-feb-20261229",
+            "issueTitle": "쿠바 공습 직후 뛰었던 국제유가, 하락 마감…WTI 79.89달러",
+            "stage": "보도"
+          },
+          "title": "이란 추가 공습 우려에 미국 원유 선물 5.91% 급등",
+          "topicKey": "wti-feb-20261229",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "미국이 이란을 다시 공격할 수 있다는 보도에 31일 서부텍사스산원유 2월물은 5.91% 오른 배럴당 80.87달러로 마감했습니다.",
+          "whyItMatters": "런던 시장에서 브렌트유 3월물도 3.79% 올라 배럴당 90.33달러에 거래를 마쳤습니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "4거래일 연속 하락"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "863e7fbc64e368fa6f5ecd75ecea9773222208455cc8957025246c8e835bc50a",
+          "followUp": {
+            "delta": "미국 국채금리가 오르고 기술주가 약세를 보이면서 뉴욕증시 3대 지수가 4거래일 연속 하락했습니다.",
+            "editionId": "2026-12-30-am",
+            "storyId": "tech-stocks-20261230"
+          },
+          "id": "nyse-annual-20270101",
+          "keyFacts": {
+            "detail": "마지막 거래일에 나스닥은 0.96% 내린 24,493.17로 마쳤습니다. 연간으로는 S&P 500이 6.13%, 나스닥이 5.38%, 다우가 3.03% 올랐습니다.",
+            "result": "미국 국채금리가 오르고 기술주가 약세를 보이면서 뉴욕증시 3대 지수가 4거래일 연속 하락했습니다."
+          },
+          "publishedAt": "2027-01-01T07:29:47+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/etc/up/2027/01/01/PUP20270101002901009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2027-01-01T07:29:47+09:00",
+              "title": "산타 없이 끝난 올해 뉴욕증시…나흘연속 하락(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20270101011651072",
+              "verifiedAt": "2027-01-01T09:03:47.566274+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20270101011651072",
+          "score": 94.1,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 96,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "마지막 거래일에 나스닥은 0.96% 내린 24,493.17로 마쳤습니다. 연간으로는 S&P 500이 6.13%, 나스닥이 5.38%, 다우가 3.03% 올랐습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img2.yna.co.kr/photo/etc/up/2027/01/01/PUP20270101002901009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2027-01-01T07:29:47+09:00",
+              "title": "산타 없이 끝난 올해 뉴욕증시…나흘연속 하락(종합) | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20270101011651072",
+              "verifiedAt": "2027-01-01T09:03:47.566274+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "미국 국채금리가 오르고 기술주가 약세를 보이면서 뉴욕증시 3대 지수가 4거래일 연속 하락했습니다.",
+            "마지막 거래일에 나스닥은 0.96% 내린 24,493.17로 마쳤습니다. 연간으로는 S&P 500이 6.13%, 나스닥이 5.38%, 다우가 3.03% 올랐습니다."
+          ],
+          "timeline": {
+            "change": "미국 국채금리가 오르고 기술주가 약세를 보이면서 뉴욕증시 3대 지수가 4거래일 연속 하락했습니다.",
+            "eventDate": "2026-12-31",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "wall-street-selloff-20261211",
+            "issueTitle": "뉴욕증시 급락…다우 3.13% 하락",
+            "stage": "보도"
+          },
+          "title": "뉴욕증시 나흘째 하락…연간으로는 S&P 500 6.13% 상승",
+          "topicKey": "wall-street-selloff-20261211",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "미국 국채금리가 오르고 기술주가 약세를 보이면서 뉴욕증시 3대 지수가 4거래일 연속 하락했습니다.",
+          "whyItMatters": "마지막 거래일에 나스닥은 0.96% 내린 24,493.17로 마쳤습니다. 연간으로는 S&P 500이 6.13%, 나스닥이 5.38%, 다우가 3.03% 올랐습니다."
+        },
+        {
+          "category": "정치",
+          "emphasis": [
+            "국민주권 강화와 기본권 보장"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "9a9f7d48d8637bc2636b7f8871836a341a03337ef739f96653c12756b22c7a2f",
+          "id": "speaker-reform-20270101",
+          "keyFacts": {
+            "detail": "올해는 1987년 헌법 개정 이후 40년이 되는 해입니다. 조 의장은 청년 일자리와 주거 문제를 해결할 법안도 제때 처리하겠다고 했습니다.",
+            "result": "조정식 국회의장은 신년사에서 국민주권 강화와 기본권 보장을 중심으로 여야의 의견을 모아 개헌 논의를 이끌겠다고 밝혔습니다."
+          },
+          "publishedAt": "2027-01-01T00:00:11+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img7.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121506770001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2027-01-01T00:00:11+09:00",
+              "title": "[신년사] 조정식 국회의장 \"민생경제 회복 집중…개헌 논의 주도할 것\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261231106200001",
+              "verifiedAt": "2027-01-01T09:03:47.686903+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20261231106200001",
+          "score": 93.75,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 95,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "올해는 1987년 헌법 개정 이후 40년이 되는 해입니다. 조 의장은 청년 일자리와 주거 문제를 해결할 법안도 제때 처리하겠다고 했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img7.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121506770001300_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2027-01-01T00:00:11+09:00",
+              "title": "[신년사] 조정식 국회의장 \"민생경제 회복 집중…개헌 논의 주도할 것\" | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261231106200001",
+              "verifiedAt": "2027-01-01T09:03:47.686903+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "조정식 국회의장은 신년사에서 국민주권 강화와 기본권 보장을 중심으로 여야의 의견을 모아 개헌 논의를 이끌겠다고 밝혔습니다.",
+            "올해는 1987년 헌법 개정 이후 40년이 되는 해입니다. 조 의장은 청년 일자리와 주거 문제를 해결할 법안도 제때 처리하겠다고 했습니다."
+          ],
+          "timeline": {
+            "change": "조정식 국회의장은 신년사에서 국민주권 강화와 기본권 보장을 중심으로 여야의 의견을 모아 개헌 논의를 이끌겠다고 밝혔습니다.",
+            "eventDate": "2027-01-01",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "speaker-reform-20270101",
+            "issueTitle": "조정식 국회의장, 현행 헌법 40년 맞아 개헌 논의 주도하겠다고 밝혀",
+            "stage": "보도"
+          },
+          "title": "조정식 국회의장, 현행 헌법 40년 맞아 개헌 논의 주도하겠다고 밝혀",
+          "topicKey": "speaker-reform-20270101",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "조정식 국회의장은 신년사에서 국민주권 강화와 기본권 보장을 중심으로 여야의 의견을 모아 개헌 논의를 이끌겠다고 밝혔습니다.",
+          "whyItMatters": "올해는 1987년 헌법 개정 이후 40년이 되는 해입니다. 조 의장은 청년 일자리와 주거 문제를 해결할 법안도 제때 처리하겠다고 했습니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "드론 관련 사건은 50건"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "0b7f5c572212ca971d39c528a2aee0f8c5d23a9b5850ec62a5d9db38a35ea49b",
+          "id": "us-facility-defense-20270101",
+          "keyFacts": {
+            "detail": "미 국방부 조사에서 2025회계연도 핵시설 주변 드론 관련 사건은 50건으로 전년의 약 3배였습니다.",
+            "result": "미국 국가핵안보청이 핵무기 관련 시설을 보호하기 위해 레이저와 고출력 마이크로파를 활용한 드론 방어 장비를 시험하고 있다고 월스트리트저널이 보도했습니다."
+          },
+          "publishedAt": "2027-01-01T04:18:07+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/etc/inner/KR/2027/01/01/AKR20270101006100071_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2027-01-01T04:18:07+09:00",
+              "title": "잇단 드론 출몰에…美, 핵시설에 드론 방어용 레이저 도입 추진 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20270101006100071",
+              "verifiedAt": "2027-01-01T09:03:47.844051+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20270101006100071",
+          "score": 93.4,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 94,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "미 국방부 조사에서 2025회계연도 핵시설 주변 드론 관련 사건은 50건으로 전년의 약 3배였습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/etc/inner/KR/2027/01/01/AKR20270101006100071_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2027-01-01T04:18:07+09:00",
+              "title": "잇단 드론 출몰에…美, 핵시설에 드론 방어용 레이저 도입 추진 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20270101006100071",
+              "verifiedAt": "2027-01-01T09:03:47.844051+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "미국 국가핵안보청이 핵무기 관련 시설을 보호하기 위해 레이저와 고출력 마이크로파를 활용한 드론 방어 장비를 시험하고 있다고 월스트리트저널이 보도했습니다.",
+            "미 국방부 조사에서 2025회계연도 핵시설 주변 드론 관련 사건은 50건으로 전년의 약 3배였습니다."
+          ],
+          "timeline": {
+            "change": "미국 국가핵안보청이 핵무기 관련 시설을 보호하기 위해 레이저와 고출력 마이크로파를 활용한 드론 방어 장비를 시험하고 있다고 월스트리트저널이 보도했습니다.",
+            "eventDate": "2026-12-31",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "us-facility-defense-20270101",
+            "issueTitle": "미국, 핵시설 주변 드론 출몰 늘자 레이저 방어 장비 시험",
+            "stage": "보도"
+          },
+          "title": "미국, 핵시설 주변 드론 출몰 늘자 레이저 방어 장비 시험",
+          "topicKey": "us-facility-defense-20270101",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "미국 국가핵안보청이 핵무기 관련 시설을 보호하기 위해 레이저와 고출력 마이크로파를 활용한 드론 방어 장비를 시험하고 있다고 월스트리트저널이 보도했습니다.",
+          "whyItMatters": "미 국방부 조사에서 2025회계연도 핵시설 주변 드론 관련 사건은 50건으로 전년의 약 3배였습니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "주민 4명이 연기를 마셔"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "factsHash": "cd219af43e8daf53a39f645e95d3af430ea1ddaa6b8b5707195674df10d1e145",
+          "id": "chuncheon-fire-20270101",
+          "keyFacts": {
+            "detail": "주민 29명이 스스로 대피했고 불은 약 20분 만에 꺼졌습니다.",
+            "result": "새해 첫날 0시 36분쯤 춘천시 후평동 아파트 복도에서 충전 중인 전동휠체어에 불이 나 주민 4명이 연기를 마셔 병원으로 옮겨졌습니다."
+          },
+          "publishedAt": "2027-01-01T06:20:52+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/etc/inner/KR/2027/01/01/AKR20270101011900062_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2027-01-01T06:20:52+09:00",
+              "title": "새해 첫날 춘천 한 아파트 복도서 불…29명 대피·4명 경상 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20270101011900062",
+              "verifiedAt": "2027-01-01T09:03:47.879940+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20270101011900062",
+          "score": 93.05,
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 93,
+            "interest": 85,
+            "recency": 100,
+            "reliability": 95
+          },
+          "scoreReason": "주민 29명이 스스로 대피했고 불은 약 20분 만에 꺼졌습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/etc/inner/KR/2027/01/01/AKR20270101011900062_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2027-01-01T06:20:52+09:00",
+              "title": "새해 첫날 춘천 한 아파트 복도서 불…29명 대피·4명 경상 | 연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20270101011900062",
+              "verifiedAt": "2027-01-01T09:03:47.879940+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "새해 첫날 0시 36분쯤 춘천시 후평동 아파트 복도에서 충전 중인 전동휠체어에 불이 나 주민 4명이 연기를 마셔 병원으로 옮겨졌습니다.",
+            "주민 29명이 스스로 대피했고 불은 약 20분 만에 꺼졌습니다."
+          ],
+          "timeline": {
+            "change": "새해 첫날 0시 36분쯤 춘천시 후평동 아파트 복도에서 충전 중인 전동휠체어에 불이 나 주민 4명이 연기를 마셔 병원으로 옮겨졌습니다.",
+            "eventDate": "2027-01-01",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "chuncheon-fire-20270101",
+            "issueTitle": "춘천 아파트 복도서 전동휠체어 화재…4명 병원 이송",
+            "stage": "보도"
+          },
+          "title": "춘천 아파트 복도서 전동휠체어 화재…4명 병원 이송",
+          "topicKey": "chuncheon-fire-20270101",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "새해 첫날 0시 36분쯤 춘천시 후평동 아파트 복도에서 충전 중인 전동휠체어에 불이 나 주민 4명이 연기를 마셔 병원으로 옮겨졌습니다.",
+          "whyItMatters": "주민 29명이 스스로 대피했고 불은 약 20분 만에 꺼졌습니다."
+        }
+      ],
+      "timezone": "Asia/Seoul"
+    },
+    "recordedAt": "2027-01-01T09:04:49.704634+09:00",
+    "revision": 1
+  },
+  "newsInputSha256": "6091400f64609392b3a8d2ceb1ebe0ad168e81bd25f4540b5072f2a04ab323c0",
+  "opensAt": "2026-12-31T21:00:00+09:00",
+  "publicationMode": "single-run",
+  "scheduledFor": "2027-01-01T09:00:00+09:00",
+  "schemaVersion": 1,
+  "status": "finalized",
+  "timezone": "Asia/Seoul"
+}
