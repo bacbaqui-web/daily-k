@@ -1,0 +1,372 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-01",
+  "itemCount": 11,
+  "capturedAt": "2027-01-01T09:00:02.832440+09:00",
+  "recommendations": [
+    {
+      "repo": "Orama-Interactive/Pixelorama",
+      "title": "픽셀 그림과 애니메이션 만들기",
+      "reason": "작은 그림을 한 장씩 그려 게임 캐릭터가 걷는 모습을 만들 수 있어요. · 누적 별 11,652개",
+      "imageUrl": "https://avatars.githubusercontent.com/u/58638157?v=4"
+    },
+    {
+      "repo": "darkreader/darkreader",
+      "title": "밝은 웹페이지를 어둡게 보기",
+      "reason": "어두운 화면을 지원하지 않는 사이트에도 브라우저에서 다크 모드를 적용할 수 있어요. · 누적 별 22,730개",
+      "imageUrl": "https://avatars.githubusercontent.com/u/38494721?v=4"
+    },
+    {
+      "repo": "fontforge/fontforge",
+      "title": "내 글꼴 만들고 고치기",
+      "reason": "글자 모양을 직접 그리고 여러 글꼴 파일 형식으로 저장할 수 있어요. · 누적 별 8,171개",
+      "imageUrl": "https://avatars.githubusercontent.com/u/2048660?v=4"
+    }
+  ],
+  "publishedAt": "2027-01-01T09:01:26.692452+09:00",
+  "rankingUrl": "https://github.com/trending?since=daily",
+  "intro": "GitHub가 공개한 일간 트렌딩 전체 목록입니다.",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "0x0funky/agent-sprite-forge",
+      "title": "게임 캐릭터 동작 그림 만들기",
+      "summary": "캐릭터 그림 한 장을 바탕으로 걷기나 공격 같은 동작을 연속 그림으로 만드는 코딩 AI용 지침입니다.",
+      "explanation": [
+        "캐릭터 그림 한 장을 바탕으로 걷기나 공격 같은 동작을 연속 그림으로 만드는 코딩 AI용 지침입니다."
+      ],
+      "useCase": "게임에 넣을 캐릭터의 걷기 동작을 여러 프레임으로 준비할 때 쓸 수 있습니다.",
+      "requirements": "지원하는 코딩 AI와 이미지 생성 도구가 필요합니다. 제작 방식에 따라 영상 생성 비용이 들 수 있습니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "동작을 연속 그림으로"
+      ],
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "starsToday": 1260,
+      "starsTotal": 15922,
+      "forks": 1288,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2027-01-01/01.png",
+        "alt": "0x0funky/agent-sprite-forge 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/main/src/banner.png"
+      }
+    },
+    {
+      "rank": 2,
+      "repo": "mattpocock/skills",
+      "title": "코딩 AI용 작업 지침 모음",
+      "summary": "코딩 AI에 요구사항을 질문하는 법이나 테스트를 작성하는 법 등 작업별 지침을 더할 수 있습니다.",
+      "explanation": [
+        "작업에 필요한 지침을 골라 사용할 수 있습니다."
+      ],
+      "useCase": "만들 기능의 범위가 모호할 때 AI가 질문을 통해 구체화하도록 할 수 있습니다.",
+      "requirements": "사용하는 코딩 AI에 설치해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/mattpocock/skills/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "작업별 지침"
+      ],
+      "url": "https://github.com/mattpocock/skills",
+      "starsToday": 1489,
+      "starsTotal": 363584,
+      "forks": 30739,
+      "language": "Shell",
+      "image": {
+        "src": "/daily-k/data/github/images/2027-01-01/02.png",
+        "alt": "mattpocock/skills 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://res.cloudinary.com/total-typescript/image/upload/v1777382277/skill-repo-light_2x.png"
+      }
+    },
+    {
+      "rank": 3,
+      "repo": "KeygraphHQ/shannon",
+      "title": "웹 보안 점검 결과 정리하기",
+      "summary": "웹앱과 앱이 데이터를 주고받는 통로의 보안 문제를 점검하고 확인한 결과를 보고서로 정리합니다.",
+      "explanation": [
+        "웹앱과 연결 통로의 보안 검토용 도구입니다."
+      ],
+      "useCase": "팀이 확인된 보안 문제를 검토하고 수정 여부를 정할 때 참고할 수 있습니다.",
+      "requirements": "직접 설치하는 공개판과 별도 상용판이 있습니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/KeygraphHQ/shannon/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "보고서로 정리"
+      ],
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "starsToday": 207,
+      "starsTotal": 55990,
+      "forks": 6609,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2027-01-01/03.png",
+        "alt": "KeygraphHQ/shannon 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/KeygraphHQ/shannon/main/assets/github-banner-light.png"
+      }
+    },
+    {
+      "rank": 4,
+      "repo": "opendatalab/MinerU",
+      "title": "PDF에서 표와 수식 뽑기",
+      "summary": "PDF나 스캔한 문서에서 글, 표, 그림, 수식을 찾아 편집하기 쉬운 문서나 데이터로 바꿉니다.",
+      "explanation": [
+        "PDF나 스캔한 문서에서 글, 표, 그림, 수식을 찾아 편집하기 쉬운 문서나 데이터로 바꿉니다."
+      ],
+      "useCase": "논문에 실린 표를 뽑아 분석에 쓸 수 있습니다.",
+      "requirements": "웹 데모를 쓰거나 컴퓨터에 설치할 수 있습니다. 모델에 따라 필요한 장비가 다릅니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/opendatalab/MinerU/master/README.md"
+        }
+      ],
+      "emphasis": [
+        "글, 표, 그림, 수식"
+      ],
+      "url": "https://github.com/opendatalab/MinerU",
+      "starsToday": 968,
+      "starsTotal": 90562,
+      "forks": 7270,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2027-01-01/04.png",
+        "alt": "opendatalab/MinerU 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://repository-images.githubusercontent.com/765083837/d49fc77f-f492-49b3-ae53-b2fc83aade5c"
+      }
+    },
+    {
+      "rank": 5,
+      "repo": "soxoj/maigret",
+      "title": "예전에 쓰던 아이디 찾기",
+      "summary": "여러 사이트에서 같은 아이디를 쓰는 공개 프로필을 찾습니다. 아이디가 같아도 주인은 다를 수 있습니다.",
+      "explanation": [
+        "여러 사이트에서 같은 아이디를 쓰는 공개 프로필을 찾습니다. 아이디가 같아도 주인은 다를 수 있습니다."
+      ],
+      "useCase": "예전에 만든 내 계정을 확인할 수 있습니다.",
+      "requirements": "설치가 필요합니다. 검색 범위는 사이트마다 다릅니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/soxoj/maigret/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "같은 아이디를 쓰는 공개 프로필"
+      ],
+      "url": "https://github.com/soxoj/maigret",
+      "starsToday": 152,
+      "starsTotal": 42921,
+      "forks": 3573,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2027-01-01/05.png",
+        "alt": "soxoj/maigret 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/soxoj/maigret/main/static/maigret.png"
+      }
+    },
+    {
+      "rank": 6,
+      "repo": "firecrawl/firecrawl",
+      "title": "영상을 보며 음성으로 대화하기",
+      "summary": "영상과 소리를 함께 이해해 사용자가 말하는 도중에도 듣고 답할 수 있도록 만든 AI 모델입니다.",
+      "explanation": [
+        "영상과 소리를 함께 이해해 사용자가 말하는 도중에도 듣고 답할 수 있도록 만든 AI 모델입니다."
+      ],
+      "useCase": "카메라에 비친 물체에 관해 말로 질문하고 음성으로 답을 듣는 앱을 만들 때 참고할 수 있습니다.",
+      "requirements": "직접 실행하려면 모델 파일과 충분한 메모리, 호환 장비가 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/firecrawl/firecrawl/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "영상과 소리를 함께 이해"
+      ],
+      "url": "https://github.com/firecrawl/firecrawl",
+      "starsToday": 1189,
+      "starsTotal": 227339,
+      "forks": 11852,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2027-01-01/06.png",
+        "alt": "firecrawl/firecrawl 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/firecrawl/firecrawl/main/img/firecrawl_logo.png"
+      }
+    },
+    {
+      "rank": 7,
+      "repo": "shinyobjectz/raea",
+      "title": "말로 영상과 게임 만들기",
+      "summary": "채팅으로 원하는 장면을 설명하면 연결한 AI가 코드를 쓰고 내 컴퓨터에서 영상이나 3D 장면을 만들어 줍니다.",
+      "explanation": [
+        "채팅으로 원하는 장면을 설명하면 연결한 AI가 코드를 쓰고 내 컴퓨터에서 영상이나 3D 장면을 만들어 줍니다."
+      ],
+      "useCase": "제품 소개 영상에서 제목이 등장하는 장면을 만든 뒤 수정할 부분을 표시해 다시 요청할 수 있습니다.",
+      "requirements": "AI 연결이 필요합니다. 실험 단계라 특히 윈도우와 리눅스에서 불안정할 수 있습니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/shinyobjectz/raea/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "원하는 장면을 설명하면"
+      ],
+      "url": "https://github.com/shinyobjectz/raea",
+      "starsToday": 318,
+      "starsTotal": 9538,
+      "forks": 684,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2027-01-01/07.png",
+        "alt": "shinyobjectz/raea 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://repository-images.githubusercontent.com/1424671157/9e9abd4d-fcdd-4c35-993e-6e4eef1881d2"
+      }
+    },
+    {
+      "rank": 8,
+      "repo": "hatchet-dev/hatchet",
+      "title": "오래 걸리는 작업 관리하기",
+      "summary": "앱에서 오래 걸리는 작업을 따로 실행하고 실패하면 다시 시도하게 설정할 수 있습니다.",
+      "explanation": [
+        "앱에서 오래 걸리는 작업을 따로 실행하고 실패하면 다시 시도하게 설정할 수 있습니다."
+      ],
+      "useCase": "보고서를 만드는 동안 앱의 다른 기능을 쓰도록 할 수 있습니다.",
+      "requirements": "개발자가 직접 설치하거나 클라우드를 연결해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/hatchet-dev/hatchet/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "실패하면 다시 시도"
+      ],
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "starsToday": 35,
+      "starsTotal": 8747,
+      "forks": 597,
+      "language": "Go",
+      "image": {
+        "src": "/daily-k/data/github/images/2027-01-01/08.png",
+        "alt": "hatchet-dev/hatchet 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://opengraph.githubassets.com/1cc37a2268b93c8fe79a71c4245fef802273c1c281d800b4743ab348f566f77a/hatchet-dev/hatchet"
+      }
+    },
+    {
+      "rank": 9,
+      "repo": "bytedance/deer-flow",
+      "title": "여러 AI에 조사 나눠 맡기기",
+      "summary": "큰 작업을 여러 AI에 나눠 맡기고 각자 조사한 내용을 모아 결과를 만듭니다.",
+      "explanation": [
+        "큰 작업을 여러 AI에 나눠 맡기고 각자 조사한 내용을 모아 결과를 만듭니다."
+      ],
+      "useCase": "제품별 특징을 모아 비교표를 만들 수 있습니다.",
+      "requirements": "모델 연결과 실행 환경 설정이 필요합니다. 모델 사용료가 들 수 있습니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/bytedance/deer-flow/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "여러 AI에 나눠 맡기고"
+      ],
+      "url": "https://github.com/bytedance/deer-flow",
+      "starsToday": 376,
+      "starsTotal": 88262,
+      "forks": 12642,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2027-01-01/09.png",
+        "alt": "bytedance/deer-flow 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://opengraph.githubassets.com/a3dd01113761ce16c4e5dc0992eaf7d3136af252d5f5cf4e4d642506544bc421/bytedance/deer-flow"
+      }
+    },
+    {
+      "rank": 10,
+      "repo": "physicsdolphin/nv-uefi-unlocker",
+      "title": "그래픽카드 펌웨어 연구 기록",
+      "summary": "일부 엔비디아 그래픽카드의 기능 제한과 관련해 개발자가 공개한 실험 기록입니다.",
+      "explanation": [
+        "일부 엔비디아 그래픽카드의 기능 제한과 관련해 개발자가 공개한 실험 기록입니다."
+      ],
+      "useCase": "연구자가 발표한 결과와 사용자 제보를 구분해 읽을 수 있습니다.",
+      "requirements": "실험 결과는 개발자 측 주장으로, 실제 성능과 장비 안전성은 미확인입니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/physicsdolphin/nv-uefi-unlocker/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "실험 기록"
+      ],
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "starsToday": 1774,
+      "starsTotal": 7746,
+      "forks": 553,
+      "language": "Rust",
+      "image": {
+        "src": "/daily-k/data/github/images/2027-01-01/10.png",
+        "alt": "physicsdolphin/nv-uefi-unlocker 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://opengraph.githubassets.com/7ddda4ee0fa93b2eff6e4f24d39409a6f593246761cdc41593cd35e7d07c8188/physicsdolphin/nv-uefi-unlocker"
+      }
+    },
+    {
+      "rank": 11,
+      "repo": "OpenBMB/MiniCPM-o",
+      "title": "영상 보면서 AI와 대화하기",
+      "summary": "영상과 소리를 함께 이해해 사용자가 말하는 중에도 듣고 답할 수 있게 만든 AI 모델입니다.",
+      "explanation": [
+        "영상과 소리를 함께 이해해 사용자가 말하는 중에도 듣고 답할 수 있게 만든 AI 모델입니다."
+      ],
+      "useCase": "카메라로 비춘 물체에 관해 질문하는 앱을 만들 때 참고할 수 있습니다.",
+      "requirements": "모델 파일과 호환 장비, 충분한 메모리가 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/OpenBMB/MiniCPM-o/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "영상과 소리를 함께 이해"
+      ],
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "starsToday": 213,
+      "starsTotal": 28031,
+      "forks": 2207,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2027-01-01/11.png",
+        "alt": "OpenBMB/MiniCPM-o 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/OpenBMB/MiniCPM-o/main/assets/minicpmo5dot5/video_cover.png"
+      }
+    }
+  ]
+}
