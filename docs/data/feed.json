@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2027-01-01",
-  "collectedAt": "2027-01-01T23:28:53.600980+09:00",
-  "windowEnd": "2027-01-01T23:28:28.757163+09:00",
+  "collectedAt": "2027-01-01T14:30:14.657161+00:00",
+  "windowEnd": "2027-01-01T23:30:14.205425+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -5058,106 +5058,6 @@
       "firstPublishedAt": "2027-01-01T07:38:15.262439+00:00"
     },
     {
-      "id": "aagag-1571206-0",
-      "url": "https://aagag.com/issue/?idx=1571206",
-      "source": "애객",
-      "title": "어려운 나라 경제를 살리는 길!",
-      "publishedAt": "2026-12-31T23:28:27+09:00",
-      "content": [
-        {
-          "type": "image",
-          "src": "https://i.aagag.com/o/JkICm.webp",
-          "alt": ""
-        }
-      ],
-      "images": [
-        "https://i.aagag.com/o/JkICm.webp"
-      ],
-      "videos": [],
-      "excerpt": "",
-      "reportedCommentCount": 11,
-      "commentsPartial": false,
-      "kCount": 13,
-      "commentCount": 11,
-      "laughingComments": 2,
-      "score": 13,
-      "kPerComment": 1.1818181818181819,
-      "portalLinks": [],
-      "comments": [
-        {
-          "id": "7202357",
-          "text": "블랙시트의 여파가 여기까지.."
-        },
-        {
-          "id": "7202485",
-          "text": "브렉시트 말씀하시는거죠??"
-        },
-        {
-          "id": "7202556",
-          "text": "요즘엔 브렉시트라고 부르나보군요..(뻔뻔)"
-        },
-        {
-          "id": "7202661",
-          "text": "뭐 요즘엔 부랄운도 브라운이라 부르는데요 괜찮아요 ㅎ"
-        },
-        {
-          "id": "7202360",
-          "text": "너나 하던가"
-        },
-        {
-          "id": "7202374",
-          "text": "ㅋㅋㅋㅋㅋㅋㅋㅋㅋ 아 근데 다이소 매출 내가 올리는중임 ㅠ"
-        },
-        {
-          "id": "7202465",
-          "text": "그 나라가 잉글랜드 인가요?"
-        },
-        {
-          "id": "7202517",
-          "text": "음...소비진작이 방법이긴한데 뭔가 ㅎ ㄷ ㄷ"
-        },
-        {
-          "id": "7202585",
-          "text": "맞긴해 ㅋㅋㅋㅋ"
-        },
-        {
-          "id": "7202715",
-          "text": "틀린말은 아니긴 하지"
-        },
-        {
-          "id": "7202739",
-          "text": "https://mnews.sbs.co.kr/news/endPage.do?newsId=N0300115754 하지만 sbs는 이런걸 싫어하지"
-        }
-      ],
-      "commentsFetchedAt": "2026-12-31T23:29:51.017447+09:00",
-      "sourceTitles": [
-        "내년 경제를 살릴 수 있는 방법",
-        "어려운 이나라 경제를 살리는 길",
-        "내년 경제를 살릴 수 있는 방법",
-        "2027년 경제를 살리는 방법",
-        "내년 경제를 살릴수 있는 방법",
-        "경제를 살리는 길",
-        "경제를 살리는 획기적인 방법",
-        "경제를 살리는 방법",
-        "어려운 나라 경제 살리는 법",
-        "전자 담배 사재기 도대체 왜하는거냐?",
-        "경제를 살리는 확실한 방법",
-        "어려운 경제를 살리는 방법",
-        "어려운 이나라 경제 살리는 길",
-        "어려운 이나라 경제 살리는 길",
-        "경제 살리는 방법.jpg",
-        "어려운 이나라 경제 살리는 길..jpg",
-        "어려운 이 나라 경제를 살리는 길!",
-        "경제 살리는 길",
-        "어려운 나라 경제를 살리는 길!"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 19,
-      "sourceTitlesFetchedAt": "2026-12-31T14:30:03.274829+00:00",
-      "collectedAt": "2026-12-31T23:30:03.274850+09:00",
-      "firstPublishedAt": "2026-12-31T14:30:03.578766+00:00"
-    },
-    {
       "id": "aagag-1111699-0",
       "url": "https://aagag.com/issue/?idx=1111699",
       "source": "애객",
@@ -8026,9 +7926,9 @@
     }
   ],
   "partialCommentPosts": 5,
-  "candidateCount": 263,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
@@ -8049,8 +7949,7 @@
     "refreshCachedComments": false,
     "collectOnce": true,
     "collectionMinAgeHours": 0,
-    "collectionMaxAgeHours": 24,
-    "useIssueApi": true
+    "collectionMaxAgeHours": 24
   },
   "mode": "snapshot",
   "comicPosts": [
