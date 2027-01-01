@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2027-01-02",
-  "collectedAt": "2027-01-02T00:08:02.454242+09:00",
-  "windowEnd": "2027-01-02T00:07:40.888846+09:00",
+  "collectedAt": "2027-01-01T15:09:18.995068+00:00",
+  "windowEnd": "2027-01-02T00:09:18.872161+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -7548,57 +7548,6 @@
       "firstPublishedAt": "2027-01-01T00:08:25.255963+00:00"
     },
     {
-      "id": "aagag-1681241-0",
-      "url": "https://aagag.com/issue/?idx=1681241",
-      "source": "애객",
-      "title": "ㅇㅎ) 많이 자연스러워진 AI 영상",
-      "publishedAt": "2027-01-01T00:06:17+09:00",
-      "content": [
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/LDUXd.mp4",
-          "poster": ""
-        }
-      ],
-      "images": [],
-      "videos": [
-        {
-          "src": "https://i.aagag.com/LDUXd.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        }
-      ],
-      "excerpt": "",
-      "reportedCommentCount": 1,
-      "commentsPartial": false,
-      "kCount": 0,
-      "commentCount": 1,
-      "laughingComments": 0,
-      "score": 0,
-      "kPerComment": 0.0,
-      "portalLinks": [],
-      "comments": [
-        {
-          "id": "9180600",
-          "text": "새해 선물입니다."
-        }
-      ],
-      "commentsFetchedAt": "2027-01-01T00:08:10.498867+09:00",
-      "sourceTitles": [
-        "(ㅎㅂ) 많이 자연스러워진 AI 영상",
-        "ㅇㅎ) 램값이 올라가는 원인",
-        "ㅇㅎ) AI.mp4",
-        "ㅇㅎ) 램값이 올라가는 원인",
-        "ㅇㅎ) 많이 자연스러워진 AI 영상",
-        "ㅇㅎ) 많이 자연스러워진 AI 영상"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 6,
-      "sourceTitlesFetchedAt": "2026-12-31T15:08:18.069172+00:00",
-      "collectedAt": "2027-01-01T00:08:18.069190+09:00",
-      "firstPublishedAt": "2026-12-31T15:08:18.277194+00:00"
-    },
-    {
       "id": "aagag-1681398-0",
       "url": "https://aagag.com/issue/?idx=1681398",
       "source": "애객",
@@ -7926,9 +7875,9 @@
     }
   ],
   "partialCommentPosts": 5,
-  "candidateCount": 258,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
@@ -7949,8 +7898,7 @@
     "refreshCachedComments": false,
     "collectOnce": true,
     "collectionMinAgeHours": 0,
-    "collectionMaxAgeHours": 24,
-    "useIssueApi": true
+    "collectionMaxAgeHours": 24
   },
   "mode": "snapshot",
   "comicPosts": [
