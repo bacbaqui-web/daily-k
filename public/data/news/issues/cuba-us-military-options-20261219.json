@@ -310,10 +310,63 @@
       "supersededBy": [],
       "title": "트럼프, 쿠바 공습 이후 양국 대화 사실 공개",
       "uncertainty": "후속 발표를 확인할 필요가 있습니다."
+    },
+    {
+      "briefingPath": "2027-01-02/am.json",
+      "category": "국제",
+      "change": "미국이 쿠바에 대한 두 번째 공습에 대비해 공격용 군사장비를 배치하고 있다고 월스트리트저널이 미 당국자들을 인용해 보도했습니다.",
+      "correctionOf": null,
+      "coveredAt": "2027-01-02T09:06:49.895976+09:00",
+      "coveredOn": "2027-01-02",
+      "edition": "am",
+      "editionDate": "2027-01-02",
+      "editionId": "2027-01-02-am",
+      "eventAt": null,
+      "eventDate": null,
+      "eventEndDate": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "eventTimezone": null,
+      "followUp": {
+        "delta": "미국이 쿠바에 대한 두 번째 공습에 대비해 공격용 군사장비를 배치하고 있다고 월스트리트저널이 미 당국자들을 인용해 보도했습니다.",
+        "editionId": "2026-12-30-pm",
+        "storyId": "cuba-talks-20261230"
+      },
+      "id": "2027-01-02-am/cuba-20270102",
+      "keyFacts": {
+        "detail": "트럼프 대통령은 쿠바 지도부에 정치·경제 개혁과 대외 안보 협력 중단을 요구했습니다. 추가 공습 여부는 아직 확정되지 않았습니다.",
+        "result": "미국이 쿠바에 대한 두 번째 공습에 대비해 공격용 군사장비를 배치하고 있다고 월스트리트저널이 미 당국자들을 인용해 보도했습니다."
+      },
+      "previous": {
+        "editionId": "2026-12-30-pm",
+        "storyId": "cuba-talks-20261230"
+      },
+      "publishedAt": "2027-01-02T08:22:06+09:00",
+      "sources": [
+        {
+          "imageUrl": "https://imgnews.pstatic.net/image/008/2027/01/02/0005462875_001_20270102090013364.jpg?type=w800",
+          "kind": "news",
+          "language": "ko",
+          "name": "머니투데이",
+          "publishedAt": "2027-01-02T08:22:06+09:00",
+          "title": "美, 쿠바 2차 공습도 임박했나…공격용 군사장비 배치",
+          "url": "https://n.news.naver.com/mnews/article/008/0005462875",
+          "verifiedAt": "2027-01-02T09:06:48.960731+09:00"
+        }
+      ],
+      "stage": "보도",
+      "status": "보도",
+      "storyId": "cuba-20270102",
+      "summary": [
+        "미국이 쿠바에 대한 두 번째 공습에 대비해 공격용 군사장비를 배치하고 있다고 월스트리트저널이 미 당국자들을 인용해 보도했습니다.",
+        "트럼프 대통령은 쿠바 지도부에 정치·경제 개혁과 대외 안보 협력 중단을 요구했습니다. 추가 공습 여부는 아직 확정되지 않았습니다."
+      ],
+      "supersededBy": [],
+      "title": "WSJ “미국, 쿠바 추가 공습 대비해 장비 배치”",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다."
     }
   ],
   "id": "cuba-us-military-options-20261219",
   "schemaVersion": 1,
   "title": "미 국방부, 쿠바 군사 작전 검토 보도",
-  "updatedAt": "2027-01-01T21:01:33.506665+09:00"
+  "updatedAt": "2027-01-02T09:06:49.895976+09:00"
 }

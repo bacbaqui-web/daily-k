@@ -309,10 +309,73 @@
       "supersededBy": [],
       "title": "제주공항 강풍과 폭설로 항공편 52편 결항…36편 지연",
       "uncertainty": "후속 발표를 확인할 필요가 있습니다."
+    },
+    {
+      "briefingPath": "2027-01-02/am.json",
+      "category": "사회",
+      "change": "2일 아침 철원은 영하 18.7도, 서울은 영하 10.5도까지 떨어졌습니다.",
+      "correctionOf": null,
+      "coveredAt": "2027-01-02T09:06:49.895976+09:00",
+      "coveredOn": "2027-01-02",
+      "edition": "am",
+      "editionDate": "2027-01-02",
+      "editionId": "2027-01-02-am",
+      "eventAt": null,
+      "eventDate": "2027-01-02",
+      "eventEndDate": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "eventTimezone": "Asia/Seoul",
+      "followUp": {
+        "delta": "2일 아침 철원은 영하 18.7도, 서울은 영하 10.5도까지 떨어졌습니다.",
+        "editionId": "2027-01-01-pm",
+        "storyId": "jeju-flight-20270101"
+      },
+      "id": "2027-01-02-am/cold-20270102",
+      "keyFacts": {
+        "detail": "기상청은 낮 최고기온을 영하 6도에서 영상 5도로 예보했습니다. 3일까지 전북 서해안에는 눈이 10㎝ 이상 쌓이는 곳이 있겠습니다.",
+        "result": "2일 아침 철원은 영하 18.7도, 서울은 영하 10.5도까지 떨어졌습니다."
+      },
+      "previous": {
+        "editionId": "2027-01-01-pm",
+        "storyId": "jeju-flight-20270101"
+      },
+      "publishedAt": "2027-01-02T07:50:08+09:00",
+      "sources": [
+        {
+          "imageUrl": "https://imgnews.pstatic.net/image/056/2027/01/02/0012324730_001_20270102075832857.jpg?type=w800",
+          "kind": "news",
+          "language": "ko",
+          "name": "KBS",
+          "publishedAt": "2027-01-02T07:50:08+09:00",
+          "title": "[주말 날씨] 한파 속 서해안 많은 눈",
+          "url": "https://n.news.naver.com/mnews/article/056/0012324730",
+          "verifiedAt": "2027-01-02T09:06:48.959801+09:00"
+        },
+        {
+          "imageUrl": "https://img3.yna.co.kr/photo/yna/YH/2027/01/01/PYH2027010107610001300_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2027-01-02T08:42:42+09:00",
+          "title": "새해 첫 토요일 한파 속 곳곳에 눈…전북 서해안 10㎝ 이상",
+          "url": "https://www.yna.co.kr/view/AKR20270102017700530",
+          "verifiedAt": "2027-01-02T09:06:48.966974+09:00"
+        }
+      ],
+      "stage": "보도",
+      "status": "보도",
+      "storyId": "cold-20270102",
+      "summary": [
+        "2일 아침 철원은 영하 18.7도, 서울은 영하 10.5도까지 떨어졌습니다.",
+        "기상청은 낮 최고기온을 영하 6도에서 영상 5도로 예보했습니다. 3일까지 전북 서해안에는 눈이 10㎝ 이상 쌓이는 곳이 있겠습니다."
+      ],
+      "supersededBy": [],
+      "title": "철원 영하 18.7도…전북 서해안에 10㎝ 이상 눈 예상",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다."
     }
   ],
   "id": "christmas-snow-20261225",
   "schemaVersion": 1,
   "title": "성탄절 오후부터 눈…전라 서해안·제주 산지 최대 30㎝ 이상 예보",
-  "updatedAt": "2027-01-01T21:01:33.506665+09:00"
+  "updatedAt": "2027-01-02T09:06:49.895976+09:00"
 }

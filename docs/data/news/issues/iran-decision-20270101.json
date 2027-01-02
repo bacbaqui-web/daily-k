@@ -98,10 +98,73 @@
       "supersededBy": [],
       "title": "트럼프 “이란 공습 임박하지 않아”…이란은 역내 회담 추진",
       "uncertainty": "후속 발표를 확인할 필요가 있습니다."
+    },
+    {
+      "briefingPath": "2027-01-02/am.json",
+      "category": "국제",
+      "change": "트럼프 미국 대통령이 미사일과 항공기, 드론을 동원해 이란을 공격했다고 밝혔습니다.",
+      "correctionOf": null,
+      "coveredAt": "2027-01-02T09:06:49.895976+09:00",
+      "coveredOn": "2027-01-02",
+      "edition": "am",
+      "editionDate": "2027-01-02",
+      "editionId": "2027-01-02-am",
+      "eventAt": null,
+      "eventDate": null,
+      "eventEndDate": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "eventTimezone": null,
+      "followUp": {
+        "delta": "트럼프 미국 대통령이 미사일과 항공기, 드론을 동원해 이란을 공격했다고 밝혔습니다.",
+        "editionId": "2027-01-01-pm",
+        "storyId": "iran-talks-20270101"
+      },
+      "id": "2027-01-02-am/iran-20270102",
+      "keyFacts": {
+        "detail": "이스라엘군도 미군과 연합작전을 시작했다고 발표했습니다. 이스라엘군은 이란의 핵 프로그램 재건을 막는 것이 목표라고 설명했습니다.",
+        "result": "트럼프 미국 대통령이 미사일과 항공기, 드론을 동원해 이란을 공격했다고 밝혔습니다."
+      },
+      "previous": {
+        "editionId": "2027-01-01-pm",
+        "storyId": "iran-talks-20270101"
+      },
+      "publishedAt": "2027-01-02T08:38:44+09:00",
+      "sources": [
+        {
+          "imageUrl": "https://imgnews.pstatic.net/image/008/2027/01/02/0005462879_001_20270102085915698.jpg?type=w800",
+          "kind": "news",
+          "language": "ko",
+          "name": "머니투데이",
+          "publishedAt": "2027-01-02T08:38:44+09:00",
+          "title": "이란 공습 재개한 트럼프…\"에너지 시설 공격하면 경제 완전 파괴\"",
+          "url": "https://n.news.naver.com/mnews/article/008/0005462879",
+          "verifiedAt": "2027-01-02T09:06:48.958942+09:00"
+        },
+        {
+          "imageUrl": "https://img1.yna.co.kr/etc/inner/KR/2027/01/02/AKR20270102020100099_01_i_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2027-01-02T08:56:32+09:00",
+          "title": "이스라엘군 \"美와 대이란 작전 개시…핵프로그럼 저지 목표\"",
+          "url": "https://www.yna.co.kr/view/AKR20270102020100099",
+          "verifiedAt": "2027-01-02T09:06:48.966424+09:00"
+        }
+      ],
+      "stage": "보도",
+      "status": "보도",
+      "storyId": "iran-20270102",
+      "summary": [
+        "트럼프 미국 대통령이 미사일과 항공기, 드론을 동원해 이란을 공격했다고 밝혔습니다.",
+        "이스라엘군도 미군과 연합작전을 시작했다고 발표했습니다. 이스라엘군은 이란의 핵 프로그램 재건을 막는 것이 목표라고 설명했습니다."
+      ],
+      "supersededBy": [],
+      "title": "미국·이스라엘, 이란 공습 재개",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다."
     }
   ],
   "id": "iran-decision-20270101",
   "schemaVersion": 1,
   "title": "트럼프 “이란 추가 공습 아직 결정 안 해”…이란 측은 확전 경고",
-  "updatedAt": "2027-01-01T21:01:33.506665+09:00"
+  "updatedAt": "2027-01-02T09:06:49.895976+09:00"
 }
