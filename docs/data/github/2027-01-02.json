@@ -1,0 +1,496 @@
+{
+  "schemaVersion": 1,
+  "date": "2027-01-02",
+  "itemCount": 15,
+  "capturedAt": "2027-01-02T09:04:10.860319+09:00",
+  "recommendations": [
+    {
+      "repo": "jgm/pandoc",
+      "title": "문서 형식 바꾸기",
+      "reason": "마크다운으로 쓴 원고를 워드 문서나 전자책으로 변환할 수 있어요. · 누적 별 47,468개",
+      "imageUrl": "https://avatars.githubusercontent.com/u/3044?v=4"
+    },
+    {
+      "repo": "ajeetdsouza/zoxide",
+      "title": "자주 쓰는 폴더 바로 열기",
+      "reason": "터미널에서 긴 경로를 외우지 않고 폴더 이름 일부만 입력해 이동할 수 있어요. · 누적 별 41,405개",
+      "imageUrl": "https://avatars.githubusercontent.com/u/1777663?v=4"
+    },
+    {
+      "repo": "ahrm/sioyek",
+      "title": "논문에서 인용 자료 찾아보기",
+      "reason": "PDF를 읽다가 참고문헌이나 그림 번호를 눌러 해당 위치로 이동할 수 있어요. · 누적 별 10,125개",
+      "imageUrl": "https://avatars.githubusercontent.com/u/6392321?v=4"
+    }
+  ],
+  "publishedAt": "2027-01-02T09:05:23.263601+09:00",
+  "rankingUrl": "https://github.com/trending?since=daily",
+  "intro": "GitHub가 공개한 일간 트렌딩 전체 목록입니다.",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "physicsdolphin/nv-uefi-unlocker",
+      "title": "그래픽카드 펌웨어 연구 기록",
+      "summary": "일부 엔비디아 그래픽카드의 기능 제한과 관련해 개발자가 공개한 실험 기록입니다.",
+      "explanation": [
+        "일부 엔비디아 그래픽카드의 기능 제한과 관련해 개발자가 공개한 실험 기록입니다."
+      ],
+      "useCase": "연구자가 발표한 결과와 사용자 제보를 구분해 읽을 수 있습니다.",
+      "requirements": "실험 결과는 개발자 측 주장으로, 실제 성능과 장비 안전성은 미확인입니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/physicsdolphin/nv-uefi-unlocker/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "실험 기록"
+      ],
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "starsToday": 1564,
+      "starsTotal": 9530,
+      "forks": 646,
+      "language": "Rust",
+      "image": {
+        "src": "/daily-k/data/github/images/2027-01-02/01.png",
+        "alt": "physicsdolphin/nv-uefi-unlocker 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://opengraph.githubassets.com/adefe37b5b9935959b46025c37ebeae0710c0d07a5a533e4a357cd33c8ad1aff/physicsdolphin/nv-uefi-unlocker"
+      }
+    },
+    {
+      "rank": 2,
+      "repo": "mattpocock/skills",
+      "title": "코딩 AI용 작업 지침 모음",
+      "summary": "코딩 AI에 요구사항을 질문하는 법이나 테스트를 작성하는 법 등 작업별 지침을 더할 수 있습니다.",
+      "explanation": [
+        "작업에 필요한 지침을 골라 사용할 수 있습니다."
+      ],
+      "useCase": "만들 기능의 범위가 모호할 때 AI가 질문을 통해 구체화하도록 할 수 있습니다.",
+      "requirements": "사용하는 코딩 AI에 설치해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/mattpocock/skills/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "작업별 지침"
+      ],
+      "url": "https://github.com/mattpocock/skills",
+      "starsToday": 1051,
+      "starsTotal": 364793,
+      "forks": 30850,
+      "language": "Shell",
+      "image": {
+        "src": "/daily-k/data/github/images/2027-01-02/02.png",
+        "alt": "mattpocock/skills 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://res.cloudinary.com/total-typescript/image/upload/v1777382277/skill-repo-light_2x.png"
+      }
+    },
+    {
+      "rank": 3,
+      "repo": "firecrawl/firecrawl",
+      "title": "웹에서 글 찾아 정리하기",
+      "summary": "웹페이지에서 필요한 본문을 찾아 편집하기 쉬운 마크다운 문서나 앱에서 읽을 수 있는 데이터로 바꿉니다.",
+      "explanation": [
+        "웹페이지에서 필요한 본문을 찾아 편집하기 쉬운 마크다운 문서나 앱에서 읽을 수 있는 데이터로 바꿉니다."
+      ],
+      "useCase": "제품 설명서의 여러 페이지를 모아 검색용 자료로 정리할 수 있습니다.",
+      "requirements": "컴퓨터나 서버에 설치하거나 클라우드 서비스를 이용할 수 있습니다. 클라우드는 사용량에 따라 요금이 들 수 있습니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/firecrawl/firecrawl/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "필요한 본문"
+      ],
+      "url": "https://github.com/firecrawl/firecrawl",
+      "starsToday": 909,
+      "starsTotal": 228321,
+      "forks": 11923,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2027-01-02/03.png",
+        "alt": "firecrawl/firecrawl 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/firecrawl/firecrawl/main/img/firecrawl_logo.png"
+      }
+    },
+    {
+      "rank": 4,
+      "repo": "t8y2/motty",
+      "title": "서버 작업과 파일 전송 한곳에서 하기",
+      "summary": "원격 컴퓨터에 접속해 명령을 입력하고 파일을 주고받거나 원격 화면을 한 창에서 볼 수 있습니다.",
+      "explanation": [
+        "원격 컴퓨터에 접속해 명령을 입력하고 파일을 주고받거나 원격 화면을 한 창에서 볼 수 있습니다."
+      ],
+      "useCase": "서버에 새 파일을 올리고 바로 옆에서 실행 기록을 확인할 수 있습니다.",
+      "requirements": "접속할 컴퓨터의 계정과 권한이 필요합니다. 브라우저용 버전은 Docker로 실행합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/t8y2/motty/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "파일을 주고받거나 원격 화면을 한 창에서"
+      ],
+      "url": "https://github.com/t8y2/motty",
+      "starsToday": 124,
+      "starsTotal": 6895,
+      "forks": 625,
+      "language": "Go",
+      "image": {
+        "src": "/daily-k/data/github/images/2027-01-02/04.png",
+        "alt": "t8y2/motty 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/t8y2/motty/main/assets/readme-hero.png"
+      }
+    },
+    {
+      "rank": 5,
+      "repo": "AlexsJones/llmfit",
+      "title": "내 컴퓨터에 맞는 AI 찾기",
+      "summary": "컴퓨터의 메모리와 그래픽카드를 살펴보고 어떤 AI 모델을 내 컴퓨터에서 돌릴 수 있을지 알려 줍니다.",
+      "explanation": [
+        "모델마다 예상 메모리 사용량과 속도를 비교합니다."
+      ],
+      "useCase": "용량이 큰 AI 모델을 받기 전에 내 컴퓨터에서 돌릴 만한지 확인할 수 있습니다.",
+      "requirements": "맥, 윈도우, 리눅스에서 쓸 수 있으며 표시하는 속도는 추정치입니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/AlexsJones/llmfit/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "내 컴퓨터에서 돌릴 수 있을지"
+      ],
+      "url": "https://github.com/AlexsJones/llmfit",
+      "starsToday": 45,
+      "starsTotal": 42462,
+      "forks": 2812,
+      "language": "Rust",
+      "image": {
+        "src": "/daily-k/data/github/images/2027-01-02/05.png",
+        "alt": "AlexsJones/llmfit 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/AlexsJones/llmfit/main/assets/cluster-plan-several.png"
+      }
+    },
+    {
+      "rank": 6,
+      "repo": "OpenBMB/MiniCPM-o",
+      "title": "영상 보면서 AI와 대화하기",
+      "summary": "영상과 소리를 함께 이해해 사용자가 말하는 중에도 듣고 답할 수 있게 만든 AI 모델입니다.",
+      "explanation": [
+        "영상과 소리를 함께 이해해 사용자가 말하는 중에도 듣고 답할 수 있게 만든 AI 모델입니다."
+      ],
+      "useCase": "카메라로 비춘 물체에 관해 질문하는 앱을 만들 때 참고할 수 있습니다.",
+      "requirements": "모델 파일과 호환 장비, 충분한 메모리가 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/OpenBMB/MiniCPM-o/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "영상과 소리를 함께 이해"
+      ],
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "starsToday": 362,
+      "starsTotal": 28366,
+      "forks": 2228,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2027-01-02/06.png",
+        "alt": "OpenBMB/MiniCPM-o 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/OpenBMB/MiniCPM-o/main/assets/minicpmo5dot5/video_cover.png"
+      }
+    },
+    {
+      "rank": 7,
+      "repo": "KeygraphHQ/shannon",
+      "title": "웹 보안 점검 결과 정리하기",
+      "summary": "웹앱과 앱이 데이터를 주고받는 통로의 보안 문제를 점검하고 확인한 결과를 보고서로 정리합니다.",
+      "explanation": [
+        "웹앱과 연결 통로의 보안 검토용 도구입니다."
+      ],
+      "useCase": "팀이 확인된 보안 문제를 검토하고 수정 여부를 정할 때 참고할 수 있습니다.",
+      "requirements": "직접 설치하는 공개판과 별도 상용판이 있습니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/KeygraphHQ/shannon/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "보고서로 정리"
+      ],
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "starsToday": 444,
+      "starsTotal": 56451,
+      "forks": 6652,
+      "language": "TypeScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2027-01-02/07.png",
+        "alt": "KeygraphHQ/shannon 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/KeygraphHQ/shannon/main/assets/github-banner-light.png"
+      }
+    },
+    {
+      "rank": 8,
+      "repo": "soxoj/maigret",
+      "title": "예전에 쓰던 아이디 찾기",
+      "summary": "여러 사이트에서 같은 아이디를 쓰는 공개 프로필을 찾습니다. 아이디가 같아도 주인은 다를 수 있습니다.",
+      "explanation": [
+        "여러 사이트에서 같은 아이디를 쓰는 공개 프로필을 찾습니다. 아이디가 같아도 주인은 다를 수 있습니다."
+      ],
+      "useCase": "예전에 만든 내 계정을 확인할 수 있습니다.",
+      "requirements": "설치가 필요합니다. 검색 범위는 사이트마다 다릅니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/soxoj/maigret/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "같은 아이디를 쓰는 공개 프로필"
+      ],
+      "url": "https://github.com/soxoj/maigret",
+      "starsToday": 684,
+      "starsTotal": 43745,
+      "forks": 3629,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2027-01-02/08.png",
+        "alt": "soxoj/maigret 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/soxoj/maigret/main/static/maigret.png"
+      }
+    },
+    {
+      "rank": 9,
+      "repo": "google/osv-scanner",
+      "title": "앱에 쓰인 부품의 보안 문제 확인하기",
+      "summary": "앱에 포함된 외부 소프트웨어 목록을 공개 보안 자료와 대조해 알려진 문제가 있는지 알려 줍니다.",
+      "explanation": [
+        "앱에 포함된 외부 소프트웨어 목록을 공개 보안 자료와 대조해 알려진 문제가 있는지 알려 줍니다."
+      ],
+      "useCase": "개발팀이 배포 전 업데이트가 필요한 소프트웨어를 검토할 때 쓸 수 있습니다.",
+      "requirements": "지원하는 프로젝트 형식과 설치 환경이 필요합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/google/osv-scanner/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "공개 보안 자료와 대조"
+      ],
+      "url": "https://github.com/google/osv-scanner",
+      "starsToday": 144,
+      "starsTotal": 12623,
+      "forks": 978,
+      "language": "Go",
+      "image": {
+        "src": "/daily-k/data/github/images/2027-01-02/09.png",
+        "alt": "google/osv-scanner 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://opengraph.githubassets.com/ff988ef5494e7623d17a983ff776e45ed126ce515f7186e61bc8b8ead2c8ec59/google/osv-scanner"
+      }
+    },
+    {
+      "rank": 10,
+      "repo": "LadybirdBrowser/ladybird",
+      "title": "새로운 웹브라우저 시험하기",
+      "summary": "웹페이지의 글과 그림을 화면에 그리는 기능을 자체 개발한 웹브라우저입니다.",
+      "explanation": [
+        "웹페이지의 글과 그림을 화면에 그리는 기능을 자체 개발한 웹브라우저입니다."
+      ],
+      "useCase": "개발 중인 웹사이트가 다른 브라우저에서도 잘 보이는지 살펴볼 수 있습니다.",
+      "requirements": "맥, 윈도우, 리눅스용 초기 시험판입니다. 일부 사이트가 제대로 표시되지 않거나 앱이 꺼질 수 있습니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/LadybirdBrowser/ladybird/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "자체 개발한 웹브라우저"
+      ],
+      "url": "https://github.com/LadybirdBrowser/ladybird",
+      "starsToday": 161,
+      "starsTotal": 73605,
+      "forks": 3563,
+      "language": "Rust",
+      "image": {
+        "src": "/daily-k/data/github/images/2027-01-02/10.png",
+        "alt": "LadybirdBrowser/ladybird 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://opengraph.githubassets.com/fdf7d2f389379fcfd6ea2b4ef664e72ef4332835057aaa83643d4bd5ddec0aff/LadybirdBrowser/ladybird"
+      }
+    },
+    {
+      "rank": 11,
+      "repo": "unslothai/unsloth",
+      "title": "내 컴퓨터에서 AI 모델 훈련하기",
+      "summary": "내 컴퓨터에서 AI 모델을 실행하고 준비한 예시를 학습시켜 원하는 답변 방식에 맞출 수 있습니다.",
+      "explanation": [
+        "내 컴퓨터에서 AI 모델을 실행하고 준비한 예시를 학습시켜 원하는 답변 방식에 맞출 수 있습니다."
+      ],
+      "useCase": "고객 질문과 답변 예시로 원하는 응답 형식을 학습시킬 수 있습니다.",
+      "requirements": "운영체제와 모델에 따라 필요한 메모리와 그래픽카드가 다릅니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/unslothai/unsloth/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "준비한 예시를 학습시켜"
+      ],
+      "url": "https://github.com/unslothai/unsloth",
+      "starsToday": 200,
+      "starsTotal": 86589,
+      "forks": 8128,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2027-01-02/11.png",
+        "alt": "unslothai/unsloth 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://unsloth.ai/cgi/asset/unsloth_promo_rounded_DLzDCbBtPDWoZ1K2U7WZx.webp"
+      }
+    },
+    {
+      "rank": 12,
+      "repo": "huggingface/speech-to-speech",
+      "title": "컴퓨터에서 음성 AI와 대화하기",
+      "summary": "마이크에 말하면 컴퓨터에서 소리를 글로 옮기고 AI가 답을 만든 뒤 음성으로 읽어 줍니다.",
+      "explanation": [
+        "마이크에 말하면 컴퓨터에서 소리를 글로 옮기고 AI가 답을 만든 뒤 음성으로 읽어 줍니다."
+      ],
+      "useCase": "말로 질문하고 답을 듣는 로봇 대화 기능을 만들 때 참고할 수 있습니다.",
+      "requirements": "Python 3.11~3.14와 모델 파일, 마이크와 스피커가 필요합니다. 장비에 따라 응답 속도가 달라집니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/huggingface/speech-to-speech/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "음성으로 읽어 줍니다"
+      ],
+      "url": "https://github.com/huggingface/speech-to-speech",
+      "starsToday": 195,
+      "starsTotal": 14744,
+      "forks": 1812,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2027-01-02/12.png",
+        "alt": "huggingface/speech-to-speech 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/huggingface/speech-to-speech/main/logo.png"
+      }
+    },
+    {
+      "rank": 13,
+      "repo": "hatchet-dev/hatchet",
+      "title": "오래 걸리는 작업 관리하기",
+      "summary": "앱에서 오래 걸리는 작업을 따로 실행하고 실패하면 다시 시도하게 설정할 수 있습니다.",
+      "explanation": [
+        "앱에서 오래 걸리는 작업을 따로 실행하고 실패하면 다시 시도하게 설정할 수 있습니다."
+      ],
+      "useCase": "보고서를 만드는 동안 앱의 다른 기능을 쓰도록 할 수 있습니다.",
+      "requirements": "개발자가 직접 설치하거나 클라우드를 연결해야 합니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/hatchet-dev/hatchet/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "실패하면 다시 시도"
+      ],
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "starsToday": 309,
+      "starsTotal": 9127,
+      "forks": 620,
+      "language": "Go",
+      "image": {
+        "src": "/daily-k/data/github/images/2027-01-02/13.png",
+        "alt": "hatchet-dev/hatchet 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://opengraph.githubassets.com/9c90ad5c4271edfcd4e25a4bd91930239175fc86faf7492dc164797351266fee/hatchet-dev/hatchet"
+      }
+    },
+    {
+      "rank": 14,
+      "repo": "NVIDIA/SkillEvaluator",
+      "title": "AI 작업 지침의 효과 비교하기",
+      "summary": "같은 일을 AI에 두 번 맡겨 작업 지침이 있을 때와 없을 때 결과가 어떻게 달라지는지 비교합니다.",
+      "explanation": [
+        "같은 일을 AI에 두 번 맡겨 작업 지침이 있을 때와 없을 때 결과가 어떻게 달라지는지 비교합니다."
+      ],
+      "useCase": "팀의 문서 작성 지침을 추가하면 AI가 정해진 양식을 더 잘 따르는지 비교할 수 있습니다.",
+      "requirements": "Python 3.12~3.14가 필요합니다. 기본 검사는 무료이며 실제 모델 실행에는 이용료가 들 수 있습니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/NVIDIA/SkillEvaluator/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "결과가 어떻게 달라지는지"
+      ],
+      "url": "https://github.com/NVIDIA/SkillEvaluator",
+      "starsToday": 177,
+      "starsTotal": 5852,
+      "forks": 517,
+      "language": "Python",
+      "image": {
+        "src": "/daily-k/data/github/images/2027-01-02/14.png",
+        "alt": "NVIDIA/SkillEvaluator 공식 이미지",
+        "caption": "저장소 소개 이미지 · 실제 사용 화면은 아닙니다",
+        "sourceUrl": "https://opengraph.githubassets.com/53c488d0d122e7e444f317d57a3533835210e526307d8ae6398a31b8dce2cfb0/NVIDIA/SkillEvaluator"
+      }
+    },
+    {
+      "rank": 15,
+      "repo": "DavidHDev/react-bits",
+      "title": "웹 화면에 움직임 넣기",
+      "summary": "웹페이지의 글자와 배경, 사진 목록에 움직임을 더하는 예제를 직접 조작해 보고 코드로 가져올 수 있습니다.",
+      "explanation": [
+        "웹페이지의 글자와 배경, 사진 목록에 움직임을 더하는 예제를 직접 조작해 보고 코드로 가져올 수 있습니다."
+      ],
+      "useCase": "포트폴리오에서 사진을 넘길 때 쓸 효과를 미리 볼 수 있습니다.",
+      "requirements": "React 개발 환경이 필요합니다. 기본 모음은 무료이고 Pro 자료는 유료입니다.",
+      "sources": [
+        {
+          "label": "공식 README",
+          "url": "https://raw.githubusercontent.com/DavidHDev/react-bits/main/README.md"
+        }
+      ],
+      "emphasis": [
+        "움직임을 더하는 예제"
+      ],
+      "url": "https://github.com/DavidHDev/react-bits",
+      "starsToday": 397,
+      "starsTotal": 56671,
+      "forks": 2958,
+      "language": "JavaScript",
+      "image": {
+        "src": "/daily-k/data/github/images/2027-01-02/15.png",
+        "alt": "DavidHDev/react-bits 공식 이미지",
+        "caption": "공식 README 이미지",
+        "sourceUrl": "https://raw.githubusercontent.com/DavidHDev/react-bits/main/public/assets/readme/hero-light.webp"
+      }
+    }
+  ]
+}
