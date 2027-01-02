@@ -2,7 +2,7 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2027-01-02",
-  "collectedAt": "2027-01-02T01:28:20.450621+00:00",
+  "collectedAt": "2027-01-02T01:29:13.648115+00:00",
   "windowEnd": "2027-01-02T10:28:20.337163+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
@@ -6220,6 +6220,56 @@
       "firstPublishedAt": "2027-01-02T00:31:40.420726+00:00"
     },
     {
+      "id": "aagag-1681525-0",
+      "url": "https://aagag.com/issue/?idx=1681525",
+      "source": "애객",
+      "title": "ㅇㅎ)어제자 카리나양",
+      "publishedAt": "2027-01-02T10:27:04+09:00",
+      "content": [
+        {
+          "type": "video",
+          "src": "https://i.aagag.com/LDin2.mp4",
+          "poster": ""
+        },
+        {
+          "type": "text",
+          "text": "저 순간에 카메라를 확 들이대네여\n미리 짜고 치는 고스톱인가?ㄷㄷ"
+        }
+      ],
+      "images": [],
+      "videos": [
+        {
+          "src": "https://i.aagag.com/LDin2.mp4",
+          "poster": "",
+          "type": "video/mp4"
+        }
+      ],
+      "excerpt": "저 순간에 카메라를 확 들이대네여\n미리 짜고 치는 고스톱인가?ㄷㄷ",
+      "reportedCommentCount": 0,
+      "commentsPartial": false,
+      "kCount": 0,
+      "commentCount": 0,
+      "laughingComments": 0,
+      "score": 0,
+      "kPerComment": 0.0,
+      "portalLinks": [],
+      "comments": [],
+      "commentsFetchedAt": "2027-01-02T10:28:59.603196+09:00",
+      "sourceTitles": [
+        "ㅇㅎ)어제자 카리나양",
+        "어제자 가요대제전 은갈치 카리나.gif",
+        "가요대제전 카리나",
+        "카리나 어제자 가요대제전 인트로...gif",
+        "어제자 가요대제전 은갈치 카리나.gif",
+        "mbc 가요대제전 에스파 카리나 intro"
+      ],
+      "sourceHistoryPartial": false,
+      "sourceHistoryCount": 6,
+      "sourceTitlesFetchedAt": "2027-01-02T01:29:13.539240+00:00",
+      "collectedAt": "2027-01-02T10:29:13.539258+09:00",
+      "firstPublishedAt": "2027-01-02T01:29:13.706966+00:00"
+    },
+    {
       "id": "aagag-1681514-0",
       "url": "https://aagag.com/issue/?idx=1681514",
       "source": "애객",
@@ -6510,7 +6560,7 @@
     }
   ],
   "partialCommentPosts": 3,
-  "candidateCount": 0,
+  "candidateCount": 269,
   "collectionStatus": "partial",
   "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
