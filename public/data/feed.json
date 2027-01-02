@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2027-01-02",
-  "collectedAt": "2027-01-02T18:23:41.152139+09:00",
-  "windowEnd": "2027-01-02T18:23:13.592129+09:00",
+  "collectedAt": "2027-01-02T09:24:57.188372+00:00",
+  "windowEnd": "2027-01-02T18:24:57.018595+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -5034,56 +5034,12 @@
       "sourceTitlesFetchedAt": "2027-01-01T10:13:06.035599+00:00",
       "collectedAt": "2027-01-01T19:13:06.035616+09:00",
       "firstPublishedAt": "2027-01-01T10:13:06.287125+00:00"
-    },
-    {
-      "id": "aagag-1681394-0",
-      "url": "https://aagag.com/issue/?idx=1681394",
-      "source": "애객",
-      "title": "가요대제전 안유진 우찬 퍼포먼스 ㄷㄷ",
-      "publishedAt": "2027-01-01T18:22:27+09:00",
-      "content": [
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/LDf7A.mp4",
-          "poster": ""
-        }
-      ],
-      "images": [],
-      "videos": [
-        {
-          "src": "https://i.aagag.com/LDf7A.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        }
-      ],
-      "excerpt": "",
-      "reportedCommentCount": 0,
-      "commentsPartial": false,
-      "kCount": 0,
-      "commentCount": 0,
-      "laughingComments": 0,
-      "score": 0,
-      "kPerComment": 0.0,
-      "portalLinks": [],
-      "comments": [],
-      "commentsFetchedAt": "2027-01-01T18:24:12.546389+09:00",
-      "sourceTitles": [
-        "안유진 어제자 가요대제전.mp4",
-        "ㅇㅎ?) 요즘 과감해진 연말무대 퍼포먼스.gif",
-        "유진 x 우찬",
-        "가요대제전 안유진 우찬 퍼포먼스 ㄷㄷ"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 4,
-      "sourceTitlesFetchedAt": "2027-01-01T09:24:22.458626+00:00",
-      "collectedAt": "2027-01-01T18:24:22.458644+09:00",
-      "firstPublishedAt": "2027-01-01T09:24:22.607563+00:00"
     }
   ],
   "partialCommentPosts": 4,
-  "candidateCount": 272,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
@@ -5104,8 +5060,7 @@
     "refreshCachedComments": false,
     "collectOnce": true,
     "collectionMinAgeHours": 0,
-    "collectionMaxAgeHours": 24,
-    "useIssueApi": true
+    "collectionMaxAgeHours": 24
   },
   "mode": "snapshot",
   "comicPosts": [
