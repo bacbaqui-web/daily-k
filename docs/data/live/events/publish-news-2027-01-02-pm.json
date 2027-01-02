@@ -1,0 +1,615 @@
+{
+  "command": "publish-news",
+  "payload": {
+    "brief": {
+      "cutoffAt": "2027-01-02T21:00:00+09:00",
+      "date": "2027-01-02",
+      "edition": "pm",
+      "events": [],
+      "generatedAt": "2027-01-02T21:07:00.394882+09:00",
+      "generationMode": "codex-cli",
+      "id": "2027-01-02-pm",
+      "intro": "1월 2일 저녁 주요 뉴스입니다.",
+      "keywords": [
+        "이란",
+        "휘발유",
+        "한랭질환",
+        "눈",
+        "건강페이"
+      ],
+      "overview": [
+        "이란 보건부는 미국과 이스라엘의 공습으로 최소 97명이 숨졌다고 발표했습니다. 한국 정부는 국제유가와 금융시장을 24시간 점검하고 있습니다.",
+        "새해 첫날 한랭질환자 53명 중 42명이 산에서 발생했습니다. 3일 오후부터 수도권을 비롯한 전국 곳곳에 눈이 내릴 전망입니다."
+      ],
+      "overviewEmphasis": [
+        "최소 97명",
+        "24시간 점검",
+        "한랭질환자 53명"
+      ],
+      "schemaVersion": 1,
+      "stories": [
+        {
+          "category": "국제",
+          "emphasis": [
+            "최소 97명이 숨지고 389명이 다쳤다"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "이란 보건부는 2일 미국과 이스라엘의 공습으로 최소 97명이 숨지고 389명이 다쳤다고 발표했습니다.",
+            "editionId": "2027-01-02-am",
+            "storyId": "iran-20270102"
+          },
+          "id": "iran-toll-20270102",
+          "keyFacts": {
+            "detail": "보건부 집계로는 부상자 가운데 25명이 18세 미만이며, 최소 215명이 병원에서 입원 치료를 받고 있습니다.",
+            "result": "이란 보건부는 2일 미국과 이스라엘의 공습으로 최소 97명이 숨지고 389명이 다쳤다고 발표했습니다."
+          },
+          "publishedAt": "2027-01-02T20:50:58+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/etc/inner/KR/2027/01/02/AKR20270102069900009_02_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2027-01-02T20:50:58+09:00",
+              "title": "이란 \"미·이스라엘 공습에 최소 97명 사망, 389명 다쳐\"",
+              "url": "https://www.yna.co.kr/view/AKR20270102069900009",
+              "verifiedAt": "2027-01-02T21:06:59.378303+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20270102069900009",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 99,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "보건부 집계로는 부상자 가운데 25명이 18세 미만이며, 최소 215명이 병원에서 입원 치료를 받고 있습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/etc/inner/KR/2027/01/02/AKR20270102069900009_02_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2027-01-02T20:50:58+09:00",
+              "title": "이란 \"미·이스라엘 공습에 최소 97명 사망, 389명 다쳐\"",
+              "url": "https://www.yna.co.kr/view/AKR20270102069900009",
+              "verifiedAt": "2027-01-02T21:06:59.378303+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "이란 보건부는 2일 미국과 이스라엘의 공습으로 최소 97명이 숨지고 389명이 다쳤다고 발표했습니다.",
+            "보건부 집계로는 부상자 가운데 25명이 18세 미만이며, 최소 215명이 병원에서 입원 치료를 받고 있습니다."
+          ],
+          "timeline": {
+            "change": "이란 보건부는 2일 미국과 이스라엘의 공습으로 최소 97명이 숨지고 389명이 다쳤다고 발표했습니다.",
+            "eventDate": "2027-01-02",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Tehran",
+            "issueId": "iran-decision-20270101",
+            "issueTitle": "트럼프 “이란 추가 공습 아직 결정 안 해”…이란 측은 확전 경고",
+            "stage": "보도"
+          },
+          "title": "이란 보건부 “공습으로 최소 97명 사망·389명 부상”",
+          "topicKey": "iran-decision-20270101",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "이란 보건부는 2일 미국과 이스라엘의 공습으로 최소 97명이 숨지고 389명이 다쳤다고 발표했습니다.",
+          "whyItMatters": "보건부 집계로는 부상자 가운데 25명이 18세 미만이며, 최소 215명이 병원에서 입원 치료를 받고 있습니다."
+        },
+        {
+          "category": "경제",
+          "emphasis": [
+            "24시간 점검"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "fuel-cap-20270102",
+          "keyFacts": {
+            "detail": "산업통상부는 1월 원유 물량이 대체로 제때 도착할 것으로 내다봤습니다. 국제유가 상승으로 국내 휘발유값이 급등하면 최고가격제를 다시 도입할지 검토할 방침입니다.",
+            "result": "정부가 4일 금융시장 개장을 앞두고 국제유가와 국내외 금융시장을 24시간 점검하기 시작했습니다."
+          },
+          "publishedAt": "2027-01-02T19:03:22+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/photo/cms/2026/09/15/18/PCM20260915000218990_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2027-01-02T19:03:22+09:00",
+              "title": "[美 이란공격 재개] 정부, 24시간 점검체계 가동…\"시장 급변시 신속 조치\"",
+              "url": "https://www.yna.co.kr/view/AKR20270102067100002",
+              "verifiedAt": "2027-01-02T21:06:59.378804+09:00"
+            },
+            {
+              "imageUrl": "https://imgnews.pstatic.net/image/092/2027/01/02/0002451607_001_20270102181911456.jpg?type=w800",
+              "kind": "news",
+              "language": "ko",
+              "name": "지디넷코리아",
+              "publishedAt": "2027-01-02T18:17:11+09:00",
+              "title": "미·이스라엘, 이란 공습재개…정부, 자원 수급상황 긴급 점검",
+              "url": "https://n.news.naver.com/mnews/article/092/0002451607",
+              "verifiedAt": "2027-01-02T21:06:59.383896+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20270102067100002",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 98,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "산업통상부는 1월 원유 물량이 대체로 제때 도착할 것으로 내다봤습니다. 국제유가 상승으로 국내 휘발유값이 급등하면 최고가격제를 다시 도입할지 검토할 방침입니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img4.yna.co.kr/photo/cms/2026/09/15/18/PCM20260915000218990_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2027-01-02T19:03:22+09:00",
+              "title": "[美 이란공격 재개] 정부, 24시간 점검체계 가동…\"시장 급변시 신속 조치\"",
+              "url": "https://www.yna.co.kr/view/AKR20270102067100002",
+              "verifiedAt": "2027-01-02T21:06:59.378804+09:00"
+            },
+            {
+              "imageUrl": "https://imgnews.pstatic.net/image/092/2027/01/02/0002451607_001_20270102181911456.jpg?type=w800",
+              "kind": "news",
+              "language": "ko",
+              "name": "지디넷코리아",
+              "publishedAt": "2027-01-02T18:17:11+09:00",
+              "title": "미·이스라엘, 이란 공습재개…정부, 자원 수급상황 긴급 점검",
+              "url": "https://n.news.naver.com/mnews/article/092/0002451607",
+              "verifiedAt": "2027-01-02T21:06:59.383896+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "정부가 4일 금융시장 개장을 앞두고 국제유가와 국내외 금융시장을 24시간 점검하기 시작했습니다.",
+            "산업통상부는 1월 원유 물량이 대체로 제때 도착할 것으로 내다봤습니다. 국제유가 상승으로 국내 휘발유값이 급등하면 최고가격제를 다시 도입할지 검토할 방침입니다."
+          ],
+          "timeline": {
+            "change": "정부가 4일 금융시장 개장을 앞두고 국제유가와 국내외 금융시장을 24시간 점검하기 시작했습니다.",
+            "eventDate": "2027-01-02",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "fuel-cap-20270102",
+            "issueTitle": "정부, 휘발유값 급등하면 최고가격제 재도입 검토",
+            "stage": "보도"
+          },
+          "title": "정부, 휘발유값 급등하면 최고가격제 재도입 검토",
+          "topicKey": "fuel-cap-20270102",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "정부가 4일 금융시장 개장을 앞두고 국제유가와 국내외 금융시장을 24시간 점검하기 시작했습니다.",
+          "whyItMatters": "산업통상부는 1월 원유 물량이 대체로 제때 도착할 것으로 내다봤습니다. 국제유가 상승으로 국내 휘발유값이 급등하면 최고가격제를 다시 도입할지 검토할 방침입니다."
+        },
+        {
+          "category": "국제",
+          "emphasis": [
+            "세 차례 드론 공격"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "embassy-drone-20270102",
+          "keyFacts": {
+            "detail": "이라크 당국은 바그다드 미국 대사관이 다섯 차례 공격받았다고 밝혔습니다. 카타르 내무부는 도하 미국 대사관에서 재산 피해가 났지만 부상 신고는 없었다고 전했습니다.",
+            "result": "로이터와 AFP 통신은 외교 소식통을 인용해 사우디아라비아 리야드의 미국 대사관이 세 차례 드론 공격을 받았다고 전했습니다."
+          },
+          "publishedAt": "2027-01-02T20:47:21+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/reuters/2027/01/02/PRU20270102089301009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2027-01-02T20:47:21+09:00",
+              "title": "[美 이란공격 재개] 사우디 등 미 중동 외교공관들 드론 공격받아(종합)",
+              "url": "https://www.yna.co.kr/view/AKR20270102061351109",
+              "verifiedAt": "2027-01-02T21:06:59.379254+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20270102061351109",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 97,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "이라크 당국은 바그다드 미국 대사관이 다섯 차례 공격받았다고 밝혔습니다. 카타르 내무부는 도하 미국 대사관에서 재산 피해가 났지만 부상 신고는 없었다고 전했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img9.yna.co.kr/photo/reuters/2027/01/02/PRU20270102089301009_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2027-01-02T20:47:21+09:00",
+              "title": "[美 이란공격 재개] 사우디 등 미 중동 외교공관들 드론 공격받아(종합)",
+              "url": "https://www.yna.co.kr/view/AKR20270102061351109",
+              "verifiedAt": "2027-01-02T21:06:59.379254+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "로이터와 AFP 통신은 외교 소식통을 인용해 사우디아라비아 리야드의 미국 대사관이 세 차례 드론 공격을 받았다고 전했습니다.",
+            "이라크 당국은 바그다드 미국 대사관이 다섯 차례 공격받았다고 밝혔습니다. 카타르 내무부는 도하 미국 대사관에서 재산 피해가 났지만 부상 신고는 없었다고 전했습니다."
+          ],
+          "timeline": {
+            "change": "로이터와 AFP 통신은 외교 소식통을 인용해 사우디아라비아 리야드의 미국 대사관이 세 차례 드론 공격을 받았다고 전했습니다.",
+            "eventDate": null,
+            "eventEndDate": null,
+            "eventTimezone": null,
+            "issueId": "embassy-drone-20270102",
+            "issueTitle": "리야드·바그다드·도하 미국 대사관에 드론 공격",
+            "stage": "보도"
+          },
+          "title": "리야드·바그다드·도하 미국 대사관에 드론 공격",
+          "topicKey": "embassy-drone-20270102",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "로이터와 AFP 통신은 외교 소식통을 인용해 사우디아라비아 리야드의 미국 대사관이 세 차례 드론 공격을 받았다고 전했습니다.",
+          "whyItMatters": "이라크 당국은 바그다드 미국 대사관이 다섯 차례 공격받았다고 밝혔습니다. 카타르 내무부는 도하 미국 대사관에서 재산 피해가 났지만 부상 신고는 없었다고 전했습니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "한랭질환자는 53명"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "cold-patients-20270102",
+          "keyFacts": {
+            "detail": "지난해 12월 1일부터 한 달여간 누적 환자는 177명으로 전년 같은 기간보다 40명 늘었습니다. 2일 설악산에서는 동상 증세를 보인 등산객 3명을 헬기로 구조했습니다.",
+            "result": "질병관리청에 따르면 1월 1일 전국 응급실이 신고한 한랭질환자는 53명으로 올겨울 하루 최다였습니다. 이 중 42명은 산에서 발생했습니다."
+          },
+          "publishedAt": "2027-01-02T17:38:24+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://imgnews.pstatic.net/image/003/2027/01/02/NISI20270101_0002340034_web_20270101141149_20270102174714167.jpg?type=w800",
+              "kind": "news",
+              "language": "ko",
+              "name": "뉴시스",
+              "publishedAt": "2027-01-02T17:38:24+09:00",
+              "title": "새해 첫날 한랭질환자 '올겨울 최다' 53명…80%는 '산' 발생",
+              "url": "https://n.news.naver.com/mnews/article/003/0014420314",
+              "verifiedAt": "2027-01-02T21:06:59.380039+09:00"
+            },
+            {
+              "imageUrl": "https://imgnews.pstatic.net/image/001/2027/01/02/AKR20270102057300062_01_i_P4_20270102161213265.jpg?type=w800",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2027-01-02T16:11:12+09:00",
+              "title": "'체감 -32.3도' 새해 설악산 동상·낙상 잇따라…산행 자제 당부",
+              "url": "https://n.news.naver.com/mnews/article/001/0016532289",
+              "verifiedAt": "2027-01-02T21:06:59.384583+09:00"
+            }
+          ],
+          "representativeUrl": "https://n.news.naver.com/mnews/article/003/0014420314",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 96,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "지난해 12월 1일부터 한 달여간 누적 환자는 177명으로 전년 같은 기간보다 40명 늘었습니다. 2일 설악산에서는 동상 증세를 보인 등산객 3명을 헬기로 구조했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://imgnews.pstatic.net/image/003/2027/01/02/NISI20270101_0002340034_web_20270101141149_20270102174714167.jpg?type=w800",
+              "kind": "news",
+              "language": "ko",
+              "name": "뉴시스",
+              "publishedAt": "2027-01-02T17:38:24+09:00",
+              "title": "새해 첫날 한랭질환자 '올겨울 최다' 53명…80%는 '산' 발생",
+              "url": "https://n.news.naver.com/mnews/article/003/0014420314",
+              "verifiedAt": "2027-01-02T21:06:59.380039+09:00"
+            },
+            {
+              "imageUrl": "https://imgnews.pstatic.net/image/001/2027/01/02/AKR20270102057300062_01_i_P4_20270102161213265.jpg?type=w800",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2027-01-02T16:11:12+09:00",
+              "title": "'체감 -32.3도' 새해 설악산 동상·낙상 잇따라…산행 자제 당부",
+              "url": "https://n.news.naver.com/mnews/article/001/0016532289",
+              "verifiedAt": "2027-01-02T21:06:59.384583+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "질병관리청에 따르면 1월 1일 전국 응급실이 신고한 한랭질환자는 53명으로 올겨울 하루 최다였습니다. 이 중 42명은 산에서 발생했습니다.",
+            "지난해 12월 1일부터 한 달여간 누적 환자는 177명으로 전년 같은 기간보다 40명 늘었습니다. 2일 설악산에서는 동상 증세를 보인 등산객 3명을 헬기로 구조했습니다."
+          ],
+          "timeline": {
+            "change": "질병관리청에 따르면 1월 1일 전국 응급실이 신고한 한랭질환자는 53명으로 올겨울 하루 최다였습니다. 이 중 42명은 산에서 발생했습니다.",
+            "eventDate": "2027-01-01",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "cold-patients-20270102",
+            "issueTitle": "새해 첫날 한랭질환자 53명…42명은 산에서 발생",
+            "stage": "보도"
+          },
+          "title": "새해 첫날 한랭질환자 53명…42명은 산에서 발생",
+          "topicKey": "cold-patients-20270102",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "질병관리청에 따르면 1월 1일 전국 응급실이 신고한 한랭질환자는 53명으로 올겨울 하루 최다였습니다. 이 중 42명은 산에서 발생했습니다.",
+          "whyItMatters": "지난해 12월 1일부터 한 달여간 누적 환자는 177명으로 전년 같은 기간보다 40명 늘었습니다. 2일 설악산에서는 동상 증세를 보인 등산객 3명을 헬기로 구조했습니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "4일 새벽까지"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "followUp": {
+            "delta": "3일 오후 수도권과 강원 내륙·산지, 충남 등에서 시작한 눈이 늦은 오후 전라권과 경상 내륙까지 확대될 전망입니다.",
+            "editionId": "2027-01-02-am",
+            "storyId": "cold-20270102"
+          },
+          "id": "snow-jan3-20270102",
+          "keyFacts": {
+            "detail": "4일 새벽까지 서울·인천·경기와 강원 내륙·산지, 충남 서해안, 전북은 2~7㎝, 대전·세종·충북과 충남 내륙은 1~5㎝가 예상됩니다.",
+            "result": "3일 오후 수도권과 강원 내륙·산지, 충남 등에서 시작한 눈이 늦은 오후 전라권과 경상 내륙까지 확대될 전망입니다."
+          },
+          "publishedAt": "2027-01-02T20:00:00+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/yna/YH/2027/01/02/PYH2027010202100005400_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2027-01-02T20:00:00+09:00",
+              "title": "[날씨] 일요일 오후부터 수도권·강원 등에 눈…빙판길 유의",
+              "url": "https://www.yna.co.kr/view/AKR20270102062300004",
+              "verifiedAt": "2027-01-02T21:06:59.380374+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20270102062300004",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 95,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "4일 새벽까지 서울·인천·경기와 강원 내륙·산지, 충남 서해안, 전북은 2~7㎝, 대전·세종·충북과 충남 내륙은 1~5㎝가 예상됩니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img5.yna.co.kr/photo/yna/YH/2027/01/02/PYH2027010202100005400_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2027-01-02T20:00:00+09:00",
+              "title": "[날씨] 일요일 오후부터 수도권·강원 등에 눈…빙판길 유의",
+              "url": "https://www.yna.co.kr/view/AKR20270102062300004",
+              "verifiedAt": "2027-01-02T21:06:59.380374+09:00"
+            }
+          ],
+          "status": "예정",
+          "summary": [
+            "3일 오후 수도권과 강원 내륙·산지, 충남 등에서 시작한 눈이 늦은 오후 전라권과 경상 내륙까지 확대될 전망입니다.",
+            "4일 새벽까지 서울·인천·경기와 강원 내륙·산지, 충남 서해안, 전북은 2~7㎝, 대전·세종·충북과 충남 내륙은 1~5㎝가 예상됩니다."
+          ],
+          "timeline": {
+            "change": "3일 오후 수도권과 강원 내륙·산지, 충남 등에서 시작한 눈이 늦은 오후 전라권과 경상 내륙까지 확대될 전망입니다.",
+            "eventDate": "2027-01-03",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "christmas-snow-20261225",
+            "issueTitle": "성탄절 오후부터 눈…전라 서해안·제주 산지 최대 30㎝ 이상 예보",
+            "stage": "예정"
+          },
+          "title": "3일 오후 수도권부터 눈…서울·경기 최대 7㎝ 예상",
+          "topicKey": "christmas-snow-20261225",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "3일 오후 수도권과 강원 내륙·산지, 충남 등에서 시작한 눈이 늦은 오후 전라권과 경상 내륙까지 확대될 전망입니다.",
+          "whyItMatters": "4일 새벽까지 서울·인천·경기와 강원 내륙·산지, 충남 서해안, 전북은 2~7㎝, 대전·세종·충북과 충남 내륙은 1~5㎝가 예상됩니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "‘건강페이’ 도입을 검토"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "health-pay-20270102",
+          "keyFacts": {
+            "detail": "공단이 지원 대상자를 찾아 신청을 돕고 지급부터 결제와 정산까지 연결하는 구상입니다. 시행 여부는 관계 기관과 협의할 예정입니다.",
+            "result": "강청희 국민건강보험공단 이사장은 건강복지 지원금을 받는 전용 계좌와 이를 쓸 수 있는 ‘건강페이’ 도입을 검토하겠다고 밝혔습니다."
+          },
+          "publishedAt": "2027-01-02T14:39:10+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://imgnews.pstatic.net/image/469/2027/01/02/0000975061_001_20270102143910149.jpg?type=w800",
+              "kind": "news",
+              "language": "ko",
+              "name": "한국일보",
+              "publishedAt": "2027-01-02T14:39:10+09:00",
+              "title": "건보공단 이사장 신년사 \"건강복지계좌·페이 도입 검토…특사경 잘 준비하겠다\"",
+              "url": "https://n.news.naver.com/mnews/article/469/0000975061",
+              "verifiedAt": "2027-01-02T21:06:59.381143+09:00"
+            }
+          ],
+          "representativeUrl": "https://n.news.naver.com/mnews/article/469/0000975061",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 94,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "공단이 지원 대상자를 찾아 신청을 돕고 지급부터 결제와 정산까지 연결하는 구상입니다. 시행 여부는 관계 기관과 협의할 예정입니다.",
+          "sources": [
+            {
+              "imageUrl": "https://imgnews.pstatic.net/image/469/2027/01/02/0000975061_001_20270102143910149.jpg?type=w800",
+              "kind": "news",
+              "language": "ko",
+              "name": "한국일보",
+              "publishedAt": "2027-01-02T14:39:10+09:00",
+              "title": "건보공단 이사장 신년사 \"건강복지계좌·페이 도입 검토…특사경 잘 준비하겠다\"",
+              "url": "https://n.news.naver.com/mnews/article/469/0000975061",
+              "verifiedAt": "2027-01-02T21:06:59.381143+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "강청희 국민건강보험공단 이사장은 건강복지 지원금을 받는 전용 계좌와 이를 쓸 수 있는 ‘건강페이’ 도입을 검토하겠다고 밝혔습니다.",
+            "공단이 지원 대상자를 찾아 신청을 돕고 지급부터 결제와 정산까지 연결하는 구상입니다. 시행 여부는 관계 기관과 협의할 예정입니다."
+          ],
+          "timeline": {
+            "change": "강청희 국민건강보험공단 이사장은 건강복지 지원금을 받는 전용 계좌와 이를 쓸 수 있는 ‘건강페이’ 도입을 검토하겠다고 밝혔습니다.",
+            "eventDate": "2027-01-02",
+            "eventEndDate": null,
+            "eventTimezone": "Asia/Seoul",
+            "issueId": "health-pay-20270102",
+            "issueTitle": "건보공단, 복지 지원금 받는 계좌와 결제 수단 도입 검토",
+            "stage": "보도"
+          },
+          "title": "건보공단, 복지 지원금 받는 계좌와 결제 수단 도입 검토",
+          "topicKey": "health-pay-20270102",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "강청희 국민건강보험공단 이사장은 건강복지 지원금을 받는 전용 계좌와 이를 쓸 수 있는 ‘건강페이’ 도입을 검토하겠다고 밝혔습니다.",
+          "whyItMatters": "공단이 지원 대상자를 찾아 신청을 돕고 지급부터 결제와 정산까지 연결하는 구상입니다. 시행 여부는 관계 기관과 협의할 예정입니다."
+        },
+        {
+          "category": "사회",
+          "emphasis": [
+            "강풍 피해 36건"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "jeju-wind-20270102",
+          "keyFacts": {
+            "detail": "신호등과 도로 중앙분리대가 파손되고 통신선 지주대와 가로수가 쓰러졌습니다. 눈길에서는 낙상과 썰매 구조물 충돌 사고도 발생했습니다.",
+            "result": "제주도소방안전본부는 1일부터 2일 오후 5시까지 강풍 피해 36건과 대설 관련 사고 5건을 집계했습니다."
+          },
+          "publishedAt": "2027-01-02T20:06:27+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/etc/inner/KR/2027/01/02/AKR20270102068500056_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2027-01-02T20:06:27+09:00",
+              "title": "제주 강풍·폭설에 이틀간 시설 피해 36건, 빙판 사고 5건",
+              "url": "https://www.yna.co.kr/view/AKR20270102068500056",
+              "verifiedAt": "2027-01-02T21:06:59.381472+09:00"
+            }
+          ],
+          "representativeUrl": "https://www.yna.co.kr/view/AKR20270102068500056",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 93,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "신호등과 도로 중앙분리대가 파손되고 통신선 지주대와 가로수가 쓰러졌습니다. 눈길에서는 낙상과 썰매 구조물 충돌 사고도 발생했습니다.",
+          "sources": [
+            {
+              "imageUrl": "https://img6.yna.co.kr/etc/inner/KR/2027/01/02/AKR20270102068500056_01_i_P4.jpg",
+              "kind": "news",
+              "language": "ko",
+              "name": "연합뉴스",
+              "publishedAt": "2027-01-02T20:06:27+09:00",
+              "title": "제주 강풍·폭설에 이틀간 시설 피해 36건, 빙판 사고 5건",
+              "url": "https://www.yna.co.kr/view/AKR20270102068500056",
+              "verifiedAt": "2027-01-02T21:06:59.381472+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "제주도소방안전본부는 1일부터 2일 오후 5시까지 강풍 피해 36건과 대설 관련 사고 5건을 집계했습니다.",
+            "신호등과 도로 중앙분리대가 파손되고 통신선 지주대와 가로수가 쓰러졌습니다. 눈길에서는 낙상과 썰매 구조물 충돌 사고도 발생했습니다."
+          ],
+          "timeline": {
+            "change": "제주도소방안전본부는 1일부터 2일 오후 5시까지 강풍 피해 36건과 대설 관련 사고 5건을 집계했습니다.",
+            "eventDate": null,
+            "eventEndDate": null,
+            "eventTimezone": null,
+            "issueId": "jeju-wind-20270102",
+            "issueTitle": "제주 이틀간 강풍 피해 36건·대설 사고 5건",
+            "stage": "보도"
+          },
+          "title": "제주 이틀간 강풍 피해 36건·대설 사고 5건",
+          "topicKey": "jeju-wind-20270102",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "제주도소방안전본부는 1일부터 2일 오후 5시까지 강풍 피해 36건과 대설 관련 사고 5건을 집계했습니다.",
+          "whyItMatters": "신호등과 도로 중앙분리대가 파손되고 통신선 지주대와 가로수가 쓰러졌습니다. 눈길에서는 낙상과 썰매 구조물 충돌 사고도 발생했습니다."
+        },
+        {
+          "category": "과학기술",
+          "emphasis": [
+            "최대 8만8천 기의 위성"
+          ],
+          "eventAt": null,
+          "eventTimeNote": "원문 보도 기준입니다.",
+          "id": "starcloud-20270102",
+          "keyFacts": {
+            "detail": "스타클라우드는 대형 구조물 하나를 조립하는 대신 최대 8만8천 기의 위성에 연산 장비를 나눠 싣기로 했습니다. 승인 조건에 따라 2038년까지 절반을, 2040년까지 전부 배치해야 합니다.",
+            "result": "미국 연방통신위원회가 지난해 12월 31일 스타클라우드의 우주 데이터센터 운용 계획을 조건부로 승인했습니다."
+          },
+          "publishedAt": "2027-01-02T10:05:13+09:00",
+          "relatedArticles": [
+            {
+              "imageUrl": "https://imgnews.pstatic.net/image/015/2027/01/02/0005372391_001_20270102100513633.jpg?type=w800",
+              "kind": "news",
+              "language": "ko",
+              "name": "한국경제",
+              "publishedAt": "2027-01-02T10:05:13+09:00",
+              "title": "여의도 5배 우주 데이터센터…8.8만개로 쪼갠 이유 [손주형의 무주에서 우주로]",
+              "url": "https://n.news.naver.com/mnews/article/015/0005372391",
+              "verifiedAt": "2027-01-02T21:06:59.382410+09:00"
+            }
+          ],
+          "representativeUrl": "https://n.news.naver.com/mnews/article/015/0005372391",
+          "scoreComponents": {
+            "domesticImpact": 90,
+            "importance": 92,
+            "interest": 85,
+            "reliability": 95
+          },
+          "scoreReason": "스타클라우드는 대형 구조물 하나를 조립하는 대신 최대 8만8천 기의 위성에 연산 장비를 나눠 싣기로 했습니다. 승인 조건에 따라 2038년까지 절반을, 2040년까지 전부 배치해야 합니다.",
+          "sources": [
+            {
+              "imageUrl": "https://imgnews.pstatic.net/image/015/2027/01/02/0005372391_001_20270102100513633.jpg?type=w800",
+              "kind": "news",
+              "language": "ko",
+              "name": "한국경제",
+              "publishedAt": "2027-01-02T10:05:13+09:00",
+              "title": "여의도 5배 우주 데이터센터…8.8만개로 쪼갠 이유 [손주형의 무주에서 우주로]",
+              "url": "https://n.news.naver.com/mnews/article/015/0005372391",
+              "verifiedAt": "2027-01-02T21:06:59.382410+09:00"
+            }
+          ],
+          "status": "보도",
+          "summary": [
+            "미국 연방통신위원회가 지난해 12월 31일 스타클라우드의 우주 데이터센터 운용 계획을 조건부로 승인했습니다.",
+            "스타클라우드는 대형 구조물 하나를 조립하는 대신 최대 8만8천 기의 위성에 연산 장비를 나눠 싣기로 했습니다. 승인 조건에 따라 2038년까지 절반을, 2040년까지 전부 배치해야 합니다."
+          ],
+          "timeline": {
+            "change": "미국 연방통신위원회가 지난해 12월 31일 스타클라우드의 우주 데이터센터 운용 계획을 조건부로 승인했습니다.",
+            "eventDate": "2026-12-31",
+            "eventEndDate": null,
+            "eventTimezone": "America/New_York",
+            "issueId": "starcloud-20270102",
+            "issueTitle": "미 FCC, 스타클라우드 데이터센터 위성 최대 8만8천 기 조건부 승인",
+            "stage": "보도"
+          },
+          "title": "미 FCC, 스타클라우드 데이터센터 위성 최대 8만8천 기 조건부 승인",
+          "topicKey": "starcloud-20270102",
+          "uncertainty": "후속 발표를 확인할 필요가 있습니다.",
+          "whatChanged": "미국 연방통신위원회가 지난해 12월 31일 스타클라우드의 우주 데이터센터 운용 계획을 조건부로 승인했습니다.",
+          "whyItMatters": "스타클라우드는 대형 구조물 하나를 조립하는 대신 최대 8만8천 기의 위성에 연산 장비를 나눠 싣기로 했습니다. 승인 조건에 따라 2038년까지 절반을, 2040년까지 전부 배치해야 합니다."
+        }
+      ],
+      "timezone": "Asia/Seoul"
+    },
+    "operationId": "publish-news-2027-01-02-pm",
+    "schemaVersion": 1
+  },
+  "recordedAt": "2027-01-02T21:07:42.809640+09:00",
+  "result": {
+    "id": "2027-01-02-pm",
+    "operationId": "publish-news-2027-01-02-pm",
+    "recordedAt": "2027-01-02T21:07:42.809640+09:00",
+    "sha256": "f36cefaa18882c63d0d57183c98ffefa452054a278e40d68fee152f10371eb2a",
+    "windowId": "2027-01-02-pm"
+  }
+}

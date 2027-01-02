@@ -372,10 +372,63 @@
       "supersededBy": [],
       "title": "철원 영하 18.7도…전북 서해안에 10㎝ 이상 눈 예상",
       "uncertainty": "후속 발표를 확인할 필요가 있습니다."
+    },
+    {
+      "briefingPath": "2027-01-02/pm.json",
+      "category": "사회",
+      "change": "3일 오후 수도권과 강원 내륙·산지, 충남 등에서 시작한 눈이 늦은 오후 전라권과 경상 내륙까지 확대될 전망입니다.",
+      "correctionOf": null,
+      "coveredAt": "2027-01-02T21:07:00.394882+09:00",
+      "coveredOn": "2027-01-02",
+      "edition": "pm",
+      "editionDate": "2027-01-02",
+      "editionId": "2027-01-02-pm",
+      "eventAt": null,
+      "eventDate": "2027-01-03",
+      "eventEndDate": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "eventTimezone": "Asia/Seoul",
+      "followUp": {
+        "delta": "3일 오후 수도권과 강원 내륙·산지, 충남 등에서 시작한 눈이 늦은 오후 전라권과 경상 내륙까지 확대될 전망입니다.",
+        "editionId": "2027-01-02-am",
+        "storyId": "cold-20270102"
+      },
+      "id": "2027-01-02-pm/snow-jan3-20270102",
+      "keyFacts": {
+        "detail": "4일 새벽까지 서울·인천·경기와 강원 내륙·산지, 충남 서해안, 전북은 2~7㎝, 대전·세종·충북과 충남 내륙은 1~5㎝가 예상됩니다.",
+        "result": "3일 오후 수도권과 강원 내륙·산지, 충남 등에서 시작한 눈이 늦은 오후 전라권과 경상 내륙까지 확대될 전망입니다."
+      },
+      "previous": {
+        "editionId": "2027-01-02-am",
+        "storyId": "cold-20270102"
+      },
+      "publishedAt": "2027-01-02T20:00:00+09:00",
+      "sources": [
+        {
+          "imageUrl": "https://img5.yna.co.kr/photo/yna/YH/2027/01/02/PYH2027010202100005400_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2027-01-02T20:00:00+09:00",
+          "title": "[날씨] 일요일 오후부터 수도권·강원 등에 눈…빙판길 유의",
+          "url": "https://www.yna.co.kr/view/AKR20270102062300004",
+          "verifiedAt": "2027-01-02T21:06:59.380374+09:00"
+        }
+      ],
+      "stage": "예정",
+      "status": "예정",
+      "storyId": "snow-jan3-20270102",
+      "summary": [
+        "3일 오후 수도권과 강원 내륙·산지, 충남 등에서 시작한 눈이 늦은 오후 전라권과 경상 내륙까지 확대될 전망입니다.",
+        "4일 새벽까지 서울·인천·경기와 강원 내륙·산지, 충남 서해안, 전북은 2~7㎝, 대전·세종·충북과 충남 내륙은 1~5㎝가 예상됩니다."
+      ],
+      "supersededBy": [],
+      "title": "3일 오후 수도권부터 눈…서울·경기 최대 7㎝ 예상",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다."
     }
   ],
   "id": "christmas-snow-20261225",
   "schemaVersion": 1,
   "title": "성탄절 오후부터 눈…전라 서해안·제주 산지 최대 30㎝ 이상 예보",
-  "updatedAt": "2027-01-02T09:06:49.895976+09:00"
+  "updatedAt": "2027-01-02T21:07:00.394882+09:00"
 }

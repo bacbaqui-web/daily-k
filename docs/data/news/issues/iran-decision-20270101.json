@@ -100,6 +100,59 @@
       "uncertainty": "후속 발표를 확인할 필요가 있습니다."
     },
     {
+      "briefingPath": "2027-01-02/pm.json",
+      "category": "국제",
+      "change": "이란 보건부는 2일 미국과 이스라엘의 공습으로 최소 97명이 숨지고 389명이 다쳤다고 발표했습니다.",
+      "correctionOf": null,
+      "coveredAt": "2027-01-02T21:07:00.394882+09:00",
+      "coveredOn": "2027-01-02",
+      "edition": "pm",
+      "editionDate": "2027-01-02",
+      "editionId": "2027-01-02-pm",
+      "eventAt": null,
+      "eventDate": "2027-01-02",
+      "eventEndDate": null,
+      "eventTimeNote": "원문 보도 기준입니다.",
+      "eventTimezone": "Asia/Tehran",
+      "followUp": {
+        "delta": "이란 보건부는 2일 미국과 이스라엘의 공습으로 최소 97명이 숨지고 389명이 다쳤다고 발표했습니다.",
+        "editionId": "2027-01-02-am",
+        "storyId": "iran-20270102"
+      },
+      "id": "2027-01-02-pm/iran-toll-20270102",
+      "keyFacts": {
+        "detail": "보건부 집계로는 부상자 가운데 25명이 18세 미만이며, 최소 215명이 병원에서 입원 치료를 받고 있습니다.",
+        "result": "이란 보건부는 2일 미국과 이스라엘의 공습으로 최소 97명이 숨지고 389명이 다쳤다고 발표했습니다."
+      },
+      "previous": {
+        "editionId": "2027-01-02-am",
+        "storyId": "iran-20270102"
+      },
+      "publishedAt": "2027-01-02T20:50:58+09:00",
+      "sources": [
+        {
+          "imageUrl": "https://img4.yna.co.kr/etc/inner/KR/2027/01/02/AKR20270102069900009_02_i_P4.jpg",
+          "kind": "news",
+          "language": "ko",
+          "name": "연합뉴스",
+          "publishedAt": "2027-01-02T20:50:58+09:00",
+          "title": "이란 \"미·이스라엘 공습에 최소 97명 사망, 389명 다쳐\"",
+          "url": "https://www.yna.co.kr/view/AKR20270102069900009",
+          "verifiedAt": "2027-01-02T21:06:59.378303+09:00"
+        }
+      ],
+      "stage": "보도",
+      "status": "보도",
+      "storyId": "iran-toll-20270102",
+      "summary": [
+        "이란 보건부는 2일 미국과 이스라엘의 공습으로 최소 97명이 숨지고 389명이 다쳤다고 발표했습니다.",
+        "보건부 집계로는 부상자 가운데 25명이 18세 미만이며, 최소 215명이 병원에서 입원 치료를 받고 있습니다."
+      ],
+      "supersededBy": [],
+      "title": "이란 보건부 “공습으로 최소 97명 사망·389명 부상”",
+      "uncertainty": "후속 발표를 확인할 필요가 있습니다."
+    },
+    {
       "briefingPath": "2027-01-02/am.json",
       "category": "국제",
       "change": "트럼프 미국 대통령이 미사일과 항공기, 드론을 동원해 이란을 공격했다고 밝혔습니다.",
@@ -166,5 +219,5 @@
   "id": "iran-decision-20270101",
   "schemaVersion": 1,
   "title": "트럼프 “이란 추가 공습 아직 결정 안 해”…이란 측은 확전 경고",
-  "updatedAt": "2027-01-02T09:06:49.895976+09:00"
+  "updatedAt": "2027-01-02T21:07:00.394882+09:00"
 }
