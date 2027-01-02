@@ -2,8 +2,8 @@
   "rolling24Hours": true,
   "retentionBasis": "firstPublishedAt",
   "date": "2027-01-02",
-  "collectedAt": "2027-01-02T09:07:31.789605+09:00",
-  "windowEnd": "2027-01-02T09:06:56.322098+09:00",
+  "collectedAt": "2027-01-02T00:08:51.027640+00:00",
+  "windowEnd": "2027-01-02T09:08:50.632559+09:00",
   "scoreVersion": "aagag-v1",
   "posts": [
     {
@@ -6490,122 +6490,6 @@
       "firstPublishedAt": "2027-01-01T23:01:46.168902+00:00"
     },
     {
-      "id": "aagag-1592990-1",
-      "url": "https://aagag.com/issue/?idx=1592990_1",
-      "source": "애객",
-      "title": "ㅇㅎ)섹시춤 추는 치어리더.mp4",
-      "publishedAt": "2027-01-01T09:06:15+09:00",
-      "content": [
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/K6M4F.mp4",
-          "poster": ""
-        },
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/K55EG.mp4",
-          "poster": ""
-        },
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/K5Qd4.mp4",
-          "poster": ""
-        },
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/K5WJD.mp4",
-          "poster": ""
-        },
-        {
-          "type": "video",
-          "src": "https://i.aagag.com/K5Tji.mp4",
-          "poster": ""
-        }
-      ],
-      "images": [],
-      "videos": [
-        {
-          "src": "https://i.aagag.com/K6M4F.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        },
-        {
-          "src": "https://i.aagag.com/K55EG.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        },
-        {
-          "src": "https://i.aagag.com/K5Qd4.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        },
-        {
-          "src": "https://i.aagag.com/K5WJD.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        },
-        {
-          "src": "https://i.aagag.com/K5Tji.mp4",
-          "poster": "",
-          "type": "video/mp4"
-        }
-      ],
-      "excerpt": "",
-      "reportedCommentCount": 6,
-      "commentsPartial": false,
-      "kCount": 3,
-      "commentCount": 6,
-      "laughingComments": 1,
-      "score": 3,
-      "kPerComment": 0.5,
-      "portalLinks": [],
-      "comments": [
-        {
-          "id": "7581986",
-          "text": "하...."
-        },
-        {
-          "id": "7582014",
-          "text": "수원특례시의 자랑"
-        },
-        {
-          "id": "7582091",
-          "text": "헤드뱅잉하는데 비틀비틀 ㅋㅋㅋ"
-        },
-        {
-          "id": "7582094",
-          "text": "F=ma"
-        },
-        {
-          "id": "7584200",
-          "text": "신발 굽이 높아서 무게중심이 더 안맞는 건 아닐까요....?"
-        },
-        {
-          "id": "7582366",
-          "text": "헤드가 매께고"
-        }
-      ],
-      "commentsFetchedAt": "2027-01-01T09:08:17.432727+09:00",
-      "sourceTitles": [
-        "ㅇㅎ?) 김현영 치어리더 헤드뱅잉",
-        "김현영 치어리더",
-        "ㅇㅎ?)  김현영 치어리더 헤드뱅잉",
-        "좀 어지러운 김현영 치어리더",
-        "새로운 서버에는",
-        "김현영 치어리더 헤드뱅잉",
-        "김현영 치어리더 헤드뱅잉",
-        "김현영 치어리더",
-        "김현영 치어리더 헤드뱅잉",
-        "ㅇㅎ?) 포텐간 김현영 치어리더 헤드뱅잉.mp4",
-        "헤드뱅잉하며 중심잡기가 너무 힘든 수원 특례시 누나"
-      ],
-      "sourceHistoryPartial": false,
-      "sourceHistoryCount": 11,
-      "sourceTitlesFetchedAt": "2027-01-01T00:08:25.107306+00:00",
-      "collectedAt": "2027-01-01T09:08:25.107325+09:00",
-      "firstPublishedAt": "2027-01-01T00:08:25.255963+00:00"
-    },
-    {
       "id": "aagag-1681514-0",
       "url": "https://aagag.com/issue/?idx=1681514",
       "source": "애객",
@@ -6896,9 +6780,9 @@
     }
   ],
   "partialCommentPosts": 3,
-  "candidateCount": 264,
-  "collectionStatus": "complete",
-  "collectionMessage": "일부 글은 표시 댓글 수보다 적은 댓글이 반환됐습니다. 순위는 실제 읽은 댓글 기준입니다.",
+  "candidateCount": 0,
+  "collectionStatus": "partial",
+  "collectionMessage": "전체 수집이 끝나기 전의 중간 결과입니다.",
   "sources": [
     {
       "name": "애객",
@@ -6919,8 +6803,7 @@
     "refreshCachedComments": false,
     "collectOnce": true,
     "collectionMinAgeHours": 0,
-    "collectionMaxAgeHours": 24,
-    "useIssueApi": true
+    "collectionMaxAgeHours": 24
   },
   "mode": "snapshot",
   "comicPosts": [
